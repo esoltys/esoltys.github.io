@@ -33,8 +33,8 @@
   --shadow-color: light-dark(rgb(30 34 90 / 0.22), rgb(0 0 0 / 0.6));
 
   /* Typography */
-  --font-body: "Inter", system-ui, sans-serif;
-  --font-display: "Expose", "Inter", system-ui, sans-serif;
+  --font-body: "Fira Sans", system-ui, sans-serif;
+  --font-display: "Expose", "Fira Sans", system-ui, sans-serif;
 
   /* Layout */
   --content-width: 1160px;   /* excludes the gutters */
@@ -46,11 +46,11 @@
   --shadow-frame: 0 24px 60px -24px var(--shadow-color);
 }
 
-/* Expose has no Cyrillic glyphs; set Cyrillic pages' headings wholly in Inter
+/* Expose has no Cyrillic glyphs; set Cyrillic pages' headings wholly in Fira Sans
    rather than mixing faces word by word. */
 :root:lang(ru),
 :root:lang(uk) {
-  --font-display: "Inter", system-ui, sans-serif;
+  --font-display: "Fira Sans", system-ui, sans-serif;
 }
 
 [data-theme="light"] {
