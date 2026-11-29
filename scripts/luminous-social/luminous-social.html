@@ -1,0 +1,143 @@
+<!doctype html>
+<!-- Source for luminous/luminous-social.png (the landing page's og:image / twitter:image).
+     Edit here, then run `bun scripts/render-luminous-social.ts`. Fonts load from the same
+     Fontshare / Google Fonts URLs as the landing page, so rendering needs network access. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=block" />
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=expose@500,700&display=block" />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      html,
+      body {
+        width: 1280px;
+        height: 640px;
+        overflow: hidden;
+        background: #0e0f1e;
+      }
+      .card {
+        position: relative;
+        width: 1280px;
+        height: 640px;
+        overflow: hidden;
+        border: 1px solid #232538;
+        background:
+          radial-gradient(circle 620px at 190px 110px, #17193a, transparent),
+          radial-gradient(circle 520px at 1180px 620px, #121433, transparent),
+          #0e0f1e;
+        font-family: "Inter", system-ui, sans-serif;
+      }
+      .brand {
+        position: absolute;
+        top: 58px;
+        left: 64px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+      .brand img {
+        width: 39px;
+        height: 39px;
+      }
+      .brand span {
+        font: 700 24px "Expose", sans-serif;
+        color: #f4f4f8;
+        letter-spacing: -0.01em;
+      }
+      .copy {
+        position: absolute;
+        top: 230px;
+        left: 64px;
+        width: 540px;
+      }
+      h1 {
+        font: 700 48px/52px "Expose", sans-serif;
+        letter-spacing: -0.02em;
+        color: #f4f4fa;
+      }
+      .sub {
+        margin-top: 17px;
+        font-size: 20px;
+        line-height: 30px;
+        color: #a4a8c4;
+      }
+      .pills {
+        position: absolute;
+        top: 553px;
+        left: 64px;
+        display: flex;
+        gap: 12px;
+      }
+      .pill {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        height: 33px;
+        padding: 0 15px 0 14px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(255, 255, 255, 0.03);
+        font-size: 14px;
+        font-weight: 500;
+      }
+      .pill::before {
+        content: "";
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: currentColor;
+      }
+      .pill--amber {
+        color: #ffb648;
+      }
+      .pill--indigo {
+        color: #c9cdf3;
+      }
+      .pill--indigo::before {
+        background: #7380f0;
+      }
+      .shot {
+        position: absolute;
+        top: 46px;
+        left: 626px;
+        width: 820px;
+        height: 513px;
+        border-radius: 14px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        overflow: hidden;
+        box-shadow:
+          0 30px 80px -20px rgba(0, 0, 0, 0.8),
+          0 0 60px rgba(98, 111, 232, 0.12);
+      }
+      .shot img {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="brand">
+        <img src="../../luminous/landing-assets/luminous-mark.svg" alt="" />
+        <span>Luminous Music Player</span>
+      </div>
+      <div class="copy">
+        <h1>Your personal home for the music you already own.</h1>
+        <p class="sub">
+          Modern streaming convenience without giving up ownership. Local-first, free, and open
+          source.
+        </p>
+      </div>
+      <div class="pills">
+        <span class="pill pill--amber">No Cloud or Subscriptions</span>
+        <span class="pill pill--indigo">Windows &amp; Linux</span>
+      </div>
+      <div class="shot"><img src="../../luminous/landing-assets/home-EN.webp" alt="" /></div>
+    </div>
+  </body>
+</html>
