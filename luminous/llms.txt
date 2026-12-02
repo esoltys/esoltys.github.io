@@ -1,97 +1,49 @@
 # Luminous
 
-> Luminous is a free, open-source, native desktop music player for the audio library you already own — local-first, no streaming, no subscriptions, no cloud. Currently at version 4.1, available in English, French, German, Spanish, Italian, Russian, and Ukrainian.
+> Luminous is a free, open-source, native desktop music player for the audio library you already own — local-first, no streaming services, no subscriptions, no cloud. Latest release: 2026.12.0, available in English, French, German, Spanish, Italian, Russian, and Ukrainian.
 
-## What's New in 4.1
-- Internet Radio: browse, search, and play live stations from the Radio Browser directory, add custom stream URLs, import station playlists, and stream HLS and HE-AAC with live now-playing metadata
-- Built-in Visualizers: immersive visualizer view and playbar mini-view with Voxel Spectrum, Waterfall, Voxel Logo, Stereo Vectorscope, Classic VU Meter, and relaxing Salmon Run presets
-- Two-way synced File playlists imported from your library
-- Faster unchanged scans on large libraries, plus an opt-in toggle for background integrity and provenance checks
-- Fullscreen mode (Ctrl+Shift+F / F11) with a screen-scaled immersive cover view
-
-## What's New in 4.0
-- Take your music with you: sync albums, artists, and playlists to a USB player or Android device, with a preview of every change before anything is copied
-- Files view: browse your folders, media servers, and devices side by side
-- Know where your music came from: spot fake FLACs and damaged files, and see every tag change with a one-click restore
-- Curation shelf: compare and merge duplicates, find albums missing art or tracks, and clear out tag clutter
-- Last.fm scrobbling, with loved songs kept in step
-- Playback at any speed, plus bit-perfect output with WASAPI exclusive mode, direct ALSA on Linux, and hardware volume
-- Smarter genres and tags: genre aliases, tempo and key detection, artist countries, and more smart playlist rules
-
-## What's New in 3.2
-- Missing drive protection: when a large share of a folder's songs vanish at once (an unplugged external drive or a renamed folder), Luminous keeps them in your library and asks before removing anything
-- Stutter-free remote streaming on WebDAV and Subsonic, with read-ahead buffering, pooled connections, and faster track starts
-- Sharper artist portraits out of the box: a built-in fanart.tv key, with Deezer and Wikidata fallbacks
-- Lyrics source badge showing where the current lyrics came from: embedded tags, a sidecar file, an online provider, your own edits, or the local cache
-- No startup freeze on very large libraries, plus AppImage delta updates via .zsync on Linux
-
-## What's New in 3.1
-- ASIO output on Windows: stream directly to external DACs and audio interfaces through a pure-Rust ASIO backend, with native sample rate switching
-- Audio device and backend selection in Settings → System (shared system audio or Direct Hardware ASIO), with access to the driver's own control panel; output recovers automatically when devices are plugged in or removed
-- Song and Artist Radio: right-click any song or artist and choose Start Song Radio or Start Artist Radio for a 25-song queue built entirely from your local library's metadata and play history — no cloud services
-- Faster startup and smoother Albums grid scrolling on large libraries, plus many stability fixes
-
-## What's New in 3.0
-- Seven languages: German, Spanish, Italian, Russian, and Ukrainian join English and French, with regional English (US, UK) and French (France) variants, a translated user guide, and the bundled Fira Sans font (including Cyrillic)
-- Love and rate: love a song (or dislike it with a right-click on the heart) and give it 1–5 stars independently; sign in with MusicBrainz to sync loves and ratings with ListenBrainz and CritiqueBrainz
-- Parametric EQ: up to 20 free-frequency bell or shelf bands you drag on the response graph or type exactly, AutoEq headphone profile import, and presets with response-curve previews
-- Lyrics: live lyrics in the miniplayer, word-by-word sync, timing offset, right-to-left text, and .srt/.vtt sidecar files
-- Info sidebar: the right panel follows what you're viewing — the selected song, album, or artist — and can be unpinned into a hover overlay
-- Pinned playlists, albums, and artists in the sidebar, grids instead of carousels, and a Cards/Rows toggle
-- Auto-organize: new files and tag changes are moved into your folder pattern as they arrive
-- Portable mode with a standalone Windows ZIP; library folders re-link when a drive letter changes
-- Much faster first and repeat WebDAV syncs for large libraries, with a report of files that failed to sync
-- fanart.tv logos, backgrounds, and disc art; opt-in sidecar artwork; upcoming concerts on artist pages
-- Auto Continue keeps playing similar music when the queue runs out
-- Online/Offline toggle that turns off every online source and service
-- Supporter add-on themes from the Microsoft Store, and setting Luminous as the default player on Windows
-- AppImage is back for Linux
-
-## What's New in 2.5
-- OpenSubsonic streaming: connect Navidrome, Nextcloud Music, Gonic, LMS, or any Subsonic-compatible server and sync its library into Luminous
-- Two-way server sync: plays, favourites, and ratings sync back to the server
-- Artist enrichment: MusicBrainz artist details, with portraits from fanart.tv and Wikidata
-- Album links to Discogs, AllMusic, Wikidata, and lyrics providers
-- Audio Pipeline inspector: decode format, sample rate, bit depth, gain, and output device, plus a playbar quality badge
-- Opus playback
-- Repeat Album mode
-- Smart playlists from folders
-- Share cards for playlists, artists, and personal stats
-- Official Flatpak from a self-hosted, auto-updating repo
-
-## What's New in 2.0
-- Listening Stats: streaks, top artists and albums, and time-of-day listening patterns
-- Redesigned Organize Files: clearer preview and destination flow when renaming and sorting your library
-- Pin to Home: pin favorite artists, albums, and playlists to the Home screen
-- Moment Mix: an auto-generated playlist that shifts with the time of day
-- MusicBrainz Picard integration: hand off tag lookups to Picard from the tag editor
-- WebDAV support: connect a WebDAV server and add its music into your library
-- Artist & Album Artwork: local-artwork scanner finds artist portraits, band logos, and fanart on disk
-- Social Share Cards: share what you're listening to with generated social images
-- Bios & Links: add markdown bios and links to artists and albums
-- Discord & ListenBrainz: share live listening as a Discord presence and scrobble to ListenBrainz
-
-## Core Features
-- Local audio library indexing with instant search across artists, albums, and songs
+## Sound & Playback
 - Gapless playback for MP3, FLAC, Opus, WAV, and other formats
-- Remote sources: OpenSubsonic servers and WebDAV
-- Artist pages filled in automatically from MusicBrainz and fanart.tv: logos, artwork, bio, links, and upcoming concerts
-- Info sidebar with details for the song, album, or artist you're viewing
-- Smart and auto playlists (built around decades, genres, and BPM)
-- Custom genre hierarchies via drag-and-drop sub-genre organization
-- Love and 1–5 star ratings, synced with ListenBrainz when signed in with MusicBrainz
-- Song and Artist Radio: instant queues built from your local library
-- Compact, always-on-top miniplayer with live lyrics
-- Predefined and dynamic (cover-art-driven) themes
-- Time-synced lyrics, line by line or word by word, with inline editing
-- Advanced `field:value` search syntax (e.g. `genre:rock`), savable as smart playlists
-- Built-in tag editor for single or bulk metadata edits, with MusicBrainz Picard handoff
-- ASIO output on Windows for external DACs and audio interfaces
+- Bit-perfect output: ASIO and WASAPI exclusive on Windows, direct ALSA on Linux, native sample rate switching, and hardware volume
 - 10-band graphic EQ with genre presets, plus a 20-band free-frequency parametric EQ with AutoEq headphone profiles
-- File organization into folders from your own naming template, automatically as new music arrives
-- Listening stats: streaks, top artists and albums, and time-of-day patterns
-- Portable mode for running from a USB drive
-- Available in English, French, German, Spanish, Italian, Russian, and Ukrainian
+- Playback speed control, loudness normalization, and an Audio Pipeline inspector showing decode format, sample rate, bit depth, gain, and output device
+- Play without importing: open files or a folder, or drop them onto the window, to play or queue immediately
+
+## Mixes, Discovery & Playlists
+- Personal mixes on Home: Daily Mixes, On Repeat, Rewind, and a Moment Mix that shifts with the time of day
+- Discover Artists outside your library with the reasons why, plus flags on artist pages for recent releases you don't own yet
+- Song and Artist Radio and Auto Continue: instant queues built from your local library and listening history
+- Smart and auto playlists (built around decades, genres, countries, languages, and BPM) that stay up to date as your library grows
+- Pin favourite playlists, albums, and artists to Home and the sidebar, and fold sidebar sections you don't need
+
+## Live Internet Radio & Visualizers
+- Internet Radio: browse and search over 50,000 stations from the Radio Browser directory, add custom stream URLs, and stream HLS and HE-AAC with live now-playing metadata
+- Radio Playlists: collect stations by hand or build smart radio playlists by genre, country, language, codec, bitrate, or keyword
+- Six built-in visualizers in the playbar or immersive fullscreen view (`Ctrl+Shift+F` / `F11`, `Ctrl+4`): Voxel Spectrum, Waterfall, Voxel Logo, Stereo Vectorscope, Classic VU Meter, and Salmon Run
+
+## Lyrics, Themes & Interface
+- Time-synced lyrics, line by line or word by word, with inline timing offset, editing, and `.lrc`/`.srt`/`.vtt` sidecar support
+- Compact, always-on-top miniplayer with live lyrics and hover controls
+- Predefined themes and a dynamic theme that adapts the entire interface to each album's cover art
+- Rich artist pages and an info sidebar filled in automatically from MusicBrainz and fanart.tv: logos, portraits, bio, links, and upcoming concerts
+- Per-type notification controls: silence any kind, change priority, or group updates into summaries
+
+## Media Servers & Portable Devices
+- OpenSubsonic streaming (Navidrome, Nextcloud Music, Gonic, LMS, and compatible servers) and WebDAV libraries side by side in the Files view, with two-way sync for plays, favourites, and ratings
+- Portable player sync: copy playlists, artists, albums, and folders to USB players, SD cards, or Android devices with on-the-fly transcoding and a full preview of changes before anything is written
+
+## Library Curation, Tags & Stats
+- Advanced `field:value` search syntax (e.g. `genre:rock`, key, BPM), savable as smart playlists
+- Custom genre hierarchies via drag-and-drop sub-genre cards and genre aliases
+- Built-in tag editor for single or bulk edits, original release years for reissues and remasters, tag change history with one-click restore, and MusicBrainz Picard handoff
+- Library curation tools: compare and merge duplicates, spot fake FLACs and damaged audio files, find missing art or tracks, and clean up tag clutter
+- Auto-organize files into folders from your own naming template, plus missing drive protection when an external drive is unplugged
+- Love and 1–5 star ratings with two-way ListenBrainz sync, Last.fm scrobbling, Discord Rich Presence, and Listening Stats with streaks, time-of-day patterns, and Share Cards
+
+## Distribution & Languages
+- Windows: Microsoft Store (auto-updating) and standalone portable ZIP
+- Linux: self-hosted auto-updating Flatpak repository, `.deb`, `.rpm`, and AppImage
+- Available in seven languages: English, French, German, Spanish, Italian, Russian, and Ukrainian
 
 ## Tech Stack & Architecture
 - Framework: Tauri v2 (native — no Electron)

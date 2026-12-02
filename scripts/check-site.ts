@@ -6,8 +6,8 @@
 // - Every data-localized-src screenshot exists for all languages, with the
 //   filename's exact case (GitHub Pages is case-sensitive; Windows is not).
 // - The SoftwareApplication JSON-LD shared by both pages (same @id) agrees on
-//   every field both declare, and the release version matches the hero badge
-//   and llms.txt.
+//   every field both declare, and the release version matches the subtle
+//   download release note and llms.txt.
 
 import { readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -96,14 +96,14 @@ if (app && homeApp) {
 
 const version = app?.softwareVersion as string | undefined;
 if (version) {
-  const badge = page.match(/data-i18n="hero\.badge">([^<]*)</)?.[1] ?? "";
-  if (!badge.includes(version)) problems.push(`hero badge "${badge}" does not mention softwareVersion ${version}`);
+  const release = page.match(/data-i18n="download\.release">([^<]*)</)?.[1] ?? "";
+  if (!release.includes(version)) problems.push(`download release note "${release}" does not mention softwareVersion ${version}`);
   for (const lang of LANGS) {
-    const localized = dictionaries[lang]["hero.badge"] ?? "";
-    if (!localized.includes(version)) problems.push(`i18n/${lang}.js: hero.badge "${localized}" does not mention ${version}`);
+    const localized = dictionaries[lang]["download.release"] ?? "";
+    if (!localized.includes(version)) problems.push(`i18n/${lang}.js: download.release "${localized}" does not mention ${version}`);
   }
-  if (!read("luminous/llms.txt").includes(`version ${version}`)) {
-    problems.push(`luminous/llms.txt does not mention "version ${version}"`);
+  if (!read("luminous/llms.txt").includes(version)) {
+    problems.push(`luminous/llms.txt does not mention ${version}`);
   }
 } else if (app) {
   problems.push("luminous/index.html: SoftwareApplication has no softwareVersion");
