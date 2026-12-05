@@ -283,30 +283,57 @@
                 <h3 class="featured-project-title"><a href="./luminous/">Luminous Music Player</a></h3>
                 <p class="featured-project-year">featured project</p>
               </div>
-              <p>Your personal home for the music you already own.</p>
               <p>
-                Luminous is a local-first player for your own audio library — no streaming, no subscriptions, no cloud. It indexes your files for instant search, builds smart playlists from rules you set, and can repaint its interface around each album's cover art.
+                Your personal home for the music you already own. Built for anyone who wants the convenience of a modern streaming app without giving up ownership of their music.
+              </p>
+              <p>
+                A native desktop app built with Tauri v2 and a Rust core, with a SvelteKit (Svelte 5), TypeScript and Tailwind CSS front end.
               </p>
               <p>
                 Free and open source, for Windows and Linux.
               </p>
-              <div class="featured-project-badge">
-                <a
-                  href="https://apps.microsoft.com/detail/9PNQ2NFSQ7XW"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="store-badge-link"
-                  aria-label="Download Luminous Music Player from Microsoft Store"
-                >
-                  <img
-                    src="./images/microsoft-store-badge.svg"
-                    alt="Get it from Microsoft Store"
-                    loading="lazy"
-                    width="161"
-                    height="44"
+              <!-- Project links: add new links before the Microsoft Store badge, which stays last -->
+              <ul class="featured-project-links" aria-label="Luminous project links">
+                <li>
+                  <a
+                    href="https://github.com/esoltys/luminous"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="featured-project-link-item"
                   >
-                </a>
-              </div>
+                    <i class="ti ti-brand-github" aria-hidden="true"></i>
+                    <span>GitHub Code<span class="sr-only"> (opens in new tab)</span></span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://github.com/users/esoltys/projects/3/views/2?sliceBy%5Bvalue%5D=4.0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="featured-project-link-item"
+                  >
+                    <i class="ti ti-brand-github" aria-hidden="true"></i>
+                    <span>GitHub Project<span class="sr-only"> (opens in new tab)</span></span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://apps.microsoft.com/detail/9PNQ2NFSQ7XW"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="store-badge-link"
+                    aria-label="Download Luminous Music Player from Microsoft Store"
+                  >
+                    <img
+                      src="./images/microsoft-store-badge.svg"
+                      alt="Get it from Microsoft Store"
+                      loading="lazy"
+                      width="161"
+                      height="44"
+                    >
+                  </a>
+                </li>
+              </ul>
               <a href="./luminous/" class="featured-project-artwork-link" aria-label="Luminous Music Player project details and preview">
                 <div class="featured-project-artwork">
                   <img class="theme-cycle-img" src="./luminous/landing-assets/theme-dynamic-01.webp" alt="Luminous Music Player theme preview 1" loading="lazy">

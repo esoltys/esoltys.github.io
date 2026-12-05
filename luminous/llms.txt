@@ -46,7 +46,7 @@
 - Available in seven languages: English, French, German, Spanish, Italian, Russian, and Ukrainian
 
 ## Tech Stack & Architecture
-- Framework: Tauri v2 (native — no Electron)
+- Framework: Tauri v2 (native)
 - Frontend: SvelteKit (Svelte 5) / TypeScript / Tailwind CSS
 - Core Backend: Rust
 - Lightweight, no subscriptions, no data collection
