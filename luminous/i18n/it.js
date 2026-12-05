@@ -3,11 +3,11 @@
 // Informal "tu", matching the app and the Store listing.
 
 export default {
-  "meta.title": "Luminous — La tua casa per la musica che già possiedi",
-  "meta.description": "La tua casa per la musica che già possiedi.",
+  "meta.title": "Luminous — Tutta la musica che possiedi, finalmente in un unico posto",
+  "meta.description": "Tutta la musica che possiedi, finalmente in un unico posto.",
   "langSwitch.label": "Lingua",
 
-  "hero.title": "La tua casa per la musica che già possiedi.",
+  "hero.title": "Tutta la musica che possiedi, finalmente in un unico posto.",
   "hero.sub": "Pensato per chi vuole la comodità di un'app di streaming moderna senza rinunciare a possedere la propria musica.",
   "hero.getStarted": "Inizia",
   "hero.moreOptions": "Altre opzioni di download",
