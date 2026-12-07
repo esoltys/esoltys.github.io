@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{Ai as t,ki as n}from"./iframe-DA8rRVH7.js";function r(e,t){i.getChannel().emit(a,{storyId:e.id,updatedArgs:t})}var i,a;function o(){return(o=e((()=>{n(),t(),{addons:i}=__STORYBOOK_MODULE_PREVIEW_API__,{UPDATE_STORY_ARGS:a}=__STORYBOOK_MODULE_CORE_EVENTS__})))()}export{r as n,o as t};

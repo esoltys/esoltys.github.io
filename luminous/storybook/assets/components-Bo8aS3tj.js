@@ -1,1 +1,0 @@
-import"./iframe-DA8rRVH7.js";import{X as e,Z as t}from"./DocsRenderer-VNB4F7I7-Cd2FLJgF.js";t();export{e as createCopyToClipboardFunction};

@@ -6,7 +6,7 @@
       "path": "./src/lib/components/Modal.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
-      "description": "A dialog over a dimmed backdrop, portaled to the end of the page. Pass `title` (with optional `subtitle`, `icon` and `headerActions`) for the standard header with its close button; without a title the modal is body-only and `ariaLabelledby` can point at your own heading.\n  Escape and every `onKeydown` go to the top-most open Modal only, so a ConfirmDialog over an editor closes alone. A backdrop click (when `closeOnBackdropClick`) calls `onClose` too. Focus moves into the dialog on open and returns to the opener on close.",
+      "description": "A dialog over a dimmed backdrop, portaled to the end of the page. Pass `title` (with optional `subtitle`, `icon` and `headerActions`) for the standard header with its close button; without a title the modal is body-only and `ariaLabelledby` can point at your own heading.\n  Width defaults to `size=\"md\"` (`max-w-lg`; override via `size` or `maxWidth`), and height is automatically capped above the floating player dock so tall bodies (`flex-1 min-h-0 overflow-y-auto`) scroll internally.\n  Escape and every `onKeydown` go to the top-most open Modal only, so a ConfirmDialog over an editor closes alone. A backdrop click (when `closeOnBackdropClick`) calls `onClose` too. Focus moves into the dialog on open and returns to the opener on close.",
       "argTypes": {
         "onClose": {
           "name": "onClose",
@@ -40,8 +40,40 @@
             "category": "events"
           }
         },
+        "size": {
+          "name": "size",
+          "description": "Width preset (`sm`..`full`, defaults to `md`).",
+          "type": {
+            "name": "enum",
+            "value": [
+              "md",
+              "sm",
+              "lg",
+              "xl",
+              "full"
+            ],
+            "required": false
+          },
+          "options": [
+            "md",
+            "sm",
+            "lg",
+            "xl",
+            "full"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"sm\" | \"lg\" | \"xl\" | \"full\""
+            },
+            "defaultValue": {
+              "summary": "\"md\""
+            },
+            "category": "properties"
+          }
+        },
         "maxWidth": {
           "name": "maxWidth",
+          "description": "Explicit Tailwind `max-w-*` class; overrides `size` when set.",
           "type": {
             "name": "string",
             "required": false
@@ -53,9 +85,7 @@
             "type": {
               "summary": "string"
             },
-            "defaultValue": {
-              "summary": "\"max-w-lg\""
-            },
+            "defaultValue": {},
             "category": "properties"
           }
         },
@@ -221,7 +251,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type ModalProps = {\n  onClose: () => void;\n  onKeydown?: (e: KeyboardEvent) => void;\n  maxWidth?: string = \"max-w-lg\";\n  class?: string = \"\";\n  closeOnBackdropClick?: boolean = false;\n  /** Renders the standard header and labels the dialog with it. */\n  title?: string;\n  subtitle?: string;\n  /** Leading header icon, e.g. `<Sliders class=\"w-4 h-4 text-brand-accent-text\" />`. */\n  icon?: Snippet<[]>;\n  /** Extra header controls, placed before the close button. */\n  headerActions?: Snippet<[]>;\n  /** Disables the header's close button (Escape and the backdrop still call `onClose`). */\n  closeDisabled?: boolean = false;\n  /** Labels the dialog when there is no `title` and the body has its own heading. */\n  ariaLabelledby?: string;\n  children: Snippet<[]>;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type ModalProps = {\n  onClose: () => void;\n  onKeydown?: (e: KeyboardEvent) => void;\n  /** Width preset (`sm`..`full`, defaults to `md`). */\n  size?: ModalSize = \"md\";\n  /** Explicit Tailwind `max-w-*` class; overrides `size` when set. */\n  maxWidth?: string;\n  class?: string = \"\";\n  closeOnBackdropClick?: boolean = false;\n  /** Renders the standard header and labels the dialog with it. */\n  title?: string;\n  subtitle?: string;\n  /** Leading header icon, e.g. `<Sliders class=\"w-4 h-4 text-brand-accent-text\" />`. */\n  icon?: Snippet<[]>;\n  /** Extra header controls, placed before the close button. */\n  headerActions?: Snippet<[]>;\n  /** Disables the header's close button (Escape and the backdrop still call `onClose`). */\n  closeDisabled?: boolean = false;\n  /** Labels the dialog when there is no `title` and the body has its own heading. */\n  ariaLabelledby?: string;\n  children: Snippet<[]>;\n}\n```"
     }
   }
 }

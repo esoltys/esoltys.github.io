@@ -29,18 +29,18 @@
           "type": {
             "name": "enum",
             "value": [
-              "sm",
-              "md"
+              "md",
+              "sm"
             ],
             "required": false
           },
           "options": [
-            "sm",
-            "md"
+            "md",
+            "sm"
           ],
           "table": {
             "type": {
-              "summary": "\"sm\" | \"md\""
+              "summary": "\"md\" | \"sm\""
             },
             "defaultValue": {
               "summary": "\"md\""
@@ -49,7 +49,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type LoadingSpinnerProps = {\n  label: string;\n  size?: \"sm\" | \"md\" = \"md\";\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type LoadingSpinnerProps = {\n  label: string;\n  size?: \"md\" | \"sm\" = \"md\";\n}\n```"
     }
   }
 }

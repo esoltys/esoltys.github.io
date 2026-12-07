@@ -3467,7 +3467,7 @@ export type IconActionButtonProps = {
   disabled?: boolean = false;
   title: string;
   variant?: &quot;outlined&quot; | &quot;ghost&quot; = &quot;outlined&quot;;
-  size?: &quot;sm&quot; | &quot;md&quot; | &quot;lg&quot; = &quot;lg&quot;;
+  size?: &quot;md&quot; | &quot;sm&quot; | &quot;lg&quot; = &quot;lg&quot;;
   /** Present for toggles: rendered as `aria-pressed`. Leave undefined for plain actions. */
   pressed?: boolean;
   icon: Snippet&lt;[]&gt;;
@@ -4187,7 +4187,7 @@ export type KnobProps = {
 ```
 export type LibraryBadgeProps = {
   directory: BadgeSource;
-  size?: &quot;sm&quot; | &quot;md&quot; | &quot;xs&quot; = &quot;sm&quot;;
+  size?: &quot;md&quot; | &quot;sm&quot; | &quot;xs&quot; = &quot;sm&quot;;
   showName?: boolean = true;
   class?: string = &quot;&quot;;
 }
@@ -4485,7 +4485,7 @@ export type LinkButtonProps = {
 ```
 export type LoadingSpinnerProps = {
   label: string;
-  size?: &quot;sm&quot; | &quot;md&quot; = &quot;md&quot;;
+  size?: &quot;md&quot; | &quot;sm&quot; = &quot;md&quot;;
 }
 ```</code></pre>
           </div>
@@ -4556,6 +4556,7 @@ export type LoadingSpinnerProps = {
     <div class="meta" title="./src/lib/components/Modal.stories.svelte">primitives-modal · ./src/lib/components/Modal.stories.svelte</div>
     
     <div class="hint">A dialog over a dimmed backdrop, portaled to the end of the page. Pass `title` (with optional `subtitle`, `icon` and `headerActions`) for the standard header with its close button; without a title the modal is body-only and `ariaLabelledby` can point at your own heading.
+  Width defaults to `size=&quot;md&quot;` (`max-w-lg`; override via `size` or `maxWidth`), and height is automatically capped above the floating player dock so tall bodies (`flex-1 min-h-0 overflow-y-auto`) scroll internally.
   Escape and every `onKeydown` go to the top-most open Modal only, so a ConfirmDialog over an editor closes alone. A backdrop click (when `closeOnBackdropClick`) calls `onClose` too. Focus moves into the dialog on open and returns to the opener on close.</div>
     
   </div>
@@ -4591,7 +4592,10 @@ export type LoadingSpinnerProps = {
 export type ModalProps = {
   onClose: () =&gt; void;
   onKeydown?: (e: KeyboardEvent) =&gt; void;
-  maxWidth?: string = &quot;max-w-lg&quot;;
+  /** Width preset (`sm`..`full`, defaults to `md`). */
+  size?: ModalSize = &quot;md&quot;;
+  /** Explicit Tailwind `max-w-*` class; overrides `size` when set. */
+  maxWidth?: string;
   class?: string = &quot;&quot;;
   closeOnBackdropClick?: boolean = false;
   /** Renders the standard header and labels the dialog with it. */
@@ -6621,7 +6625,7 @@ export type SegmentedToggleProps&lt;T extends string&gt; = {
   ariaLabel: string;
   disabled?: boolean = false;
   /** `md` is the default; `sm` is for dense rows. */
-  size?: &quot;sm&quot; | &quot;md&quot; = &quot;md&quot;;
+  size?: &quot;md&quot; | &quot;sm&quot; = &quot;md&quot;;
   class?: string = &quot;&quot;;
 }
 ```</code></pre>
@@ -7111,7 +7115,7 @@ export type SongRatingProps = {
   /** Current loved state for tracks: 1 (loved), 0 (neutral), -1 (hated). */
   loved?: number;
   onSetLoved?: (loved: number) =&gt; void;
-  size?: &quot;sm&quot; | &quot;md&quot; = &quot;sm&quot;;
+  size?: &quot;md&quot; | &quot;sm&quot; = &quot;sm&quot;;
   /** If true, strictly render stars (albums don&#39;t have a love flag). */
   isAlbum?: boolean = false;
   /** Hide the stars while unrated until the surrounding `group` is hovered or focused (see StarRating). */
@@ -7286,7 +7290,7 @@ export type StarRatingProps = {
   rating: number;
   /** When provided, the stars are interactive; omitted = read-only display. */
   onRate?: (rating: number) =&gt; void;
-  size?: &quot;sm&quot; | &quot;md&quot; = &quot;sm&quot;;
+  size?: &quot;md&quot; | &quot;sm&quot; = &quot;sm&quot;;
   /**
    * While unrated, keep the control&#39;s space but hide it until an ancestor with the Tailwind
    * `group` class is hovered or has focus within, or the control itself has focus. Hidden stars
