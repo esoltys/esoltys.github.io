@@ -6,7 +6,7 @@
       "path": "./src/lib/components/IconActionButton.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
-      "description": "An icon-only button for toolbars and row actions. `title` is required: it is the button's accessible name and its tooltip, since there is no visible text.\n  `variant` picks a bordered circle (\"outlined\") or a borderless \"ghost\"; `size` is 24 / 32 / 40px. `pressed` makes it a toggle (`aria-pressed`).",
+      "description": "An icon-only button for toolbars and row actions. `title` is required: it is the button's accessible name and its tooltip, since there is no visible text.\n  `variant` picks a bordered circle (\"outlined\") or a borderless \"ghost\"; `size` is 24 / 32 / 40px. `pressed` makes it a toggle (`aria-pressed`), and `haspopup` / `expanded` mark menu triggers (`aria-haspopup` / `aria-expanded`).",
       "argTypes": {
         "onclick": {
           "name": "onclick",
@@ -22,6 +22,30 @@
             },
             "defaultValue": {},
             "category": "events"
+          }
+        },
+        "type": {
+          "name": "type",
+          "type": {
+            "name": "enum",
+            "value": [
+              "button",
+              "submit"
+            ],
+            "required": false
+          },
+          "options": [
+            "button",
+            "submit"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"button\" | \"submit\""
+            },
+            "defaultValue": {
+              "summary": "\"button\""
+            },
+            "category": "properties"
           }
         },
         "disabled": {
@@ -128,6 +152,43 @@
             "category": "properties"
           }
         },
+        "haspopup": {
+          "name": "haspopup",
+          "description": "Present for menu/popup triggers: rendered as `aria-haspopup`.",
+          "type": {
+            "name": "other",
+            "value": "boolean | \"dialog\" | \"true\" | \"false\" | \"grid\" | \"listbox\" | \"menu\" | \"tree\"",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"dialog\" | \"true\" | \"false\" | \"grid\" | \"listbox\" | \"menu\" | \"tree\""
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "expanded": {
+          "name": "expanded",
+          "description": "Present for menu/popup triggers: rendered as `aria-expanded`.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
         "icon": {
           "name": "icon",
           "type": {
@@ -187,7 +248,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type IconActionButtonProps = {\n  onclick: (e: MouseEvent) => void;\n  disabled?: boolean = false;\n  title: string;\n  variant?: \"ghost\" | \"outlined\" = \"outlined\";\n  size?: \"lg\" | \"md\" | \"sm\" = \"lg\";\n  /** Present for toggles: rendered as `aria-pressed`. Leave undefined for plain actions. */\n  pressed?: boolean;\n  icon: Snippet<[]>;\n  class?: string = \"\";\n  buttonEl?: HTMLButtonElement; // bind:buttonEl={...}\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type IconActionButtonProps = {\n  onclick: (e: MouseEvent) => void;\n  type?: \"button\" | \"submit\" = \"button\";\n  disabled?: boolean = false;\n  title: string;\n  variant?: \"ghost\" | \"outlined\" = \"outlined\";\n  size?: \"lg\" | \"md\" | \"sm\" = \"lg\";\n  /** Present for toggles: rendered as `aria-pressed`. Leave undefined for plain actions. */\n  pressed?: boolean;\n  /** Present for menu/popup triggers: rendered as `aria-haspopup`. */\n  haspopup?: \"dialog\" | Booleanish | \"grid\" | \"listbox\" | \"menu\" | \"tree\" | null;\n  /** Present for menu/popup triggers: rendered as `aria-expanded`. */\n  expanded?: boolean;\n  icon: Snippet<[]>;\n  class?: string = \"\";\n  buttonEl?: HTMLButtonElement | null; // bind:buttonEl={...}\n} & Omit<HTMLButtonAttributes, \"class\" | \"children\" | \"type\" | \"title\" | \"aria-expanded\" | \"aria-haspopup\" | \"aria-label\" | \"aria-pressed\" | \"onclick\">\n```"
     }
   }
 }

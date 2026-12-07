@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">54 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">54/54 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/54 without API description</a><span class="filter-pill ok" aria-disabled="true">209 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">34/209 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">54 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">54/54 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/54 without API description</a><span class="filter-pill ok" aria-disabled="true">210 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">34/210 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -3878,7 +3878,7 @@ export type HeartToggleProps = {
       <div class="badges">
         <label for="c-19-primitives-iconactionbutton-props" class="badge ok as-toggle">API description</label>
         <label for="c-19-primitives-iconactionbutton-info" class="badge info as-toggle">1 info</label>
-        <label for="c-19-primitives-iconactionbutton-stories" class="badge ok as-toggle">6 stories</label>
+        <label for="c-19-primitives-iconactionbutton-stories" class="badge ok as-toggle">7 stories</label>
         
         
       </div>
@@ -3886,7 +3886,7 @@ export type HeartToggleProps = {
     <div class="meta" title="./src/lib/components/IconActionButton.stories.svelte">primitives-iconactionbutton · ./src/lib/components/IconActionButton.stories.svelte</div>
     
     <div class="hint">An icon-only button for toolbars and row actions. `title` is required: it is the button&#39;s accessible name and its tooltip, since there is no visible text.
-  `variant` picks a bordered circle (&quot;outlined&quot;) or a borderless &quot;ghost&quot;; `size` is 24 / 32 / 40px. `pressed` makes it a toggle (`aria-pressed`).</div>
+  `variant` picks a bordered circle (&quot;outlined&quot;) or a borderless &quot;ghost&quot;; `size` is 24 / 32 / 40px. `pressed` makes it a toggle (`aria-pressed`), and `haspopup` / `expanded` mark menu triggers (`aria-haspopup` / `aria-expanded`).</div>
     
   </div>
 
@@ -3920,16 +3920,21 @@ export type HeartToggleProps = {
 ```
 export type IconActionButtonProps = {
   onclick: (e: MouseEvent) =&gt; void;
+  type?: &quot;button&quot; | &quot;submit&quot; = &quot;button&quot;;
   disabled?: boolean = false;
   title: string;
   variant?: &quot;ghost&quot; | &quot;outlined&quot; = &quot;outlined&quot;;
   size?: &quot;lg&quot; | &quot;md&quot; | &quot;sm&quot; = &quot;lg&quot;;
   /** Present for toggles: rendered as `aria-pressed`. Leave undefined for plain actions. */
   pressed?: boolean;
+  /** Present for menu/popup triggers: rendered as `aria-haspopup`. */
+  haspopup?: &quot;dialog&quot; | Booleanish | &quot;grid&quot; | &quot;listbox&quot; | &quot;menu&quot; | &quot;tree&quot; | null;
+  /** Present for menu/popup triggers: rendered as `aria-expanded`. */
+  expanded?: boolean;
   icon: Snippet&lt;[]&gt;;
   class?: string = &quot;&quot;;
-  buttonEl?: HTMLButtonElement; // bind:buttonEl={...}
-}
+  buttonEl?: HTMLButtonElement | null; // bind:buttonEl={...}
+} &amp; Omit&lt;HTMLButtonAttributes, &quot;class&quot; | &quot;children&quot; | &quot;type&quot; | &quot;title&quot; | &quot;aria-expanded&quot; | &quot;aria-haspopup&quot; | &quot;aria-label&quot; | &quot;aria-pressed&quot; | &quot;onclick&quot;&gt;
 ```</code></pre>
           </div>
         </div>
@@ -4062,6 +4067,32 @@ export type IconActionButtonProps = {
 &lt;/script&gt;
 
 &lt;IconActionButton onclick={fn()} title=&quot;Pin&quot; disabled={false} pressed&gt;
+  {#snippet icon()}&lt;PencilSimpleIcon class=&quot;w-4 h-4&quot; /&gt;{/snippet}
+&lt;/IconActionButton&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Menu trigger</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import IconActionButton from &#39;./IconActionButton.svelte&#39;;
+  import { PencilSimpleIcon } from &#39;phosphor-svelte&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;IconActionButton
+  onclick={fn()}
+  title=&quot;More actions&quot;
+  disabled={false}
+  variant=&quot;ghost&quot;
+  size=&quot;sm&quot;
+  haspopup=&quot;menu&quot;
+  expanded={false}
+&gt;
   {#snippet icon()}&lt;PencilSimpleIcon class=&quot;w-4 h-4&quot; /&gt;{/snippet}
 &lt;/IconActionButton&gt;</code></pre>
               

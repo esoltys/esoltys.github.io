@@ -240,6 +240,74 @@
             },
             ">\n  {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n</IconActionButton>"
           ]
+        },
+        "primitives-iconactionbutton--menu-trigger": {
+          "id": "primitives-iconactionbutton--menu-trigger",
+          "name": "Menu trigger",
+          "snippet": "<script>\n  import IconActionButton from './IconActionButton.svelte';\n  import { PencilSimpleIcon } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<IconActionButton\n  onclick={fn()}\n  title=\"More actions\"\n  disabled={false}\n  variant=\"ghost\"\n  size=\"sm\"\n  haspopup=\"menu\"\n  expanded={false}\n>\n  {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n</IconActionButton>",
+          "template": [
+            "<script>\n  import IconActionButton from './IconActionButton.svelte';\n  import { PencilSimpleIcon } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<IconActionButton",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"More actions\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "variant",
+              "text": "\n  variant=\"ghost\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "haspopup",
+              "text": "\n  haspopup=\"menu\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "expanded",
+              "text": "\n  expanded={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "title",
+                "disabled",
+                "variant",
+                "size",
+                "haspopup",
+                "expanded",
+                "icon"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n</IconActionButton>"
+          ]
         }
       }
     }

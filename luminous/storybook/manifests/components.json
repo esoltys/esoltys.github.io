@@ -171,7 +171,7 @@
     "primitives-iconactionbutton": {
       "id": "primitives-iconactionbutton",
       "name": "IconActionButton",
-      "description": "An icon-only button for toolbars and row actions. `title` is required: it is the button's accessible name and its tooltip, since there is no visible text.\n  `variant` picks a bordered circle (\"outlined\") or a borderless \"ghost\"; `size` is 24 / 32 / 40px. `pressed` makes it a toggle (`aria-pressed`).",
+      "description": "An icon-only button for toolbars and row actions. `title` is required: it is the button's accessible name and its tooltip, since there is no visible text.\n  `variant` picks a bordered circle (\"outlined\") or a borderless \"ghost\"; `size` is 24 / 32 / 40px. `pressed` makes it a toggle (`aria-pressed`), and `haspopup` / `expanded` mark menu triggers (`aria-haspopup` / `aria-expanded`).",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-iconactionbutton.json#/components/primitives-iconactionbutton"
       },
