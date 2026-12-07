@@ -98,6 +98,7 @@ export default {
   "cta.support": "Luminous ist kostenlos und Open Source. Wenn es Teil deines täglichen Musikhörens geworden ist, unterstütze gern die Entwicklung.",
 
   "footer.license": "Lizenziert unter der MIT-Lizenz.",
+  "footer.trademark": "Luminous Music Player™ ist eine Marke von Eric James Soltys.",
 
   "features.radio.title": "Live-Radio hören, direkt neben deiner Bibliothek.",
   "features.radio.body": "Durchstöbere und suche über 50.000 Sender im Radio-Browser-Verzeichnis, füge eigene Stream-URLs hinzu, erstelle manuelle oder regelbasierte Sender-Wiedergabelisten und streame HLS sowie HE-AAC mit Live-Titelanzeige.",

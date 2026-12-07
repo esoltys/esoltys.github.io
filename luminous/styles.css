@@ -249,6 +249,15 @@ a:hover {
   letter-spacing: -0.01em;
 }
 
+/* Trademark mark: small and raised without disturbing the line height. */
+.tm {
+  font-size: 0.45em;
+  font-weight: 400;
+  line-height: 0;
+  vertical-align: super;
+  margin-left: 0.1em;
+}
+
 .site-header__actions {
   display: flex;
   align-items: center;
