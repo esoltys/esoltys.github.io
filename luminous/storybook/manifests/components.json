@@ -21,6 +21,16 @@
         "$ref": "../services/core/story-docs/foundations-tokens.json#/components/foundations-tokens"
       }
     },
+    "foundations-typography": {
+      "id": "foundations-typography",
+      "name": "TypographyPanel",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-typography.json#/components/foundations-typography"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-typography.json#/components/foundations-typography"
+      }
+    },
     "navigation-appshell": {
       "id": "navigation-appshell",
       "name": "AppShell",

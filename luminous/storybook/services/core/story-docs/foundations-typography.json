@@ -1,0 +1,29 @@
+{
+  "components": {
+    "foundations-typography": {
+      "id": "foundations-typography",
+      "name": "TypographyPanel",
+      "path": "./src/lib/testing/Typography.stories.svelte",
+      "stories": {
+        "foundations-typography--type-system": {
+          "id": "foundations-typography--type-system",
+          "name": "Type system",
+          "snippet": "<script>\n  import TypographyPanel from './TypographyPanel.svelte';\n</script>\n\n<TypographyPanel />",
+          "template": [
+            "<script>\n  import TypographyPanel from './TypographyPanel.svelte';\n</script>\n\n<TypographyPanel",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
