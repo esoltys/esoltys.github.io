@@ -349,6 +349,17 @@
         "$ref": "../services/core/story-docs/primitives-toggle.json#/components/primitives-toggle"
       }
     },
+    "primitives-togglechip": {
+      "id": "primitives-togglechip",
+      "name": "ToggleChip",
+      "description": "Free-standing pill toggle chip.\n  Renders `aria-pressed` by default, or `role=\"radio\"` with `aria-checked` when used inside `ToggleChipGroup`.\n  Selected state pairs a filled accent background with an inset ring in the primary text colour so selection is never colour-only.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-togglechip.json#/components/primitives-togglechip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-togglechip.json#/components/primitives-togglechip"
+      }
+    },
     "primitives-viewmodetoggle": {
       "id": "primitives-viewmodetoggle",
       "name": "ViewModeToggle",

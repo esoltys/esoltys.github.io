@@ -1,0 +1,215 @@
+{
+  "components": {
+    "primitives-togglechip": {
+      "id": "primitives-togglechip",
+      "name": "ToggleChip",
+      "path": "./src/lib/components/ToggleChip.stories.svelte",
+      "stories": {
+        "primitives-togglechip--unpressed": {
+          "id": "primitives-togglechip--unpressed",
+          "name": "Unpressed",
+          "snippet": "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(false)}\n  size={(\"md\" as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(false)}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !false });\n    (fn() as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(",
+            {
+              "kind": "value",
+              "arg": "pressed",
+              "text": "false"
+            },
+            ")}\n  size={(",
+            {
+              "kind": "value",
+              "arg": "size",
+              "text": "\"md\""
+            },
+            " as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(",
+            {
+              "kind": "value",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ")}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !",
+            {
+              "kind": "value",
+              "arg": "pressed",
+              "text": "false"
+            },
+            " });\n    (",
+            {
+              "kind": "value",
+              "arg": "onclick",
+              "text": "fn()"
+            },
+            " as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>"
+          ]
+        },
+        "primitives-togglechip--pressed": {
+          "id": "primitives-togglechip--pressed",
+          "name": "Pressed",
+          "snippet": "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(true)}\n  size={(\"md\" as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(false)}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !true });\n    (fn() as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(",
+            {
+              "kind": "value",
+              "arg": "pressed",
+              "text": "true"
+            },
+            ")}\n  size={(",
+            {
+              "kind": "value",
+              "arg": "size",
+              "text": "\"md\""
+            },
+            " as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(",
+            {
+              "kind": "value",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ")}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !",
+            {
+              "kind": "value",
+              "arg": "pressed",
+              "text": "true"
+            },
+            " });\n    (",
+            {
+              "kind": "value",
+              "arg": "onclick",
+              "text": "fn()"
+            },
+            " as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>"
+          ]
+        },
+        "primitives-togglechip--small": {
+          "id": "primitives-togglechip--small",
+          "name": "Small",
+          "snippet": "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(true)}\n  size={(\"sm\" as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(false)}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !true });\n    (fn() as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(",
+            {
+              "kind": "value",
+              "arg": "pressed",
+              "text": "true"
+            },
+            ")}\n  size={(",
+            {
+              "kind": "value",
+              "arg": "size",
+              "text": "\"sm\""
+            },
+            " as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(",
+            {
+              "kind": "value",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ")}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !",
+            {
+              "kind": "value",
+              "arg": "pressed",
+              "text": "true"
+            },
+            " });\n    (",
+            {
+              "kind": "value",
+              "arg": "onclick",
+              "text": "fn()"
+            },
+            " as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>"
+          ]
+        },
+        "primitives-togglechip--disabled": {
+          "id": "primitives-togglechip--disabled",
+          "name": "Disabled",
+          "snippet": "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(false)}\n  size={(\"md\" as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(true)}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !false });\n    (fn() as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(",
+            {
+              "kind": "value",
+              "arg": "pressed",
+              "text": "false"
+            },
+            ")}\n  size={(",
+            {
+              "kind": "value",
+              "arg": "size",
+              "text": "\"md\""
+            },
+            " as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(",
+            {
+              "kind": "value",
+              "arg": "disabled",
+              "text": "true"
+            },
+            ")}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !",
+            {
+              "kind": "value",
+              "arg": "pressed",
+              "text": "false"
+            },
+            " });\n    (",
+            {
+              "kind": "value",
+              "arg": "onclick",
+              "text": "fn()"
+            },
+            " as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>"
+          ]
+        },
+        "primitives-togglechip--disabled-pressed": {
+          "id": "primitives-togglechip--disabled-pressed",
+          "name": "Disabled pressed",
+          "snippet": "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(true)}\n  size={(\"md\" as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(true)}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !true });\n    (fn() as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(",
+            {
+              "kind": "value",
+              "arg": "pressed",
+              "text": "true"
+            },
+            ")}\n  size={(",
+            {
+              "kind": "value",
+              "arg": "size",
+              "text": "\"md\""
+            },
+            " as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(",
+            {
+              "kind": "value",
+              "arg": "disabled",
+              "text": "true"
+            },
+            ")}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !",
+            {
+              "kind": "value",
+              "arg": "pressed",
+              "text": "true"
+            },
+            " });\n    (",
+            {
+              "kind": "value",
+              "arg": "onclick",
+              "text": "fn()"
+            },
+            " as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>"
+          ]
+        },
+        "primitives-togglechip--single-choice-group": {
+          "id": "primitives-togglechip--single-choice-group",
+          "name": "Single-choice group",
+          "snippet": "<script module lang=\"ts\">\n  import ToggleChipGroup from './ToggleChipGroup.svelte';\n\n  const groupOptions = [\n    { value: \"all\", label: \"All (12)\" },\n    { value: \"high\", label: \"High (4)\" },\n    { value: \"medium\", label: \"Medium (5)\" },\n    { value: \"low\", label: \"Low (3)\" },\n  ] as const;\n  type Severity = (typeof groupOptions)[number][\"value\"];\n</script>\n\n<script lang=\"ts\">\n  let groupValue = $state<Severity>(\"all\");\n</script>\n\n<ToggleChipGroup\n  options={groupOptions}\n  value={groupValue}\n  onchange={(v) => (groupValue = v)}\n  ariaLabel=\"Filter by severity\"\n  size=\"sm\"\n/>",
+          "template": [
+            "<script module lang=\"ts\">\n  import ToggleChipGroup from './ToggleChipGroup.svelte';\n\n  const groupOptions = [\n    { value: \"all\", label: \"All (12)\" },\n    { value: \"high\", label: \"High (4)\" },\n    { value: \"medium\", label: \"Medium (5)\" },\n    { value: \"low\", label: \"Low (3)\" },\n  ] as const;\n  type Severity = (typeof groupOptions)[number][\"value\"];\n</script>\n\n<script lang=\"ts\">\n  let groupValue = $state<Severity>(\"all\");\n</script>\n\n<ToggleChipGroup\n  options={groupOptions}\n  value={groupValue}\n  onchange={(v) => (groupValue = v)}\n  ariaLabel=\"Filter by severity\"\n  size=\"sm\"\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

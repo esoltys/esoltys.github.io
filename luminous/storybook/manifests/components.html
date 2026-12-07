@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">51 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">51/51 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/51 without API description</a><span class="filter-pill ok" aria-disabled="true">188 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">29/188 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">52 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">52/52 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/52 without API description</a><span class="filter-pill ok" aria-disabled="true">194 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">34/194 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -8731,6 +8731,257 @@ export type ToggleProps = {
   </div>
 </article>
 <article
+  id="primitives-togglechip"
+  class="card 
+  no-error
+  has-info
+  no-story-error
+  has-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="ToggleChip">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> ToggleChip</h2>
+      <div class="badges">
+        <label for="c-48-primitives-togglechip-props" class="badge ok as-toggle">API description</label>
+        <label for="c-48-primitives-togglechip-info" class="badge info as-toggle">1 info</label>
+        <label for="c-48-primitives-togglechip-stories" class="badge ok as-toggle">6 stories · 5 incomplete</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/lib/components/ToggleChip.stories.svelte">primitives-togglechip · ./src/lib/components/ToggleChip.stories.svelte</div>
+    
+    <div class="hint">Free-standing pill toggle chip.
+  Renders `aria-pressed` by default, or `role=&quot;radio&quot;` with `aria-checked` when used inside `ToggleChipGroup`.
+  Selected state pairs a filled accent background with an inset ring in the primary text colour so selection is never colour-only.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  <input id="c-48-primitives-togglechip-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-48-primitives-togglechip-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-48-primitives-togglechip-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { ToggleChip } from &#39;my-design-system&#39;;</div>
+    </div>
+        </div>
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">API description</span>
+              <span class="badge ok">svelte</span>
+            </div>
+            <pre><code>## Props
+
+```
+export type ToggleChipProps = {
+  pressed: boolean;
+  onclick?: (e: MouseEvent) =&gt; void;
+  size?: ToggleChipSize = &quot;md&quot;;
+  disabled?: boolean = false;
+  title?: string;
+  /** Set to `&quot;radio&quot;` inside a `ToggleChipGroup` so `aria-checked` is emitted instead of `aria-pressed`. */
+  role?: &quot;radio&quot;;
+  tabindex?: number;
+  onkeydown?: (e: KeyboardEvent &amp; { currentTarget: HTMLButtonElement; }) =&gt; void;
+  &quot;aria-label&quot;?: string;
+  &quot;data-testid&quot;?: string;
+  class?: string = &quot;&quot;;
+  children: Snippet&lt;[]&gt;;
+}
+```</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Unpressed</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import ToggleChip from &#39;./ToggleChip.svelte&#39;;
+  import { updateArgs } from &#39;../testing/storyArgs&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;ToggleChip
+  pressed={Boolean(false)}
+  size={(&quot;md&quot; as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
+  disabled={Boolean(false)}
+  onclick={(e) =&gt; {
+    updateArgs(context, { pressed: !false });
+    (fn() as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
+  }}
+&gt;
+  Ignored (4)
+&lt;/ToggleChip&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Pressed</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import ToggleChip from &#39;./ToggleChip.svelte&#39;;
+  import { updateArgs } from &#39;../testing/storyArgs&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;ToggleChip
+  pressed={Boolean(true)}
+  size={(&quot;md&quot; as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
+  disabled={Boolean(false)}
+  onclick={(e) =&gt; {
+    updateArgs(context, { pressed: !true });
+    (fn() as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
+  }}
+&gt;
+  Ignored (4)
+&lt;/ToggleChip&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Small</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import ToggleChip from &#39;./ToggleChip.svelte&#39;;
+  import { updateArgs } from &#39;../testing/storyArgs&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;ToggleChip
+  pressed={Boolean(true)}
+  size={(&quot;sm&quot; as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
+  disabled={Boolean(false)}
+  onclick={(e) =&gt; {
+    updateArgs(context, { pressed: !true });
+    (fn() as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
+  }}
+&gt;
+  Ignored (4)
+&lt;/ToggleChip&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Disabled</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import ToggleChip from &#39;./ToggleChip.svelte&#39;;
+  import { updateArgs } from &#39;../testing/storyArgs&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;ToggleChip
+  pressed={Boolean(false)}
+  size={(&quot;md&quot; as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
+  disabled={Boolean(true)}
+  onclick={(e) =&gt; {
+    updateArgs(context, { pressed: !false });
+    (fn() as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
+  }}
+&gt;
+  Ignored (4)
+&lt;/ToggleChip&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Disabled pressed</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import ToggleChip from &#39;./ToggleChip.svelte&#39;;
+  import { updateArgs } from &#39;../testing/storyArgs&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;ToggleChip
+  pressed={Boolean(true)}
+  size={(&quot;md&quot; as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
+  disabled={Boolean(true)}
+  onclick={(e) =&gt; {
+    updateArgs(context, { pressed: !true });
+    (fn() as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
+  }}
+&gt;
+  Ignored (4)
+&lt;/ToggleChip&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Single-choice group</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script module lang=&quot;ts&quot;&gt;
+  import ToggleChipGroup from &#39;./ToggleChipGroup.svelte&#39;;
+
+  const groupOptions = [
+    { value: &quot;all&quot;, label: &quot;All (12)&quot; },
+    { value: &quot;high&quot;, label: &quot;High (4)&quot; },
+    { value: &quot;medium&quot;, label: &quot;Medium (5)&quot; },
+    { value: &quot;low&quot;, label: &quot;Low (3)&quot; },
+  ] as const;
+  type Severity = (typeof groupOptions)[number][&quot;value&quot;];
+&lt;/script&gt;
+
+&lt;script lang=&quot;ts&quot;&gt;
+  let groupValue = $state&lt;Severity&gt;(&quot;all&quot;);
+&lt;/script&gt;
+
+&lt;ToggleChipGroup
+  options={groupOptions}
+  value={groupValue}
+  onchange={(v) =&gt; (groupValue = v)}
+  ariaLabel=&quot;Filter by severity&quot;
+  size=&quot;sm&quot;
+/&gt;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
   id="foundations-tokens"
   class="card 
   no-error
@@ -8746,8 +8997,8 @@ export type ToggleProps = {
       <h2><span class="status-dot dot-ok"></span> TokensPanel</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-48-foundations-tokens-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-48-foundations-tokens-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-49-foundations-tokens-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-49-foundations-tokens-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -8760,8 +9011,8 @@ export type ToggleProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-48-foundations-tokens-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-48-foundations-tokens-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-49-foundations-tokens-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-49-foundations-tokens-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -8823,9 +9074,9 @@ export type ToggleProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ViewModeToggle</h2>
       <div class="badges">
-        <label for="c-49-primitives-viewmodetoggle-props" class="badge ok as-toggle">API description</label>
-        <label for="c-49-primitives-viewmodetoggle-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-49-primitives-viewmodetoggle-stories" class="badge ok as-toggle">2 stories · 2 incomplete</label>
+        <label for="c-50-primitives-viewmodetoggle-props" class="badge ok as-toggle">API description</label>
+        <label for="c-50-primitives-viewmodetoggle-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-50-primitives-viewmodetoggle-stories" class="badge ok as-toggle">2 stories · 2 incomplete</label>
         
         
       </div>
@@ -8838,11 +9089,11 @@ export type ToggleProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-49-primitives-viewmodetoggle-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-49-primitives-viewmodetoggle-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-50-primitives-viewmodetoggle-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-50-primitives-viewmodetoggle-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-49-primitives-viewmodetoggle-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-50-primitives-viewmodetoggle-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -8950,8 +9201,8 @@ export type ViewModeToggleProps = {
       <h2><span class="status-dot dot-ok"></span> WaveformSeekBar</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-50-navigation-waveformseekbar-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-50-navigation-waveformseekbar-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-51-navigation-waveformseekbar-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-51-navigation-waveformseekbar-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -8964,8 +9215,8 @@ export type ViewModeToggleProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-50-navigation-waveformseekbar-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-50-navigation-waveformseekbar-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-51-navigation-waveformseekbar-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-51-navigation-waveformseekbar-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   

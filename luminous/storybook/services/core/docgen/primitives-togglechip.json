@@ -1,0 +1,229 @@
+{
+  "components": {
+    "primitives-togglechip": {
+      "id": "primitives-togglechip",
+      "name": "ToggleChip",
+      "path": "./src/lib/components/ToggleChip.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Free-standing pill toggle chip.\n  Renders `aria-pressed` by default, or `role=\"radio\"` with `aria-checked` when used inside `ToggleChipGroup`.\n  Selected state pairs a filled accent background with an inset ring in the primary text colour so selection is never colour-only.",
+      "argTypes": {
+        "pressed": {
+          "name": "pressed",
+          "type": {
+            "name": "boolean",
+            "required": true
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onclick": {
+          "name": "onclick",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "size": {
+          "name": "size",
+          "type": {
+            "name": "enum",
+            "value": [
+              "md",
+              "sm"
+            ],
+            "required": false
+          },
+          "options": [
+            "md",
+            "sm"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"sm\""
+            },
+            "defaultValue": {
+              "summary": "\"md\""
+            },
+            "category": "properties"
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "title": {
+          "name": "title",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "Set to `\"radio\"` inside a `ToggleChipGroup` so `aria-checked` is emitted instead of `aria-pressed`.",
+          "type": {
+            "name": "literal",
+            "value": "radio",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "\"radio\""
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "tabindex": {
+          "name": "tabindex",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onkeydown": {
+          "name": "onkeydown",
+          "type": {
+            "name": "function",
+            "raw": "(e: KeyboardEvent & { currentTarget: HTMLButtonElement; }) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: KeyboardEvent & { currentTarget: HTMLButtonElement; }) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "children": {
+          "name": "children",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type ToggleChipProps = {\n  pressed: boolean;\n  onclick?: (e: MouseEvent) => void;\n  size?: ToggleChipSize = \"md\";\n  disabled?: boolean = false;\n  title?: string;\n  /** Set to `\"radio\"` inside a `ToggleChipGroup` so `aria-checked` is emitted instead of `aria-pressed`. */\n  role?: \"radio\";\n  tabindex?: number;\n  onkeydown?: (e: KeyboardEvent & { currentTarget: HTMLButtonElement; }) => void;\n  \"aria-label\"?: string;\n  \"data-testid\"?: string;\n  class?: string = \"\";\n  children: Snippet<[]>;\n}\n```"
+    }
+  }
+}
