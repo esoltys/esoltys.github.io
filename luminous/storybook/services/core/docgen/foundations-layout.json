@@ -1,0 +1,12 @@
+{
+  "components": {
+    "foundations-layout": {
+      "id": "foundations-layout",
+      "name": "LayoutPanel",
+      "path": "./src/lib/testing/Layout.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {}
+    }
+  }
+}

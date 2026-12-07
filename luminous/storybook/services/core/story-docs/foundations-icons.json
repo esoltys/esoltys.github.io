@@ -1,0 +1,29 @@
+{
+  "components": {
+    "foundations-icons": {
+      "id": "foundations-icons",
+      "name": "IconsPanel",
+      "path": "./src/lib/testing/Icons.stories.svelte",
+      "stories": {
+        "foundations-icons--iconography": {
+          "id": "foundations-icons--iconography",
+          "name": "Iconography",
+          "snippet": "<script>\n  import IconsPanel from './IconsPanel.svelte';\n</script>\n\n<IconsPanel />",
+          "template": [
+            "<script>\n  import IconsPanel from './IconsPanel.svelte';\n</script>\n\n<IconsPanel",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

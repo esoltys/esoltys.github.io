@@ -1,0 +1,29 @@
+{
+  "components": {
+    "foundations-motion": {
+      "id": "foundations-motion",
+      "name": "MotionPanel",
+      "path": "./src/lib/testing/Motion.stories.svelte",
+      "stories": {
+        "foundations-motion--motion-and-reduced-motion": {
+          "id": "foundations-motion--motion-and-reduced-motion",
+          "name": "Motion and reduced motion",
+          "snippet": "<script>\n  import MotionPanel from './MotionPanel.svelte';\n</script>\n\n<MotionPanel />",
+          "template": [
+            "<script>\n  import MotionPanel from './MotionPanel.svelte';\n</script>\n\n<MotionPanel",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

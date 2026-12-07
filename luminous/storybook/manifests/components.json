@@ -1,16 +1,6 @@
 {
   "v": 1,
   "components": {
-    "foundations-theme": {
-      "id": "foundations-theme",
-      "name": "ThemeContrastPanel",
-      "docgen": {
-        "$ref": "../services/core/docgen/foundations-theme.json#/components/foundations-theme"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/foundations-theme.json#/components/foundations-theme"
-      }
-    },
     "foundations-tokens": {
       "id": "foundations-tokens",
       "name": "TokensPanel",
@@ -21,6 +11,16 @@
         "$ref": "../services/core/story-docs/foundations-tokens.json#/components/foundations-tokens"
       }
     },
+    "foundations-theme": {
+      "id": "foundations-theme",
+      "name": "ThemeContrastPanel",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-theme.json#/components/foundations-theme"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-theme.json#/components/foundations-theme"
+      }
+    },
     "foundations-typography": {
       "id": "foundations-typography",
       "name": "TypographyPanel",
@@ -29,6 +29,36 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/foundations-typography.json#/components/foundations-typography"
+      }
+    },
+    "foundations-icons": {
+      "id": "foundations-icons",
+      "name": "IconsPanel",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-icons.json#/components/foundations-icons"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-icons.json#/components/foundations-icons"
+      }
+    },
+    "foundations-layout": {
+      "id": "foundations-layout",
+      "name": "LayoutPanel",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-layout.json#/components/foundations-layout"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-layout.json#/components/foundations-layout"
+      }
+    },
+    "foundations-motion": {
+      "id": "foundations-motion",
+      "name": "MotionPanel",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-motion.json#/components/foundations-motion"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-motion.json#/components/foundations-motion"
       }
     },
     "navigation-appshell": {

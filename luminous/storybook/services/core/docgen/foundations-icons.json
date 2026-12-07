@@ -1,0 +1,12 @@
+{
+  "components": {
+    "foundations-icons": {
+      "id": "foundations-icons",
+      "name": "IconsPanel",
+      "path": "./src/lib/testing/Icons.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {}
+    }
+  }
+}

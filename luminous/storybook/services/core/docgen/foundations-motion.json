@@ -1,0 +1,12 @@
+{
+  "components": {
+    "foundations-motion": {
+      "id": "foundations-motion",
+      "name": "MotionPanel",
+      "path": "./src/lib/testing/Motion.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {}
+    }
+  }
+}

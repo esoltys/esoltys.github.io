@@ -1,0 +1,29 @@
+{
+  "components": {
+    "foundations-layout": {
+      "id": "foundations-layout",
+      "name": "LayoutPanel",
+      "path": "./src/lib/testing/Layout.stories.svelte",
+      "stories": {
+        "foundations-layout--breakpoints-and-surfaces": {
+          "id": "foundations-layout--breakpoints-and-surfaces",
+          "name": "Breakpoints and surfaces",
+          "snippet": "<script>\n  import LayoutPanel from './LayoutPanel.svelte';\n</script>\n\n<LayoutPanel />",
+          "template": [
+            "<script>\n  import LayoutPanel from './LayoutPanel.svelte';\n</script>\n\n<LayoutPanel",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
