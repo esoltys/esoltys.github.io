@@ -79,6 +79,64 @@
             "\n  class=\"w-[200px]\"\n/>"
           ]
         },
+        "primitives-segmentedtoggle--three-options": {
+          "id": "primitives-segmentedtoggle--three-options",
+          "name": "Three options",
+          "snippet": "<script lang=\"ts\">\n  import SegmentedToggle from './SegmentedToggle.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n\n  const ranges = [\n    { value: \"week\", label: \"Past 7 Days\" },\n    { value: \"month\", label: \"Past 28 Days\" },\n    { value: \"year\", label: \"Past Year\" },\n  ] as const;\n  type Range = (typeof ranges)[number][\"value\"];\n</script>\n\n<SegmentedToggle\n  options={ranges}\n  value={\"week\" as Range}\n  onchange={(v) => {\n    updateArgs(context, { value: v });\n    fn()(v);\n  }}\n  ariaLabel=\"Range\"\n/>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script lang=\"ts\">\n  import SegmentedToggle from './SegmentedToggle.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n\n  const ranges = [\n    { value: \"week\", label: \"Past 7 Days\" },\n    { value: \"month\", label: \"Past 28 Days\" },\n    { value: \"year\", label: \"Past Year\" },\n  ] as const;\n  type Range = (typeof ranges)[number][\"value\"];\n</script>\n\n<SegmentedToggle\n  options={ranges}\n  value={",
+            {
+              "kind": "value",
+              "arg": "value",
+              "text": "\"week\""
+            },
+            " as Range}\n  onchange={(v) => {\n    updateArgs(context, { value: v });\n    ",
+            {
+              "kind": "value",
+              "arg": "onchange",
+              "text": "fn()"
+            },
+            "(v);\n  }}\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "ariaLabel={",
+              "after": "}",
+              "arg": "ariaLabel",
+              "text": "ariaLabel=\"Range\""
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-segmentedtoggle--small": {
+          "id": "primitives-segmentedtoggle--small",
+          "name": "Small",
+          "snippet": "<script lang=\"ts\">\n  import SegmentedToggle from './SegmentedToggle.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n\n  const ranges = [\n    { value: \"week\", label: \"Past 7 Days\" },\n    { value: \"month\", label: \"Past 28 Days\" },\n    { value: \"year\", label: \"Past Year\" },\n  ] as const;\n  type Range = (typeof ranges)[number][\"value\"];\n</script>\n\n<SegmentedToggle\n  size=\"sm\"\n  options={ranges}\n  value={\"week\" as Range}\n  onchange={(v) => {\n    updateArgs(context, { value: v });\n    fn()(v);\n  }}\n  ariaLabel=\"Range\"\n/>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script lang=\"ts\">\n  import SegmentedToggle from './SegmentedToggle.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n\n  const ranges = [\n    { value: \"week\", label: \"Past 7 Days\" },\n    { value: \"month\", label: \"Past 28 Days\" },\n    { value: \"year\", label: \"Past Year\" },\n  ] as const;\n  type Range = (typeof ranges)[number][\"value\"];\n</script>\n\n<SegmentedToggle\n  size=\"sm\"\n  options={ranges}\n  value={",
+            {
+              "kind": "value",
+              "arg": "value",
+              "text": "\"week\""
+            },
+            " as Range}\n  onchange={(v) => {\n    updateArgs(context, { value: v });\n    ",
+            {
+              "kind": "value",
+              "arg": "onchange",
+              "text": "fn()"
+            },
+            "(v);\n  }}\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "ariaLabel={",
+              "after": "}",
+              "arg": "ariaLabel",
+              "text": "ariaLabel=\"Range\""
+            },
+            "\n/>"
+          ]
+        },
         "primitives-segmentedtoggle--disabled": {
           "id": "primitives-segmentedtoggle--disabled",
           "name": "Disabled",

@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">49 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">49/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/49 without API description</a><span class="filter-pill ok" aria-disabled="true">173 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">19/173 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">49 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">49/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/49 without API description</a><span class="filter-pill ok" aria-disabled="true">175 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">21/175 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -6572,15 +6572,17 @@ export type RadioStationRowCardProps = {
       <div class="badges">
         <label for="c-36-primitives-segmentedtoggle-props" class="badge ok as-toggle">API description</label>
         <label for="c-36-primitives-segmentedtoggle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-36-primitives-segmentedtoggle-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
+        <label for="c-36-primitives-segmentedtoggle-stories" class="badge ok as-toggle">5 stories · 5 incomplete</label>
         
         
       </div>
     </div>
     <div class="meta" title="./src/lib/components/SegmentedToggle.stories.svelte">primitives-segmentedtoggle · ./src/lib/components/SegmentedToggle.stories.svelte</div>
     
-    <div class="hint">Two-option segmented control with an equal-width sliding pill indicator.
-  Equal grid columns ensure unequal label widths (across translations) never drift the 50%-wide pill.</div>
+    <div class="hint">Single-choice segmented control with two or more options and a sliding pill indicator.
+  Equal grid columns ensure unequal label widths (across translations) never drift the pill.
+  Semantics: a `role=&quot;group&quot;` of `aria-pressed` buttons. A tab strip that switches panels is
+  `Tabs`, not this. Options may carry an icon; the pill hides when `value` matches no option.</div>
     
   </div>
 
@@ -6613,11 +6615,13 @@ export type RadioStationRowCardProps = {
 
 ```
 export type SegmentedToggleProps&lt;T extends string&gt; = {
-  options: readonly [Option&lt;T&gt;, Option&lt;T&gt;];
+  options: readonly Option&lt;T&gt;[];
   value: T;
   onchange: (value: T) =&gt; void;
   ariaLabel: string;
   disabled?: boolean = false;
+  /** `md` is the default; `sm` is for dense rows. */
+  size?: &quot;md&quot; | &quot;sm&quot; = &quot;md&quot;;
   class?: string = &quot;&quot;;
 }
 ```</code></pre>
@@ -6692,6 +6696,69 @@ export type SegmentedToggleProps&lt;T extends string&gt; = {
   ariaLabel=&quot;Loudness mode&quot;
   disabled={false}
   class=&quot;w-[200px]&quot;
+/&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Three options</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import SegmentedToggle from &#39;./SegmentedToggle.svelte&#39;;
+  import { updateArgs } from &#39;../testing/storyArgs&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+
+  const ranges = [
+    { value: &quot;week&quot;, label: &quot;Past 7 Days&quot; },
+    { value: &quot;month&quot;, label: &quot;Past 28 Days&quot; },
+    { value: &quot;year&quot;, label: &quot;Past Year&quot; },
+  ] as const;
+  type Range = (typeof ranges)[number][&quot;value&quot;];
+&lt;/script&gt;
+
+&lt;SegmentedToggle
+  options={ranges}
+  value={&quot;week&quot; as Range}
+  onchange={(v) =&gt; {
+    updateArgs(context, { value: v });
+    fn()(v);
+  }}
+  ariaLabel=&quot;Range&quot;
+/&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Small</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import SegmentedToggle from &#39;./SegmentedToggle.svelte&#39;;
+  import { updateArgs } from &#39;../testing/storyArgs&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+
+  const ranges = [
+    { value: &quot;week&quot;, label: &quot;Past 7 Days&quot; },
+    { value: &quot;month&quot;, label: &quot;Past 28 Days&quot; },
+    { value: &quot;year&quot;, label: &quot;Past Year&quot; },
+  ] as const;
+  type Range = (typeof ranges)[number][&quot;value&quot;];
+&lt;/script&gt;
+
+&lt;SegmentedToggle
+  size=&quot;sm&quot;
+  options={ranges}
+  value={&quot;week&quot; as Range}
+  onchange={(v) =&gt; {
+    updateArgs(context, { value: v });
+    fn()(v);
+  }}
+  ariaLabel=&quot;Range&quot;
 /&gt;</code></pre>
               <div class="snippet-warning">Identifier not resolved: `context`.</div>
             </div>

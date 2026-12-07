@@ -6,13 +6,13 @@
       "path": "./src/lib/components/SegmentedToggle.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
-      "description": "Two-option segmented control with an equal-width sliding pill indicator.\n  Equal grid columns ensure unequal label widths (across translations) never drift the 50%-wide pill.",
+      "description": "Single-choice segmented control with two or more options and a sliding pill indicator.\n  Equal grid columns ensure unequal label widths (across translations) never drift the pill.\n  Semantics: a `role=\"group\"` of `aria-pressed` buttons. A tab strip that switches panels is\n  `Tabs`, not this. Options may carry an icon; the pill hides when `value` matches no option.",
       "argTypes": {
         "options": {
           "name": "options",
           "type": {
             "name": "other",
-            "value": "readonly [Option<T>, Option<T>]",
+            "value": "readonly Option<T>[]",
             "required": true
           },
           "control": {
@@ -20,7 +20,7 @@
           },
           "table": {
             "type": {
-              "summary": "readonly [Option<T>, Option<T>]"
+              "summary": "readonly Option<T>[]"
             },
             "defaultValue": {},
             "category": "properties"
@@ -94,6 +94,31 @@
             "category": "properties"
           }
         },
+        "size": {
+          "name": "size",
+          "description": "`md` is the default; `sm` is for dense rows.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "md",
+              "sm"
+            ],
+            "required": false
+          },
+          "options": [
+            "md",
+            "sm"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"sm\""
+            },
+            "defaultValue": {
+              "summary": "\"md\""
+            },
+            "category": "properties"
+          }
+        },
         "class": {
           "name": "class",
           "type": {
@@ -114,7 +139,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type SegmentedToggleProps<T extends string> = {\n  options: readonly [Option<T>, Option<T>];\n  value: T;\n  onchange: (value: T) => void;\n  ariaLabel: string;\n  disabled?: boolean = false;\n  class?: string = \"\";\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type SegmentedToggleProps<T extends string> = {\n  options: readonly Option<T>[];\n  value: T;\n  onchange: (value: T) => void;\n  ariaLabel: string;\n  disabled?: boolean = false;\n  /** `md` is the default; `sm` is for dense rows. */\n  size?: \"md\" | \"sm\" = \"md\";\n  class?: string = \"\";\n}\n```"
     }
   }
 }

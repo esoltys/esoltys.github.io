@@ -244,7 +244,7 @@
     "primitives-segmentedtoggle": {
       "id": "primitives-segmentedtoggle",
       "name": "SegmentedToggle",
-      "description": "Two-option segmented control with an equal-width sliding pill indicator.\n  Equal grid columns ensure unequal label widths (across translations) never drift the 50%-wide pill.",
+      "description": "Single-choice segmented control with two or more options and a sliding pill indicator.\n  Equal grid columns ensure unequal label widths (across translations) never drift the pill.\n  Semantics: a `role=\"group\"` of `aria-pressed` buttons. A tab strip that switches panels is\n  `Tabs`, not this. Options may carry an icon; the pill hides when `value` matches no option.",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-segmentedtoggle.json#/components/primitives-segmentedtoggle"
       },
