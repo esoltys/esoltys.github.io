@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luminous Accessibility Report — WCAG 2.2 AA (WCAG2ICT)</title>
+  <style>
+    :root {
+      --bg: #141519;
+      --surface: #1c1e24;
+      --surface-alt: #23262e;
+      --border: #323642;
+      --text: #f1f3f8;
+      --text-muted: #b3b9c9;
+      --accent: #7aa2f7;
+      --pass-bg: #143325;
+      --pass-text: #7ee2b8;
+      --pass-border: #2a6f4e;
+      --fail-bg: #3b171c;
+      --fail-text: #ffb3ba;
+      --fail-border: #8b323c;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f7f8fa;
+        --surface: #ffffff;
+        --surface-alt: #f0f2f6;
+        --border: #d5dae3;
+        --text: #16181d;
+        --text-muted: #4b5263;
+        --accent: #1d4ed8;
+        --pass-bg: #e7f6ee;
+        --pass-text: #0f5132;
+        --pass-border: #86efac;
+        --fail-bg: #fdecec;
+        --fail-text: #842029;
+        --fail-border: #f5b5bc;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    a { color: var(--accent); }
+    a:focus-visible, summary:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    code, pre {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+    }
+    pre {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.75rem;
+      overflow-x: auto;
+      margin: 0.5rem 0;
+    }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    .page-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    .page-header h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.75rem;
+      line-height: 1.2;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--text-muted);
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+    }
+    .badge--pass {
+      background: var(--pass-bg);
+      color: var(--pass-text);
+      border-color: var(--pass-border);
+    }
+    .badge--fail {
+      background: var(--fail-bg);
+      color: var(--fail-text);
+      border-color: var(--fail-border);
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.85rem;
+      margin-bottom: 2rem;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem 1rem;
+    }
+    .stat-card__label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin-bottom: 0.25rem;
+    }
+    .stat-card__value {
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+    section { margin-bottom: 2.25rem; }
+    h2 {
+      font-size: 1.2rem;
+      margin: 0 0 0.75rem;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.92rem;
+    }
+    th, td {
+      padding: 0.65rem 0.85rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-alt);
+      font-weight: 600;
+    }
+    tr:last-child td { border-bottom: none; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+    .empty-ok {
+      background: var(--pass-bg);
+      color: var(--pass-text);
+      border: 1px solid var(--pass-border);
+      border-radius: 10px;
+      padding: 0.9rem 1rem;
+      font-weight: 600;
+    }
+    .note-error {
+      color: var(--fail-text);
+      font-size: 0.85rem;
+      margin-top: 0.25rem;
+    }
+    .violation-card {
+      background: var(--surface);
+      border: 1px solid var(--fail-border);
+      border-radius: 10px;
+      padding: 1rem;
+      margin-bottom: 1rem;
+    }
+    .violation-card__header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .meta-line {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.75rem 1rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+    details[open] summary { margin-bottom: 0.75rem; }
+    .footer-note {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      padding-top: 1.25rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="page-header">
+      <div>
+        <h1>Luminous Accessibility Report</h1>
+        <p class="subtitle">
+          Target: <strong>WCAG 2.2 AA (WCAG2ICT)</strong> ·
+          Ref: <code>main</code> ·
+          Commit: <a href="https://github.com/esoltys/luminous/commit/3673d9dd2b49909808988f0dc98cce0afe9aa4de"><code>3673d9dd</code></a> ·
+          Generated: 2026-12-07 20:01:03 UTC
+        </p>
+      </div>
+      <span class="badge badge--pass" aria-label="Overall status: PASS">✓ PASS</span>
+    </header>
+
+    <main>
+      <section aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Summary</h2>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-card__label">Story checks</div>
+            <div class="stat-card__value">2,730 / 2,730</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__label">Axe violations</div>
+            <div class="stat-card__value">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__label">Appearances</div>
+            <div class="stat-card__value">13</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__label">Story waivers</div>
+            <div class="stat-card__value">2</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__label">Svelte ignores</div>
+            <div class="stat-card__value">19</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__label">axe-core</div>
+            <div class="stat-card__value">4.14.1</div>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="appearances-heading">
+        <h2 id="appearances-heading">Results by Theme &amp; Reduced-Motion Mode</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Project</th>
+                <th scope="col">Theme</th>
+                <th scope="col">Artwork</th>
+                <th scope="col">Motion</th>
+                <th scope="col" class="num">Passed</th>
+                <th scope="col" class="num">Failed</th>
+                <th scope="col" class="num">Total</th>
+                <th scope="col" class="num">Duration</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+        <td><code>a11y:system-light</code></td>
+        <td>system-light</td>
+        <td>—</td>
+        <td>Reduced</td>
+        <td class="num">210</td>
+        <td class="num">0</td>
+        <td class="num">210</td>
+        <td class="num">33.0s</td>
+        <td><span class="badge badge--pass">✓ Pass</span></td>
+      </tr>
+<tr>
+        <td><code>a11y:system-dark</code></td>
+        <td>system-dark</td>
+        <td>—</td>
+        <td>Reduced</td>
+        <td class="num">210</td>
+        <td class="num">0</td>
+        <td class="num">210</td>
+        <td class="num">32.9s</td>
+        <td><span class="badge badge--pass">✓ Pass</span></td>
+      </tr>
+<tr>
+        <td><code>a11y:system-dark-full-motion</code></td>
+        <td>system-dark</td>
+        <td>—</td>
+        <td>Full</td>
+        <td class="num">210</td>
+        <td class="num">0</td>
+        <td class="num">210</td>
+        <td class="num">32.5s</td>
+        <td><span class="badge badge--pass">✓ Pass</span></td>
+      </tr>
+<tr>
+        <td><code>a11y:luminous-near-white</code></td>
+        <td>dynamic-artwork</td>
+        <td>near-white</td>
+        <td>Reduced</td>
+        <td class="num">210</td>
+        <td class="num">0</td>
+        <td class="num">210</td>
+        <td class="num">32.8s</td>
+        <td><span class="badge badge--pass">✓ Pass</span></td>
+      </tr>
+<tr>
+        <td><code>a11y:luminous-near-black</code></td>
+        <td>dynamic-artwork</td>
+        <td>near-black</td>
+        <td>Reduced</td>
+        <td class="num">210</td>
+        <td class="num">0</td>
+        <td class="num">210</td>
+        <td class="num">31.0s</td>
+        <td><span class="badge badge--pass">✓ Pass</span></td>
+      </tr>
+<tr>
+        <td><code>a11y:ruby-red</code></td>
+        <td>ruby-red</td>
+        <td>—</td>
+        <td>Reduced</td>
+        <td class="num">210</td>
+        <td class="num">0</td>
+        <td class="num">210</td>
+        <td class="num">32.5s</td>
+        <td><span class="badge badge--pass">✓ Pass</span></td>
+      </tr>
+<tr>
+        <td><code>a11y:nordic-blue</code></td>
+        <td>nordic-blue</td>
+        <td>—</td>
+        <td>Reduced</td>
+        <td class="num">210</td>
+        <td class="num">0</td>
+        <td class="num">210</td>
+        <td class="num">31.6s</td>
+        <td><span class="badge badge--pass">✓ Pass</span></td>
+      </tr>
+<tr>
+        <td><code>a11y:retro-amber</code></td>
+        <td>retro-amber</td>
+        <td>—</td>
+        <td>Reduced</td>
+        <td class="num">210</td>
+        <td class="num">0</td>
+        <td class="num">210</td>
+        <td class="num">31.2s</td>
+        <td><span class="badge badge--pass">✓ Pass</span></td>
+      </tr>
+<tr>
+        <td><code>a11y:metallic</code></td>
+        <td>metallic</td>
+        <td>—</td>
+        <td>Reduced</td>
+        <td class="num">210</td>
+        <td class="num">0</td>
+        <td class="num">210</td>
+        <td class="num">31.0s</td>
+        <td><span class="badge badge--pass">✓ Pass</span></td>
+      </tr>
+<tr>
+        <td><code>a11y:sabrina</code></td>
+        <td>sabrina</td>
+        <td>—</td>
+        <td>Reduced</td>
+        <td class="num">210</td>
+        <td class="num">0</td>
+        <td class="num">210</td>
+        <td class="num">31.7s</td>
+        <td><span class="badge badge--pass">✓ Pass</span></td>
+      </tr>
+<tr>
+        <td><code>a11y:terminal-green</code></td>
+        <td>terminal-green</td>
+        <td>—</td>
+        <td>Reduced</td>
+        <td class="num">210</td>
+        <td class="num">0</td>
+        <td class="num">210</td>
+        <td class="num">31.3s</td>
+        <td><span class="badge badge--pass">✓ Pass</span></td>
+      </tr>
+<tr>
+        <td><code>a11y:driftwood</code></td>
+        <td>driftwood</td>
+        <td>—</td>
+        <td>Reduced</td>
+        <td class="num">210</td>
+        <td class="num">0</td>
+        <td class="num">210</td>
+        <td class="num">31.9s</td>
+        <td><span class="badge badge--pass">✓ Pass</span></td>
+      </tr>
+<tr>
+        <td><code>a11y:foxglove</code></td>
+        <td>foxglove</td>
+        <td>—</td>
+        <td>Reduced</td>
+        <td class="num">210</td>
+        <td class="num">0</td>
+        <td class="num">210</td>
+        <td class="num">33.3s</td>
+        <td><span class="badge badge--pass">✓ Pass</span></td>
+      </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="violations-heading">
+        <h2 id="violations-heading">Violations by Story &amp; Rule</h2>
+        <p class="empty-ok">✓ Zero axe violations across all 2,730 story checks.</p>
+      </section>
+
+      <section aria-labelledby="waivers-heading">
+        <h2 id="waivers-heading">Documented Story Waivers (<code>a11yWaivers</code>)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Story file</th>
+                <th scope="col">Story</th>
+                <th scope="col">Rule</th>
+                <th scope="col">Tracking issue / rationale</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+              <td><code>src/lib/components/ChipInput.stories.svelte</code></td>
+              <td>Disabled</td>
+              <td><code>color-contrast</code></td>
+              <td>inactive control; WCAG 1.4.3 exempts it</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/Knob.stories.svelte</code></td>
+              <td>Disabled</td>
+              <td><code>color-contrast</code></td>
+              <td>inactive control; WCAG 1.4.3 exempts it</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="ignores-heading">
+        <h2 id="ignores-heading">Documented Compiler Suppressions (<code>svelte-ignore a11y_*</code>)</h2>
+        <details>
+          <summary>View all 19 documented suppressions</summary>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Location</th>
+                  <th scope="col">Code(s)</th>
+                  <th scope="col">Rationale</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+              <td><code>src/lib/components/AppShell.svelte:268</code></td>
+              <td><code>a11y_no_noninteractive_tabindex</code></td>
+              <td>focusable separator with arrow-key resizing (ARIA separator pattern), which Svelte counts as non-interactive</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/AppShell.svelte:269</code></td>
+              <td><code>a11y_no_noninteractive_element_interactions</code></td>
+              <td>focusable separator with arrow-key resizing (ARIA separator pattern), which Svelte counts as non-interactive</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/Input.svelte:88</code></td>
+              <td><code>a11y_autofocus</code></td>
+              <td>off unless a caller opts in, e.g. a dialog&#39;s first field</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/Miniplayer.svelte:322</code></td>
+              <td><code>a11y_no_static_element_interactions</code></td>
+              <td>starts the system&#39;s own window resize; keyboard resizing belongs to the OS</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/Miniplayer.svelte:327</code></td>
+              <td><code>a11y_no_static_element_interactions</code></td>
+              <td>starts the system&#39;s own window resize; keyboard resizing belongs to the OS</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/Miniplayer.svelte:332</code></td>
+              <td><code>a11y_no_static_element_interactions</code></td>
+              <td>starts the system&#39;s own window resize; keyboard resizing belongs to the OS</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/Miniplayer.svelte:337</code></td>
+              <td><code>a11y_no_static_element_interactions</code></td>
+              <td>starts the system&#39;s own window resize; keyboard resizing belongs to the OS</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/Miniplayer.svelte:342</code></td>
+              <td><code>a11y_no_static_element_interactions</code></td>
+              <td>starts the system&#39;s own window resize; keyboard resizing belongs to the OS</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/Miniplayer.svelte:347</code></td>
+              <td><code>a11y_no_static_element_interactions</code></td>
+              <td>starts the system&#39;s own window resize; keyboard resizing belongs to the OS</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/Miniplayer.svelte:352</code></td>
+              <td><code>a11y_no_static_element_interactions</code></td>
+              <td>starts the system&#39;s own window resize; keyboard resizing belongs to the OS</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/Miniplayer.svelte:357</code></td>
+              <td><code>a11y_no_static_element_interactions</code></td>
+              <td>starts the system&#39;s own window resize; keyboard resizing belongs to the OS</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/ParametricBandStrip.svelte:115</code></td>
+              <td><code>a11y_click_events_have_key_events</code></td>
+              <td>a click selects the row; focusing any of its fields selects it too</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/ParametricBandStrip.svelte:116</code></td>
+              <td><code>a11y_no_static_element_interactions</code></td>
+              <td>a click selects the row; focusing any of its fields selects it too</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/ParametricGraph.svelte:250</code></td>
+              <td><code>a11y_no_static_element_interactions</code></td>
+              <td>double-click adds a band; the Add band button is the keyboard path</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/RightPanelHost.svelte:171</code></td>
+              <td><code>a11y_no_noninteractive_tabindex</code></td>
+              <td>focusable separator with arrow-key resizing (ARIA separator pattern), which Svelte counts as non-interactive</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/RightPanelHost.svelte:172</code></td>
+              <td><code>a11y_no_noninteractive_element_interactions</code></td>
+              <td>focusable separator with arrow-key resizing (ARIA separator pattern), which Svelte counts as non-interactive</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/Textarea.svelte:66</code></td>
+              <td><code>a11y_autofocus</code></td>
+              <td>off unless a caller opts in</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/files/FileBrowser.svelte:633</code></td>
+              <td><code>a11y_no_noninteractive_tabindex</code></td>
+              <td>a focusable separator is the ARIA window splitter, an interactive widget; Svelte&#39;s role table doesn&#39;t know that</td>
+            </tr>
+<tr>
+              <td><code>src/lib/components/files/FileBrowser.svelte:634</code></td>
+              <td><code>a11y_no_noninteractive_element_interactions</code></td>
+              <td>same: the splitter takes pointer and arrow-key input</td>
+            </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+      </section>
+
+      <section aria-labelledby="scope-heading" class="footer-note">
+        <h2 id="scope-heading">Scope &amp; Methodology</h2>
+        <p>
+          Automated checks run <a href="https://github.com/dequelabs/axe-core">axe-core</a> against every
+          <a href="https://esoltys.dev/luminous/storybook/">Storybook</a> story in headless Chromium
+          (standing in for WebView2; WKWebView and WebKitGTK are not tested here). Screen-reader
+          announcements, focus order across view/dialog transitions, and native OS chrome outside the
+          webview are verified manually.
+        </p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
