@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">49 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">49/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/49 without API description</a><span class="filter-pill ok" aria-disabled="true">172 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">19/172 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">49 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">49/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/49 without API description</a><span class="filter-pill ok" aria-disabled="true">173 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">19/173 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -4548,14 +4548,15 @@ export type LoadingSpinnerProps = {
       <div class="badges">
         <label for="c-24-primitives-modal-props" class="badge ok as-toggle">API description</label>
         <label for="c-24-primitives-modal-info" class="badge info as-toggle">1 info</label>
-        <label for="c-24-primitives-modal-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-24-primitives-modal-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
     </div>
     <div class="meta" title="./src/lib/components/Modal.stories.svelte">primitives-modal · ./src/lib/components/Modal.stories.svelte</div>
     
-    <div class="hint">A dialog over a dimmed backdrop, portaled to the end of the page. Escape and (unless `closeOnBackdropClick` is false) a backdrop click call `onClose`; point `ariaLabelledby` at the dialog&#39;s title.</div>
+    <div class="hint">A dialog over a dimmed backdrop, portaled to the end of the page. Pass `title` (with optional `subtitle`, `icon` and `headerActions`) for the standard header with its close button; without a title the modal is body-only and `ariaLabelledby` can point at your own heading.
+  Escape and every `onKeydown` go to the top-most open Modal only, so a ConfirmDialog over an editor closes alone. A backdrop click (when `closeOnBackdropClick`) calls `onClose` too. Focus moves into the dialog on open and returns to the opener on close.</div>
     
   </div>
 
@@ -4593,6 +4594,16 @@ export type ModalProps = {
   maxWidth?: string = &quot;max-w-lg&quot;;
   class?: string = &quot;&quot;;
   closeOnBackdropClick?: boolean = false;
+  /** Renders the standard header and labels the dialog with it. */
+  title?: string;
+  subtitle?: string;
+  /** Leading header icon, e.g. `&lt;Sliders class=&quot;w-4 h-4 text-brand-accent-text&quot; /&gt;`. */
+  icon?: Snippet&lt;[]&gt;;
+  /** Extra header controls, placed before the close button. */
+  headerActions?: Snippet&lt;[]&gt;;
+  /** Disables the header&#39;s close button (Escape and the backdrop still call `onClose`). */
+  closeDisabled?: boolean = false;
+  /** Labels the dialog when there is no `title` and the body has its own heading. */
   ariaLabelledby?: string;
   children: Snippet&lt;[]&gt;;
 }
@@ -4616,6 +4627,7 @@ export type ModalProps = {
               
               <pre><code>&lt;script&gt;
   import Modal from &#39;./Modal.svelte&#39;;
+  import { FolderSimple } from &#39;phosphor-svelte&#39;;
   import Button from &#39;./Button.svelte&#39;;
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
@@ -4624,12 +4636,48 @@ export type ModalProps = {
   onClose={fn()}
   closeOnBackdropClick
   maxWidth=&quot;max-w-lg&quot;
-  ariaLabelledby=&quot;story-modal-title&quot;
+  title=&quot;Remove from library?&quot;
 &gt;
+  {#snippet icon()}
+    &lt;FolderSimple class=&quot;w-4 h-4 text-brand-accent-text&quot; /&gt;
+  {/snippet}
   &lt;div class=&quot;p-6 space-y-4&quot;&gt;
-    &lt;h2 id=&quot;story-modal-title&quot; class=&quot;text-lg font-semibold text-brand-text-primary&quot;&gt;
-      Remove from library?
-    &lt;/h2&gt;
+    &lt;p class=&quot;text-sm text-brand-text-secondary&quot;&gt;
+      The files stay on disk. You can add the folder again at any time.
+    &lt;/p&gt;
+    &lt;div class=&quot;flex justify-end gap-2&quot;&gt;
+      &lt;Button onclick={fn()}&gt;Cancel&lt;/Button&gt;
+      &lt;Button variant=&quot;accent-soft&quot; onclick={fn()}&gt;Remove&lt;/Button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/Modal&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">With subtitle</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import Modal from &#39;./Modal.svelte&#39;;
+  import { FolderSimple } from &#39;phosphor-svelte&#39;;
+  import Button from &#39;./Button.svelte&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;Modal
+  onClose={fn()}
+  closeOnBackdropClick
+  maxWidth=&quot;max-w-lg&quot;
+  title=&quot;Edit folder&quot;
+  subtitle=&quot;D:MusicLossless&quot;
+&gt;
+  {#snippet icon()}
+    &lt;FolderSimple class=&quot;w-4 h-4 text-brand-accent-text&quot; /&gt;
+  {/snippet}
+  &lt;div class=&quot;p-6 space-y-4&quot;&gt;
     &lt;p class=&quot;text-sm text-brand-text-secondary&quot;&gt;
       The files stay on disk. You can add the folder again at any time.
     &lt;/p&gt;
@@ -4650,6 +4698,7 @@ export type ModalProps = {
               
               <pre><code>&lt;script&gt;
   import Modal from &#39;./Modal.svelte&#39;;
+  import { FolderSimple } from &#39;phosphor-svelte&#39;;
   import Button from &#39;./Button.svelte&#39;;
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
@@ -4658,12 +4707,12 @@ export type ModalProps = {
   onClose={fn()}
   closeOnBackdropClick
   maxWidth=&quot;max-w-3xl&quot;
-  ariaLabelledby=&quot;story-modal-title&quot;
+  title=&quot;Remove from library?&quot;
 &gt;
+  {#snippet icon()}
+    &lt;FolderSimple class=&quot;w-4 h-4 text-brand-accent-text&quot; /&gt;
+  {/snippet}
   &lt;div class=&quot;p-6 space-y-4&quot;&gt;
-    &lt;h2 id=&quot;story-modal-title&quot; class=&quot;text-lg font-semibold text-brand-text-primary&quot;&gt;
-      Remove from library?
-    &lt;/h2&gt;
     &lt;p class=&quot;text-sm text-brand-text-secondary&quot;&gt;
       The files stay on disk. You can add the folder again at any time.
     &lt;/p&gt;
