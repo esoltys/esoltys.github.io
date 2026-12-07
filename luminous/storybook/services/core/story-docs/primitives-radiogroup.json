@@ -1,0 +1,177 @@
+{
+  "components": {
+    "primitives-radiogroup": {
+      "id": "primitives-radiogroup",
+      "name": "RadioGroup",
+      "path": "./src/lib/components/RadioGroup.stories.svelte",
+      "stories": {
+        "primitives-radiogroup--list": {
+          "id": "primitives-radiogroup--list",
+          "name": "List",
+          "snippet": "<script>\n  import RadioGroup from './RadioGroup.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<RadioGroup\n  options={[\n    { value: \"relative\", label: \"Use relative paths\", trailing: \"Recommended\" },\n    { value: \"absolute\", label: \"Use absolute paths\" },\n  ]}\n  value=\"relative\"\n  onchange={(v) => {\n    updateArgs(context, { value: v });\n    fn()(v);\n  }}\n  ariaLabel=\"Export path type\"\n  variant=\"list\"\n  disabled={false}\n/>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import RadioGroup from './RadioGroup.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<RadioGroup\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "options={",
+              "after": "}",
+              "arg": "options",
+              "text": "options={[\n    { value: \"relative\", label: \"Use relative paths\", trailing: \"Recommended\" },\n    { value: \"absolute\", label: \"Use absolute paths\" },\n  ]}"
+            },
+            "\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "value={",
+              "after": "}",
+              "arg": "value",
+              "text": "value=\"relative\""
+            },
+            "\n  onchange={(v) => {\n    updateArgs(context, { value: v });\n    ",
+            {
+              "kind": "value",
+              "arg": "onchange",
+              "text": "fn()"
+            },
+            "(v);\n  }}\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "ariaLabel={",
+              "after": "}",
+              "arg": "ariaLabel",
+              "text": "ariaLabel=\"Export path type\""
+            },
+            "\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "variant={",
+              "after": "}",
+              "arg": "variant",
+              "text": "variant=\"list\""
+            },
+            "\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "disabled={",
+              "after": "}",
+              "arg": "disabled",
+              "text": "disabled={false}"
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-radiogroup--segmented": {
+          "id": "primitives-radiogroup--segmented",
+          "name": "Segmented",
+          "snippet": "<script>\n  import RadioGroup from './RadioGroup.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<RadioGroup\n  options={[\n    { value: \"internal\", label: \"Internal Storage, 64 GB\" },\n    { value: \"sd\", label: \"SD Card, 256 GB\" },\n  ]}\n  value=\"internal\"\n  onchange={(v) => {\n    updateArgs(context, { value: v });\n    fn()(v);\n  }}\n  ariaLabel=\"Device storage\"\n  variant=\"segmented\"\n  disabled={false}\n/>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import RadioGroup from './RadioGroup.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<RadioGroup\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "options={",
+              "after": "}",
+              "arg": "options",
+              "text": "options={[\n    { value: \"internal\", label: \"Internal Storage, 64 GB\" },\n    { value: \"sd\", label: \"SD Card, 256 GB\" },\n  ]}"
+            },
+            "\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "value={",
+              "after": "}",
+              "arg": "value",
+              "text": "value=\"internal\""
+            },
+            "\n  onchange={(v) => {\n    updateArgs(context, { value: v });\n    ",
+            {
+              "kind": "value",
+              "arg": "onchange",
+              "text": "fn()"
+            },
+            "(v);\n  }}\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "ariaLabel={",
+              "after": "}",
+              "arg": "ariaLabel",
+              "text": "ariaLabel=\"Device storage\""
+            },
+            "\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "variant={",
+              "after": "}",
+              "arg": "variant",
+              "text": "variant=\"segmented\""
+            },
+            "\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "disabled={",
+              "after": "}",
+              "arg": "disabled",
+              "text": "disabled={false}"
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-radiogroup--disabled": {
+          "id": "primitives-radiogroup--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import RadioGroup from './RadioGroup.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<RadioGroup\n  options={[\n    { value: \"relative\", label: \"Use relative paths\", trailing: \"Recommended\" },\n    { value: \"absolute\", label: \"Use absolute paths\" },\n  ]}\n  value=\"relative\"\n  onchange={(v) => {\n    updateArgs(context, { value: v });\n    fn()(v);\n  }}\n  ariaLabel=\"Export path type\"\n  variant=\"list\"\n  disabled={true}\n/>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import RadioGroup from './RadioGroup.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<RadioGroup\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "options={",
+              "after": "}",
+              "arg": "options",
+              "text": "options={[\n    { value: \"relative\", label: \"Use relative paths\", trailing: \"Recommended\" },\n    { value: \"absolute\", label: \"Use absolute paths\" },\n  ]}"
+            },
+            "\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "value={",
+              "after": "}",
+              "arg": "value",
+              "text": "value=\"relative\""
+            },
+            "\n  onchange={(v) => {\n    updateArgs(context, { value: v });\n    ",
+            {
+              "kind": "value",
+              "arg": "onchange",
+              "text": "fn()"
+            },
+            "(v);\n  }}\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "ariaLabel={",
+              "after": "}",
+              "arg": "ariaLabel",
+              "text": "ariaLabel=\"Export path type\""
+            },
+            "\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "variant={",
+              "after": "}",
+              "arg": "variant",
+              "text": "variant=\"list\""
+            },
+            "\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "disabled={",
+              "after": "}",
+              "arg": "disabled",
+              "text": "disabled={true}"
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

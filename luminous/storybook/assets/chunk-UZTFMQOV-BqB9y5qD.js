@@ -1,0 +1,5 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{vi as t}from"./iframe-CmvL7juU.js";var n,r,i,a,o;function s(){return(s=e((()=>{n=e=>e.toLowerCase().replace(/[ ’–—―′¿'`~!@#$%^&*()_|+\-=?;:'",.<>\{\}\[\]\\\/]/gi,`-`).replace(/-+/g,`-`).replace(/^-+/,``).replace(/-+$/,``),r=(e,t)=>{let r=n(e);if(r===``)throw Error(`Invalid ${t} '${e}', must include alphanumeric characters`);return r},i=(e,t)=>`${r(e,`kind`)}${t?`--${r(t,`name`)}`:``}`,a=/\s*\/\s*/,o=e=>e.trim().split(a).reduce((r,i)=>{let a=r.at(-1)?.id,o=n(a?`${a}-${i}`:i);if(i.trim()===``)throw Error(t`Invalid title ${e} ending in slash.`);if(a===o)throw Error(t`
+          Invalid part '${i}', leading to id === parentId ('${o}'), inside title '${e}'
+
+          Did you create a path that uses the separator char accidentally, such as 'Vue <docs/>' where '/' is a separator char? See https://github.com/storybookjs/storybook/issues/6128
+          `);return r.push({name:i,id:o}),r},[])})))()}export{i,n,o as r,s as t};

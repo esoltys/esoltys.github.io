@@ -1,0 +1,217 @@
+{
+  "components": {
+    "primitives-radiogroup": {
+      "id": "primitives-radiogroup",
+      "name": "RadioGroup",
+      "path": "./src/lib/components/RadioGroup.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Single-choice radio group supporting native radio lists (`variant=\"list\"`), segmented pill groups\n  (`variant=\"segmented\"`), and custom card options via the `option` snippet.\n  Owns `role=\"radiogroup\"`, unique `name` generation, `aria-checked`, disabled state, and\n  RTL-aware roving-focus arrow-key navigation.",
+      "argTypes": {
+        "options": {
+          "name": "options",
+          "type": {
+            "name": "other",
+            "value": "readonly RadioOption<T>[]",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "readonly RadioOption<T>[]"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "value": {
+          "name": "value",
+          "type": {
+            "name": "other",
+            "value": "unknown",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {},
+            "defaultValue": {},
+            "category": "properties",
+            "jsDocTags": {
+              "bindable": [
+                ""
+              ]
+            }
+          }
+        },
+        "onchange": {
+          "name": "onchange",
+          "type": {
+            "name": "function",
+            "raw": "(value: T) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(value: T) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "type": {
+            "name": "enum",
+            "value": [
+              "list",
+              "segmented"
+            ],
+            "required": false
+          },
+          "options": [
+            "list",
+            "segmented"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"list\" | \"segmented\""
+            },
+            "defaultValue": {
+              "summary": "\"list\""
+            },
+            "category": "properties"
+          }
+        },
+        "name": {
+          "name": "name",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "ariaLabelledby": {
+          "name": "ariaLabelledby",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "option": {
+          "name": "option",
+          "description": "Custom inner markup for each option button (e.g., rich cards).",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[RadioOption<T>, { selected: boolean; disabled: boolean; }]>",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[RadioOption<T>, { selected: boolean; disabled: boolean; }]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "optionClass": {
+          "name": "optionClass",
+          "description": "Class applied to each `<button role=\"radio\">` when using `option` snippet or `segmented`.",
+          "type": {
+            "name": "other",
+            "value": "string | (opt: RadioOption<T>, state: { selected: boolean; disabled: boolean; }) => string",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "string | (opt: RadioOption<T>, state: { selected: boolean; disabled: boolean; }) => string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type RadioGroupProps<T extends string | number | boolean> = {\n  options: readonly RadioOption<T>[];\n  value?: T; // bind:value={...}\n  onchange?: (value: T) => void;\n  variant?: \"list\" | \"segmented\" = \"list\";\n  name?: string;\n  ariaLabel?: string;\n  ariaLabelledby?: string;\n  disabled?: boolean = false;\n  class?: string = \"\";\n  /** Custom inner markup for each option button (e.g., rich cards). */\n  option?: Snippet<[RadioOption<T>, { selected: boolean; disabled: boolean; }]>;\n  /** Class applied to each `<button role=\"radio\">` when using `option` snippet or `segmented`. */\n  optionClass?: string | ((opt: RadioOption<T>, state: { selected: boolean; disabled: boolean; }) => string);\n}\n```"
+    }
+  }
+}

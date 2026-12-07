@@ -33,22 +33,22 @@
           "type": {
             "name": "enum",
             "value": [
+              "start",
               "top",
               "bottom",
-              "start",
               "end"
             ],
             "required": false
           },
           "options": [
+            "start",
             "top",
             "bottom",
-            "start",
             "end"
           ],
           "table": {
             "type": {
-              "summary": "\"top\" | \"bottom\" | \"start\" | \"end\""
+              "summary": "\"start\" | \"top\" | \"bottom\" | \"end\""
             },
             "defaultValue": {
               "summary": "\"bottom\""

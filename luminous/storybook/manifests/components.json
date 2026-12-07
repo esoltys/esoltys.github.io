@@ -42,6 +42,17 @@
         "$ref": "../services/core/story-docs/primitives-cardbadge.json#/components/primitives-cardbadge"
       }
     },
+    "primitives-checkbox": {
+      "id": "primitives-checkbox",
+      "name": "Checkbox",
+      "description": "A labelled native checkbox with consistent accent colour, focus ring, disabled styling, and optional indeterminate state.\n  Callers pass `label` (plus optional `description`) or custom `children` for rich row layouts.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-checkbox.json#/components/primitives-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-checkbox.json#/components/primitives-checkbox"
+      }
+    },
     "primitives-chipinput": {
       "id": "primitives-chipinput",
       "name": "ChipInput",
@@ -239,6 +250,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/primitives-qualitybadge.json#/components/primitives-qualitybadge"
+      }
+    },
+    "primitives-radiogroup": {
+      "id": "primitives-radiogroup",
+      "name": "RadioGroup",
+      "description": "Single-choice radio group supporting native radio lists (`variant=\"list\"`), segmented pill groups\n  (`variant=\"segmented\"`), and custom card options via the `option` snippet.\n  Owns `role=\"radiogroup\"`, unique `name` generation, `aria-checked`, disabled state, and\n  RTL-aware roving-focus arrow-key navigation.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-radiogroup.json#/components/primitives-radiogroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-radiogroup.json#/components/primitives-radiogroup"
       }
     },
     "primitives-segmentedtoggle": {

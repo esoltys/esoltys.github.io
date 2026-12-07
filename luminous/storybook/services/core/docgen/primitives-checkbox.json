@@ -1,0 +1,206 @@
+{
+  "components": {
+    "primitives-checkbox": {
+      "id": "primitives-checkbox",
+      "name": "Checkbox",
+      "path": "./src/lib/components/Checkbox.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "A labelled native checkbox with consistent accent colour, focus ring, disabled styling, and optional indeterminate state.\n  Callers pass `label` (plus optional `description`) or custom `children` for rich row layouts.",
+      "argTypes": {
+        "checked": {
+          "name": "checked",
+          "description": "Checked state; supports `bind:checked` or controlled `checked` + `onchange`.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties",
+            "jsDocTags": {
+              "bindable": [
+                ""
+              ]
+            }
+          }
+        },
+        "onchange": {
+          "name": "onchange",
+          "type": {
+            "name": "function",
+            "raw": "(checked: boolean) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(checked: boolean) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Plain label text when `children` is not provided.",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "Optional secondary text rendered below `label`.",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Custom label content for rich rows (e.g., title + metadata + trailing badge).",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "indeterminate": {
+          "name": "indeterminate",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "id": {
+          "name": "id",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "Vertical alignment of the checkbox against its label (`\"start\"` for multi-line rows).",
+          "type": {
+            "name": "enum",
+            "value": [
+              "center",
+              "start"
+            ],
+            "required": false
+          },
+          "options": [
+            "center",
+            "start"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"center\" | \"start\""
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type CheckboxProps = {\n  /** Checked state; supports `bind:checked` or controlled `checked` + `onchange`. */\n  checked?: boolean = false; // bind:checked={...}\n  onchange?: (checked: boolean) => void;\n  /** Plain label text when `children` is not provided. */\n  label?: string;\n  /** Optional secondary text rendered below `label`. */\n  description?: string;\n  /** Custom label content for rich rows (e.g., title + metadata + trailing badge). */\n  children?: Snippet<[]>;\n  indeterminate?: boolean = false;\n  disabled?: boolean = false;\n  id?: string;\n  /** Vertical alignment of the checkbox against its label (`\"start\"` for multi-line rows). */\n  align?: \"center\" | \"start\";\n  class?: string = \"\";\n}\n```"
+    }
+  }
+}
