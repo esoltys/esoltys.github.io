@@ -1,0 +1,452 @@
+{
+  "components": {
+    "primitives-knob": {
+      "id": "primitives-knob",
+      "name": "Knob",
+      "path": "./src/lib/components/Knob.stories.svelte",
+      "stories": {
+        "primitives-knob--target-level": {
+          "id": "primitives-knob--target-level",
+          "name": "Target level",
+          "snippet": "<script>\n  import Knob from './Knob.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Knob\n  min={-23}\n  max={-9}\n  step={0.25}\n  value={-16}\n  label=\"Target level\"\n  suffix=\"LUFS\"\n  size={80}\n  showValue\n  disabled={false}\n  oninput={fn()}\n/>",
+          "template": [
+            "<script>\n  import Knob from './Knob.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Knob",
+            {
+              "kind": "prop",
+              "arg": "min",
+              "text": "\n  min={-23}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "max",
+              "text": "\n  max={-9}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "step",
+              "text": "\n  step={0.25}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n  value={-16}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"Target level\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "suffix",
+              "text": "\n  suffix=\"LUFS\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size={80}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "showValue",
+              "text": "\n  showValue",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "oninput",
+              "text": "\n  oninput={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "min",
+                "max",
+                "step",
+                "value",
+                "label",
+                "suffix",
+                "size",
+                "showValue",
+                "disabled",
+                "oninput"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-knob--fallback-gain": {
+          "id": "primitives-knob--fallback-gain",
+          "name": "Fallback gain",
+          "snippet": "<script>\n  import Knob from './Knob.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Knob\n  min={-12}\n  max={0}\n  step={0.25}\n  value={-6}\n  label=\"Fallback gain\"\n  suffix=\"dB\"\n  size={80}\n  showValue\n  disabled={false}\n  oninput={fn()}\n/>",
+          "template": [
+            "<script>\n  import Knob from './Knob.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Knob",
+            {
+              "kind": "prop",
+              "arg": "min",
+              "text": "\n  min={-12}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "max",
+              "text": "\n  max={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "step",
+              "text": "\n  step={0.25}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n  value={-6}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"Fallback gain\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "suffix",
+              "text": "\n  suffix=\"dB\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size={80}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "showValue",
+              "text": "\n  showValue",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "oninput",
+              "text": "\n  oninput={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "min",
+                "max",
+                "step",
+                "value",
+                "label",
+                "suffix",
+                "size",
+                "showValue",
+                "disabled",
+                "oninput"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-knob--at-minimum": {
+          "id": "primitives-knob--at-minimum",
+          "name": "At minimum",
+          "snippet": "<script>\n  import Knob from './Knob.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Knob\n  min={-23}\n  max={-9}\n  step={0.25}\n  value={-23}\n  label=\"Target level\"\n  suffix=\"LUFS\"\n  size={80}\n  showValue\n  disabled={false}\n  oninput={fn()}\n/>",
+          "template": [
+            "<script>\n  import Knob from './Knob.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Knob",
+            {
+              "kind": "prop",
+              "arg": "min",
+              "text": "\n  min={-23}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "max",
+              "text": "\n  max={-9}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "step",
+              "text": "\n  step={0.25}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n  value={-23}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"Target level\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "suffix",
+              "text": "\n  suffix=\"LUFS\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size={80}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "showValue",
+              "text": "\n  showValue",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "oninput",
+              "text": "\n  oninput={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "min",
+                "max",
+                "step",
+                "value",
+                "label",
+                "suffix",
+                "size",
+                "showValue",
+                "disabled",
+                "oninput"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-knob--at-maximum": {
+          "id": "primitives-knob--at-maximum",
+          "name": "At maximum",
+          "snippet": "<script>\n  import Knob from './Knob.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Knob\n  min={-23}\n  max={-9}\n  step={0.25}\n  value={-9}\n  label=\"Target level\"\n  suffix=\"LUFS\"\n  size={80}\n  showValue\n  disabled={false}\n  oninput={fn()}\n/>",
+          "template": [
+            "<script>\n  import Knob from './Knob.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Knob",
+            {
+              "kind": "prop",
+              "arg": "min",
+              "text": "\n  min={-23}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "max",
+              "text": "\n  max={-9}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "step",
+              "text": "\n  step={0.25}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n  value={-9}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"Target level\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "suffix",
+              "text": "\n  suffix=\"LUFS\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size={80}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "showValue",
+              "text": "\n  showValue",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "oninput",
+              "text": "\n  oninput={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "min",
+                "max",
+                "step",
+                "value",
+                "label",
+                "suffix",
+                "size",
+                "showValue",
+                "disabled",
+                "oninput"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-knob--disabled": {
+          "id": "primitives-knob--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import Knob from './Knob.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Knob\n  min={-23}\n  max={-9}\n  step={0.25}\n  value={-16}\n  label=\"Target level\"\n  suffix=\"LUFS\"\n  size={80}\n  showValue\n  disabled\n  oninput={fn()}\n/>",
+          "template": [
+            "<script>\n  import Knob from './Knob.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Knob",
+            {
+              "kind": "prop",
+              "arg": "min",
+              "text": "\n  min={-23}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "max",
+              "text": "\n  max={-9}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "step",
+              "text": "\n  step={0.25}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n  value={-16}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"Target level\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "suffix",
+              "text": "\n  suffix=\"LUFS\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size={80}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "showValue",
+              "text": "\n  showValue",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "oninput",
+              "text": "\n  oninput={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "min",
+                "max",
+                "step",
+                "value",
+                "label",
+                "suffix",
+                "size",
+                "showValue",
+                "disabled",
+                "oninput"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

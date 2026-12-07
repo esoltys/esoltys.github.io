@@ -1,0 +1,148 @@
+{
+  "components": {
+    "primitives-songrating": {
+      "id": "primitives-songrating",
+      "name": "SongRating",
+      "path": "./src/lib/components/SongRating.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "rating": {
+          "name": "rating",
+          "description": "Current rating: -1 (unrated) or 0.5–5.0 in half-star steps.",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onRate": {
+          "name": "onRate",
+          "type": {
+            "name": "function",
+            "raw": "(rating: number) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(rating: number) => void"
+            },
+            "defaultValue": {
+              "summary": "function"
+            },
+            "category": "events"
+          }
+        },
+        "loved": {
+          "name": "loved",
+          "description": "Current loved state for tracks: 1 (loved), 0 (neutral), -1 (hated).",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onSetLoved": {
+          "name": "onSetLoved",
+          "type": {
+            "name": "function",
+            "raw": "(loved: number) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(loved: number) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "size": {
+          "name": "size",
+          "type": {
+            "name": "enum",
+            "value": [
+              "md",
+              "sm"
+            ],
+            "required": false
+          },
+          "options": [
+            "md",
+            "sm"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"sm\""
+            },
+            "defaultValue": {
+              "summary": "\"sm\""
+            },
+            "category": "properties"
+          }
+        },
+        "isAlbum": {
+          "name": "isAlbum",
+          "description": "If true, strictly render stars (albums don't have a love flag).",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "revealOnInteract": {
+          "name": "revealOnInteract",
+          "description": "Hide the stars while unrated until the surrounding `group` is hovered or focused (see StarRating).",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type SongRatingProps = {\n  /** Current rating: -1 (unrated) or 0.5–5.0 in half-star steps. */\n  rating: number;\n  onRate?: (rating: number) => void = function;\n  /** Current loved state for tracks: 1 (loved), 0 (neutral), -1 (hated). */\n  loved?: number;\n  onSetLoved?: (loved: number) => void;\n  size?: \"md\" | \"sm\" = \"sm\";\n  /** If true, strictly render stars (albums don't have a love flag). */\n  isAlbum?: boolean = false;\n  /** Hide the stars while unrated until the surrounding `group` is hovered or focused (see StarRating). */\n  revealOnInteract?: boolean = false;\n}\n```"
+    }
+  }
+}

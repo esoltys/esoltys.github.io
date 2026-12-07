@@ -1,0 +1,204 @@
+{
+  "components": {
+    "primitives-chipinput": {
+      "id": "primitives-chipinput",
+      "name": "ChipInput",
+      "path": "./src/lib/components/ChipInput.stories.svelte",
+      "stories": {
+        "primitives-chipinput--with-chips": {
+          "id": "primitives-chipinput--with-chips",
+          "name": "With chips",
+          "snippet": "<script>\n  import FormField from './FormField.svelte';\n  import ChipInput from './ChipInput.svelte';\n</script>\n\n<div class=\"w-80\">\n  <FormField label=\"Genre\" for=\"genre\">\n    <ChipInput\n      id=\"genre\"\n      value=\"Folk Metal; Progressive Metal\"\n      placeholder=\"Add a genre\"\n      disabled={false}\n    />\n  </FormField>\n</div>",
+          "template": [
+            "<script>\n  import FormField from './FormField.svelte';\n  import ChipInput from './ChipInput.svelte';\n</script>\n\n<div class=\"w-80\">\n  <FormField label=\"Genre\" for=\"genre\">\n    <ChipInput",
+            {
+              "kind": "prop",
+              "arg": "id",
+              "text": "\n      id=\"genre\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n      value=\"Folk Metal; Progressive Metal\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": "\n      placeholder=\"Add a genre\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n      disabled={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "id",
+                "value",
+                "placeholder",
+                "disabled"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </FormField>\n</div>"
+          ]
+        },
+        "primitives-chipinput--empty": {
+          "id": "primitives-chipinput--empty",
+          "name": "Empty",
+          "snippet": "<script>\n  import FormField from './FormField.svelte';\n  import ChipInput from './ChipInput.svelte';\n</script>\n\n<div class=\"w-80\">\n  <FormField label=\"Genre\" for=\"genre\">\n    <ChipInput id=\"genre\" value=\"\" placeholder=\"Add a genre\" disabled={false} />\n  </FormField>\n</div>",
+          "template": [
+            "<script>\n  import FormField from './FormField.svelte';\n  import ChipInput from './ChipInput.svelte';\n</script>\n\n<div class=\"w-80\">\n  <FormField label=\"Genre\" for=\"genre\">\n    <ChipInput",
+            {
+              "kind": "prop",
+              "arg": "id",
+              "text": " id=\"genre\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": " value=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": " placeholder=\"Add a genre\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "id",
+                "value",
+                "placeholder",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n  </FormField>\n</div>"
+          ]
+        },
+        "primitives-chipinput--with-suggestions": {
+          "id": "primitives-chipinput--with-suggestions",
+          "name": "With suggestions",
+          "description": "Suggestions only appear while typing, so the story types the start of a\n     genre to open the list (values already added as chips are left out).",
+          "snippet": "<script>\n  import FormField from './FormField.svelte';\n  import ChipInput from './ChipInput.svelte';\n</script>\n\n<div class=\"w-80\">\n  <FormField label=\"Genre\" for=\"genre\">\n    <ChipInput\n      id=\"genre\"\n      value=\"Folk Metal\"\n      placeholder=\"Add a genre\"\n      disabled={false}\n      suggestions={[\"Folk Metal\", \"Folk Rock\", \"Folktronica\", \"Progressive Metal\", \"Symphonic Metal\"]}\n    />\n  </FormField>\n</div>",
+          "template": [
+            "<script>\n  import FormField from './FormField.svelte';\n  import ChipInput from './ChipInput.svelte';\n</script>\n\n<div class=\"w-80\">\n  <FormField label=\"Genre\" for=\"genre\">\n    <ChipInput",
+            {
+              "kind": "prop",
+              "arg": "id",
+              "text": "\n      id=\"genre\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n      value=\"Folk Metal\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": "\n      placeholder=\"Add a genre\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n      disabled={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "suggestions",
+              "text": "\n      suggestions={[\"Folk Metal\", \"Folk Rock\", \"Folktronica\", \"Progressive Metal\", \"Symphonic Metal\"]}",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "id",
+                "value",
+                "placeholder",
+                "disabled",
+                "suggestions"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </FormField>\n</div>"
+          ]
+        },
+        "primitives-chipinput--disabled": {
+          "id": "primitives-chipinput--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import FormField from './FormField.svelte';\n  import ChipInput from './ChipInput.svelte';\n</script>\n\n<div class=\"w-80\">\n  <FormField label=\"Genre\" for=\"genre\">\n    <ChipInput\n      id=\"genre\"\n      value=\"Folk Metal; Progressive Metal\"\n      placeholder=\"Add a genre\"\n      disabled\n    />\n  </FormField>\n</div>",
+          "template": [
+            "<script>\n  import FormField from './FormField.svelte';\n  import ChipInput from './ChipInput.svelte';\n</script>\n\n<div class=\"w-80\">\n  <FormField label=\"Genre\" for=\"genre\">\n    <ChipInput",
+            {
+              "kind": "prop",
+              "arg": "id",
+              "text": "\n      id=\"genre\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n      value=\"Folk Metal; Progressive Metal\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": "\n      placeholder=\"Add a genre\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n      disabled",
+              "space": "\n      "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "id",
+                "value",
+                "placeholder",
+                "disabled"
+              ],
+              "separator": "\n      ",
+              "spread": true,
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n  </FormField>\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

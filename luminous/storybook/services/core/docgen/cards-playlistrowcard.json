@@ -1,0 +1,83 @@
+{
+  "components": {
+    "cards-playlistrowcard": {
+      "id": "cards-playlistrowcard",
+      "name": "PlaylistRowCard",
+      "path": "./src/lib/components/PlaylistRowCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "The compact (row) form of PlaylistCard, used when a view's card appearance is set to rows. `countLabel` replaces the song count, e.g. \"12 stations\" for a radio station list.",
+      "argTypes": {
+        "playlist": {
+          "name": "playlist",
+          "type": {
+            "name": "other",
+            "value": "Playlist",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "Playlist"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "oncontextmenu": {
+          "name": "oncontextmenu",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "countLabel": {
+          "name": "countLabel",
+          "description": "Replaces the song/item count, e.g. \"43 stations\" for a radio station list.",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type PlaylistRowCardProps = {\n  playlist: Playlist;\n  onClick: () => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n  /** Replaces the song/item count, e.g. \"43 stations\" for a radio station list. */\n  countLabel?: string;\n}\n```"
+    }
+  }
+}

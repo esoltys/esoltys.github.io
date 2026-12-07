@@ -1,0 +1,243 @@
+{
+  "components": {
+    "primitives-tickedrangeslider": {
+      "id": "primitives-tickedrangeslider",
+      "name": "TickedRangeSlider",
+      "path": "./src/lib/components/TickedRangeSlider.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "min": {
+          "name": "min",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "max": {
+          "name": "max",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "step": {
+          "name": "step",
+          "type": {
+            "name": "other",
+            "value": "number | \"any\"",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "number | \"any\""
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "value": {
+          "name": "value",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "tickCount": {
+          "name": "tickCount",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "oninput": {
+          "name": "oninput",
+          "type": {
+            "name": "function",
+            "raw": "(value: number) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(value: number) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "onchange": {
+          "name": "onchange",
+          "type": {
+            "name": "function",
+            "raw": "(value: number) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(value: number) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "formatTick": {
+          "name": "formatTick",
+          "type": {
+            "name": "function",
+            "raw": "(val: number) => string",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(val: number) => string"
+            },
+            "defaultValue": {
+              "summary": "function"
+            },
+            "category": "properties"
+          }
+        },
+        "tickRowClass": {
+          "name": "tickRowClass",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"h-4\""
+            },
+            "category": "properties"
+          }
+        },
+        "tickBarClass": {
+          "name": "tickBarClass",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"mb-0.5\""
+            },
+            "category": "properties"
+          }
+        },
+        "tickLabelClass": {
+          "name": "tickLabelClass",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type TickedRangeSliderProps = {\n  id?: string;\n  min: number;\n  max: number;\n  step: number | \"any\";\n  value: number;\n  tickCount: number;\n  oninput?: (value: number) => void;\n  onchange?: (value: number) => void;\n  formatTick?: (val: number) => string = function;\n  tickRowClass?: string = \"h-4\";\n  tickBarClass?: string = \"mb-0.5\";\n  tickLabelClass?: string = \"\";\n  class?: string = \"\";\n}\n```"
+    }
+  }
+}

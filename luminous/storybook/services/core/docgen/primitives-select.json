@@ -1,0 +1,157 @@
+{
+  "components": {
+    "primitives-select": {
+      "id": "primitives-select",
+      "name": "Select",
+      "path": "./src/lib/components/Select.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "The app's dropdown, a themed native `<select>`. It always applies the appearance reset and draws its own chevron (flipped for right-to-left), so the browser's widget never paints over the theme. Pass the `<option>`s as children.",
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onchange": {
+          "name": "onchange",
+          "type": {
+            "name": "function",
+            "raw": "(e: Event & { currentTarget: HTMLSelectElement; }) => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: Event & { currentTarget: HTMLSelectElement; }) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "id": {
+          "name": "id",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "description": "Color/spacing classes — the caller owns these; appearance reset and the chevron are always applied here.",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "chevronPosition": {
+          "name": "chevronPosition",
+          "description": "Inline-end inset of the chevron icon, matched to the select's own inline-end padding. Defaults to the standard 0.625rem/pe-8 pairing.",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"0.625rem\""
+            },
+            "category": "properties"
+          }
+        },
+        "children": {
+          "name": "children",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type SelectProps = {\n  value: string;\n  onchange: (e: Event & { currentTarget: HTMLSelectElement; }) => void;\n  id?: string;\n  ariaLabel?: string;\n  disabled?: boolean = false;\n  /** Color/spacing classes — the caller owns these; appearance reset and the chevron are always applied here. */\n  class?: string = \"\";\n  /** Inline-end inset of the chevron icon, matched to the select's own inline-end padding. Defaults to the standard 0.625rem/pe-8 pairing. */\n  chevronPosition?: string = \"0.625rem\";\n  children: Snippet<[]>;\n}\n```"
+    }
+  }
+}

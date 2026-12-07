@@ -1,0 +1,164 @@
+{
+  "components": {
+    "cards-autoplaylistrowcard": {
+      "id": "cards-autoplaylistrowcard",
+      "name": "AutoPlaylistRowCard",
+      "path": "./src/lib/components/AutoPlaylistRowCard.stories.svelte",
+      "stories": {
+        "cards-autoplaylistrowcard--favourites": {
+          "id": "cards-autoplaylistrowcard--favourites",
+          "name": "Favourites",
+          "snippet": "<script>\n  import AutoPlaylistRowCard from './AutoPlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AutoPlaylistRowCard\n    label=\"Favourites\"\n    kind=\"favourites\"\n    trackCount={128}\n    onClick={fn()}\n  />\n</div>",
+          "template": [
+            "<script>\n  import AutoPlaylistRowCard from './AutoPlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AutoPlaylistRowCard",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n    label=\"Favourites\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "kind",
+              "text": "\n    kind=\"favourites\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "trackCount",
+              "text": "\n    trackCount={128}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "onClick",
+              "text": "\n    onClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "kind",
+                "trackCount",
+                "onClick"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        },
+        "cards-autoplaylistrowcard--genre": {
+          "id": "cards-autoplaylistrowcard--genre",
+          "name": "Genre",
+          "snippet": "<script>\n  import AutoPlaylistRowCard from './AutoPlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AutoPlaylistRowCard\n    label=\"Folk Metal\"\n    kind=\"genre\"\n    trackCount={128}\n    onClick={fn()}\n    selector=\"Folk Metal\"\n  />\n</div>",
+          "template": [
+            "<script>\n  import AutoPlaylistRowCard from './AutoPlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AutoPlaylistRowCard",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n    label=\"Folk Metal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "kind",
+              "text": "\n    kind=\"genre\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "trackCount",
+              "text": "\n    trackCount={128}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "onClick",
+              "text": "\n    onClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "selector",
+              "text": "\n    selector=\"Folk Metal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "kind",
+                "trackCount",
+                "onClick",
+                "selector"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        },
+        "cards-autoplaylistrowcard--decade": {
+          "id": "cards-autoplaylistrowcard--decade",
+          "name": "Decade",
+          "snippet": "<script>\n  import AutoPlaylistRowCard from './AutoPlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AutoPlaylistRowCard\n    label=\"1990s\"\n    kind=\"decade\"\n    trackCount={128}\n    onClick={fn()}\n    selector=\"1990\"\n  />\n</div>",
+          "template": [
+            "<script>\n  import AutoPlaylistRowCard from './AutoPlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AutoPlaylistRowCard",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n    label=\"1990s\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "kind",
+              "text": "\n    kind=\"decade\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "trackCount",
+              "text": "\n    trackCount={128}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "onClick",
+              "text": "\n    onClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "selector",
+              "text": "\n    selector=\"1990\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "kind",
+                "trackCount",
+                "onClick",
+                "selector"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

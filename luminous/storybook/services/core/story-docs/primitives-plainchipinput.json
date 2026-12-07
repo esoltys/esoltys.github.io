@@ -1,0 +1,129 @@
+{
+  "components": {
+    "primitives-plainchipinput": {
+      "id": "primitives-plainchipinput",
+      "name": "PlainChipInput",
+      "path": "./src/lib/components/PlainChipInput.stories.svelte",
+      "stories": {
+        "primitives-plainchipinput--with-values": {
+          "id": "primitives-plainchipinput--with-values",
+          "name": "With values",
+          "snippet": "<script>\n  import PlainChipInput from './PlainChipInput.svelte';\n</script>\n\n<div class=\"w-96\">\n  <PlainChipInput\n    value=\"Boards of Canada; Bonobo\"\n    placeholder=\"Add an artist\"\n    disabled={false}\n  />\n</div>",
+          "template": [
+            "<script>\n  import PlainChipInput from './PlainChipInput.svelte';\n</script>\n\n<div class=\"w-96\">\n  <PlainChipInput",
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n    value=\"Boards of Canada; Bonobo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Add an artist\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "value",
+                "placeholder",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        },
+        "primitives-plainchipinput--empty": {
+          "id": "primitives-plainchipinput--empty",
+          "name": "Empty",
+          "snippet": "<script>\n  import PlainChipInput from './PlainChipInput.svelte';\n</script>\n\n<div class=\"w-96\">\n  <PlainChipInput value=\"\" placeholder=\"Add an artist\" disabled={false} />\n</div>",
+          "template": [
+            "<script>\n  import PlainChipInput from './PlainChipInput.svelte';\n</script>\n\n<div class=\"w-96\">\n  <PlainChipInput",
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": " value=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": " placeholder=\"Add an artist\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "value",
+                "placeholder",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>"
+          ]
+        },
+        "primitives-plainchipinput--disabled": {
+          "id": "primitives-plainchipinput--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import PlainChipInput from './PlainChipInput.svelte';\n</script>\n\n<div class=\"w-96\">\n  <PlainChipInput\n    value=\"Boards of Canada; Bonobo\"\n    placeholder=\"Add an artist\"\n    disabled\n  />\n</div>",
+          "template": [
+            "<script>\n  import PlainChipInput from './PlainChipInput.svelte';\n</script>\n\n<div class=\"w-96\">\n  <PlainChipInput",
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n    value=\"Boards of Canada; Bonobo\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Add an artist\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "value",
+                "placeholder",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

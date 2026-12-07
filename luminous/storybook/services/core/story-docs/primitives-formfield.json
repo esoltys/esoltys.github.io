@@ -1,0 +1,166 @@
+{
+  "components": {
+    "primitives-formfield": {
+      "id": "primitives-formfield",
+      "name": "FormField",
+      "path": "./src/lib/components/FormField.stories.svelte",
+      "stories": {
+        "primitives-formfield--default": {
+          "id": "primitives-formfield--default",
+          "name": "Default",
+          "snippet": "<script>\n  import FormField from './FormField.svelte';\n  import Input from './Input.svelte';\n</script>\n\n<div class=\"grid w-[28rem] grid-cols-2 gap-4\">\n  <FormField label=\"Album\" for=\"story-field\" span2={false}>\n    <Input id=\"story-field\" value=\"Music Has the Right to Children\" />\n  </FormField>\n</div>",
+          "template": [
+            "<script>\n  import FormField from './FormField.svelte';\n  import Input from './Input.svelte';\n</script>\n\n<div class=\"grid w-[28rem] grid-cols-2 gap-4\">\n  <FormField",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": " label=\"Album\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "for",
+              "text": " for=\"story-field\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "span2",
+              "text": " span2={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "for",
+                "span2",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n    <Input ",
+            {
+              "kind": "attrvalue",
+              "name": "id",
+              "before": "id={",
+              "after": "}",
+              "arg": "for",
+              "text": "id=\"story-field\""
+            },
+            " value=\"Music Has the Right to Children\" />\n  </FormField>\n</div>"
+          ]
+        },
+        "primitives-formfield--with-help": {
+          "id": "primitives-formfield--with-help",
+          "name": "With help",
+          "snippet": "<script>\n  import FormField from './FormField.svelte';\n  import Input from './Input.svelte';\n</script>\n\n<div class=\"grid w-[28rem] grid-cols-2 gap-4\">\n  <FormField\n    label=\"Sort artist\"\n    for=\"story-field\"\n    span2={false}\n    tooltip=\"How the artist sorts in lists, e.g. 'Beatles, The'.\"\n  >\n    <Input id=\"story-field\" value=\"Music Has the Right to Children\" />\n  </FormField>\n</div>",
+          "template": [
+            "<script>\n  import FormField from './FormField.svelte';\n  import Input from './Input.svelte';\n</script>\n\n<div class=\"grid w-[28rem] grid-cols-2 gap-4\">\n  <FormField",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n    label=\"Sort artist\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "for",
+              "text": "\n    for=\"story-field\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "span2",
+              "text": "\n    span2={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "tooltip",
+              "text": "\n    tooltip=\"How the artist sorts in lists, e.g. 'Beatles, The'.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "for",
+                "span2",
+                "tooltip",
+                "children"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <Input ",
+            {
+              "kind": "attrvalue",
+              "name": "id",
+              "before": "id={",
+              "after": "}",
+              "arg": "for",
+              "text": "id=\"story-field\""
+            },
+            " value=\"Music Has the Right to Children\" />\n  </FormField>\n</div>"
+          ]
+        },
+        "primitives-formfield--full-width": {
+          "id": "primitives-formfield--full-width",
+          "name": "Full width",
+          "snippet": "<script>\n  import FormField from './FormField.svelte';\n  import Input from './Input.svelte';\n</script>\n\n<div class=\"grid w-[28rem] grid-cols-2 gap-4\">\n  <FormField label=\"Album\" for=\"story-field\" span2>\n    <Input id=\"story-field\" value=\"Music Has the Right to Children\" />\n  </FormField>\n</div>",
+          "template": [
+            "<script>\n  import FormField from './FormField.svelte';\n  import Input from './Input.svelte';\n</script>\n\n<div class=\"grid w-[28rem] grid-cols-2 gap-4\">\n  <FormField",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": " label=\"Album\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "for",
+              "text": " for=\"story-field\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "span2",
+              "text": " span2",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "for",
+                "span2",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n    <Input ",
+            {
+              "kind": "attrvalue",
+              "name": "id",
+              "before": "id={",
+              "after": "}",
+              "arg": "for",
+              "text": "id=\"story-field\""
+            },
+            " value=\"Music Has the Right to Children\" />\n  </FormField>\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

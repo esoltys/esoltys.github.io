@@ -1,0 +1,135 @@
+{
+  "components": {
+    "primitives-confirmdialog": {
+      "id": "primitives-confirmdialog",
+      "name": "ConfirmDialog",
+      "path": "./src/lib/components/ConfirmDialog.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "message": {
+          "name": "message",
+          "description": "Explanatory message. Newlines (`\\n`) are preserved via `whitespace-pre-line` to format lists and bullet points.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "confirmLabel": {
+          "name": "confirmLabel",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "cancelLabel": {
+          "name": "cancelLabel",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "danger": {
+          "name": "danger",
+          "description": "Marks a destructive or risky choice with a warning icon. False for a\nplain yes/no, such as offering an import.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            },
+            "category": "properties"
+          }
+        },
+        "onConfirm": {
+          "name": "onConfirm",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "onCancel": {
+          "name": "onCancel",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type ConfirmDialogProps = {\n  title: string;\n  /** Explanatory message. Newlines (`\\n`) are preserved via `whitespace-pre-line` to format lists and bullet points. */\n  message: string;\n  confirmLabel: string;\n  cancelLabel: string;\n  /**\n   * Marks a destructive or risky choice with a warning icon. False for a\n   * plain yes/no, such as offering an import.\n   */\n  danger?: boolean = true;\n  onConfirm: () => void;\n  onCancel: () => void;\n}\n```"
+    }
+  }
+}

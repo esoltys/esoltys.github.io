@@ -1,0 +1,72 @@
+{
+  "components": {
+    "navigation-sidebar": {
+      "id": "navigation-sidebar",
+      "name": "Sidebar",
+      "path": "./src/lib/components/Sidebar.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "The main navigation: the library views, playlists, radio, devices and pinned items. The parent sets its `width`; below the minimum width it collapses to an icon rail.",
+      "argTypes": {
+        "width": {
+          "name": "width",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "256"
+            },
+            "category": "properties"
+          }
+        },
+        "resizing": {
+          "name": "resizing",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "reserveDockSpace": {
+          "name": "reserveDockSpace",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type SidebarProps = {\n  width?: number = 256;\n  resizing?: boolean = false;\n  reserveDockSpace?: boolean = false;\n}\n```"
+    }
+  }
+}

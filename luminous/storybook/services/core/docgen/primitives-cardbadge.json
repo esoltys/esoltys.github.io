@@ -1,0 +1,104 @@
+{
+  "components": {
+    "primitives-cardbadge": {
+      "id": "primitives-cardbadge",
+      "name": "CardBadge",
+      "path": "./src/lib/components/CardBadge.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "icon": {
+          "name": "icon",
+          "type": {
+            "name": "function",
+            "raw": "Component<{ class?: string | undefined; }, {}, string>",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Component<{ class?: string | undefined; }, {}, string>"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "label": {
+          "name": "label",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "title": {
+          "name": "title",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "spin": {
+          "name": "spin",
+          "description": "Spins the icon (e.g. a refresh/auto-refill indicator).",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "colorClass": {
+          "name": "colorClass",
+          "description": "Background/text color classes — defaults to the generic accent pill when omitted.",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"bg-brand-accent text-brand-accent-contrast\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type CardBadgeProps = {\n  icon: Component<{ class?: string | undefined; }, {}, string>;\n  label: string;\n  title?: string;\n  /** Spins the icon (e.g. a refresh/auto-refill indicator). */\n  spin?: boolean = false;\n  /** Background/text color classes — defaults to the generic accent pill when omitted. */\n  colorClass?: string = \"bg-brand-accent text-brand-accent-contrast\";\n}\n```"
+    }
+  }
+}

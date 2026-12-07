@@ -1,0 +1,137 @@
+{
+  "components": {
+    "primitives-modal": {
+      "id": "primitives-modal",
+      "name": "Modal",
+      "path": "./src/lib/components/Modal.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "A dialog over a dimmed backdrop, portaled to the end of the page. Escape and (unless `closeOnBackdropClick` is false) a backdrop click call `onClose`; point `ariaLabelledby` at the dialog's title.",
+      "argTypes": {
+        "onClose": {
+          "name": "onClose",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "onKeydown": {
+          "name": "onKeydown",
+          "type": {
+            "name": "function",
+            "raw": "(e: KeyboardEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: KeyboardEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "maxWidth": {
+          "name": "maxWidth",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"max-w-lg\""
+            },
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "closeOnBackdropClick": {
+          "name": "closeOnBackdropClick",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "ariaLabelledby": {
+          "name": "ariaLabelledby",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "children": {
+          "name": "children",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type ModalProps = {\n  onClose: () => void;\n  onKeydown?: (e: KeyboardEvent) => void;\n  maxWidth?: string = \"max-w-lg\";\n  class?: string = \"\";\n  closeOnBackdropClick?: boolean = false;\n  ariaLabelledby?: string;\n  children: Snippet<[]>;\n}\n```"
+    }
+  }
+}

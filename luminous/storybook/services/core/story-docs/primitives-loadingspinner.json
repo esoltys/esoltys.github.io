@@ -1,0 +1,76 @@
+{
+  "components": {
+    "primitives-loadingspinner": {
+      "id": "primitives-loadingspinner",
+      "name": "LoadingSpinner",
+      "path": "./src/lib/components/LoadingSpinner.stories.svelte",
+      "stories": {
+        "primitives-loadingspinner--medium": {
+          "id": "primitives-loadingspinner--medium",
+          "name": "Medium",
+          "snippet": "<script>\n  import LoadingSpinner from './LoadingSpinner.svelte';\n</script>\n\n<LoadingSpinner label=\"Loading user guide…\" size=\"md\" />",
+          "template": [
+            "<script>\n  import LoadingSpinner from './LoadingSpinner.svelte';\n</script>\n\n<LoadingSpinner",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": " label=\"Loading user guide…\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "primitives-loadingspinner--small": {
+          "id": "primitives-loadingspinner--small",
+          "name": "Small",
+          "snippet": "<script>\n  import LoadingSpinner from './LoadingSpinner.svelte';\n</script>\n\n<LoadingSpinner label=\"Loading…\" size=\"sm\" />",
+          "template": [
+            "<script>\n  import LoadingSpinner from './LoadingSpinner.svelte';\n</script>\n\n<LoadingSpinner",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": " label=\"Loading…\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

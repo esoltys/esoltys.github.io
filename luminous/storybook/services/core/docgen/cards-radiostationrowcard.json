@@ -1,0 +1,102 @@
+{
+  "components": {
+    "cards-radiostationrowcard": {
+      "id": "cards-radiostationrowcard",
+      "name": "RadioStationRowCard",
+      "path": "./src/lib/components/radio/RadioStationRowCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "The compact (row) form of RadioStationCard, used when a view's card appearance is set to rows, with the station's country and tags under its name.",
+      "argTypes": {
+        "station": {
+          "name": "station",
+          "type": {
+            "name": "other",
+            "value": "RadioDirectoryStation",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "RadioDirectoryStation"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "playing": {
+          "name": "playing",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "onPlay": {
+          "name": "onPlay",
+          "type": {
+            "name": "function",
+            "raw": "(station: RadioDirectoryStation) => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(station: RadioDirectoryStation) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "prefix": {
+          "name": "prefix",
+          "description": "Leads the row (e.g. a chart rank), like AlbumRowCard's `prefix`.",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "note": {
+          "name": "note",
+          "description": "Follows the bitrate on the title line, like AlbumRowCard's `yearNote`.",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type RadioStationRowCardProps = {\n  station: RadioDirectoryStation;\n  playing?: boolean = false;\n  onPlay: (station: RadioDirectoryStation) => void;\n  /** Leads the row (e.g. a chart rank), like AlbumRowCard's `prefix`. */\n  prefix?: Snippet<[]>;\n  /** Follows the bitrate on the title line, like AlbumRowCard's `yearNote`. */\n  note?: Snippet<[]>;\n}\n```"
+    }
+  }
+}

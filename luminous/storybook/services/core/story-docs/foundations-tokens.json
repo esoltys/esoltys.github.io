@@ -1,0 +1,29 @@
+{
+  "components": {
+    "foundations-tokens": {
+      "id": "foundations-tokens",
+      "name": "TokensPanel",
+      "path": "./src/lib/testing/Tokens.stories.svelte",
+      "stories": {
+        "foundations-tokens--all-tokens": {
+          "id": "foundations-tokens--all-tokens",
+          "name": "All tokens",
+          "snippet": "<script>\n  import TokensPanel from './TokensPanel.svelte';\n</script>\n\n<TokensPanel />",
+          "template": [
+            "<script>\n  import TokensPanel from './TokensPanel.svelte';\n</script>\n\n<TokensPanel",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

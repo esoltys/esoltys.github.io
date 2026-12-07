@@ -1,0 +1,101 @@
+{
+  "components": {
+    "primitives-tabs": {
+      "id": "primitives-tabs",
+      "name": "Tabs",
+      "path": "./src/lib/components/Tabs.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "A pill-shaped tab row with a sliding accent indicator. The parent owns the selected `value` and passes the already-translated `options`.",
+      "argTypes": {
+        "options": {
+          "name": "options",
+          "type": {
+            "name": "other",
+            "value": "TabOption[]",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "TabOption[]"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "value": {
+          "name": "value",
+          "type": {
+            "name": "other",
+            "value": "unknown",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {},
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "type": {
+            "name": "function",
+            "raw": "(value: T) => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(value: T) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type TabsProps<T extends string> = {\n  options: TabOption[];\n  value: T;\n  onChange: (value: T) => void;\n  ariaLabel: string;\n  disabled?: boolean = false;\n}\n```"
+    }
+  }
+}

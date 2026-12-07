@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";function t(e){let t=new Set,n=[];for(let r of e.split(`;`)){let e=r.trim();if(!e)continue;let i=e.toLowerCase();t.has(i)||(t.add(i),n.push(e))}return n}function n(e,n){return e?.trim()||(t(n??``)[0]??null)}function r(e){return e.join(`; `)}function i(){return(i=e((()=>{})))()}export{t as i,i as n,r,n as t};

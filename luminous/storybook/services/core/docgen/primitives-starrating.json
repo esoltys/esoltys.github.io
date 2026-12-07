@@ -1,0 +1,93 @@
+{
+  "components": {
+    "primitives-starrating": {
+      "id": "primitives-starrating",
+      "name": "StarRating",
+      "path": "./src/lib/components/StarRating.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "rating": {
+          "name": "rating",
+          "description": "Current rating: -1 (unrated) or 0.5–5.0 in half-star steps.",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onRate": {
+          "name": "onRate",
+          "description": "When provided, the stars are interactive; omitted = read-only display.",
+          "type": {
+            "name": "function",
+            "raw": "(rating: number) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(rating: number) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "size": {
+          "name": "size",
+          "type": {
+            "name": "enum",
+            "value": [
+              "md",
+              "sm"
+            ],
+            "required": false
+          },
+          "options": [
+            "md",
+            "sm"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"sm\""
+            },
+            "defaultValue": {
+              "summary": "\"sm\""
+            },
+            "category": "properties"
+          }
+        },
+        "revealOnInteract": {
+          "name": "revealOnInteract",
+          "description": "While unrated, keep the control's space but hide it until an ancestor with the Tailwind\n`group` class is hovered or has focus within, or the control itself has focus. Hidden stars\nstay in the tab order, so keyboard users reach them (focus reveals them). A rated item\nalways shows its stars.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type StarRatingProps = {\n  /** Current rating: -1 (unrated) or 0.5–5.0 in half-star steps. */\n  rating: number;\n  /** When provided, the stars are interactive; omitted = read-only display. */\n  onRate?: (rating: number) => void;\n  size?: \"md\" | \"sm\" = \"sm\";\n  /**\n   * While unrated, keep the control's space but hide it until an ancestor with the Tailwind\n   * `group` class is hovered or has focus within, or the control itself has focus. Hidden stars\n   * stay in the tab order, so keyboard users reach them (focus reveals them). A rated item\n   * always shows its stars.\n   */\n  revealOnInteract?: boolean = false;\n}\n```"
+    }
+  }
+}

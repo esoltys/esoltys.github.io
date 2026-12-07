@@ -1,0 +1,68 @@
+{
+  "components": {
+    "cards-radiostationcard": {
+      "id": "cards-radiostationcard",
+      "name": "RadioStationCard",
+      "path": "./src/lib/components/radio/RadioStationCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "A radio station in a grid: its favicon (or a broadcast placeholder), name, codec and bitrate, with a play/pause button over the art. `playing` marks the station that is on.",
+      "argTypes": {
+        "station": {
+          "name": "station",
+          "type": {
+            "name": "other",
+            "value": "RadioDirectoryStation",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "RadioDirectoryStation"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "playing": {
+          "name": "playing",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "onPlay": {
+          "name": "onPlay",
+          "type": {
+            "name": "function",
+            "raw": "(station: RadioDirectoryStation) => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(station: RadioDirectoryStation) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type RadioStationCardProps = {\n  station: RadioDirectoryStation;\n  playing?: boolean = false;\n  onPlay: (station: RadioDirectoryStation) => void;\n}\n```"
+    }
+  }
+}

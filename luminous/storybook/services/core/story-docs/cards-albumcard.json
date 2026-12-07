@@ -1,0 +1,243 @@
+{
+  "components": {
+    "cards-albumcard": {
+      "id": "cards-albumcard",
+      "name": "AlbumCard",
+      "path": "./src/lib/components/AlbumCard.stories.svelte",
+      "stories": {
+        "cards-albumcard--default": {
+          "id": "cards-albumcard--default",
+          "name": "Default",
+          "snippet": "<script>\n  import AlbumCard from './AlbumCard.svelte';\n  import { sampleAlbum as album } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<AlbumCard album={album} showArtist widthClass=\"w-48\" onclick={fn()} />",
+          "template": [
+            "<script>\n  import AlbumCard from './AlbumCard.svelte';\n  import { sampleAlbum as album } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<AlbumCard",
+            {
+              "kind": "prop",
+              "arg": "album",
+              "text": " album={album}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "showArtist",
+              "text": " showArtist",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": " widthClass=\"w-48\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "album",
+                "showArtist",
+                "widthClass",
+                "onclick"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "cards-albumcard--without-artist": {
+          "id": "cards-albumcard--without-artist",
+          "name": "Without artist",
+          "snippet": "<script>\n  import AlbumCard from './AlbumCard.svelte';\n  import { sampleAlbum as album } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<AlbumCard album={album} showArtist={false} widthClass=\"w-48\" onclick={fn()} />",
+          "template": [
+            "<script>\n  import AlbumCard from './AlbumCard.svelte';\n  import { sampleAlbum as album } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<AlbumCard",
+            {
+              "kind": "prop",
+              "arg": "album",
+              "text": " album={album}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "showArtist",
+              "text": " showArtist={false}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": " widthClass=\"w-48\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "album",
+                "showArtist",
+                "widthClass",
+                "onclick"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "cards-albumcard--cover-loading": {
+          "id": "cards-albumcard--cover-loading",
+          "name": "Cover loading",
+          "description": "A per-story backend reply: the cover request never settles, so the card\n     stays in its loading state. A story with its own replies gets its own\n     frame on the Docs page, where inline stories share one backend.",
+          "snippet": "<script>\n  import AlbumCard from './AlbumCard.svelte';\n  import { sampleAlbum as album } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<AlbumCard album={album} showArtist widthClass=\"w-48\" onclick={fn()} />",
+          "template": [
+            "<script>\n  import AlbumCard from './AlbumCard.svelte';\n  import { sampleAlbum as album } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<AlbumCard",
+            {
+              "kind": "prop",
+              "arg": "album",
+              "text": " album={album}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "showArtist",
+              "text": " showArtist",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": " widthClass=\"w-48\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "album",
+                "showArtist",
+                "widthClass",
+                "onclick"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "cards-albumcard--box-set": {
+          "id": "cards-albumcard--box-set",
+          "name": "Box set",
+          "snippet": "<script>\n  import AlbumCard from './AlbumCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<AlbumCard\n  album={{\n  artist: \"Boards of Canada\",\n  album: \"Complete Recordings\",\n  year: 1998,\n  track_count: 17,\n  disc_count: 4,\n  art_embedded: true,\n  art_automatic: null,\n  art_manual: null,\n  sample_song_id: 1,\n  rating: -1,\n  total_duration_nanosec: 0,\n}}\n  showArtist\n  widthClass=\"w-48\"\n  onclick={fn()}\n/>",
+          "template": [
+            "<script>\n  import AlbumCard from './AlbumCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<AlbumCard",
+            {
+              "kind": "prop",
+              "arg": "album",
+              "text": "\n  album={{\n  artist: \"Boards of Canada\",\n  album: \"Complete Recordings\",\n  year: 1998,\n  track_count: 17,\n  disc_count: 4,\n  art_embedded: true,\n  art_automatic: null,\n  art_manual: null,\n  sample_song_id: 1,\n  rating: -1,\n  total_duration_nanosec: 0,\n}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "showArtist",
+              "text": "\n  showArtist",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": "\n  widthClass=\"w-48\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "album",
+                "showArtist",
+                "widthClass",
+                "onclick"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "cards-albumcard--long-title": {
+          "id": "cards-albumcard--long-title",
+          "name": "Long title",
+          "snippet": "<script>\n  import AlbumCard from './AlbumCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<AlbumCard\n  album={{\n  artist: \"Godspeed You! Black Emperor\",\n  album: \"Lift Your Skinny Fists Like Antennas to Heaven\",\n  year: 2000,\n  track_count: 17,\n  disc_count: 1,\n  art_embedded: true,\n  art_automatic: null,\n  art_manual: null,\n  sample_song_id: 1,\n  rating: -1,\n  total_duration_nanosec: 0,\n}}\n  showArtist\n  widthClass=\"w-48\"\n  onclick={fn()}\n/>",
+          "template": [
+            "<script>\n  import AlbumCard from './AlbumCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<AlbumCard",
+            {
+              "kind": "prop",
+              "arg": "album",
+              "text": "\n  album={{\n  artist: \"Godspeed You! Black Emperor\",\n  album: \"Lift Your Skinny Fists Like Antennas to Heaven\",\n  year: 2000,\n  track_count: 17,\n  disc_count: 1,\n  art_embedded: true,\n  art_automatic: null,\n  art_manual: null,\n  sample_song_id: 1,\n  rating: -1,\n  total_duration_nanosec: 0,\n}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "showArtist",
+              "text": "\n  showArtist",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": "\n  widthClass=\"w-48\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "album",
+                "showArtist",
+                "widthClass",
+                "onclick"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

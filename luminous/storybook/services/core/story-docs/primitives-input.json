@@ -1,0 +1,249 @@
+{
+  "components": {
+    "primitives-input": {
+      "id": "primitives-input",
+      "name": "Input",
+      "path": "./src/lib/components/Input.stories.svelte",
+      "stories": {
+        "primitives-input--empty": {
+          "id": "primitives-input--empty",
+          "name": "Empty",
+          "snippet": "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input placeholder=\"Album title\" value=\"\" size=\"md\" disabled={false} />",
+          "template": [
+            "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input",
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": " placeholder=\"Album title\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": " value=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "placeholder",
+                "value",
+                "size",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "primitives-input--with-value": {
+          "id": "primitives-input--with-value",
+          "name": "With value",
+          "snippet": "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input\n  placeholder=\"Album title\"\n  value=\"In Rainbows\"\n  size=\"md\"\n  disabled={false}\n/>",
+          "template": [
+            "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input",
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"Album title\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n  value=\"In Rainbows\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "placeholder",
+                "value",
+                "size",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-input--small": {
+          "id": "primitives-input--small",
+          "name": "Small",
+          "snippet": "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input placeholder=\"Album title\" value=\"2007\" size=\"sm\" disabled={false} />",
+          "template": [
+            "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input",
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": " placeholder=\"Album title\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": " value=\"2007\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "placeholder",
+                "value",
+                "size",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "primitives-input--pill-search": {
+          "id": "primitives-input--pill-search",
+          "name": "Pill search",
+          "snippet": "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input\n  placeholder=\"Search your library\"\n  value=\"\"\n  size=\"md\"\n  disabled={false}\n  pill\n/>",
+          "template": [
+            "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input",
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"Search your library\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n  value=\"\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "pill",
+              "text": "\n  pill",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "placeholder",
+                "value",
+                "size",
+                "disabled",
+                "pill"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-input--disabled": {
+          "id": "primitives-input--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input placeholder=\"Album title\" value=\"Read-only\" size=\"md\" disabled />",
+          "template": [
+            "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input",
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": " placeholder=\"Album title\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": " value=\"Read-only\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "placeholder",
+                "value",
+                "size",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

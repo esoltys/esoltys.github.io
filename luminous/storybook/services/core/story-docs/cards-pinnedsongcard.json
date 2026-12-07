@@ -1,0 +1,90 @@
+{
+  "components": {
+    "cards-pinnedsongcard": {
+      "id": "cards-pinnedsongcard",
+      "name": "PinnedSongCard",
+      "path": "./src/lib/components/PinnedSongCard.stories.svelte",
+      "stories": {
+        "cards-pinnedsongcard--default": {
+          "id": "cards-pinnedsongcard--default",
+          "name": "Default",
+          "snippet": "<script>\n  import PinnedSongCard from './PinnedSongCard.svelte';\n  import { sampleSong as song } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<PinnedSongCard song={song} widthClass=\"w-48\" onclick={fn()} />",
+          "template": [
+            "<script>\n  import PinnedSongCard from './PinnedSongCard.svelte';\n  import { sampleSong as song } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<PinnedSongCard",
+            {
+              "kind": "prop",
+              "arg": "song",
+              "text": " song={song}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": " widthClass=\"w-48\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "song",
+                "widthClass",
+                "onclick"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "cards-pinnedsongcard--long-title": {
+          "id": "cards-pinnedsongcard--long-title",
+          "name": "Long title",
+          "snippet": "<script>\n  import PinnedSongCard from './PinnedSongCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PinnedSongCard\n  song={{\n  id: 42,\n  source: \"local_file\",\n  filetype: \"FLAC\",\n  path: \"/music/boards-of-canada/roygbiv.flac\",\n  title: \"Storm Corrosion (Single Version) — Remastered 2026\",\n  artist: \"Godspeed You! Black Emperor\",\n  album: \"Music Has the Right to Children\",\n  album_artist: \"Boards of Canada\",\n  composer: \"\",\n  genre: \"Electronic\",\n  track: 9,\n  disc: 1,\n  year: 1998,\n  compilation: false,\n  length_nanosec: 151_000_000_000,\n  beginning_nanosec: 0,\n  end_nanosec: 151_000_000_000,\n  rating: 4,\n  playcount: 12,\n  skipcount: 0,\n  art_embedded: false,\n  art_unset: false,\n  unavailable: false,\n  loved: 0,\n  is_instrumental: true,\n  not_included: false,\n  isLive: false,\n}}\n  widthClass=\"w-48\"\n  onclick={fn()}\n/>",
+          "template": [
+            "<script>\n  import PinnedSongCard from './PinnedSongCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PinnedSongCard",
+            {
+              "kind": "prop",
+              "arg": "song",
+              "text": "\n  song={{\n  id: 42,\n  source: \"local_file\",\n  filetype: \"FLAC\",\n  path: \"/music/boards-of-canada/roygbiv.flac\",\n  title: \"Storm Corrosion (Single Version) — Remastered 2026\",\n  artist: \"Godspeed You! Black Emperor\",\n  album: \"Music Has the Right to Children\",\n  album_artist: \"Boards of Canada\",\n  composer: \"\",\n  genre: \"Electronic\",\n  track: 9,\n  disc: 1,\n  year: 1998,\n  compilation: false,\n  length_nanosec: 151_000_000_000,\n  beginning_nanosec: 0,\n  end_nanosec: 151_000_000_000,\n  rating: 4,\n  playcount: 12,\n  skipcount: 0,\n  art_embedded: false,\n  art_unset: false,\n  unavailable: false,\n  loved: 0,\n  is_instrumental: true,\n  not_included: false,\n  isLive: false,\n}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": "\n  widthClass=\"w-48\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "song",
+                "widthClass",
+                "onclick"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

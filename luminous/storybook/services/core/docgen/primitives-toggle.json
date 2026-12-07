@@ -1,0 +1,155 @@
+{
+  "components": {
+    "primitives-toggle": {
+      "id": "primitives-toggle",
+      "name": "Toggle",
+      "path": "./src/lib/components/Toggle.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "An on/off switch for a setting. `label` names it for screen readers; the parent owns `checked` and updates it from `onchange`.",
+      "argTypes": {
+        "checked": {
+          "name": "checked",
+          "type": {
+            "name": "boolean",
+            "required": true
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onchange": {
+          "name": "onchange",
+          "type": {
+            "name": "function",
+            "raw": "(checked: boolean) => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(checked: boolean) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "label": {
+          "name": "label",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "id": {
+          "name": "id",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "showOnOffLabel": {
+          "name": "showOnOffLabel",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            },
+            "category": "properties"
+          }
+        },
+        "onText": {
+          "name": "onText",
+          "description": "Replace the default \"On\"/\"Off\" state text (e.g. \"Online\"/\"Offline\").",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "offText": {
+          "name": "offText",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type ToggleProps = {\n  checked: boolean;\n  onchange: (checked: boolean) => void;\n  label: string;\n  id?: string;\n  disabled?: boolean = false;\n  showOnOffLabel?: boolean = true;\n  /** Replace the default \"On\"/\"Off\" state text (e.g. \"Online\"/\"Offline\"). */\n  onText?: string;\n  offText?: string;\n}\n```"
+    }
+  }
+}

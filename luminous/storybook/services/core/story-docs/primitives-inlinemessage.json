@@ -1,0 +1,64 @@
+{
+  "components": {
+    "primitives-inlinemessage": {
+      "id": "primitives-inlinemessage",
+      "name": "InlineMessage",
+      "path": "./src/lib/components/InlineMessage.stories.svelte",
+      "stories": {
+        "primitives-inlinemessage--default": {
+          "id": "primitives-inlinemessage--default",
+          "name": "Default",
+          "snippet": "<script>\n  import InlineMessage from './InlineMessage.svelte';\n</script>\n\n<InlineMessage size=\"default\">\n  This folder can't be read. Check that the drive is connected.\n</InlineMessage>",
+          "template": [
+            "<script>\n  import InlineMessage from './InlineMessage.svelte';\n</script>\n\n<InlineMessage",
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n  This folder can't be read. Check that the drive is connected.\n</InlineMessage>"
+          ]
+        },
+        "primitives-inlinemessage--compact": {
+          "id": "primitives-inlinemessage--compact",
+          "name": "Compact",
+          "snippet": "<script>\n  import InlineMessage from './InlineMessage.svelte';\n</script>\n\n<InlineMessage size=\"compact\">\n  This folder can't be read. Check that the drive is connected.\n</InlineMessage>",
+          "template": [
+            "<script>\n  import InlineMessage from './InlineMessage.svelte';\n</script>\n\n<InlineMessage",
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"compact\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n  This folder can't be read. Check that the drive is connected.\n</InlineMessage>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,124 @@
+{
+  "components": {
+    "primitives-emptystate": {
+      "id": "primitives-emptystate",
+      "name": "EmptyState",
+      "path": "./src/lib/components/EmptyState.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "The placeholder for a view with nothing to show: an icon, a title and an optional subtitle. `card` puts it on a card surface, and `pulse` (on by default) animates the icon.",
+      "argTypes": {
+        "icon": {
+          "name": "icon",
+          "type": {
+            "name": "function",
+            "raw": "Component<{ class?: string | undefined; }, {}, string>",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Component<{ class?: string | undefined; }, {}, string>"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "title": {
+          "name": "title",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "subtitle": {
+          "name": "subtitle",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "pulse": {
+          "name": "pulse",
+          "description": "Whether the icon plays its bounce/pulse animation.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            },
+            "category": "properties"
+          }
+        },
+        "card": {
+          "name": "card",
+          "description": "Wraps the content in the dashed-border \"card\" treatment used in grid empty states.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "subtitleClass": {
+          "name": "subtitleClass",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"text-xs text-brand-text-secondary font-medium\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type EmptyStateProps = {\n  icon: Component<{ class?: string | undefined; }, {}, string>;\n  title: string;\n  subtitle?: string;\n  /** Whether the icon plays its bounce/pulse animation. */\n  pulse?: boolean = true;\n  /** Wraps the content in the dashed-border \"card\" treatment used in grid empty states. */\n  card?: boolean = false;\n  subtitleClass?: string = \"text-xs text-brand-text-secondary font-medium\";\n}\n```"
+    }
+  }
+}

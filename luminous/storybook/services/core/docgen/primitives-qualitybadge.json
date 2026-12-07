@@ -1,0 +1,52 @@
+{
+  "components": {
+    "primitives-qualitybadge": {
+      "id": "primitives-qualitybadge",
+      "name": "QualityBadge",
+      "path": "./src/lib/components/QualityBadge.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "interactive": {
+          "name": "interactive",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type QualityBadgeProps = {\n  class?: string = \"\";\n  interactive?: boolean = true;\n}\n```"
+    }
+  }
+}

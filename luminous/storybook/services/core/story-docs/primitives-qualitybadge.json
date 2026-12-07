@@ -1,0 +1,112 @@
+{
+  "components": {
+    "primitives-qualitybadge": {
+      "id": "primitives-qualitybadge",
+      "name": "QualityBadge",
+      "path": "./src/lib/components/QualityBadge.stories.svelte",
+      "stories": {
+        "primitives-qualitybadge--hi-res": {
+          "id": "primitives-qualitybadge--hi-res",
+          "name": "Hi-Res",
+          "snippet": "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge interactive />",
+          "template": [
+            "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge",
+            {
+              "kind": "prop",
+              "arg": "interactive",
+              "text": " interactive",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "interactive"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "primitives-qualitybadge--hq": {
+          "id": "primitives-qualitybadge--hq",
+          "name": "HQ",
+          "snippet": "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge interactive />",
+          "template": [
+            "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge",
+            {
+              "kind": "prop",
+              "arg": "interactive",
+              "text": " interactive",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "interactive"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "primitives-qualitybadge--sq": {
+          "id": "primitives-qualitybadge--sq",
+          "name": "SQ",
+          "snippet": "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge interactive />",
+          "template": [
+            "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge",
+            {
+              "kind": "prop",
+              "arg": "interactive",
+              "text": " interactive",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "interactive"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "primitives-qualitybadge--lq": {
+          "id": "primitives-qualitybadge--lq",
+          "name": "LQ",
+          "snippet": "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge interactive />",
+          "template": [
+            "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge",
+            {
+              "kind": "prop",
+              "arg": "interactive",
+              "text": " interactive",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "interactive"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

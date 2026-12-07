@@ -1,0 +1,238 @@
+{
+  "components": {
+    "cards-autoplaylistcard": {
+      "id": "cards-autoplaylistcard",
+      "name": "AutoPlaylistCard",
+      "path": "./src/lib/components/AutoPlaylistCard.stories.svelte",
+      "stories": {
+        "cards-autoplaylistcard--favourites": {
+          "id": "cards-autoplaylistcard--favourites",
+          "name": "Favourites",
+          "snippet": "<script>\n  import AutoPlaylistCard from './AutoPlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<AutoPlaylistCard\n  label=\"Favourites\"\n  kind=\"favourites\"\n  trackCount={128}\n  widthClass=\"w-48\"\n  onClick={fn()}\n/>",
+          "template": [
+            "<script>\n  import AutoPlaylistCard from './AutoPlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<AutoPlaylistCard",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"Favourites\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "kind",
+              "text": "\n  kind=\"favourites\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "trackCount",
+              "text": "\n  trackCount={128}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": "\n  widthClass=\"w-48\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onClick",
+              "text": "\n  onClick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "kind",
+                "trackCount",
+                "widthClass",
+                "onClick"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "cards-autoplaylistcard--genre": {
+          "id": "cards-autoplaylistcard--genre",
+          "name": "Genre",
+          "snippet": "<script>\n  import AutoPlaylistCard from './AutoPlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<AutoPlaylistCard\n  label=\"Folk Metal\"\n  kind=\"genre\"\n  trackCount={128}\n  widthClass=\"w-48\"\n  onClick={fn()}\n  selector=\"Folk Metal\"\n/>",
+          "template": [
+            "<script>\n  import AutoPlaylistCard from './AutoPlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<AutoPlaylistCard",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"Folk Metal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "kind",
+              "text": "\n  kind=\"genre\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "trackCount",
+              "text": "\n  trackCount={128}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": "\n  widthClass=\"w-48\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onClick",
+              "text": "\n  onClick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "selector",
+              "text": "\n  selector=\"Folk Metal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "kind",
+                "trackCount",
+                "widthClass",
+                "onClick",
+                "selector"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "cards-autoplaylistcard--decade": {
+          "id": "cards-autoplaylistcard--decade",
+          "name": "Decade",
+          "snippet": "<script>\n  import AutoPlaylistCard from './AutoPlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<AutoPlaylistCard\n  label=\"1990s\"\n  kind=\"decade\"\n  trackCount={128}\n  widthClass=\"w-48\"\n  onClick={fn()}\n  selector=\"1990\"\n/>",
+          "template": [
+            "<script>\n  import AutoPlaylistCard from './AutoPlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<AutoPlaylistCard",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"1990s\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "kind",
+              "text": "\n  kind=\"decade\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "trackCount",
+              "text": "\n  trackCount={128}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": "\n  widthClass=\"w-48\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onClick",
+              "text": "\n  onClick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "selector",
+              "text": "\n  selector=\"1990\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "kind",
+                "trackCount",
+                "widthClass",
+                "onClick",
+                "selector"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "cards-autoplaylistcard--most-played": {
+          "id": "cards-autoplaylistcard--most-played",
+          "name": "Most played",
+          "snippet": "<script>\n  import AutoPlaylistCard from './AutoPlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<AutoPlaylistCard\n  label=\"Most played\"\n  kind=\"most_played\"\n  trackCount={50}\n  widthClass=\"w-48\"\n  onClick={fn()}\n/>",
+          "template": [
+            "<script>\n  import AutoPlaylistCard from './AutoPlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<AutoPlaylistCard",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"Most played\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "kind",
+              "text": "\n  kind=\"most_played\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "trackCount",
+              "text": "\n  trackCount={50}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": "\n  widthClass=\"w-48\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onClick",
+              "text": "\n  onClick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "kind",
+                "trackCount",
+                "widthClass",
+                "onClick"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

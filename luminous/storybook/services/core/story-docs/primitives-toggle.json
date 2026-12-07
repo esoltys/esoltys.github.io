@@ -1,0 +1,263 @@
+{
+  "components": {
+    "primitives-toggle": {
+      "id": "primitives-toggle",
+      "name": "Toggle",
+      "path": "./src/lib/components/Toggle.stories.svelte",
+      "stories": {
+        "primitives-toggle--on": {
+          "id": "primitives-toggle--on",
+          "name": "On",
+          "snippet": "<script>\n  import Toggle from './Toggle.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Toggle\n  checked\n  onchange={fn()}\n  label=\"Crossfade between tracks\"\n  disabled={false}\n/>",
+          "template": [
+            "<script>\n  import Toggle from './Toggle.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Toggle",
+            {
+              "kind": "prop",
+              "arg": "checked",
+              "text": "\n  checked",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onchange",
+              "text": "\n  onchange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"Crossfade between tracks\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "checked",
+                "onchange",
+                "label",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-toggle--off": {
+          "id": "primitives-toggle--off",
+          "name": "Off",
+          "snippet": "<script>\n  import Toggle from './Toggle.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Toggle\n  checked={false}\n  onchange={fn()}\n  label=\"Crossfade between tracks\"\n  disabled={false}\n/>",
+          "template": [
+            "<script>\n  import Toggle from './Toggle.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Toggle",
+            {
+              "kind": "prop",
+              "arg": "checked",
+              "text": "\n  checked={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onchange",
+              "text": "\n  onchange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"Crossfade between tracks\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "checked",
+                "onchange",
+                "label",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-toggle--custom-state-text": {
+          "id": "primitives-toggle--custom-state-text",
+          "name": "Custom state text",
+          "snippet": "<script>\n  import Toggle from './Toggle.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Toggle\n  checked\n  onchange={fn()}\n  label=\"Crossfade between tracks\"\n  disabled={false}\n  onText=\"Online\"\n  offText=\"Offline\"\n/>",
+          "template": [
+            "<script>\n  import Toggle from './Toggle.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Toggle",
+            {
+              "kind": "prop",
+              "arg": "checked",
+              "text": "\n  checked",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onchange",
+              "text": "\n  onchange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"Crossfade between tracks\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onText",
+              "text": "\n  onText=\"Online\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "offText",
+              "text": "\n  offText=\"Offline\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "checked",
+                "onchange",
+                "label",
+                "disabled",
+                "onText",
+                "offText"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-toggle--without-state-text": {
+          "id": "primitives-toggle--without-state-text",
+          "name": "Without state text",
+          "snippet": "<script>\n  import Toggle from './Toggle.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Toggle\n  checked\n  onchange={fn()}\n  label=\"Crossfade between tracks\"\n  disabled={false}\n  showOnOffLabel={false}\n/>",
+          "template": [
+            "<script>\n  import Toggle from './Toggle.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Toggle",
+            {
+              "kind": "prop",
+              "arg": "checked",
+              "text": "\n  checked",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onchange",
+              "text": "\n  onchange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"Crossfade between tracks\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "showOnOffLabel",
+              "text": "\n  showOnOffLabel={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "checked",
+                "onchange",
+                "label",
+                "disabled",
+                "showOnOffLabel"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-toggle--disabled": {
+          "id": "primitives-toggle--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import Toggle from './Toggle.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Toggle checked onchange={fn()} label=\"Crossfade between tracks\" disabled />",
+          "template": [
+            "<script>\n  import Toggle from './Toggle.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Toggle",
+            {
+              "kind": "prop",
+              "arg": "checked",
+              "text": " checked",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onchange",
+              "text": " onchange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": " label=\"Crossfade between tracks\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "checked",
+                "onchange",
+                "label",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

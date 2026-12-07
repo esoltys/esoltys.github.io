@@ -1,0 +1,168 @@
+{
+  "components": {
+    "cards-radiostationcard": {
+      "id": "cards-radiostationcard",
+      "name": "RadioStationCard",
+      "path": "./src/lib/components/radio/RadioStationCard.stories.svelte",
+      "stories": {
+        "cards-radiostationcard--default": {
+          "id": "cards-radiostationcard--default",
+          "name": "Default",
+          "snippet": "<script>\n  import RadioStationCard from './RadioStationCard.svelte';\n  import { sampleStation as station } from '../../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-48\">\n  <RadioStationCard station={station} playing={false} onPlay={fn()} />\n</div>",
+          "template": [
+            "<script>\n  import RadioStationCard from './RadioStationCard.svelte';\n  import { sampleStation as station } from '../../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-48\">\n  <RadioStationCard",
+            {
+              "kind": "prop",
+              "arg": "station",
+              "text": " station={station}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "playing",
+              "text": " playing={false}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onPlay",
+              "text": " onPlay={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "station",
+                "playing",
+                "onPlay"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>"
+          ]
+        },
+        "cards-radiostationcard--playing": {
+          "id": "cards-radiostationcard--playing",
+          "name": "Playing",
+          "snippet": "<script>\n  import RadioStationCard from './RadioStationCard.svelte';\n  import { sampleStation as station } from '../../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-48\">\n  <RadioStationCard station={station} playing onPlay={fn()} />\n</div>",
+          "template": [
+            "<script>\n  import RadioStationCard from './RadioStationCard.svelte';\n  import { sampleStation as station } from '../../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-48\">\n  <RadioStationCard",
+            {
+              "kind": "prop",
+              "arg": "station",
+              "text": " station={station}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "playing",
+              "text": " playing",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onPlay",
+              "text": " onPlay={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "station",
+                "playing",
+                "onPlay"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>"
+          ]
+        },
+        "cards-radiostationcard--with-bitrate": {
+          "id": "cards-radiostationcard--with-bitrate",
+          "name": "With bitrate",
+          "snippet": "<script>\n  import RadioStationCard from './RadioStationCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-48\">\n  <RadioStationCard\n    station={{\n  stationuuid: \"9617a958-0601-11e8-ae97-52543be04c81\",\n  name: \"SomaFM Groove Salad\",\n  urlResolved: \"https://stream.radioparadise.com/flac\",\n  homepage: \"https://radioparadise.com/\",\n  favicon: \"\",\n  tags: \"eclectic,rock,world\",\n  country: \"United States\",\n  countrycode: \"US\",\n  language: \"english\",\n  codec: \"MP3\",\n  bitrate: 128,\n  hls: false,\n  votes: 12000,\n  clickcount: 900,\n  lastcheckok: true,\n  changeuuid: \"\",\n  updatedAt: 1_767_225_600,\n  playable: true,\n  reducedQuality: false,\n}}\n    playing={false}\n    onPlay={fn()}\n  />\n</div>",
+          "template": [
+            "<script>\n  import RadioStationCard from './RadioStationCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-48\">\n  <RadioStationCard",
+            {
+              "kind": "prop",
+              "arg": "station",
+              "text": "\n    station={{\n  stationuuid: \"9617a958-0601-11e8-ae97-52543be04c81\",\n  name: \"SomaFM Groove Salad\",\n  urlResolved: \"https://stream.radioparadise.com/flac\",\n  homepage: \"https://radioparadise.com/\",\n  favicon: \"\",\n  tags: \"eclectic,rock,world\",\n  country: \"United States\",\n  countrycode: \"US\",\n  language: \"english\",\n  codec: \"MP3\",\n  bitrate: 128,\n  hls: false,\n  votes: 12000,\n  clickcount: 900,\n  lastcheckok: true,\n  changeuuid: \"\",\n  updatedAt: 1_767_225_600,\n  playable: true,\n  reducedQuality: false,\n}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "playing",
+              "text": "\n    playing={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "onPlay",
+              "text": "\n    onPlay={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "station",
+                "playing",
+                "onPlay"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        },
+        "cards-radiostationcard--long-name": {
+          "id": "cards-radiostationcard--long-name",
+          "name": "Long name",
+          "snippet": "<script>\n  import RadioStationCard from './RadioStationCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-48\">\n  <RadioStationCard\n    station={{\n  stationuuid: \"9617a958-0601-11e8-ae97-52543be04c81\",\n  name: \"BBC Radio 6 Music — The Best of Alternative Music\",\n  urlResolved: \"https://stream.radioparadise.com/flac\",\n  homepage: \"https://radioparadise.com/\",\n  favicon: \"\",\n  tags: \"eclectic,rock,world\",\n  country: \"United States\",\n  countrycode: \"US\",\n  language: \"english\",\n  codec: \"FLAC\",\n  bitrate: 0,\n  hls: false,\n  votes: 12000,\n  clickcount: 900,\n  lastcheckok: true,\n  changeuuid: \"\",\n  updatedAt: 1_767_225_600,\n  playable: true,\n  reducedQuality: false,\n}}\n    playing={false}\n    onPlay={fn()}\n  />\n</div>",
+          "template": [
+            "<script>\n  import RadioStationCard from './RadioStationCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-48\">\n  <RadioStationCard",
+            {
+              "kind": "prop",
+              "arg": "station",
+              "text": "\n    station={{\n  stationuuid: \"9617a958-0601-11e8-ae97-52543be04c81\",\n  name: \"BBC Radio 6 Music — The Best of Alternative Music\",\n  urlResolved: \"https://stream.radioparadise.com/flac\",\n  homepage: \"https://radioparadise.com/\",\n  favicon: \"\",\n  tags: \"eclectic,rock,world\",\n  country: \"United States\",\n  countrycode: \"US\",\n  language: \"english\",\n  codec: \"FLAC\",\n  bitrate: 0,\n  hls: false,\n  votes: 12000,\n  clickcount: 900,\n  lastcheckok: true,\n  changeuuid: \"\",\n  updatedAt: 1_767_225_600,\n  playable: true,\n  reducedQuality: false,\n}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "playing",
+              "text": "\n    playing={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "onPlay",
+              "text": "\n    onPlay={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "station",
+                "playing",
+                "onPlay"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,64 @@
+{
+  "components": {
+    "cards-pinnedsongrowcard": {
+      "id": "cards-pinnedsongrowcard",
+      "name": "PinnedSongRowCard",
+      "path": "./src/lib/components/PinnedSongRowCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "song": {
+          "name": "song",
+          "type": {
+            "name": "other",
+            "value": "Song",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "Song"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onclick": {
+          "name": "onclick",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "oncontextmenu": {
+          "name": "oncontextmenu",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type PinnedSongRowCardProps = {\n  song: Song;\n  onclick?: (e: MouseEvent) => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n}\n```"
+    }
+  }
+}

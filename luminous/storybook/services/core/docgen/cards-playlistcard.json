@@ -1,0 +1,100 @@
+{
+  "components": {
+    "cards-playlistcard": {
+      "id": "cards-playlistcard",
+      "name": "PlaylistCard",
+      "path": "./src/lib/components/PlaylistCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "A playlist in a grid, with a stack of its album covers in a frame tinted for its kind (custom, smart, queue and so on). A badge shows when it is linked to a playlist file, and a warning when that file is in conflict.",
+      "argTypes": {
+        "playlist": {
+          "name": "playlist",
+          "type": {
+            "name": "other",
+            "value": "Playlist",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "Playlist"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "widthClass": {
+          "name": "widthClass",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"w-full\""
+            },
+            "category": "properties"
+          }
+        },
+        "oncontextmenu": {
+          "name": "oncontextmenu",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "onContextMenu": {
+          "name": "onContextMenu",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type PlaylistCardProps = {\n  playlist: Playlist;\n  onClick: () => void;\n  widthClass?: string = \"w-full\";\n  oncontextmenu?: (e: MouseEvent) => void;\n  onContextMenu?: (e: MouseEvent) => void;\n}\n```"
+    }
+  }
+}

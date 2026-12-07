@@ -1,0 +1,175 @@
+{
+  "components": {
+    "cards-autoplaylistrowcard": {
+      "id": "cards-autoplaylistrowcard",
+      "name": "AutoPlaylistRowCard",
+      "path": "./src/lib/components/AutoPlaylistRowCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "kind": {
+          "name": "kind",
+          "type": {
+            "name": "enum",
+            "value": [
+              "favourites",
+              "recently_added",
+              "most_played",
+              "history",
+              "genre",
+              "decade",
+              "bpm",
+              "artist_tag",
+              "missing_metadata",
+              "missing_musicbrainz",
+              "daypart",
+              "language",
+              "country"
+            ],
+            "required": true
+          },
+          "options": [
+            "favourites",
+            "recently_added",
+            "most_played",
+            "history",
+            "genre",
+            "decade",
+            "bpm",
+            "artist_tag",
+            "missing_metadata",
+            "missing_musicbrainz",
+            "daypart",
+            "language",
+            "country"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"favourites\" | \"recently_added\" | \"most_played\" | \"history\" | \"genre\" | \"decade\" | \"bpm\" | \"artist_tag\" | \"missing_metadata\" | \"missing_musicbrainz\" | \"daypart\" | \"language\" | \"country\""
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "selector": {
+          "name": "selector",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "playlistId": {
+          "name": "playlistId",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "updated": {
+          "name": "updated",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "trackCount": {
+          "name": "trackCount",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "oncontextmenu": {
+          "name": "oncontextmenu",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type AutoPlaylistRowCardProps = {\n  label: string;\n  kind: \"favourites\" | \"recently_added\" | \"most_played\" | \"history\" | \"genre\" | \"decade\" | \"bpm\" | \"artist_tag\" | \"missing_metadata\" | \"missing_musicbrainz\" | \"daypart\" | \"language\" | \"country\";\n  selector?: string;\n  playlistId?: number;\n  updated?: number;\n  trackCount: number;\n  onClick: () => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n}\n```"
+    }
+  }
+}

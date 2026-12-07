@@ -1,0 +1,108 @@
+{
+  "components": {
+    "primitives-deviceprogressring": {
+      "id": "primitives-deviceprogressring",
+      "name": "DeviceProgressRing",
+      "path": "./src/lib/components/devices/DeviceProgressRing.stories.svelte",
+      "stories": {
+        "primitives-deviceprogressring--starting": {
+          "id": "primitives-deviceprogressring--starting",
+          "name": "Starting",
+          "snippet": "<script>\n  import DeviceProgressRing from './DeviceProgressRing.svelte';\n</script>\n\n<DeviceProgressRing fraction={0.05} class=\"w-8 h-8\" />",
+          "template": [
+            "<script>\n  import DeviceProgressRing from './DeviceProgressRing.svelte';\n</script>\n\n<DeviceProgressRing",
+            {
+              "kind": "prop",
+              "arg": "fraction",
+              "text": " fraction={0.05}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "class",
+              "text": " class=\"w-8 h-8\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "fraction",
+                "class"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "primitives-deviceprogressring--partway": {
+          "id": "primitives-deviceprogressring--partway",
+          "name": "Partway",
+          "snippet": "<script>\n  import DeviceProgressRing from './DeviceProgressRing.svelte';\n</script>\n\n<DeviceProgressRing fraction={0.4} class=\"w-8 h-8\" />",
+          "template": [
+            "<script>\n  import DeviceProgressRing from './DeviceProgressRing.svelte';\n</script>\n\n<DeviceProgressRing",
+            {
+              "kind": "prop",
+              "arg": "fraction",
+              "text": " fraction={0.4}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "class",
+              "text": " class=\"w-8 h-8\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "fraction",
+                "class"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "primitives-deviceprogressring--nearly-done": {
+          "id": "primitives-deviceprogressring--nearly-done",
+          "name": "Nearly done",
+          "snippet": "<script>\n  import DeviceProgressRing from './DeviceProgressRing.svelte';\n</script>\n\n<DeviceProgressRing fraction={0.95} class=\"w-8 h-8\" />",
+          "template": [
+            "<script>\n  import DeviceProgressRing from './DeviceProgressRing.svelte';\n</script>\n\n<DeviceProgressRing",
+            {
+              "kind": "prop",
+              "arg": "fraction",
+              "text": " fraction={0.95}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "class",
+              "text": " class=\"w-8 h-8\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "fraction",
+                "class"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

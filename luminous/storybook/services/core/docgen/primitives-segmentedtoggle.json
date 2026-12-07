@@ -1,0 +1,120 @@
+{
+  "components": {
+    "primitives-segmentedtoggle": {
+      "id": "primitives-segmentedtoggle",
+      "name": "SegmentedToggle",
+      "path": "./src/lib/components/SegmentedToggle.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Two-option segmented control with an equal-width sliding pill indicator.\n  Equal grid columns ensure unequal label widths (across translations) never drift the 50%-wide pill.",
+      "argTypes": {
+        "options": {
+          "name": "options",
+          "type": {
+            "name": "other",
+            "value": "readonly [Option<T>, Option<T>]",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "readonly [Option<T>, Option<T>]"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "value": {
+          "name": "value",
+          "type": {
+            "name": "other",
+            "value": "unknown",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {},
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onchange": {
+          "name": "onchange",
+          "type": {
+            "name": "function",
+            "raw": "(value: T) => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(value: T) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type SegmentedToggleProps<T extends string> = {\n  options: readonly [Option<T>, Option<T>];\n  value: T;\n  onchange: (value: T) => void;\n  ariaLabel: string;\n  disabled?: boolean = false;\n  class?: string = \"\";\n}\n```"
+    }
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "components": {
+    "primitives-button": {
+      "id": "primitives-button",
+      "name": "Button",
+      "path": "./src/lib/components/Button.stories.svelte",
+      "stories": {
+        "primitives-button--primary": {
+          "id": "primitives-button--primary",
+          "name": "Primary",
+          "snippet": "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button onclick={fn()} variant=\"primary\" size=\"md\" disabled={false}>Add to queue</Button>",
+          "template": [
+            "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">Add to queue</Button>"
+          ]
+        },
+        "primitives-button--secondary": {
+          "id": "primitives-button--secondary",
+          "name": "Secondary",
+          "snippet": "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button onclick={fn()} variant=\"secondary\" size=\"md\" disabled={false}>Add to queue</Button>",
+          "template": [
+            "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">Add to queue</Button>"
+          ]
+        },
+        "primitives-button--accent-soft": {
+          "id": "primitives-button--accent-soft",
+          "name": "Accent soft",
+          "snippet": "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button onclick={fn()} variant=\"accent-soft\" size=\"md\" disabled={false}>Add to queue</Button>",
+          "template": [
+            "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "variant",
+              "text": " variant=\"accent-soft\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">Add to queue</Button>"
+          ]
+        },
+        "primitives-button--info": {
+          "id": "primitives-button--info",
+          "name": "Info",
+          "snippet": "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button onclick={fn()} variant=\"info\" size=\"md\" disabled={false}>Add to queue</Button>",
+          "template": [
+            "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "variant",
+              "text": " variant=\"info\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">Add to queue</Button>"
+          ]
+        },
+        "primitives-button--warning": {
+          "id": "primitives-button--warning",
+          "name": "Warning",
+          "snippet": "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button onclick={fn()} variant=\"warning\" size=\"md\" disabled={false}>Add to queue</Button>",
+          "template": [
+            "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "variant",
+              "text": " variant=\"warning\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">Add to queue</Button>"
+          ]
+        },
+        "primitives-button--small": {
+          "id": "primitives-button--small",
+          "name": "Small",
+          "snippet": "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button onclick={fn()} variant=\"secondary\" size=\"sm\" disabled={false}>Add to queue</Button>",
+          "template": [
+            "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">Add to queue</Button>"
+          ]
+        },
+        "primitives-button--disabled": {
+          "id": "primitives-button--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button onclick={fn()} variant=\"primary\" size=\"md\" disabled>Add to queue</Button>",
+          "template": [
+            "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">Add to queue</Button>"
+          ]
+        },
+        "primitives-button--toggle-unpressed": {
+          "id": "primitives-button--toggle-unpressed",
+          "name": "Toggle unpressed",
+          "snippet": "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button\n  onclick={fn()}\n  variant=\"secondary\"\n  size=\"md\"\n  disabled={false}\n  pressed={false}\n>Add to queue</Button>",
+          "template": [
+            "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "variant",
+              "text": "\n  variant=\"secondary\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "pressed",
+              "text": "\n  pressed={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "variant",
+                "size",
+                "disabled",
+                "pressed",
+                "children"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>Add to queue</Button>"
+          ]
+        },
+        "primitives-button--toggle-pressed": {
+          "id": "primitives-button--toggle-pressed",
+          "name": "Toggle pressed",
+          "snippet": "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button onclick={fn()} variant=\"secondary\" size=\"md\" disabled={false} pressed>Add to queue</Button>",
+          "template": [
+            "<script>\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Button",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "pressed",
+              "text": " pressed",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "variant",
+                "size",
+                "disabled",
+                "pressed",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">Add to queue</Button>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,83 @@
+{
+  "components": {
+    "cards-pinnedsongcard": {
+      "id": "cards-pinnedsongcard",
+      "name": "PinnedSongCard",
+      "path": "./src/lib/components/PinnedSongCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "song": {
+          "name": "song",
+          "type": {
+            "name": "other",
+            "value": "Song",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "Song"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "widthClass": {
+          "name": "widthClass",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"w-full\""
+            },
+            "category": "properties"
+          }
+        },
+        "onclick": {
+          "name": "onclick",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "oncontextmenu": {
+          "name": "oncontextmenu",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type PinnedSongCardProps = {\n  song: Song;\n  widthClass?: string = \"w-full\";\n  onclick?: (e: MouseEvent) => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n}\n```"
+    }
+  }
+}

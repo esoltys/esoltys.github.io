@@ -1,0 +1,224 @@
+{
+  "components": {
+    "primitives-emptystate": {
+      "id": "primitives-emptystate",
+      "name": "EmptyState",
+      "path": "./src/lib/components/EmptyState.stories.svelte",
+      "stories": {
+        "primitives-emptystate--default": {
+          "id": "primitives-emptystate--default",
+          "name": "Default",
+          "snippet": "<script>\n  import EmptyState from './EmptyState.svelte';\n  import { VinylRecordIcon } from 'phosphor-svelte';\n</script>\n\n<EmptyState\n  icon={VinylRecordIcon}\n  title=\"No albums yet\"\n  subtitle=\"Add a music folder in Settings to fill your library.\"\n  pulse={false}\n  card={false}\n/>",
+          "template": [
+            "<script>\n  import EmptyState from './EmptyState.svelte';\n  import { VinylRecordIcon } from 'phosphor-svelte';\n</script>\n\n<EmptyState",
+            {
+              "kind": "prop",
+              "arg": "icon",
+              "text": "\n  icon={VinylRecordIcon}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"No albums yet\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "subtitle",
+              "text": "\n  subtitle=\"Add a music folder in Settings to fill your library.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "pulse",
+              "text": "\n  pulse={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "card",
+              "text": "\n  card={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "icon",
+                "title",
+                "subtitle",
+                "pulse",
+                "card"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-emptystate--card": {
+          "id": "primitives-emptystate--card",
+          "name": "Card",
+          "snippet": "<script>\n  import EmptyState from './EmptyState.svelte';\n  import { VinylRecordIcon } from 'phosphor-svelte';\n</script>\n\n<EmptyState\n  icon={VinylRecordIcon}\n  title=\"No albums yet\"\n  subtitle=\"Add a music folder in Settings to fill your library.\"\n  pulse={false}\n  card\n/>",
+          "template": [
+            "<script>\n  import EmptyState from './EmptyState.svelte';\n  import { VinylRecordIcon } from 'phosphor-svelte';\n</script>\n\n<EmptyState",
+            {
+              "kind": "prop",
+              "arg": "icon",
+              "text": "\n  icon={VinylRecordIcon}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"No albums yet\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "subtitle",
+              "text": "\n  subtitle=\"Add a music folder in Settings to fill your library.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "pulse",
+              "text": "\n  pulse={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "card",
+              "text": "\n  card",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "icon",
+                "title",
+                "subtitle",
+                "pulse",
+                "card"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-emptystate--pulsing-icon": {
+          "id": "primitives-emptystate--pulsing-icon",
+          "name": "Pulsing icon",
+          "snippet": "<script>\n  import EmptyState from './EmptyState.svelte';\n  import { VinylRecordIcon } from 'phosphor-svelte';\n</script>\n\n<EmptyState\n  icon={VinylRecordIcon}\n  title=\"No albums yet\"\n  subtitle=\"Add a music folder in Settings to fill your library.\"\n  pulse\n  card={false}\n/>",
+          "template": [
+            "<script>\n  import EmptyState from './EmptyState.svelte';\n  import { VinylRecordIcon } from 'phosphor-svelte';\n</script>\n\n<EmptyState",
+            {
+              "kind": "prop",
+              "arg": "icon",
+              "text": "\n  icon={VinylRecordIcon}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"No albums yet\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "subtitle",
+              "text": "\n  subtitle=\"Add a music folder in Settings to fill your library.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "pulse",
+              "text": "\n  pulse",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "card",
+              "text": "\n  card={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "icon",
+                "title",
+                "subtitle",
+                "pulse",
+                "card"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-emptystate--title-only": {
+          "id": "primitives-emptystate--title-only",
+          "name": "Title only",
+          "snippet": "<script>\n  import EmptyState from './EmptyState.svelte';\n  import { VinylRecordIcon } from 'phosphor-svelte';\n</script>\n\n<EmptyState\n  icon={VinylRecordIcon}\n  title=\"No albums yet\"\n  subtitle=\"\"\n  pulse={false}\n  card={false}\n/>",
+          "template": [
+            "<script>\n  import EmptyState from './EmptyState.svelte';\n  import { VinylRecordIcon } from 'phosphor-svelte';\n</script>\n\n<EmptyState",
+            {
+              "kind": "prop",
+              "arg": "icon",
+              "text": "\n  icon={VinylRecordIcon}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"No albums yet\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "subtitle",
+              "text": "\n  subtitle=\"\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "pulse",
+              "text": "\n  pulse={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "card",
+              "text": "\n  card={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "icon",
+                "title",
+                "subtitle",
+                "pulse",
+                "card"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

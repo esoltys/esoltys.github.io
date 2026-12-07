@@ -1,0 +1,72 @@
+{
+  "components": {
+    "cards-discoverartistcard": {
+      "id": "cards-discoverartistcard",
+      "name": "DiscoverArtistCard",
+      "path": "./src/lib/components/DiscoverArtistCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "item": {
+          "name": "item",
+          "type": {
+            "name": "other",
+            "value": "DiscoverRecommendation",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "DiscoverRecommendation"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "mode": {
+          "name": "mode",
+          "type": {
+            "name": "enum",
+            "value": [
+              "cards",
+              "rows"
+            ],
+            "required": false
+          },
+          "options": [
+            "cards",
+            "rows"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"cards\" | \"rows\""
+            },
+            "defaultValue": {
+              "summary": "\"cards\""
+            },
+            "category": "properties"
+          }
+        },
+        "onFeedback": {
+          "name": "onFeedback",
+          "type": {
+            "name": "function",
+            "raw": "(item: DiscoverRecommendation, kind: DiscoverFeedbackKind | null) => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(item: DiscoverRecommendation, kind: DiscoverFeedbackKind | null) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type DiscoverArtistCardProps = {\n  item: DiscoverRecommendation;\n  mode?: CollectionViewMode = \"cards\";\n  onFeedback: (item: DiscoverRecommendation, kind: DiscoverFeedbackKind | null) => void;\n}\n```"
+    }
+  }
+}

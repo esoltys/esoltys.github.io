@@ -1,0 +1,137 @@
+{
+  "components": {
+    "cards-albumcard": {
+      "id": "cards-albumcard",
+      "name": "AlbumCard",
+      "path": "./src/lib/components/AlbumCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "An album in a grid: its cover (or a placeholder), title, year and, unless `showArtist` is off, the artist. Box sets show their disc count. Opens the album on click.",
+      "argTypes": {
+        "album": {
+          "name": "album",
+          "type": {
+            "name": "other",
+            "value": "AlbumItem",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "AlbumItem"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "covers": {
+          "name": "covers",
+          "type": {
+            "name": "other",
+            "value": "CoverStackItem[]",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "CoverStackItem[]"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "widthClass": {
+          "name": "widthClass",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"w-full\""
+            },
+            "category": "properties"
+          }
+        },
+        "showArtist": {
+          "name": "showArtist",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            },
+            "category": "properties"
+          }
+        },
+        "onclick": {
+          "name": "onclick",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "ondblclick": {
+          "name": "ondblclick",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "oncontextmenu": {
+          "name": "oncontextmenu",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type AlbumCardProps = {\n  album: AlbumItem;\n  covers?: CoverStackItem[];\n  widthClass?: string = \"w-full\";\n  showArtist?: boolean = true;\n  onclick?: (e: MouseEvent) => void;\n  ondblclick?: (e: MouseEvent) => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n}\n```"
+    }
+  }
+}

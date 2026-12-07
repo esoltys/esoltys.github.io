@@ -1,0 +1,147 @@
+{
+  "components": {
+    "cards-discoverartistcard": {
+      "id": "cards-discoverartistcard",
+      "name": "DiscoverArtistCard",
+      "path": "./src/lib/components/DiscoverArtistCard.stories.svelte",
+      "stories": {
+        "cards-discoverartistcard--card": {
+          "id": "cards-discoverartistcard--card",
+          "name": "Card",
+          "snippet": "<script>\n  import DiscoverArtistCard from './DiscoverArtistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class={\"cards\" === \"rows\" ? \"w-[32rem]\" : \"w-56\"}>\n  <DiscoverArtistCard\n    item={{\n    artist_key: \"tycho\",\n    artist_name: \"Tycho\",\n    musicbrainz_artist_id: \"00000000-0000-4000-8000-0000000000a1\",\n    score: 0.82,\n    reasons: [\n      { artist_name: \"Boards of Canada\", weight: 0.6 },\n      { artist_name: \"Bonobo\", weight: 0.3 },\n    ],\n    matched_tags: [\"ambient\", \"downtempo\", \"electronic\"],\n    feedback: null,\n    first_seen_at: 1_767_225_600,\n  }}\n    mode=\"cards\"\n    onFeedback={fn()}\n  />\n</div>",
+          "template": [
+            "<script>\n  import DiscoverArtistCard from './DiscoverArtistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class={",
+            {
+              "kind": "value",
+              "arg": "mode",
+              "text": "\"cards\""
+            },
+            " === \"rows\" ? \"w-[32rem]\" : \"w-56\"}>\n  <DiscoverArtistCard",
+            {
+              "kind": "prop",
+              "arg": "item",
+              "text": "\n    item={{\n    artist_key: \"tycho\",\n    artist_name: \"Tycho\",\n    musicbrainz_artist_id: \"00000000-0000-4000-8000-0000000000a1\",\n    score: 0.82,\n    reasons: [\n      { artist_name: \"Boards of Canada\", weight: 0.6 },\n      { artist_name: \"Bonobo\", weight: 0.3 },\n    ],\n    matched_tags: [\"ambient\", \"downtempo\", \"electronic\"],\n    feedback: null,\n    first_seen_at: 1_767_225_600,\n  }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "mode",
+              "text": "\n    mode=\"cards\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "onFeedback",
+              "text": "\n    onFeedback={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "item",
+                "mode",
+                "onFeedback"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        },
+        "cards-discoverartistcard--liked": {
+          "id": "cards-discoverartistcard--liked",
+          "name": "Liked",
+          "snippet": "<script>\n  import DiscoverArtistCard from './DiscoverArtistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class={\"cards\" === \"rows\" ? \"w-[32rem]\" : \"w-56\"}>\n  <DiscoverArtistCard\n    item={{\n  artist_key: \"tycho\",\n  artist_name: \"Tycho\",\n  musicbrainz_artist_id: \"00000000-0000-4000-8000-0000000000a1\",\n  score: 0.82,\n  reasons: [\n    { artist_name: \"Boards of Canada\", weight: 0.6 },\n    { artist_name: \"Bonobo\", weight: 0.3 },\n  ],\n  matched_tags: [\"ambient\", \"downtempo\", \"electronic\"],\n  feedback: \"more_like_this\",\n  first_seen_at: 1_767_225_600,\n}}\n    mode=\"cards\"\n    onFeedback={fn()}\n  />\n</div>",
+          "template": [
+            "<script>\n  import DiscoverArtistCard from './DiscoverArtistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class={",
+            {
+              "kind": "value",
+              "arg": "mode",
+              "text": "\"cards\""
+            },
+            " === \"rows\" ? \"w-[32rem]\" : \"w-56\"}>\n  <DiscoverArtistCard",
+            {
+              "kind": "prop",
+              "arg": "item",
+              "text": "\n    item={{\n  artist_key: \"tycho\",\n  artist_name: \"Tycho\",\n  musicbrainz_artist_id: \"00000000-0000-4000-8000-0000000000a1\",\n  score: 0.82,\n  reasons: [\n    { artist_name: \"Boards of Canada\", weight: 0.6 },\n    { artist_name: \"Bonobo\", weight: 0.3 },\n  ],\n  matched_tags: [\"ambient\", \"downtempo\", \"electronic\"],\n  feedback: \"more_like_this\",\n  first_seen_at: 1_767_225_600,\n}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "mode",
+              "text": "\n    mode=\"cards\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "onFeedback",
+              "text": "\n    onFeedback={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "item",
+                "mode",
+                "onFeedback"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        },
+        "cards-discoverartistcard--row": {
+          "id": "cards-discoverartistcard--row",
+          "name": "Row",
+          "snippet": "<script>\n  import DiscoverArtistCard from './DiscoverArtistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class={\"rows\" === \"rows\" ? \"w-[32rem]\" : \"w-56\"}>\n  <DiscoverArtistCard\n    item={{\n    artist_key: \"tycho\",\n    artist_name: \"Tycho\",\n    musicbrainz_artist_id: \"00000000-0000-4000-8000-0000000000a1\",\n    score: 0.82,\n    reasons: [\n      { artist_name: \"Boards of Canada\", weight: 0.6 },\n      { artist_name: \"Bonobo\", weight: 0.3 },\n    ],\n    matched_tags: [\"ambient\", \"downtempo\", \"electronic\"],\n    feedback: null,\n    first_seen_at: 1_767_225_600,\n  }}\n    mode=\"rows\"\n    onFeedback={fn()}\n  />\n</div>",
+          "template": [
+            "<script>\n  import DiscoverArtistCard from './DiscoverArtistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class={",
+            {
+              "kind": "value",
+              "arg": "mode",
+              "text": "\"rows\""
+            },
+            " === \"rows\" ? \"w-[32rem]\" : \"w-56\"}>\n  <DiscoverArtistCard",
+            {
+              "kind": "prop",
+              "arg": "item",
+              "text": "\n    item={{\n    artist_key: \"tycho\",\n    artist_name: \"Tycho\",\n    musicbrainz_artist_id: \"00000000-0000-4000-8000-0000000000a1\",\n    score: 0.82,\n    reasons: [\n      { artist_name: \"Boards of Canada\", weight: 0.6 },\n      { artist_name: \"Bonobo\", weight: 0.3 },\n    ],\n    matched_tags: [\"ambient\", \"downtempo\", \"electronic\"],\n    feedback: null,\n    first_seen_at: 1_767_225_600,\n  }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "mode",
+              "text": "\n    mode=\"rows\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "onFeedback",
+              "text": "\n    onFeedback={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "item",
+                "mode",
+                "onFeedback"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

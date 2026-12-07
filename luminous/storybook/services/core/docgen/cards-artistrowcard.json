@@ -1,0 +1,153 @@
+{
+  "components": {
+    "cards-artistrowcard": {
+      "id": "cards-artistrowcard",
+      "name": "ArtistRowCard",
+      "path": "./src/lib/components/ArtistRowCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "The compact (row) form of ArtistCard, used when a view's card appearance is set to rows. Ranked charts pass `progressPercent` to draw each row's share of listening behind it, and `prefix` for its rank.",
+      "argTypes": {
+        "artist": {
+          "name": "artist",
+          "type": {
+            "name": "other",
+            "value": "ArtistItem",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "ArtistItem"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "artistAlbums": {
+          "name": "artistAlbums",
+          "type": {
+            "name": "other",
+            "value": "AlbumItem[]",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "AlbumItem[]"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "artistSongs": {
+          "name": "artistSongs",
+          "type": {
+            "name": "other",
+            "value": "Song[]",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "Song[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            },
+            "category": "properties"
+          }
+        },
+        "onclick": {
+          "name": "onclick",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "oncontextmenu": {
+          "name": "oncontextmenu",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "prefix": {
+          "name": "prefix",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "suffix": {
+          "name": "suffix",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "progressPercent": {
+          "name": "progressPercent",
+          "description": "Proportional listening weight percentage [0, 100] for ranked charts (#1475).",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type ArtistRowCardProps = {\n  artist: ArtistItem;\n  artistAlbums: AlbumItem[];\n  artistSongs?: Song[] = [];\n  onclick?: (e: MouseEvent) => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n  prefix?: Snippet<[]>;\n  suffix?: Snippet<[]>;\n  /** Proportional listening weight percentage [0, 100] for ranked charts (#1475). */\n  progressPercent?: number;\n}\n```"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "components": {
+    "navigation-waveformseekbar": {
+      "id": "navigation-waveformseekbar",
+      "name": "WaveformSeekBar",
+      "path": "./src/lib/components/WaveformSeekBar.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {}
+    }
+  }
+}

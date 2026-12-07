@@ -1,0 +1,12 @@
+{
+  "components": {
+    "foundations-theme": {
+      "id": "foundations-theme",
+      "name": "ThemeContrastPanel",
+      "path": "./src/lib/testing/ThemeContrastPanel.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {}
+    }
+  }
+}

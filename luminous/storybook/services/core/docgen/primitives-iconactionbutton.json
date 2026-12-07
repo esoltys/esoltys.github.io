@@ -1,0 +1,125 @@
+{
+  "components": {
+    "primitives-iconactionbutton": {
+      "id": "primitives-iconactionbutton",
+      "name": "IconActionButton",
+      "path": "./src/lib/components/IconActionButton.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "A square, icon-only button for toolbars and row actions. `title` is required: it is the button's accessible name and its tooltip, since there is no visible text.",
+      "argTypes": {
+        "onclick": {
+          "name": "onclick",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "title": {
+          "name": "title",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "buttonEl": {
+          "name": "buttonEl",
+          "type": {
+            "name": "other",
+            "value": "HTMLButtonElement",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLButtonElement"
+            },
+            "defaultValue": {},
+            "category": "properties",
+            "jsDocTags": {
+              "bindable": [
+                ""
+              ]
+            }
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type IconActionButtonProps = {\n  onclick: (e: MouseEvent) => void;\n  disabled?: boolean = false;\n  title: string;\n  icon: Snippet<[]>;\n  class?: string = \"\";\n  buttonEl?: HTMLButtonElement; // bind:buttonEl={...}\n}\n```"
+    }
+  }
+}

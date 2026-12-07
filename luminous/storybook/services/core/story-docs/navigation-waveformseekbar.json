@@ -1,0 +1,29 @@
+{
+  "components": {
+    "navigation-waveformseekbar": {
+      "id": "navigation-waveformseekbar",
+      "name": "WaveformSeekBar",
+      "path": "./src/lib/components/WaveformSeekBar.stories.svelte",
+      "stories": {
+        "navigation-waveformseekbar--seekable": {
+          "id": "navigation-waveformseekbar--seekable",
+          "name": "Seekable",
+          "snippet": "<script>\n  import WaveformSeekBar from './WaveformSeekBar.svelte';\n</script>\n\n<div class=\"flex w-96\">\n  <WaveformSeekBar />\n</div>",
+          "template": [
+            "<script>\n  import WaveformSeekBar from './WaveformSeekBar.svelte';\n</script>\n\n<div class=\"flex w-96\">\n  <WaveformSeekBar />\n</div>"
+          ]
+        },
+        "navigation-waveformseekbar--not-seekable": {
+          "id": "navigation-waveformseekbar--not-seekable",
+          "name": "Not seekable",
+          "description": "A track the backend can't seek: still announces the position, but is out of the tab order.",
+          "snippet": "<script>\n  import WaveformSeekBar from './WaveformSeekBar.svelte';\n</script>\n\n<div class=\"flex w-96\">\n  <WaveformSeekBar />\n</div>",
+          "template": [
+            "<script>\n  import WaveformSeekBar from './WaveformSeekBar.svelte';\n</script>\n\n<div class=\"flex w-96\">\n  <WaveformSeekBar />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,214 @@
+{
+  "components": {
+    "primitives-confirmdialog": {
+      "id": "primitives-confirmdialog",
+      "name": "ConfirmDialog",
+      "path": "./src/lib/components/ConfirmDialog.stories.svelte",
+      "stories": {
+        "primitives-confirmdialog--risky-choice": {
+          "id": "primitives-confirmdialog--risky-choice",
+          "name": "Risky choice",
+          "snippet": "<script>\n  import ConfirmDialog from './ConfirmDialog.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<ConfirmDialog\n  title=\"Discard your changes?\"\n  message=\"The tags you edited on this album haven't been saved.\"\n  confirmLabel=\"Discard\"\n  cancelLabel=\"Keep editing\"\n  danger\n  onConfirm={fn()}\n  onCancel={fn()}\n/>",
+          "template": [
+            "<script>\n  import ConfirmDialog from './ConfirmDialog.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<ConfirmDialog",
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"Discard your changes?\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "message",
+              "text": "\n  message=\"The tags you edited on this album haven't been saved.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "confirmLabel",
+              "text": "\n  confirmLabel=\"Discard\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "cancelLabel",
+              "text": "\n  cancelLabel=\"Keep editing\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "danger",
+              "text": "\n  danger",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onConfirm",
+              "text": "\n  onConfirm={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onCancel",
+              "text": "\n  onCancel={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "message",
+                "confirmLabel",
+                "cancelLabel",
+                "danger",
+                "onConfirm",
+                "onCancel"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-confirmdialog--plain-question": {
+          "id": "primitives-confirmdialog--plain-question",
+          "name": "Plain question",
+          "snippet": "<script>\n  import ConfirmDialog from './ConfirmDialog.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<ConfirmDialog\n  title=\"Import this playlist?\"\n  message=\"Late night drives.m3u8 lists 42 songs, 40 of them in your library.\"\n  confirmLabel=\"Import\"\n  cancelLabel=\"Not now\"\n  danger={false}\n  onConfirm={fn()}\n  onCancel={fn()}\n/>",
+          "template": [
+            "<script>\n  import ConfirmDialog from './ConfirmDialog.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<ConfirmDialog",
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"Import this playlist?\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "message",
+              "text": "\n  message=\"Late night drives.m3u8 lists 42 songs, 40 of them in your library.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "confirmLabel",
+              "text": "\n  confirmLabel=\"Import\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "cancelLabel",
+              "text": "\n  cancelLabel=\"Not now\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "danger",
+              "text": "\n  danger={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onConfirm",
+              "text": "\n  onConfirm={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onCancel",
+              "text": "\n  onCancel={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "message",
+                "confirmLabel",
+                "cancelLabel",
+                "danger",
+                "onConfirm",
+                "onCancel"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-confirmdialog--multi-line-message": {
+          "id": "primitives-confirmdialog--multi-line-message",
+          "name": "Multi-line message",
+          "description": "Newlines in the message are kept, for short lists.",
+          "snippet": "<script>\n  import ConfirmDialog from './ConfirmDialog.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<ConfirmDialog\n  title=\"Remove 3 folders?\"\n  message={\"These folders and their songs leave your library:\\n• D:/Music/Rips\\n• D:/Music/Downloads\\n• E:/Archive\\nThe files stay on disk.\"}\n  confirmLabel=\"Remove\"\n  cancelLabel=\"Keep editing\"\n  danger\n  onConfirm={fn()}\n  onCancel={fn()}\n/>",
+          "template": [
+            "<script>\n  import ConfirmDialog from './ConfirmDialog.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<ConfirmDialog",
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"Remove 3 folders?\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "message",
+              "text": "\n  message={\"These folders and their songs leave your library:\\n• D:/Music/Rips\\n• D:/Music/Downloads\\n• E:/Archive\\nThe files stay on disk.\"}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "confirmLabel",
+              "text": "\n  confirmLabel=\"Remove\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "cancelLabel",
+              "text": "\n  cancelLabel=\"Keep editing\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "danger",
+              "text": "\n  danger",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onConfirm",
+              "text": "\n  onConfirm={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onCancel",
+              "text": "\n  onCancel={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "message",
+                "confirmLabel",
+                "cancelLabel",
+                "danger",
+                "onConfirm",
+                "onCancel"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

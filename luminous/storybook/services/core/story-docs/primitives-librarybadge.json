@@ -1,0 +1,207 @@
+{
+  "components": {
+    "primitives-librarybadge": {
+      "id": "primitives-librarybadge",
+      "name": "LibraryBadge",
+      "path": "./src/lib/components/LibraryBadge.stories.svelte",
+      "stories": {
+        "primitives-librarybadge--default": {
+          "id": "primitives-librarybadge--default",
+          "name": "Default",
+          "snippet": "<script>\n  import LibraryBadge from './LibraryBadge.svelte';\n</script>\n\n<LibraryBadge\n  directory={{\n        path: \"D:/Music\",\n        nickname: \"Music\",\n        icon: null,\n        color: null,\n        is_available: true,\n      }}\n  size=\"sm\"\n  showName\n/>",
+          "template": [
+            "<script>\n  import LibraryBadge from './LibraryBadge.svelte';\n</script>\n\n<LibraryBadge",
+            {
+              "kind": "prop",
+              "arg": "directory",
+              "text": "\n  directory={{\n        path: \"D:/Music\",\n        nickname: \"Music\",\n        icon: null,\n        color: null,\n        is_available: true,\n      }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "showName",
+              "text": "\n  showName",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "directory",
+                "size",
+                "showName"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-librarybadge--custom-icon-and-colour": {
+          "id": "primitives-librarybadge--custom-icon-and-colour",
+          "name": "Custom icon and colour",
+          "snippet": "<script>\n  import LibraryBadge from './LibraryBadge.svelte';\n</script>\n\n<LibraryBadge\n  directory={{\n      path: \"\\\\\\\\nas\\\\music\",\n      nickname: \"NAS\",\n      icon: \"hard-drive\",\n      color: \"#38bdf8\",\n      is_available: true,\n    }}\n  size=\"sm\"\n  showName\n/>",
+          "template": [
+            "<script>\n  import LibraryBadge from './LibraryBadge.svelte';\n</script>\n\n<LibraryBadge",
+            {
+              "kind": "prop",
+              "arg": "directory",
+              "text": "\n  directory={{\n      path: \"\\\\\\\\nas\\\\music\",\n      nickname: \"NAS\",\n      icon: \"hard-drive\",\n      color: \"#38bdf8\",\n      is_available: true,\n    }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "showName",
+              "text": "\n  showName",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "directory",
+                "size",
+                "showName"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-librarybadge--unavailable": {
+          "id": "primitives-librarybadge--unavailable",
+          "name": "Unavailable",
+          "snippet": "<script>\n  import LibraryBadge from './LibraryBadge.svelte';\n</script>\n\n<LibraryBadge\n  directory={{ path: \"E:/Music\", nickname: \"USB drive\", icon: \"usb\", is_available: false }}\n  size=\"sm\"\n  showName\n/>",
+          "template": [
+            "<script>\n  import LibraryBadge from './LibraryBadge.svelte';\n</script>\n\n<LibraryBadge",
+            {
+              "kind": "prop",
+              "arg": "directory",
+              "text": "\n  directory={{ path: \"E:/Music\", nickname: \"USB drive\", icon: \"usb\", is_available: false }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "showName",
+              "text": "\n  showName",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "directory",
+                "size",
+                "showName"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-librarybadge--icon-only": {
+          "id": "primitives-librarybadge--icon-only",
+          "name": "Icon only",
+          "snippet": "<script>\n  import LibraryBadge from './LibraryBadge.svelte';\n</script>\n\n<LibraryBadge\n  directory={{\n        path: \"D:/Music\",\n        nickname: \"Music\",\n        icon: null,\n        color: null,\n        is_available: true,\n      }}\n  size=\"sm\"\n  showName={false}\n/>",
+          "template": [
+            "<script>\n  import LibraryBadge from './LibraryBadge.svelte';\n</script>\n\n<LibraryBadge",
+            {
+              "kind": "prop",
+              "arg": "directory",
+              "text": "\n  directory={{\n        path: \"D:/Music\",\n        nickname: \"Music\",\n        icon: null,\n        color: null,\n        is_available: true,\n      }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "showName",
+              "text": "\n  showName={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "directory",
+                "size",
+                "showName"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-librarybadge--medium": {
+          "id": "primitives-librarybadge--medium",
+          "name": "Medium",
+          "snippet": "<script>\n  import LibraryBadge from './LibraryBadge.svelte';\n</script>\n\n<LibraryBadge\n  directory={{\n        path: \"D:/Music\",\n        nickname: \"Music\",\n        icon: null,\n        color: null,\n        is_available: true,\n      }}\n  size=\"md\"\n  showName\n/>",
+          "template": [
+            "<script>\n  import LibraryBadge from './LibraryBadge.svelte';\n</script>\n\n<LibraryBadge",
+            {
+              "kind": "prop",
+              "arg": "directory",
+              "text": "\n  directory={{\n        path: \"D:/Music\",\n        nickname: \"Music\",\n        icon: null,\n        color: null,\n        is_available: true,\n      }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "showName",
+              "text": "\n  showName",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "directory",
+                "size",
+                "showName"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

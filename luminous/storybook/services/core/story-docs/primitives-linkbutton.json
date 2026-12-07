@@ -1,0 +1,45 @@
+{
+  "components": {
+    "primitives-linkbutton": {
+      "id": "primitives-linkbutton",
+      "name": "LinkButton",
+      "path": "./src/lib/components/LinkButton.stories.svelte",
+      "stories": {
+        "primitives-linkbutton--in-text": {
+          "id": "primitives-linkbutton--in-text",
+          "name": "In text",
+          "snippet": "<script>\n  import LinkButton from './LinkButton.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<p class=\"text-sm text-brand-text-secondary\">\n  Music Has the Right to Children, by <LinkButton\n    onclick={fn()}\n    title=\"Open Boards of Canada\"\n  >Boards of Canada</LinkButton>\n</p>",
+          "template": [
+            "<script>\n  import LinkButton from './LinkButton.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<p class=\"text-sm text-brand-text-secondary\">\n  Music Has the Right to Children, by <LinkButton",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n    onclick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n    title=\"Open Boards of Canada\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "title",
+                "children"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >Boards of Canada</LinkButton>\n</p>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

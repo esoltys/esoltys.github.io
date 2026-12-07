@@ -1,0 +1,148 @@
+{
+  "components": {
+    "primitives-chipinput": {
+      "id": "primitives-chipinput",
+      "name": "ChipInput",
+      "path": "./src/lib/components/ChipInput.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "A text field for multi-value tags such as genres. Each value shows as a removable chip, and typing offers matching `suggestions` that aren't already chips. Reads and writes the values as one `;`-separated string, the way tags store them.",
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "`; `-delimited value list, matching the shared multi-value storage\nformat used by `songs.genre`/`artist`/`album_artist`/`composer`.",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties",
+            "jsDocTags": {
+              "bindable": [
+                ""
+              ]
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "oninput": {
+          "name": "oninput",
+          "description": "Fires on every draft keystroke, before a chip is committed.",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "suggestions": {
+          "name": "suggestions",
+          "description": "Existing values to autocomplete the draft against (e.g. every known\ngenre/tag name) — shown as a dropdown of case-insensitive prefix\nmatches, excluding values already added as chips. Omit for plain\nfree-text input with no suggestions.",
+          "type": {
+            "name": "other",
+            "value": "string[]",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type ChipInputProps = {\n  /**\n   * `; `-delimited value list, matching the shared multi-value storage\n   * format used by `songs.genre`/`artist`/`album_artist`/`composer`.\n   */\n  value?: string = \"\"; // bind:value={...}\n  id?: string;\n  disabled?: boolean = false;\n  placeholder?: string;\n  class?: string = \"\";\n  /** Fires on every draft keystroke, before a chip is committed. */\n  oninput?: () => void;\n  /**\n   * Existing values to autocomplete the draft against (e.g. every known\n   * genre/tag name) — shown as a dropdown of case-insensitive prefix\n   * matches, excluding values already added as chips. Omit for plain\n   * free-text input with no suggestions.\n   */\n  suggestions?: string[];\n}\n```"
+    }
+  }
+}

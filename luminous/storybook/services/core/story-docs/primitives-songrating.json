@@ -1,0 +1,252 @@
+{
+  "components": {
+    "primitives-songrating": {
+      "id": "primitives-songrating",
+      "name": "SongRating",
+      "path": "./src/lib/components/SongRating.stories.svelte",
+      "stories": {
+        "primitives-songrating--heart-style": {
+          "id": "primitives-songrating--heart-style",
+          "name": "Heart style",
+          "snippet": "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating\n  rating={4}\n  loved={1}\n  size=\"sm\"\n  isAlbum={false}\n  onRate={fn()}\n  onSetLoved={fn()}\n/>",
+          "template": [
+            "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating",
+            {
+              "kind": "prop",
+              "arg": "rating",
+              "text": "\n  rating={4}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "loved",
+              "text": "\n  loved={1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "isAlbum",
+              "text": "\n  isAlbum={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onRate",
+              "text": "\n  onRate={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onSetLoved",
+              "text": "\n  onSetLoved={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "rating",
+                "loved",
+                "size",
+                "isAlbum",
+                "onRate",
+                "onSetLoved"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-songrating--stars-style": {
+          "id": "primitives-songrating--stars-style",
+          "name": "Stars style",
+          "snippet": "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating\n  rating={4}\n  loved={1}\n  size=\"sm\"\n  isAlbum={false}\n  onRate={fn()}\n  onSetLoved={fn()}\n/>",
+          "template": [
+            "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating",
+            {
+              "kind": "prop",
+              "arg": "rating",
+              "text": "\n  rating={4}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "loved",
+              "text": "\n  loved={1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "isAlbum",
+              "text": "\n  isAlbum={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onRate",
+              "text": "\n  onRate={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onSetLoved",
+              "text": "\n  onSetLoved={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "rating",
+                "loved",
+                "size",
+                "isAlbum",
+                "onRate",
+                "onSetLoved"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-songrating--both-styles": {
+          "id": "primitives-songrating--both-styles",
+          "name": "Both styles",
+          "snippet": "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating\n  rating={4}\n  loved={1}\n  size=\"sm\"\n  isAlbum={false}\n  onRate={fn()}\n  onSetLoved={fn()}\n/>",
+          "template": [
+            "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating",
+            {
+              "kind": "prop",
+              "arg": "rating",
+              "text": "\n  rating={4}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "loved",
+              "text": "\n  loved={1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "isAlbum",
+              "text": "\n  isAlbum={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onRate",
+              "text": "\n  onRate={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onSetLoved",
+              "text": "\n  onSetLoved={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "rating",
+                "loved",
+                "size",
+                "isAlbum",
+                "onRate",
+                "onSetLoved"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-songrating--album": {
+          "id": "primitives-songrating--album",
+          "name": "Album",
+          "snippet": "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating\n  rating={3.5}\n  loved={1}\n  size=\"sm\"\n  isAlbum\n  onRate={fn()}\n  onSetLoved={fn()}\n/>",
+          "template": [
+            "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating",
+            {
+              "kind": "prop",
+              "arg": "rating",
+              "text": "\n  rating={3.5}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "loved",
+              "text": "\n  loved={1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "isAlbum",
+              "text": "\n  isAlbum",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onRate",
+              "text": "\n  onRate={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onSetLoved",
+              "text": "\n  onSetLoved={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "rating",
+                "loved",
+                "size",
+                "isAlbum",
+                "onRate",
+                "onSetLoved"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

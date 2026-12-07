@@ -1,0 +1,78 @@
+{
+  "components": {
+    "primitives-viewmodetoggle": {
+      "id": "primitives-viewmodetoggle",
+      "name": "ViewModeToggle",
+      "path": "./src/lib/components/ViewModeToggle.stories.svelte",
+      "stories": {
+        "primitives-viewmodetoggle--cards": {
+          "id": "primitives-viewmodetoggle--cards",
+          "name": "Cards",
+          "snippet": "<script>\n  import ViewModeToggle from './ViewModeToggle.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ViewModeToggle\n  mode=\"cards\"\n  onChange={(mode) => {\n    updateArgs(context, { mode });\n    fn()(mode);\n  }}\n/>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ViewModeToggle from './ViewModeToggle.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ViewModeToggle",
+            {
+              "kind": "prop",
+              "arg": "mode",
+              "text": "\n  mode=\"cards\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "mode",
+                "onChange"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  onChange={(mode) => {\n    updateArgs(context, { mode });\n    ",
+            {
+              "kind": "value",
+              "arg": "onChange",
+              "text": "fn()"
+            },
+            "(mode);\n  }}\n/>"
+          ]
+        },
+        "primitives-viewmodetoggle--rows": {
+          "id": "primitives-viewmodetoggle--rows",
+          "name": "Rows",
+          "snippet": "<script>\n  import ViewModeToggle from './ViewModeToggle.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ViewModeToggle\n  mode=\"rows\"\n  onChange={(mode) => {\n    updateArgs(context, { mode });\n    fn()(mode);\n  }}\n/>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ViewModeToggle from './ViewModeToggle.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ViewModeToggle",
+            {
+              "kind": "prop",
+              "arg": "mode",
+              "text": "\n  mode=\"rows\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "mode",
+                "onChange"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  onChange={(mode) => {\n    updateArgs(context, { mode });\n    ",
+            {
+              "kind": "value",
+              "arg": "onChange",
+              "text": "fn()"
+            },
+            "(mode);\n  }}\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

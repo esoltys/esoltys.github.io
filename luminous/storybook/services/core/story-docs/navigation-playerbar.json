@@ -1,0 +1,78 @@
+{
+  "components": {
+    "navigation-playerbar": {
+      "id": "navigation-playerbar",
+      "name": "PlayerBar",
+      "path": "./src/lib/components/PlayerBar.stories.svelte",
+      "stories": {
+        "navigation-playerbar--playing": {
+          "id": "navigation-playerbar--playing",
+          "name": "Playing",
+          "description": "The bar's layout follows the window width (src/lib/constants.ts): from\n     1100px it shows the live spectrum, below 768px it drops Shuffle and Repeat,\n     and below 640px it goes compact. Below 160px tall the window shows only\n     the bar. Each size story pins the preview to one of those tiers; the\n     viewport toolbar switches between them on any story.",
+          "snippet": "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"relative h-screen\">\n  <div class=\"absolute inset-x-4 bottom-4\">\n    <PlayerBar />\n  </div>\n</div>",
+          "template": [
+            "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"relative h-screen\">\n  <div class=\"absolute inset-x-4 bottom-4\">\n    <PlayerBar />\n  </div>\n</div>"
+          ]
+        },
+        "navigation-playerbar--paused": {
+          "id": "navigation-playerbar--paused",
+          "name": "Paused",
+          "snippet": "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"relative h-screen\">\n  <div class=\"absolute inset-x-4 bottom-4\">\n    <PlayerBar />\n  </div>\n</div>",
+          "template": [
+            "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"relative h-screen\">\n  <div class=\"absolute inset-x-4 bottom-4\">\n    <PlayerBar />\n  </div>\n</div>"
+          ]
+        },
+        "navigation-playerbar--playing-reduced-motion": {
+          "id": "navigation-playerbar--playing-reduced-motion",
+          "name": "Playing, reduced motion",
+          "description": "No fly-in, collapse fade or glow crossfade: the bar and its glow are simply there.",
+          "snippet": "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"relative h-screen\">\n  <div class=\"absolute inset-x-4 bottom-4\">\n    <PlayerBar />\n  </div>\n</div>",
+          "template": [
+            "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"relative h-screen\">\n  <div class=\"absolute inset-x-4 bottom-4\">\n    <PlayerBar />\n  </div>\n</div>"
+          ]
+        },
+        "navigation-playerbar--shuffle-and-repeat-on": {
+          "id": "navigation-playerbar--shuffle-and-repeat-on",
+          "name": "Shuffle and repeat on",
+          "snippet": "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"relative h-screen\">\n  <div class=\"absolute inset-x-4 bottom-4\">\n    <PlayerBar />\n  </div>\n</div>",
+          "template": [
+            "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"relative h-screen\">\n  <div class=\"absolute inset-x-4 bottom-4\">\n    <PlayerBar />\n  </div>\n</div>"
+          ]
+        },
+        "navigation-playerbar--nothing-playing": {
+          "id": "navigation-playerbar--nothing-playing",
+          "name": "Nothing playing",
+          "snippet": "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"relative h-screen\">\n  <div class=\"absolute inset-x-4 bottom-4\">\n    <PlayerBar />\n  </div>\n</div>",
+          "template": [
+            "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"relative h-screen\">\n  <div class=\"absolute inset-x-4 bottom-4\">\n    <PlayerBar />\n  </div>\n</div>"
+          ]
+        },
+        "navigation-playerbar--medium-window": {
+          "id": "navigation-playerbar--medium-window",
+          "name": "Medium window",
+          "snippet": "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"relative h-screen\">\n  <div class=\"absolute inset-x-4 bottom-4\">\n    <PlayerBar />\n  </div>\n</div>",
+          "template": [
+            "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"relative h-screen\">\n  <div class=\"absolute inset-x-4 bottom-4\">\n    <PlayerBar />\n  </div>\n</div>"
+          ]
+        },
+        "navigation-playerbar--narrow-window": {
+          "id": "navigation-playerbar--narrow-window",
+          "name": "Narrow window",
+          "snippet": "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"relative h-screen\">\n  <div class=\"absolute inset-x-4 bottom-4\">\n    <PlayerBar />\n  </div>\n</div>",
+          "template": [
+            "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"relative h-screen\">\n  <div class=\"absolute inset-x-4 bottom-4\">\n    <PlayerBar />\n  </div>\n</div>"
+          ]
+        },
+        "navigation-playerbar--short-window": {
+          "id": "navigation-playerbar--short-window",
+          "name": "Short window",
+          "snippet": "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"flex h-screen w-full flex-col\">\n  <PlayerBar />\n</div>",
+          "template": [
+            "<script>\n  import PlayerBar from './PlayerBar.svelte';\n</script>\n\n<div class=\"flex h-screen w-full flex-col\">\n  <PlayerBar />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,119 @@
+{
+  "components": {
+    "primitives-contextmenu": {
+      "id": "primitives-contextmenu",
+      "name": "ContextMenu",
+      "path": "./src/lib/components/ContextMenu.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "The right-click menu every list, card and row builds on. It opens at `x`, `y`, stays inside the window (scrolling when taller than it), and calls `onClose` on Escape or a click outside. Fill it with ContextMenuItem, ContextMenuDivider and ContextMenuSubmenu rows.",
+      "argTypes": {
+        "x": {
+          "name": "x",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "y": {
+          "name": "y",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "children": {
+          "name": "children",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "widthPx": {
+          "name": "widthPx",
+          "description": "Menu width in px, for rows that carry more than an icon and a label. Default: w-52.",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "zClass": {
+          "name": "zClass",
+          "description": "Stacking layer, for a menu opened from a surface above the default `z-50` (e.g. a toast).",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"z-50\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type ContextMenuProps = {\n  x: number;\n  y: number;\n  onClose: () => void;\n  children: Snippet<[]>;\n  /** Menu width in px, for rows that carry more than an icon and a label. Default: w-52. */\n  widthPx?: number;\n  /** Stacking layer, for a menu opened from a surface above the default `z-50` (e.g. a toast). */\n  zClass?: string = \"z-50\";\n}\n```"
+    }
+  }
+}

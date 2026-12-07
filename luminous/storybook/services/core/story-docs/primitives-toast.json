@@ -1,0 +1,58 @@
+{
+  "components": {
+    "primitives-toast": {
+      "id": "primitives-toast",
+      "name": "Toast",
+      "path": "./src/lib/components/Toast.stories.svelte",
+      "stories": {
+        "primitives-toast--confirmation": {
+          "id": "primitives-toast--confirmation",
+          "name": "Confirmation",
+          "snippet": "<script lang=\"ts\">\n  import Button from './Button.svelte';\n  import Toast from './Toast.svelte';\n  import { toastStore } from '../stores/toast.svelte';\n</script>\n\n{@render trigger(\"Show confirmation\", () => toastStore.show(\"Added 12 songs to the queue\"))}\n\n{#snippet trigger(label: string, show: () => void)}<div class=\"p-6\">\n    <Button onclick={show}>{label}</Button>\n  </div>\n  <Toast />{/snippet}",
+          "template": [
+            "<script lang=\"ts\">\n  import Button from './Button.svelte';\n  import Toast from './Toast.svelte';\n  import { toastStore } from '../stores/toast.svelte';\n</script>\n\n{@render trigger(\"Show confirmation\", () => toastStore.show(\"Added 12 songs to the queue\"))}",
+            "\n\n{#snippet trigger(label: string, show: () => void)}<div class=\"p-6\">\n    <Button onclick={show}>{label}</Button>\n  </div>\n  <Toast />{/snippet}"
+          ]
+        },
+        "primitives-toast--error": {
+          "id": "primitives-toast--error",
+          "name": "Error",
+          "snippet": "<script lang=\"ts\">\n  import Button from './Button.svelte';\n  import Toast from './Toast.svelte';\n  import { toastStore } from '../stores/toast.svelte';\n</script>\n\n{@render trigger(\"Show error\", () =>\n  toastStore.show(\"Couldn't reach the MusicBrainz server\", \"error\"),\n)}\n\n{#snippet trigger(label: string, show: () => void)}<div class=\"p-6\">\n    <Button onclick={show}>{label}</Button>\n  </div>\n  <Toast />{/snippet}",
+          "template": [
+            "<script lang=\"ts\">\n  import Button from './Button.svelte';\n  import Toast from './Toast.svelte';\n  import { toastStore } from '../stores/toast.svelte';\n</script>\n\n{@render trigger(\"Show error\", () =>\n  toastStore.show(\"Couldn't reach the MusicBrainz server\", \"error\"),\n)}",
+            "\n\n{#snippet trigger(label: string, show: () => void)}<div class=\"p-6\">\n    <Button onclick={show}>{label}</Button>\n  </div>\n  <Toast />{/snippet}"
+          ]
+        },
+        "primitives-toast--milestone": {
+          "id": "primitives-toast--milestone",
+          "name": "Milestone",
+          "snippet": "<script lang=\"ts\">\n  import Button from './Button.svelte';\n  import Toast from './Toast.svelte';\n  import { toastStore } from '../stores/toast.svelte';\n</script>\n\n{@render trigger(\"Show milestone\", () =>\n  toastStore.celebrate(\"You've played 1,000 songs this year\", \"star\"),\n)}\n\n{#snippet trigger(label: string, show: () => void)}<div class=\"p-6\">\n    <Button onclick={show}>{label}</Button>\n  </div>\n  <Toast />{/snippet}",
+          "template": [
+            "<script lang=\"ts\">\n  import Button from './Button.svelte';\n  import Toast from './Toast.svelte';\n  import { toastStore } from '../stores/toast.svelte';\n</script>\n\n{@render trigger(\"Show milestone\", () =>\n  toastStore.celebrate(\"You've played 1,000 songs this year\", \"star\"),\n)}",
+            "\n\n{#snippet trigger(label: string, show: () => void)}<div class=\"p-6\">\n    <Button onclick={show}>{label}</Button>\n  </div>\n  <Toast />{/snippet}"
+          ]
+        },
+        "primitives-toast--milestone-reduced-motion": {
+          "id": "primitives-toast--milestone-reduced-motion",
+          "name": "Milestone, reduced motion",
+          "description": "With reduced motion the toast still arrives and celebrates, gently: it\n     fades in rather than flying in, the star fades up instead of bouncing,\n     and an error fades instead of shaking. Fewer and gentler, never zero\n     (docs/UI_CONVENTIONS.md).",
+          "snippet": "<script lang=\"ts\">\n  import Button from './Button.svelte';\n  import Toast from './Toast.svelte';\n  import { toastStore } from '../stores/toast.svelte';\n</script>\n\n{@render trigger(\"Show milestone\", () =>\n  toastStore.celebrate(\"You've played 1,000 songs this year\", \"star\"),\n)}\n\n{#snippet trigger(label: string, show: () => void)}<div class=\"p-6\">\n    <Button onclick={show}>{label}</Button>\n  </div>\n  <Toast />{/snippet}",
+          "template": [
+            "<script lang=\"ts\">\n  import Button from './Button.svelte';\n  import Toast from './Toast.svelte';\n  import { toastStore } from '../stores/toast.svelte';\n</script>\n\n{@render trigger(\"Show milestone\", () =>\n  toastStore.celebrate(\"You've played 1,000 songs this year\", \"star\"),\n)}",
+            "\n\n{#snippet trigger(label: string, show: () => void)}<div class=\"p-6\">\n    <Button onclick={show}>{label}</Button>\n  </div>\n  <Toast />{/snippet}"
+          ]
+        },
+        "primitives-toast--error-reduced-motion": {
+          "id": "primitives-toast--error-reduced-motion",
+          "name": "Error, reduced motion",
+          "snippet": "<script lang=\"ts\">\n  import Button from './Button.svelte';\n  import Toast from './Toast.svelte';\n  import { toastStore } from '../stores/toast.svelte';\n</script>\n\n{@render trigger(\"Show error\", () =>\n  toastStore.show(\"Couldn't reach the MusicBrainz server\", \"error\"),\n)}\n\n{#snippet trigger(label: string, show: () => void)}<div class=\"p-6\">\n    <Button onclick={show}>{label}</Button>\n  </div>\n  <Toast />{/snippet}",
+          "template": [
+            "<script lang=\"ts\">\n  import Button from './Button.svelte';\n  import Toast from './Toast.svelte';\n  import { toastStore } from '../stores/toast.svelte';\n</script>\n\n{@render trigger(\"Show error\", () =>\n  toastStore.show(\"Couldn't reach the MusicBrainz server\", \"error\"),\n)}",
+            "\n\n{#snippet trigger(label: string, show: () => void)}<div class=\"p-6\">\n    <Button onclick={show}>{label}</Button>\n  </div>\n  <Toast />{/snippet}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

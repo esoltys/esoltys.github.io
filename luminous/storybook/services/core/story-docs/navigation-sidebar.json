@@ -1,0 +1,62 @@
+{
+  "components": {
+    "navigation-sidebar": {
+      "id": "navigation-sidebar",
+      "name": "Sidebar",
+      "path": "./src/lib/components/Sidebar.stories.svelte",
+      "stories": {
+        "navigation-sidebar--expanded": {
+          "id": "navigation-sidebar--expanded",
+          "name": "Expanded",
+          "snippet": "<script>\n  import Sidebar from './Sidebar.svelte';\n</script>\n\n<div class=\"flex h-screen\">\n  <Sidebar width={260} />\n</div>",
+          "template": [
+            "<script>\n  import Sidebar from './Sidebar.svelte';\n</script>\n\n<div class=\"flex h-screen\">\n  <Sidebar",
+            {
+              "kind": "prop",
+              "arg": "width",
+              "text": " width={260}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "width"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>"
+          ]
+        },
+        "navigation-sidebar--collapsed": {
+          "id": "navigation-sidebar--collapsed",
+          "name": "Collapsed",
+          "snippet": "<script>\n  import Sidebar from './Sidebar.svelte';\n</script>\n\n<div class=\"flex h-screen\">\n  <Sidebar width={64} />\n</div>",
+          "template": [
+            "<script>\n  import Sidebar from './Sidebar.svelte';\n</script>\n\n<div class=\"flex h-screen\">\n  <Sidebar",
+            {
+              "kind": "prop",
+              "arg": "width",
+              "text": " width={64}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "width"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,101 @@
+{
+  "components": {
+    "primitives-hearttoggle": {
+      "id": "primitives-hearttoggle",
+      "name": "HeartToggle",
+      "path": "./src/lib/components/HeartToggle.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "loved": {
+          "name": "loved",
+          "description": "Tri-state loved: 1 = loved, 0 = neutral, -1 = hated.",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "favorite": {
+          "name": "favorite",
+          "description": "Backwards-compatible boolean favourite flag.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onToggle": {
+          "name": "onToggle",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "onSetLoved": {
+          "name": "onSetLoved",
+          "type": {
+            "name": "function",
+            "raw": "(loved: number) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(loved: number) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "sizeClass": {
+          "name": "sizeClass",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"w-4 h-4\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type HeartToggleProps = {\n  /** Tri-state loved: 1 = loved, 0 = neutral, -1 = hated. */\n  loved?: number;\n  /** Backwards-compatible boolean favourite flag. */\n  favorite?: boolean;\n  onToggle?: () => void;\n  onSetLoved?: (loved: number) => void;\n  sizeClass?: string = \"w-4 h-4\";\n}\n```"
+    }
+  }
+}

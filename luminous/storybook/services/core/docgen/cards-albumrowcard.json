@@ -1,0 +1,164 @@
+{
+  "components": {
+    "cards-albumrowcard": {
+      "id": "cards-albumrowcard",
+      "name": "AlbumRowCard",
+      "path": "./src/lib/components/AlbumRowCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "The compact (row) form of AlbumCard, used when a view's card appearance is set to rows. Ranked charts pass `progressPercent` to draw each row's share of listening behind it, and `prefix` for its rank.",
+      "argTypes": {
+        "album": {
+          "name": "album",
+          "type": {
+            "name": "other",
+            "value": "AlbumItem",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "AlbumItem"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onclick": {
+          "name": "onclick",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "ondblclick": {
+          "name": "ondblclick",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "oncontextmenu": {
+          "name": "oncontextmenu",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "onRate": {
+          "name": "onRate",
+          "type": {
+            "name": "function",
+            "raw": "(rating: number) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(rating: number) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "prefix": {
+          "name": "prefix",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "suffix": {
+          "name": "suffix",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "yearNote": {
+          "name": "yearNote",
+          "description": "Shown on the title line right after the year, so it shares the year's baseline.",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "progressPercent": {
+          "name": "progressPercent",
+          "description": "Proportional listening weight percentage [0, 100] for ranked charts (#1475).",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type AlbumRowCardProps = {\n  album: AlbumItem;\n  onclick?: (e: MouseEvent) => void;\n  ondblclick?: (e: MouseEvent) => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n  onRate?: (rating: number) => void;\n  prefix?: Snippet<[]>;\n  suffix?: Snippet<[]>;\n  /** Shown on the title line right after the year, so it shares the year's baseline. */\n  yearNote?: Snippet<[]>;\n  /** Proportional listening weight percentage [0, 100] for ranked charts (#1475). */\n  progressPercent?: number;\n}\n```"
+    }
+  }
+}

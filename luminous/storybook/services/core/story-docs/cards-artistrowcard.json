@@ -1,0 +1,137 @@
+{
+  "components": {
+    "cards-artistrowcard": {
+      "id": "cards-artistrowcard",
+      "name": "ArtistRowCard",
+      "path": "./src/lib/components/ArtistRowCard.stories.svelte",
+      "stories": {
+        "cards-artistrowcard--default": {
+          "id": "cards-artistrowcard--default",
+          "name": "Default",
+          "snippet": "<script>\n  import ArtistRowCard from './ArtistRowCard.svelte';\n  import { sampleArtist as artist, sampleArtistAlbums as artistAlbums } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <ArtistRowCard artist={artist} artistAlbums={artistAlbums} onclick={fn()} />\n</div>",
+          "template": [
+            "<script>\n  import ArtistRowCard from './ArtistRowCard.svelte';\n  import { sampleArtist as artist, sampleArtistAlbums as artistAlbums } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <ArtistRowCard",
+            {
+              "kind": "prop",
+              "arg": "artist",
+              "text": " artist={artist}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "artistAlbums",
+              "text": " artistAlbums={artistAlbums}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "artist",
+                "artistAlbums",
+                "onclick"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>"
+          ]
+        },
+        "cards-artistrowcard--in-a-chart": {
+          "id": "cards-artistrowcard--in-a-chart",
+          "name": "In a chart",
+          "description": "Ranked charts (most played) draw each row's share of listening behind it.",
+          "snippet": "<script>\n  import ArtistRowCard from './ArtistRowCard.svelte';\n  import { sampleArtist as artist, sampleArtistAlbums as artistAlbums } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <ArtistRowCard\n    artist={artist}\n    artistAlbums={artistAlbums}\n    onclick={fn()}\n    progressPercent={64}\n  />\n</div>",
+          "template": [
+            "<script>\n  import ArtistRowCard from './ArtistRowCard.svelte';\n  import { sampleArtist as artist, sampleArtistAlbums as artistAlbums } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <ArtistRowCard",
+            {
+              "kind": "prop",
+              "arg": "artist",
+              "text": "\n    artist={artist}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "artistAlbums",
+              "text": "\n    artistAlbums={artistAlbums}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n    onclick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "progressPercent",
+              "text": "\n    progressPercent={64}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "artist",
+                "artistAlbums",
+                "onclick",
+                "progressPercent"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        },
+        "cards-artistrowcard--long-name": {
+          "id": "cards-artistrowcard--long-name",
+          "name": "Long name",
+          "snippet": "<script>\n  import ArtistRowCard from './ArtistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <ArtistRowCard\n    artist={{\n  name: \"Godspeed You! Black Emperor\",\n  album_count: 3,\n  song_count: 52,\n  genre: \"Electronic\",\n  portrait_uri: null,\n  band_logo_uri: null,\n  fanart_uri: null,\n}}\n    artistAlbums={[]}\n    onclick={fn()}\n  />\n</div>",
+          "template": [
+            "<script>\n  import ArtistRowCard from './ArtistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <ArtistRowCard",
+            {
+              "kind": "prop",
+              "arg": "artist",
+              "text": "\n    artist={{\n  name: \"Godspeed You! Black Emperor\",\n  album_count: 3,\n  song_count: 52,\n  genre: \"Electronic\",\n  portrait_uri: null,\n  band_logo_uri: null,\n  fanart_uri: null,\n}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "artistAlbums",
+              "text": "\n    artistAlbums={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n    onclick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "artist",
+                "artistAlbums",
+                "onclick"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,13 @@
+{
+  "components": {
+    "primitives-toast": {
+      "id": "primitives-toast",
+      "name": "Toast",
+      "path": "./src/lib/components/Toast.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "The stack of notifications at the top of the window, driven by `toastStore`. Each toast can be dismissed, and its menu lets the user change how much that kind of notification interrupts them or turn it off.",
+      "argTypes": {}
+    }
+  }
+}

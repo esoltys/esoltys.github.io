@@ -1,0 +1,108 @@
+{
+  "components": {
+    "primitives-select": {
+      "id": "primitives-select",
+      "name": "Select",
+      "path": "./src/lib/components/Select.stories.svelte",
+      "stories": {
+        "primitives-select--default": {
+          "id": "primitives-select--default",
+          "name": "Default",
+          "snippet": "<script>\n  import Select from './Select.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Select\n  value=\"album\"\n  onchange={fn()}\n  ariaLabel=\"Sort albums by\"\n  disabled={false}\n  class=\"w-56 rounded-lg border border-brand-border bg-brand-main py-2 ps-3 pe-8\"\n>\n  <option value=\"album\">Album</option>\n  <option value=\"artist\">Artist</option>\n  <option value=\"year\">Year</option>\n  <option value=\"added\">Date added</option>\n</Select>",
+          "template": [
+            "<script>\n  import Select from './Select.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Select",
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n  value=\"album\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onchange",
+              "text": "\n  onchange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "ariaLabel",
+              "text": "\n  ariaLabel=\"Sort albums by\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "value",
+                "onchange",
+                "ariaLabel",
+                "disabled",
+                "class",
+                "children"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  class=\"w-56 rounded-lg border border-brand-border bg-brand-main py-2 ps-3 pe-8\"\n>\n  <option value=\"album\">Album</option>\n  <option value=\"artist\">Artist</option>\n  <option value=\"year\">Year</option>\n  <option value=\"added\">Date added</option>\n</Select>"
+          ]
+        },
+        "primitives-select--disabled": {
+          "id": "primitives-select--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import Select from './Select.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Select\n  value=\"album\"\n  onchange={fn()}\n  ariaLabel=\"Sort albums by\"\n  disabled\n  class=\"w-56 rounded-lg border border-brand-border bg-brand-main py-2 ps-3 pe-8\"\n>\n  <option value=\"album\">Album</option>\n  <option value=\"artist\">Artist</option>\n  <option value=\"year\">Year</option>\n  <option value=\"added\">Date added</option>\n</Select>",
+          "template": [
+            "<script>\n  import Select from './Select.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Select",
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n  value=\"album\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onchange",
+              "text": "\n  onchange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "ariaLabel",
+              "text": "\n  ariaLabel=\"Sort albums by\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "value",
+                "onchange",
+                "ariaLabel",
+                "disabled",
+                "class",
+                "children"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  class=\"w-56 rounded-lg border border-brand-border bg-brand-main py-2 ps-3 pe-8\"\n>\n  <option value=\"album\">Album</option>\n  <option value=\"artist\">Artist</option>\n  <option value=\"year\">Year</option>\n  <option value=\"added\">Date added</option>\n</Select>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

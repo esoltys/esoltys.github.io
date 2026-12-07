@@ -1,0 +1,116 @@
+{
+  "components": {
+    "cards-albumrowcard": {
+      "id": "cards-albumrowcard",
+      "name": "AlbumRowCard",
+      "path": "./src/lib/components/AlbumRowCard.stories.svelte",
+      "stories": {
+        "cards-albumrowcard--default": {
+          "id": "cards-albumrowcard--default",
+          "name": "Default",
+          "snippet": "<script>\n  import AlbumRowCard from './AlbumRowCard.svelte';\n  import { sampleAlbum as album } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AlbumRowCard album={album} onclick={fn()} />\n</div>",
+          "template": [
+            "<script>\n  import AlbumRowCard from './AlbumRowCard.svelte';\n  import { sampleAlbum as album } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AlbumRowCard",
+            {
+              "kind": "prop",
+              "arg": "album",
+              "text": " album={album}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "album",
+                "onclick"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>"
+          ]
+        },
+        "cards-albumrowcard--in-a-chart": {
+          "id": "cards-albumrowcard--in-a-chart",
+          "name": "In a chart",
+          "description": "Ranked charts (most played) draw each row's share of listening behind it.",
+          "snippet": "<script>\n  import AlbumRowCard from './AlbumRowCard.svelte';\n  import { sampleAlbum as album } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AlbumRowCard album={album} onclick={fn()} progressPercent={64} />\n</div>",
+          "template": [
+            "<script>\n  import AlbumRowCard from './AlbumRowCard.svelte';\n  import { sampleAlbum as album } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AlbumRowCard",
+            {
+              "kind": "prop",
+              "arg": "album",
+              "text": " album={album}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "progressPercent",
+              "text": " progressPercent={64}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "album",
+                "onclick",
+                "progressPercent"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>"
+          ]
+        },
+        "cards-albumrowcard--long-title": {
+          "id": "cards-albumrowcard--long-title",
+          "name": "Long title",
+          "snippet": "<script>\n  import AlbumRowCard from './AlbumRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AlbumRowCard\n    album={{\n  artist: \"Godspeed You! Black Emperor\",\n  album: \"Lift Your Skinny Fists Like Antennas to Heaven\",\n  year: 2000,\n  track_count: 17,\n  disc_count: 1,\n  art_embedded: true,\n  art_automatic: null,\n  art_manual: null,\n  sample_song_id: 1,\n  rating: -1,\n  total_duration_nanosec: 0,\n}}\n    onclick={fn()}\n  />\n</div>",
+          "template": [
+            "<script>\n  import AlbumRowCard from './AlbumRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AlbumRowCard",
+            {
+              "kind": "prop",
+              "arg": "album",
+              "text": "\n    album={{\n  artist: \"Godspeed You! Black Emperor\",\n  album: \"Lift Your Skinny Fists Like Antennas to Heaven\",\n  year: 2000,\n  track_count: 17,\n  disc_count: 1,\n  art_embedded: true,\n  art_automatic: null,\n  art_manual: null,\n  sample_song_id: 1,\n  rating: -1,\n  total_duration_nanosec: 0,\n}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n    onclick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "album",
+                "onclick"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

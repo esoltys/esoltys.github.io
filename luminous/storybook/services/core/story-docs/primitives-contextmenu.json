@@ -1,0 +1,94 @@
+{
+  "components": {
+    "primitives-contextmenu": {
+      "id": "primitives-contextmenu",
+      "name": "ContextMenu",
+      "path": "./src/lib/components/ContextMenu.stories.svelte",
+      "stories": {
+        "primitives-contextmenu--item-kinds": {
+          "id": "primitives-contextmenu--item-kinds",
+          "name": "Item kinds",
+          "description": "Play is the menu's primary action (accent) and what Enter does (default);\n     other rows can show a shortcut, be disabled with a reason, or be\n     destructive.",
+          "snippet": "<script>\n  import ContextMenu from './ContextMenu.svelte';\n  import ContextMenuItem from './ContextMenuItem.svelte';\n  import ContextMenuDivider from './ContextMenuDivider.svelte';\n  import { fn } from 'storybook/test';\n  import { PlayIcon, QueueIcon, PencilSimpleIcon, InfoIcon, TrashIcon } from 'phosphor-svelte';\n</script>\n\n<ContextMenu x={24} y={24} onClose={fn()}>\n  <ContextMenuItem icon={PlayIcon} label=\"Play\" accent isDefault onclick={fn()} />\n  <ContextMenuItem icon={QueueIcon} label=\"Play next\" shortcut=\"Ctrl+Shift+N\" onclick={fn()} />\n  <ContextMenuItem icon={PencilSimpleIcon} label=\"Edit tags\" shortcut=\"Ctrl+T\" onclick={fn()} />\n  <ContextMenuItem\n    icon={InfoIcon}\n    label=\"Show file location\"\n    disabled\n    title=\"The file is on a remote server\"\n    onclick={fn()}\n  />\n  <ContextMenuDivider />\n  <ContextMenuItem icon={TrashIcon} label=\"Remove from library\" destructive onclick={fn()} />\n</ContextMenu>",
+          "template": [
+            "<script>\n  import ContextMenu from './ContextMenu.svelte';\n  import ContextMenuItem from './ContextMenuItem.svelte';\n  import ContextMenuDivider from './ContextMenuDivider.svelte';\n  import { fn } from 'storybook/test';\n  import { PlayIcon, QueueIcon, PencilSimpleIcon, InfoIcon, TrashIcon } from 'phosphor-svelte';\n</script>\n\n<ContextMenu",
+            {
+              "kind": "prop",
+              "arg": "x",
+              "text": " x={24}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "y",
+              "text": " y={24}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onClose",
+              "text": " onClose={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "x",
+                "y",
+                "onClose",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n  <ContextMenuItem icon={PlayIcon} label=\"Play\" accent isDefault onclick={fn()} />\n  <ContextMenuItem icon={QueueIcon} label=\"Play next\" shortcut=\"Ctrl+Shift+N\" onclick={fn()} />\n  <ContextMenuItem icon={PencilSimpleIcon} label=\"Edit tags\" shortcut=\"Ctrl+T\" onclick={fn()} />\n  <ContextMenuItem\n    icon={InfoIcon}\n    label=\"Show file location\"\n    disabled\n    title=\"The file is on a remote server\"\n    onclick={fn()}\n  />\n  <ContextMenuDivider />\n  <ContextMenuItem icon={TrashIcon} label=\"Remove from library\" destructive onclick={fn()} />\n</ContextMenu>"
+          ]
+        },
+        "primitives-contextmenu--with-submenu": {
+          "id": "primitives-contextmenu--with-submenu",
+          "name": "With submenu",
+          "description": "A submenu opens on hover, so the story hovers it.",
+          "snippet": "<script>\n  import ContextMenu from './ContextMenu.svelte';\n  import ContextMenuItem from './ContextMenuItem.svelte';\n  import ContextMenuSubmenu from './ContextMenuSubmenu.svelte';\n  import ContextMenuDivider from './ContextMenuDivider.svelte';\n  import { fn } from 'storybook/test';\n  import { PlayIcon, PlaylistIcon, MusicNotesIcon, TrashIcon } from 'phosphor-svelte';\n  import PlusIcon from './PlusIcon.svelte';\n</script>\n\n<ContextMenu x={24} y={24} onClose={fn()}>\n  <ContextMenuItem icon={PlayIcon} label=\"Play\" accent isDefault onclick={fn()} />\n  <ContextMenuSubmenu icon={PlaylistIcon} label=\"Add to playlist\">\n    {#snippet children(close)}\n      <ContextMenuItem icon={PlusIcon} label=\"New playlist…\" onclick={close} />\n      <ContextMenuDivider />\n      <ContextMenuItem icon={MusicNotesIcon} label=\"Late night drives\" onclick={close} />\n      <ContextMenuItem icon={MusicNotesIcon} label=\"Morning coffee\" onclick={close} />\n    {/snippet}\n  </ContextMenuSubmenu>\n  <ContextMenuDivider />\n  <ContextMenuItem icon={TrashIcon} label=\"Remove from library\" destructive onclick={fn()} />\n</ContextMenu>",
+          "template": [
+            "<script>\n  import ContextMenu from './ContextMenu.svelte';\n  import ContextMenuItem from './ContextMenuItem.svelte';\n  import ContextMenuSubmenu from './ContextMenuSubmenu.svelte';\n  import ContextMenuDivider from './ContextMenuDivider.svelte';\n  import { fn } from 'storybook/test';\n  import { PlayIcon, PlaylistIcon, MusicNotesIcon, TrashIcon } from 'phosphor-svelte';\n  import PlusIcon from './PlusIcon.svelte';\n</script>\n\n<ContextMenu",
+            {
+              "kind": "prop",
+              "arg": "x",
+              "text": " x={24}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "y",
+              "text": " y={24}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onClose",
+              "text": " onClose={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "x",
+                "y",
+                "onClose",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n  <ContextMenuItem icon={PlayIcon} label=\"Play\" accent isDefault onclick={fn()} />\n  <ContextMenuSubmenu icon={PlaylistIcon} label=\"Add to playlist\">\n    {#snippet children(close)}\n      <ContextMenuItem icon={PlusIcon} label=\"New playlist…\" onclick={close} />\n      <ContextMenuDivider />\n      <ContextMenuItem icon={MusicNotesIcon} label=\"Late night drives\" onclick={close} />\n      <ContextMenuItem icon={MusicNotesIcon} label=\"Morning coffee\" onclick={close} />\n    {/snippet}\n  </ContextMenuSubmenu>\n  <ContextMenuDivider />\n  <ContextMenuItem icon={TrashIcon} label=\"Remove from library\" destructive onclick={fn()} />\n</ContextMenu>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

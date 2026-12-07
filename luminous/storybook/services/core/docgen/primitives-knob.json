@@ -1,0 +1,260 @@
+{
+  "components": {
+    "primitives-knob": {
+      "id": "primitives-knob",
+      "name": "Knob",
+      "path": "./src/lib/components/Knob.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "A rotary dial for a value in a range, as used for the loudness settings. Drag around the dial to set it; `step` snaps the value, and `format` with `suffix` sets how it reads below the dial. The dial turns clockwise to raise the value in every locale, as a physical dial does; only its Left/Right keys follow the reading direction.\n\n  Keyboard, as on a native slider: Arrow Up raises and Arrow Down lowers by one `step`; Arrow Right and Left do the same by reading direction (reversed in right-to-left layouts); Page Up/Down move a tenth of the range, at least one step; Home and End jump to `min` and `max`. Each key press reports `oninput` and `onchange`, and a disabled dial leaves the tab order.\n\n  Name: the visible `label` names the dial when `showValue` is on; otherwise `label` becomes its `aria-label`. `aria-valuetext` reads the formatted value with `suffix`.",
+      "argTypes": {
+        "min": {
+          "name": "min",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            },
+            "category": "properties"
+          }
+        },
+        "max": {
+          "name": "max",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "100"
+            },
+            "category": "properties"
+          }
+        },
+        "step": {
+          "name": "step",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            },
+            "category": "properties"
+          }
+        },
+        "value": {
+          "name": "value",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            },
+            "category": "properties",
+            "jsDocTags": {
+              "bindable": [
+                ""
+              ]
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "format": {
+          "name": "format",
+          "type": {
+            "name": "function",
+            "raw": "(v: number) => string",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(v: number) => string"
+            },
+            "defaultValue": {
+              "summary": "function"
+            },
+            "category": "properties"
+          }
+        },
+        "suffix": {
+          "name": "suffix",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "size": {
+          "name": "size",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "60"
+            },
+            "category": "properties"
+          }
+        },
+        "showValue": {
+          "name": "showValue",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            },
+            "category": "properties"
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "onchange": {
+          "name": "onchange",
+          "type": {
+            "name": "function",
+            "raw": "(value: number) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(value: number) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "oninput": {
+          "name": "oninput",
+          "type": {
+            "name": "function",
+            "raw": "(value: number) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(value: number) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type KnobProps = {\n  min?: number = 0;\n  max?: number = 100;\n  step?: number = 1;\n  value?: number = 0; // bind:value={...}\n  label?: string = \"\";\n  format?: (v: number) => string = function;\n  suffix?: string = \"\";\n  size?: number = 60;\n  showValue?: boolean = true;\n  disabled?: boolean = false;\n  class?: string = \"\";\n  onchange?: (value: number) => void;\n  oninput?: (value: number) => void;\n}\n```"
+    }
+  }
+}

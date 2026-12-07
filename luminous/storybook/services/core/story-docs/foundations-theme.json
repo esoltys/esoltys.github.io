@@ -1,0 +1,29 @@
+{
+  "components": {
+    "foundations-theme": {
+      "id": "foundations-theme",
+      "name": "ThemeContrastPanel",
+      "path": "./src/lib/testing/ThemeContrastPanel.stories.svelte",
+      "stories": {
+        "foundations-theme--contrast-and-motion": {
+          "id": "foundations-theme--contrast-and-motion",
+          "name": "Contrast and motion",
+          "snippet": "<script>\n  import ThemeContrastPanel from './ThemeContrastPanel.svelte';\n</script>\n\n<ThemeContrastPanel />",
+          "template": [
+            "<script>\n  import ThemeContrastPanel from './ThemeContrastPanel.svelte';\n</script>\n\n<ThemeContrastPanel",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

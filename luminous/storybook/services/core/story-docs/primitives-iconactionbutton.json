@@ -1,0 +1,92 @@
+{
+  "components": {
+    "primitives-iconactionbutton": {
+      "id": "primitives-iconactionbutton",
+      "name": "IconActionButton",
+      "path": "./src/lib/components/IconActionButton.stories.svelte",
+      "stories": {
+        "primitives-iconactionbutton--default": {
+          "id": "primitives-iconactionbutton--default",
+          "name": "Default",
+          "snippet": "<script>\n  import IconActionButton from './IconActionButton.svelte';\n  import { PencilSimpleIcon } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<IconActionButton onclick={fn()} title=\"Edit album\" disabled={false}>\n  {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n</IconActionButton>",
+          "template": [
+            "<script>\n  import IconActionButton from './IconActionButton.svelte';\n  import { PencilSimpleIcon } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<IconActionButton",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": " title=\"Edit album\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "title",
+                "disabled",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n  {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n</IconActionButton>"
+          ]
+        },
+        "primitives-iconactionbutton--disabled": {
+          "id": "primitives-iconactionbutton--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import IconActionButton from './IconActionButton.svelte';\n  import { PencilSimpleIcon } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<IconActionButton onclick={fn()} title=\"Edit album\" disabled>\n  {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n</IconActionButton>",
+          "template": [
+            "<script>\n  import IconActionButton from './IconActionButton.svelte';\n  import { PencilSimpleIcon } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<IconActionButton",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": " title=\"Edit album\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "title",
+                "disabled",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n  {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n</IconActionButton>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

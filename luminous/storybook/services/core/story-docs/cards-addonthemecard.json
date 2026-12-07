@@ -1,0 +1,87 @@
+{
+  "components": {
+    "cards-addonthemecard": {
+      "id": "cards-addonthemecard",
+      "name": "AddonThemeCard",
+      "path": "./src/lib/components/AddonThemeCard.stories.svelte",
+      "stories": {
+        "cards-addonthemecard--not-owned": {
+          "id": "cards-addonthemecard--not-owned",
+          "name": "Not owned",
+          "snippet": "<script>\n  import AddonThemeCard from './AddonThemeCard.svelte';\n  import { ADDON_CATALOG } from '../addons/catalog';\n</script>\n\n<div class=\"w-80\">\n  <AddonThemeCard entry={ADDON_CATALOG[0]} />\n</div>",
+          "template": [
+            "<script>\n  import AddonThemeCard from './AddonThemeCard.svelte';\n  import { ADDON_CATALOG } from '../addons/catalog';\n</script>\n\n<div class=\"w-80\">\n  <AddonThemeCard",
+            {
+              "kind": "prop",
+              "arg": "entry",
+              "text": " entry={ADDON_CATALOG[0]}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "entry"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>"
+          ]
+        },
+        "cards-addonthemecard--downloading": {
+          "id": "cards-addonthemecard--downloading",
+          "name": "Downloading",
+          "snippet": "<script>\n  import AddonThemeCard from './AddonThemeCard.svelte';\n  import { ADDON_CATALOG } from '../addons/catalog';\n</script>\n\n<div class=\"w-80\">\n  <AddonThemeCard entry={ADDON_CATALOG[0]} />\n</div>",
+          "template": [
+            "<script>\n  import AddonThemeCard from './AddonThemeCard.svelte';\n  import { ADDON_CATALOG } from '../addons/catalog';\n</script>\n\n<div class=\"w-80\">\n  <AddonThemeCard",
+            {
+              "kind": "prop",
+              "arg": "entry",
+              "text": " entry={ADDON_CATALOG[0]}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "entry"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>"
+          ]
+        },
+        "cards-addonthemecard--owned": {
+          "id": "cards-addonthemecard--owned",
+          "name": "Owned",
+          "snippet": "<script>\n  import AddonThemeCard from './AddonThemeCard.svelte';\n  import { ADDON_CATALOG } from '../addons/catalog';\n</script>\n\n<div class=\"w-80\">\n  <AddonThemeCard entry={ADDON_CATALOG[0]} />\n</div>",
+          "template": [
+            "<script>\n  import AddonThemeCard from './AddonThemeCard.svelte';\n  import { ADDON_CATALOG } from '../addons/catalog';\n</script>\n\n<div class=\"w-80\">\n  <AddonThemeCard",
+            {
+              "kind": "prop",
+              "arg": "entry",
+              "text": " entry={ADDON_CATALOG[0]}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "entry"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

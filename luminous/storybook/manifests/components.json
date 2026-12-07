@@ -1,0 +1,513 @@
+{
+  "v": 1,
+  "components": {
+    "foundations-theme": {
+      "id": "foundations-theme",
+      "name": "ThemeContrastPanel",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-theme.json#/components/foundations-theme"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-theme.json#/components/foundations-theme"
+      }
+    },
+    "foundations-tokens": {
+      "id": "foundations-tokens",
+      "name": "TokensPanel",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-tokens.json#/components/foundations-tokens"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-tokens.json#/components/foundations-tokens"
+      }
+    },
+    "primitives-button": {
+      "id": "primitives-button",
+      "name": "Button",
+      "description": "The app's standard text button. `variant` sets its role (primary, secondary, accent-soft, info, warning) and `size` its scale. It owns the disabled look, so call sites only pick a variant.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-button.json#/components/primitives-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-button.json#/components/primitives-button"
+      }
+    },
+    "primitives-cardbadge": {
+      "id": "primitives-cardbadge",
+      "name": "CardBadge",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-cardbadge.json#/components/primitives-cardbadge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-cardbadge.json#/components/primitives-cardbadge"
+      }
+    },
+    "primitives-chipinput": {
+      "id": "primitives-chipinput",
+      "name": "ChipInput",
+      "description": "A text field for multi-value tags such as genres. Each value shows as a removable chip, and typing offers matching `suggestions` that aren't already chips. Reads and writes the values as one `;`-separated string, the way tags store them.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-chipinput.json#/components/primitives-chipinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-chipinput.json#/components/primitives-chipinput"
+      }
+    },
+    "primitives-confirmdialog": {
+      "id": "primitives-confirmdialog",
+      "name": "ConfirmDialog",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-confirmdialog.json#/components/primitives-confirmdialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-confirmdialog.json#/components/primitives-confirmdialog"
+      }
+    },
+    "primitives-contextmenu": {
+      "id": "primitives-contextmenu",
+      "name": "ContextMenu",
+      "description": "The right-click menu every list, card and row builds on. It opens at `x`, `y`, stays inside the window (scrolling when taller than it), and calls `onClose` on Escape or a click outside. Fill it with ContextMenuItem, ContextMenuDivider and ContextMenuSubmenu rows.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-contextmenu.json#/components/primitives-contextmenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-contextmenu.json#/components/primitives-contextmenu"
+      }
+    },
+    "primitives-deviceprogressring": {
+      "id": "primitives-deviceprogressring",
+      "name": "DeviceProgressRing",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-deviceprogressring.json#/components/primitives-deviceprogressring"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-deviceprogressring.json#/components/primitives-deviceprogressring"
+      }
+    },
+    "primitives-emptystate": {
+      "id": "primitives-emptystate",
+      "name": "EmptyState",
+      "description": "The placeholder for a view with nothing to show: an icon, a title and an optional subtitle. `card` puts it on a card surface, and `pulse` (on by default) animates the icon.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-emptystate.json#/components/primitives-emptystate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-emptystate.json#/components/primitives-emptystate"
+      }
+    },
+    "primitives-formfield": {
+      "id": "primitives-formfield",
+      "name": "FormField",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-formfield.json#/components/primitives-formfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-formfield.json#/components/primitives-formfield"
+      }
+    },
+    "primitives-hearttoggle": {
+      "id": "primitives-hearttoggle",
+      "name": "HeartToggle",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-hearttoggle.json#/components/primitives-hearttoggle"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-hearttoggle.json#/components/primitives-hearttoggle"
+      }
+    },
+    "primitives-iconactionbutton": {
+      "id": "primitives-iconactionbutton",
+      "name": "IconActionButton",
+      "description": "A square, icon-only button for toolbars and row actions. `title` is required: it is the button's accessible name and its tooltip, since there is no visible text.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-iconactionbutton.json#/components/primitives-iconactionbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-iconactionbutton.json#/components/primitives-iconactionbutton"
+      }
+    },
+    "primitives-inlinemessage": {
+      "id": "primitives-inlinemessage",
+      "name": "InlineMessage",
+      "description": "An inline warning or error line: a warning icon plus the message in the theme's\n  primary text colour. The icon and wording carry the meaning, never a palette\n  colour (docs/UI_CONVENTIONS.md \"State is never colour-only\", #1878). The icon\n  is centred on the first line of text however large the text size is.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-inlinemessage.json#/components/primitives-inlinemessage"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-inlinemessage.json#/components/primitives-inlinemessage"
+      }
+    },
+    "primitives-input": {
+      "id": "primitives-input",
+      "name": "Input",
+      "description": "The app's standard text field. `size` sets its scale and `surface` matches the background it sits on (main view or sidebar). It owns the focus border and the disabled look.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-input.json#/components/primitives-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-input.json#/components/primitives-input"
+      }
+    },
+    "primitives-knob": {
+      "id": "primitives-knob",
+      "name": "Knob",
+      "description": "A rotary dial for a value in a range, as used for the loudness settings. Drag around the dial to set it; `step` snaps the value, and `format` with `suffix` sets how it reads below the dial. The dial turns clockwise to raise the value in every locale, as a physical dial does; only its Left/Right keys follow the reading direction.\n\n  Keyboard, as on a native slider: Arrow Up raises and Arrow Down lowers by one `step`; Arrow Right and Left do the same by reading direction (reversed in right-to-left layouts); Page Up/Down move a tenth of the range, at least one step; Home and End jump to `min` and `max`. Each key press reports `oninput` and `onchange`, and a disabled dial leaves the tab order.\n\n  Name: the visible `label` names the dial when `showValue` is on; otherwise `label` becomes its `aria-label`. `aria-valuetext` reads the formatted value with `suffix`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-knob.json#/components/primitives-knob"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-knob.json#/components/primitives-knob"
+      }
+    },
+    "primitives-librarybadge": {
+      "id": "primitives-librarybadge",
+      "name": "LibraryBadge",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-librarybadge.json#/components/primitives-librarybadge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-librarybadge.json#/components/primitives-librarybadge"
+      }
+    },
+    "primitives-linkbutton": {
+      "id": "primitives-linkbutton",
+      "name": "LinkButton",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-linkbutton.json#/components/primitives-linkbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-linkbutton.json#/components/primitives-linkbutton"
+      }
+    },
+    "primitives-loadingspinner": {
+      "id": "primitives-loadingspinner",
+      "name": "LoadingSpinner",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-loadingspinner.json#/components/primitives-loadingspinner"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-loadingspinner.json#/components/primitives-loadingspinner"
+      }
+    },
+    "primitives-modal": {
+      "id": "primitives-modal",
+      "name": "Modal",
+      "description": "A dialog over a dimmed backdrop, portaled to the end of the page. Escape and (unless `closeOnBackdropClick` is false) a backdrop click call `onClose`; point `ariaLabelledby` at the dialog's title.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-modal.json#/components/primitives-modal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-modal.json#/components/primitives-modal"
+      }
+    },
+    "primitives-newreleasepill": {
+      "id": "primitives-newreleasepill",
+      "name": "NewReleasePill",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-newreleasepill.json#/components/primitives-newreleasepill"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-newreleasepill.json#/components/primitives-newreleasepill"
+      }
+    },
+    "primitives-plainchipinput": {
+      "id": "primitives-plainchipinput",
+      "name": "PlainChipInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-plainchipinput.json#/components/primitives-plainchipinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-plainchipinput.json#/components/primitives-plainchipinput"
+      }
+    },
+    "primitives-qualitybadge": {
+      "id": "primitives-qualitybadge",
+      "name": "QualityBadge",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-qualitybadge.json#/components/primitives-qualitybadge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-qualitybadge.json#/components/primitives-qualitybadge"
+      }
+    },
+    "primitives-segmentedtoggle": {
+      "id": "primitives-segmentedtoggle",
+      "name": "SegmentedToggle",
+      "description": "Two-option segmented control with an equal-width sliding pill indicator.\n  Equal grid columns ensure unequal label widths (across translations) never drift the 50%-wide pill.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-segmentedtoggle.json#/components/primitives-segmentedtoggle"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-segmentedtoggle.json#/components/primitives-segmentedtoggle"
+      }
+    },
+    "primitives-select": {
+      "id": "primitives-select",
+      "name": "Select",
+      "description": "The app's dropdown, a themed native `<select>`. It always applies the appearance reset and draws its own chevron (flipped for right-to-left), so the browser's widget never paints over the theme. Pass the `<option>`s as children.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-select.json#/components/primitives-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-select.json#/components/primitives-select"
+      }
+    },
+    "primitives-songrating": {
+      "id": "primitives-songrating",
+      "name": "SongRating",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-songrating.json#/components/primitives-songrating"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-songrating.json#/components/primitives-songrating"
+      }
+    },
+    "primitives-starrating": {
+      "id": "primitives-starrating",
+      "name": "StarRating",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-starrating.json#/components/primitives-starrating"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-starrating.json#/components/primitives-starrating"
+      }
+    },
+    "primitives-tabs": {
+      "id": "primitives-tabs",
+      "name": "Tabs",
+      "description": "A pill-shaped tab row with a sliding accent indicator. The parent owns the selected `value` and passes the already-translated `options`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-tabs.json#/components/primitives-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-tabs.json#/components/primitives-tabs"
+      }
+    },
+    "primitives-tickedrangeslider": {
+      "id": "primitives-tickedrangeslider",
+      "name": "TickedRangeSlider",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-tickedrangeslider.json#/components/primitives-tickedrangeslider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-tickedrangeslider.json#/components/primitives-tickedrangeslider"
+      }
+    },
+    "primitives-toast": {
+      "id": "primitives-toast",
+      "name": "Toast",
+      "description": "The stack of notifications at the top of the window, driven by `toastStore`. Each toast can be dismissed, and its menu lets the user change how much that kind of notification interrupts them or turn it off.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-toast.json#/components/primitives-toast"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-toast.json#/components/primitives-toast"
+      }
+    },
+    "primitives-toggle": {
+      "id": "primitives-toggle",
+      "name": "Toggle",
+      "description": "An on/off switch for a setting. `label` names it for screen readers; the parent owns `checked` and updates it from `onchange`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-toggle.json#/components/primitives-toggle"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-toggle.json#/components/primitives-toggle"
+      }
+    },
+    "primitives-viewmodetoggle": {
+      "id": "primitives-viewmodetoggle",
+      "name": "ViewModeToggle",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-viewmodetoggle.json#/components/primitives-viewmodetoggle"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-viewmodetoggle.json#/components/primitives-viewmodetoggle"
+      }
+    },
+    "cards-addonthemecard": {
+      "id": "cards-addonthemecard",
+      "name": "AddonThemeCard",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-addonthemecard.json#/components/cards-addonthemecard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-addonthemecard.json#/components/cards-addonthemecard"
+      }
+    },
+    "cards-albumcard": {
+      "id": "cards-albumcard",
+      "name": "AlbumCard",
+      "description": "An album in a grid: its cover (or a placeholder), title, year and, unless `showArtist` is off, the artist. Box sets show their disc count. Opens the album on click.",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-albumcard.json#/components/cards-albumcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-albumcard.json#/components/cards-albumcard"
+      }
+    },
+    "cards-albumrowcard": {
+      "id": "cards-albumrowcard",
+      "name": "AlbumRowCard",
+      "description": "The compact (row) form of AlbumCard, used when a view's card appearance is set to rows. Ranked charts pass `progressPercent` to draw each row's share of listening behind it, and `prefix` for its rank.",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-albumrowcard.json#/components/cards-albumrowcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-albumrowcard.json#/components/cards-albumrowcard"
+      }
+    },
+    "cards-artistcard": {
+      "id": "cards-artistcard",
+      "name": "ArtistCard",
+      "description": "An artist in a grid: their portrait (or a placeholder), name and song count, filling the grid cell it is given. Opens the artist on click.",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-artistcard.json#/components/cards-artistcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-artistcard.json#/components/cards-artistcard"
+      }
+    },
+    "cards-artistrowcard": {
+      "id": "cards-artistrowcard",
+      "name": "ArtistRowCard",
+      "description": "The compact (row) form of ArtistCard, used when a view's card appearance is set to rows. Ranked charts pass `progressPercent` to draw each row's share of listening behind it, and `prefix` for its rank.",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-artistrowcard.json#/components/cards-artistrowcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-artistrowcard.json#/components/cards-artistrowcard"
+      }
+    },
+    "cards-autoplaylistcard": {
+      "id": "cards-autoplaylistcard",
+      "name": "AutoPlaylistCard",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-autoplaylistcard.json#/components/cards-autoplaylistcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-autoplaylistcard.json#/components/cards-autoplaylistcard"
+      }
+    },
+    "cards-autoplaylistrowcard": {
+      "id": "cards-autoplaylistrowcard",
+      "name": "AutoPlaylistRowCard",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-autoplaylistrowcard.json#/components/cards-autoplaylistrowcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-autoplaylistrowcard.json#/components/cards-autoplaylistrowcard"
+      }
+    },
+    "cards-discoverartistcard": {
+      "id": "cards-discoverartistcard",
+      "name": "DiscoverArtistCard",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-discoverartistcard.json#/components/cards-discoverartistcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-discoverartistcard.json#/components/cards-discoverartistcard"
+      }
+    },
+    "cards-pinnedsongcard": {
+      "id": "cards-pinnedsongcard",
+      "name": "PinnedSongCard",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-pinnedsongcard.json#/components/cards-pinnedsongcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-pinnedsongcard.json#/components/cards-pinnedsongcard"
+      }
+    },
+    "cards-pinnedsongrowcard": {
+      "id": "cards-pinnedsongrowcard",
+      "name": "PinnedSongRowCard",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-pinnedsongrowcard.json#/components/cards-pinnedsongrowcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-pinnedsongrowcard.json#/components/cards-pinnedsongrowcard"
+      }
+    },
+    "cards-playlistcard": {
+      "id": "cards-playlistcard",
+      "name": "PlaylistCard",
+      "description": "A playlist in a grid, with a stack of its album covers in a frame tinted for its kind (custom, smart, queue and so on). A badge shows when it is linked to a playlist file, and a warning when that file is in conflict.",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-playlistcard.json#/components/cards-playlistcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-playlistcard.json#/components/cards-playlistcard"
+      }
+    },
+    "cards-playlistrowcard": {
+      "id": "cards-playlistrowcard",
+      "name": "PlaylistRowCard",
+      "description": "The compact (row) form of PlaylistCard, used when a view's card appearance is set to rows. `countLabel` replaces the song count, e.g. \"12 stations\" for a radio station list.",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-playlistrowcard.json#/components/cards-playlistrowcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-playlistrowcard.json#/components/cards-playlistrowcard"
+      }
+    },
+    "cards-radiostationcard": {
+      "id": "cards-radiostationcard",
+      "name": "RadioStationCard",
+      "description": "A radio station in a grid: its favicon (or a broadcast placeholder), name, codec and bitrate, with a play/pause button over the art. `playing` marks the station that is on.",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-radiostationcard.json#/components/cards-radiostationcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-radiostationcard.json#/components/cards-radiostationcard"
+      }
+    },
+    "cards-radiostationrowcard": {
+      "id": "cards-radiostationrowcard",
+      "name": "RadioStationRowCard",
+      "description": "The compact (row) form of RadioStationCard, used when a view's card appearance is set to rows, with the station's country and tags under its name.",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-radiostationrowcard.json#/components/cards-radiostationrowcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-radiostationrowcard.json#/components/cards-radiostationrowcard"
+      }
+    },
+    "navigation-playerbar": {
+      "id": "navigation-playerbar",
+      "name": "PlayerBar",
+      "description": "The playback bar docked at the bottom of the window: the current song, transport controls, the waveform seek bar, volume and the player menu. Its layout follows the window size, from a compact row in a narrow window to a full bar with the live spectrum in a wide one, and it fills the window edge to edge when the window is too short for anything else.",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-playerbar.json#/components/navigation-playerbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-playerbar.json#/components/navigation-playerbar"
+      }
+    },
+    "navigation-sidebar": {
+      "id": "navigation-sidebar",
+      "name": "Sidebar",
+      "description": "The main navigation: the library views, playlists, radio, devices and pinned items. The parent sets its `width`; below the minimum width it collapses to an icon rail.",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-sidebar.json#/components/navigation-sidebar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-sidebar.json#/components/navigation-sidebar"
+      }
+    },
+    "navigation-waveformseekbar": {
+      "id": "navigation-waveformseekbar",
+      "name": "WaveformSeekBar",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-waveformseekbar.json#/components/navigation-waveformseekbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-waveformseekbar.json#/components/navigation-waveformseekbar"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "svelte2tsx",
+    "durationMs": 0
+  }
+}

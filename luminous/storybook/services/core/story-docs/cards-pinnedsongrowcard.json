@@ -1,0 +1,44 @@
+{
+  "components": {
+    "cards-pinnedsongrowcard": {
+      "id": "cards-pinnedsongrowcard",
+      "name": "PinnedSongRowCard",
+      "path": "./src/lib/components/PinnedSongRowCard.stories.svelte",
+      "stories": {
+        "cards-pinnedsongrowcard--default": {
+          "id": "cards-pinnedsongrowcard--default",
+          "name": "Default",
+          "snippet": "<script>\n  import PinnedSongRowCard from './PinnedSongRowCard.svelte';\n  import { sampleSong as song } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <PinnedSongRowCard song={song} onclick={fn()} />\n</div>",
+          "template": [
+            "<script>\n  import PinnedSongRowCard from './PinnedSongRowCard.svelte';\n  import { sampleSong as song } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <PinnedSongRowCard",
+            {
+              "kind": "prop",
+              "arg": "song",
+              "text": " song={song}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "song",
+                "onclick"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

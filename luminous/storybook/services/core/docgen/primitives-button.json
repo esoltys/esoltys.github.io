@@ -1,0 +1,215 @@
+{
+  "components": {
+    "primitives-button": {
+      "id": "primitives-button",
+      "name": "Button",
+      "path": "./src/lib/components/Button.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "The app's standard text button. `variant` sets its role (primary, secondary, accent-soft, info, warning) and `size` its scale. It owns the disabled look, so call sites only pick a variant.",
+      "argTypes": {
+        "onclick": {
+          "name": "onclick",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "type": {
+          "name": "type",
+          "type": {
+            "name": "enum",
+            "value": [
+              "button",
+              "submit"
+            ],
+            "required": false
+          },
+          "options": [
+            "button",
+            "submit"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"button\" | \"submit\""
+            },
+            "defaultValue": {
+              "summary": "\"button\""
+            },
+            "category": "properties"
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "title": {
+          "name": "title",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "type": {
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "accent-soft",
+              "info",
+              "warning"
+            ],
+            "required": false
+          },
+          "options": [
+            "primary",
+            "secondary",
+            "accent-soft",
+            "info",
+            "warning"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\" | \"accent-soft\" | \"info\" | \"warning\""
+            },
+            "defaultValue": {
+              "summary": "\"secondary\""
+            },
+            "category": "properties"
+          }
+        },
+        "size": {
+          "name": "size",
+          "type": {
+            "name": "enum",
+            "value": [
+              "md",
+              "sm"
+            ],
+            "required": false
+          },
+          "options": [
+            "md",
+            "sm"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"sm\""
+            },
+            "defaultValue": {
+              "summary": "\"md\""
+            },
+            "category": "properties"
+          }
+        },
+        "pressed": {
+          "name": "pressed",
+          "description": "Set for a toggle button; rendered as `aria-pressed` and drawn as visibly pressed.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "children": {
+          "name": "children",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type ButtonProps = {\n  onclick?: (e: MouseEvent) => void;\n  type?: \"button\" | \"submit\" = \"button\";\n  disabled?: boolean = false;\n  title?: string;\n  variant?: ButtonVariant = \"secondary\";\n  size?: ButtonSize = \"md\";\n  /** Set for a toggle button; rendered as `aria-pressed` and drawn as visibly pressed. */\n  pressed?: boolean;\n  \"aria-label\"?: string;\n  class?: string = \"\";\n  children: Snippet<[]>;\n}\n```"
+    }
+  }
+}

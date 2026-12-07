@@ -1,0 +1,120 @@
+{
+  "components": {
+    "cards-artistcard": {
+      "id": "cards-artistcard",
+      "name": "ArtistCard",
+      "path": "./src/lib/components/ArtistCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "An artist in a grid: their portrait (or a placeholder), name and song count, filling the grid cell it is given. Opens the artist on click.",
+      "argTypes": {
+        "artist": {
+          "name": "artist",
+          "type": {
+            "name": "other",
+            "value": "ArtistItem",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "ArtistItem"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "artistAlbums": {
+          "name": "artistAlbums",
+          "type": {
+            "name": "other",
+            "value": "AlbumItem[]",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "AlbumItem[]"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "artistSongs": {
+          "name": "artistSongs",
+          "type": {
+            "name": "other",
+            "value": "Song[]",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "Song[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            },
+            "category": "properties"
+          }
+        },
+        "fullAlbumCount": {
+          "name": "fullAlbumCount",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onclick": {
+          "name": "onclick",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "oncontextmenu": {
+          "name": "oncontextmenu",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type ArtistCardProps = {\n  artist: ArtistItem;\n  artistAlbums: AlbumItem[];\n  artistSongs?: Song[] = [];\n  fullAlbumCount?: number;\n  onclick?: (e: MouseEvent) => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n}\n```"
+    }
+  }
+}

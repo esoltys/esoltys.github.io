@@ -1,0 +1,193 @@
+{
+  "components": {
+    "primitives-starrating": {
+      "id": "primitives-starrating",
+      "name": "StarRating",
+      "path": "./src/lib/components/StarRating.stories.svelte",
+      "stories": {
+        "primitives-starrating--rated": {
+          "id": "primitives-starrating--rated",
+          "name": "Rated",
+          "snippet": "<script>\n  import StarRating from './StarRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<StarRating\n  rating={3.5}\n  size=\"sm\"\n  revealOnInteract={false}\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    fn()?.(rating);\n  }}\n/>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import StarRating from './StarRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<StarRating",
+            {
+              "kind": "prop",
+              "arg": "rating",
+              "text": "\n  rating={3.5}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "revealOnInteract",
+              "text": "\n  revealOnInteract={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "rating",
+                "size",
+                "revealOnInteract",
+                "onRate"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    ",
+            {
+              "kind": "value",
+              "arg": "onRate",
+              "text": "fn()"
+            },
+            "?.(rating);\n  }}\n/>"
+          ]
+        },
+        "primitives-starrating--unrated": {
+          "id": "primitives-starrating--unrated",
+          "name": "Unrated",
+          "snippet": "<script>\n  import StarRating from './StarRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<StarRating\n  rating={-1}\n  size=\"sm\"\n  revealOnInteract={false}\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    fn()?.(rating);\n  }}\n/>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import StarRating from './StarRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<StarRating",
+            {
+              "kind": "prop",
+              "arg": "rating",
+              "text": "\n  rating={-1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "revealOnInteract",
+              "text": "\n  revealOnInteract={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "rating",
+                "size",
+                "revealOnInteract",
+                "onRate"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    ",
+            {
+              "kind": "value",
+              "arg": "onRate",
+              "text": "fn()"
+            },
+            "?.(rating);\n  }}\n/>"
+          ]
+        },
+        "primitives-starrating--medium": {
+          "id": "primitives-starrating--medium",
+          "name": "Medium",
+          "snippet": "<script>\n  import StarRating from './StarRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<StarRating\n  rating={3.5}\n  size=\"md\"\n  revealOnInteract={false}\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    fn()?.(rating);\n  }}\n/>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import StarRating from './StarRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<StarRating",
+            {
+              "kind": "prop",
+              "arg": "rating",
+              "text": "\n  rating={3.5}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "revealOnInteract",
+              "text": "\n  revealOnInteract={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "rating",
+                "size",
+                "revealOnInteract",
+                "onRate"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    ",
+            {
+              "kind": "value",
+              "arg": "onRate",
+              "text": "fn()"
+            },
+            "?.(rating);\n  }}\n/>"
+          ]
+        },
+        "primitives-starrating--read-only": {
+          "id": "primitives-starrating--read-only",
+          "name": "Read-only",
+          "description": "Without onRate the stars only display the rating.",
+          "snippet": "<script>\n  import StarRating from './StarRating.svelte';\n</script>\n\n<StarRating rating={4} size=\"sm\" revealOnInteract={false} />",
+          "template": [
+            "<script>\n  import StarRating from './StarRating.svelte';\n</script>\n\n<StarRating",
+            {
+              "kind": "prop",
+              "arg": "rating",
+              "text": " rating={4}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "revealOnInteract",
+              "text": " revealOnInteract={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "rating",
+                "size",
+                "revealOnInteract"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

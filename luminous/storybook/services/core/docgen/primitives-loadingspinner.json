@@ -1,0 +1,55 @@
+{
+  "components": {
+    "primitives-loadingspinner": {
+      "id": "primitives-loadingspinner",
+      "name": "LoadingSpinner",
+      "path": "./src/lib/components/LoadingSpinner.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "size": {
+          "name": "size",
+          "type": {
+            "name": "enum",
+            "value": [
+              "md",
+              "sm"
+            ],
+            "required": false
+          },
+          "options": [
+            "md",
+            "sm"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"sm\""
+            },
+            "defaultValue": {
+              "summary": "\"md\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type LoadingSpinnerProps = {\n  label: string;\n  size?: \"md\" | \"sm\" = \"md\";\n}\n```"
+    }
+  }
+}

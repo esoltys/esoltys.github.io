@@ -1,0 +1,130 @@
+{
+  "components": {
+    "primitives-modal": {
+      "id": "primitives-modal",
+      "name": "Modal",
+      "path": "./src/lib/components/Modal.stories.svelte",
+      "stories": {
+        "primitives-modal--confirmation": {
+          "id": "primitives-modal--confirmation",
+          "name": "Confirmation",
+          "snippet": "<script>\n  import Modal from './Modal.svelte';\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Modal\n  onClose={fn()}\n  closeOnBackdropClick\n  maxWidth=\"max-w-lg\"\n  ariaLabelledby=\"story-modal-title\"\n>\n  <div class=\"p-6 space-y-4\">\n    <h2 id=\"story-modal-title\" class=\"text-lg font-semibold text-brand-text-primary\">\n      Remove from library?\n    </h2>\n    <p class=\"text-sm text-brand-text-secondary\">\n      The files stay on disk. You can add the folder again at any time.\n    </p>\n    <div class=\"flex justify-end gap-2\">\n      <Button onclick={fn()}>Cancel</Button>\n      <Button variant=\"accent-soft\" onclick={fn()}>Remove</Button>\n    </div>\n  </div>\n</Modal>",
+          "template": [
+            "<script>\n  import Modal from './Modal.svelte';\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Modal",
+            {
+              "kind": "prop",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "closeOnBackdropClick",
+              "text": "\n  closeOnBackdropClick",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "maxWidth",
+              "text": "\n  maxWidth=\"max-w-lg\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onClose",
+                "closeOnBackdropClick",
+                "maxWidth",
+                "ariaLabelledby",
+                "children"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  ariaLabelledby=\"story-modal-title\"\n>\n  <div class=\"p-6 space-y-4\">\n    <h2 id=\"story-modal-title\" class=\"text-lg font-semibold text-brand-text-primary\">\n      Remove from library?\n    </h2>\n    <p class=\"text-sm text-brand-text-secondary\">\n      The files stay on disk. You can add the folder again at any time.\n    </p>\n    <div class=\"flex justify-end gap-2\">\n      <Button ",
+            {
+              "kind": "attrvalue",
+              "name": "onclick",
+              "before": "onclick={",
+              "after": "}",
+              "arg": "onClose",
+              "text": "onclick={fn()}"
+            },
+            ">Cancel</Button>\n      <Button variant=\"accent-soft\" ",
+            {
+              "kind": "attrvalue",
+              "name": "onclick",
+              "before": "onclick={",
+              "after": "}",
+              "arg": "onClose",
+              "text": "onclick={fn()}"
+            },
+            ">Remove</Button>\n    </div>\n  </div>\n</Modal>"
+          ]
+        },
+        "primitives-modal--wide": {
+          "id": "primitives-modal--wide",
+          "name": "Wide",
+          "snippet": "<script>\n  import Modal from './Modal.svelte';\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Modal\n  onClose={fn()}\n  closeOnBackdropClick\n  maxWidth=\"max-w-3xl\"\n  ariaLabelledby=\"story-modal-title\"\n>\n  <div class=\"p-6 space-y-4\">\n    <h2 id=\"story-modal-title\" class=\"text-lg font-semibold text-brand-text-primary\">\n      Remove from library?\n    </h2>\n    <p class=\"text-sm text-brand-text-secondary\">\n      The files stay on disk. You can add the folder again at any time.\n    </p>\n    <div class=\"flex justify-end gap-2\">\n      <Button onclick={fn()}>Cancel</Button>\n      <Button variant=\"accent-soft\" onclick={fn()}>Remove</Button>\n    </div>\n  </div>\n</Modal>",
+          "template": [
+            "<script>\n  import Modal from './Modal.svelte';\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Modal",
+            {
+              "kind": "prop",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "closeOnBackdropClick",
+              "text": "\n  closeOnBackdropClick",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "maxWidth",
+              "text": "\n  maxWidth=\"max-w-3xl\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onClose",
+                "closeOnBackdropClick",
+                "maxWidth",
+                "ariaLabelledby",
+                "children"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  ariaLabelledby=\"story-modal-title\"\n>\n  <div class=\"p-6 space-y-4\">\n    <h2 id=\"story-modal-title\" class=\"text-lg font-semibold text-brand-text-primary\">\n      Remove from library?\n    </h2>\n    <p class=\"text-sm text-brand-text-secondary\">\n      The files stay on disk. You can add the folder again at any time.\n    </p>\n    <div class=\"flex justify-end gap-2\">\n      <Button ",
+            {
+              "kind": "attrvalue",
+              "name": "onclick",
+              "before": "onclick={",
+              "after": "}",
+              "arg": "onClose",
+              "text": "onclick={fn()}"
+            },
+            ">Cancel</Button>\n      <Button variant=\"accent-soft\" ",
+            {
+              "kind": "attrvalue",
+              "name": "onclick",
+              "before": "onclick={",
+              "after": "}",
+              "arg": "onClose",
+              "text": "onclick={fn()}"
+            },
+            ">Remove</Button>\n    </div>\n  </div>\n</Modal>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

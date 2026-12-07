@@ -1,0 +1,32 @@
+{
+  "components": {
+    "cards-addonthemecard": {
+      "id": "cards-addonthemecard",
+      "name": "AddonThemeCard",
+      "path": "./src/lib/components/AddonThemeCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "entry": {
+          "name": "entry",
+          "type": {
+            "name": "other",
+            "value": "AddonCatalogEntry",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "AddonCatalogEntry"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type AddonThemeCardProps = {\n  entry: AddonCatalogEntry;\n}\n```"
+    }
+  }
+}

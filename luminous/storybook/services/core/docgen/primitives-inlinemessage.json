@@ -1,0 +1,111 @@
+{
+  "components": {
+    "primitives-inlinemessage": {
+      "id": "primitives-inlinemessage",
+      "name": "InlineMessage",
+      "path": "./src/lib/components/InlineMessage.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "An inline warning or error line: a warning icon plus the message in the theme's\n  primary text colour. The icon and wording carry the meaning, never a palette\n  colour (docs/UI_CONVENTIONS.md \"State is never colour-only\", #1878). The icon\n  is centred on the first line of text however large the text size is.",
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "`compact` is 11px (dense rows); the icon scales with the text.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "default",
+              "compact"
+            ],
+            "required": false
+          },
+          "options": [
+            "default",
+            "compact"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"compact\""
+            },
+            "defaultValue": {
+              "summary": "\"default\""
+            },
+            "category": "properties"
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "Pass \"alert\" for errors that appear in response to a user action.",
+          "type": {
+            "name": "literal",
+            "value": "alert",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "\"alert\""
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "id": {
+          "name": "id",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type InlineMessageProps = {\n  children: Snippet<[]>;\n  /** `compact` is 11px (dense rows); the icon scales with the text. */\n  size?: \"default\" | \"compact\" = \"default\";\n  /** Pass \"alert\" for errors that appear in response to a user action. */\n  role?: \"alert\";\n  id?: string;\n  class?: string = \"\";\n}\n```"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "components": {
+    "foundations-tokens": {
+      "id": "foundations-tokens",
+      "name": "TokensPanel",
+      "path": "./src/lib/testing/Tokens.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {}
+    }
+  }
+}
