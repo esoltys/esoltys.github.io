@@ -1,5 +1,5 @@
 import { describe, expect, it, spyOn } from "bun:test";
-import { buildLogEntry, proxyAndLog } from "../src/index";
+import worker, { buildLogEntry } from "../src/index";
 
 describe("buildLogEntry", () => {
   it("extracts ua, country, clean pathname, method, and status", () => {
@@ -36,16 +36,18 @@ describe("buildLogEntry", () => {
   });
 });
 
-describe("proxyAndLog", () => {
-  it("logs structured JSON and passes through the upstream response", async () => {
-    const logSpy = spyOn(console, "log").mockImplementation(() => {});
-    try {
-      const upstream = new Response("# Release 2026.12.1", {
-        status: 200,
-        headers: { "content-type": "text/markdown; charset=utf-8" },
-      });
-      const fetcher = (async () => upstream) as unknown as typeof fetch;
+describe("worker.fetch", () => {
+  const env = {} as Env;
 
+  it("logs structured JSON and passes through the upstream response", async () => {
+    const upstream = new Response("# Release 2026.12.1", {
+      status: 200,
+      headers: { "content-type": "text/markdown; charset=utf-8" },
+    });
+    const fetchSpy = spyOn(globalThis, "fetch").mockResolvedValueOnce(upstream);
+    const logSpy = spyOn(console, "log").mockImplementation(() => {});
+
+    try {
       const req = new Request(
         "https://esoltys.dev/luminous/updates/2026.12.1.md",
         {
@@ -56,8 +58,9 @@ describe("proxyAndLog", () => {
       ) as Request & { cf?: { country?: string } };
       req.cf = { country: "DE" };
 
-      const res = await proxyAndLog(req, fetcher);
+      const res = await worker.fetch(req, env);
 
+      expect(fetchSpy).toHaveBeenCalledTimes(1);
       expect(res).toBe(upstream);
       expect(res.status).toBe(200);
       expect(await res.text()).toBe("# Release 2026.12.1");
@@ -70,33 +73,38 @@ describe("proxyAndLog", () => {
         status: 200,
       });
     } finally {
+      fetchSpy.mockRestore();
       logSpy.mockRestore();
     }
   });
 
   it("logs structured error and returns 502 when upstream fetch throws", async () => {
+    const fetchSpy = spyOn(globalThis, "fetch").mockRejectedValueOnce(
+      new Error("connection reset"),
+    );
     const errorSpy = spyOn(console, "error").mockImplementation(() => {});
-    try {
-      const fetcher = (async () => {
-        throw new Error("connection reset");
-      }) as unknown as typeof fetch;
 
+    try {
       const req = new Request(
         "https://esoltys.dev/luminous/updates/2026.12.1.md",
       );
 
-      const res = await proxyAndLog(req, fetcher);
+      const res = await worker.fetch(req, env);
 
       expect(res.status).toBe(502);
       expect(await res.text()).toBe("Bad Gateway");
       expect(errorSpy).toHaveBeenCalledTimes(1);
       expect(JSON.parse(errorSpy.mock.calls[0][0] as string)).toEqual({
-        message: "upstream fetch failed",
+        ua: null,
+        country: null,
         path: "/luminous/updates/2026.12.1.md",
         method: "GET",
+        status: 502,
+        message: "upstream fetch failed",
         error: "connection reset",
       });
     } finally {
+      fetchSpy.mockRestore();
       errorSpy.mockRestore();
     }
   });
