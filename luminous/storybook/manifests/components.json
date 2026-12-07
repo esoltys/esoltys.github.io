@@ -220,6 +220,17 @@
         "$ref": "../services/core/story-docs/primitives-plainchipinput.json#/components/primitives-plainchipinput"
       }
     },
+    "primitives-popover": {
+      "id": "primitives-popover",
+      "name": "Popover",
+      "description": "A small non-modal panel anchored to the control that opened it: a settings drawer, a status detail, a quick form. It opens beside `anchor`, stays inside the window (flipping sides when the preferred one is too tight, and scrolling when taller than the room), and calls `onClose` on Escape or a mousedown outside it. The page stays usable behind it, so it is `role=\"dialog\"` without `aria-modal` and traps no focus. Focus moves into it on open and returns to the anchor on close. Mount it only while open (`{#if open}`). Use `Modal` for a centred, blocking dialog and `ContextMenu` for a menu.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-popover.json#/components/primitives-popover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-popover.json#/components/primitives-popover"
+      }
+    },
     "primitives-qualitybadge": {
       "id": "primitives-qualitybadge",
       "name": "QualityBadge",

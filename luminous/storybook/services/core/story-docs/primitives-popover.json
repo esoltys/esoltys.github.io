@@ -1,0 +1,80 @@
+{
+  "components": {
+    "primitives-popover": {
+      "id": "primitives-popover",
+      "name": "Popover",
+      "path": "./src/lib/components/Popover.stories.svelte",
+      "stories": {
+        "primitives-popover--bottom": {
+          "id": "primitives-popover--bottom",
+          "name": "Bottom",
+          "description": "Below the anchor, the default.",
+          "snippet": "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"bottom\" anchorClass=\"top-6 left-1/2 -translate-x-1/2\" />",
+          "template": [
+            "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"bottom\" anchorClass=\"top-6 left-1/2 -translate-x-1/2\" />"
+          ]
+        },
+        "primitives-popover--top-flips-below-near-the-top-edge": {
+          "id": "primitives-popover--top-flips-below-near-the-top-edge",
+          "name": "Top, flips below near the top edge",
+          "description": "Asked to open above an anchor at the top edge, there is no room, so it flips below.",
+          "snippet": "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"top\" anchorClass=\"top-2 left-1/2 -translate-x-1/2\" />",
+          "template": [
+            "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"top\" anchorClass=\"top-2 left-1/2 -translate-x-1/2\" />"
+          ]
+        },
+        "primitives-popover--top-near-the-bottom-edge": {
+          "id": "primitives-popover--top-near-the-bottom-edge",
+          "name": "Top, near the bottom edge",
+          "snippet": "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"top\" anchorClass=\"bottom-6 left-1/2 -translate-x-1/2\" />",
+          "template": [
+            "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"top\" anchorClass=\"bottom-6 left-1/2 -translate-x-1/2\" />"
+          ]
+        },
+        "primitives-popover--end-near-the-left-edge": {
+          "id": "primitives-popover--end-near-the-left-edge",
+          "name": "End, near the left edge",
+          "description": "Beside the anchor, hugging the edge with more room.",
+          "snippet": "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"end\" anchorClass=\"top-6 left-2\" />",
+          "template": [
+            "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"end\" anchorClass=\"top-6 left-2\" />"
+          ]
+        },
+        "primitives-popover--end-flips-to-the-left-near-the-right-edge": {
+          "id": "primitives-popover--end-flips-to-the-left-near-the-right-edge",
+          "name": "End, flips to the left near the right edge",
+          "snippet": "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"end\" anchorClass=\"top-6 right-2\" />",
+          "template": [
+            "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"end\" anchorClass=\"top-6 right-2\" />"
+          ]
+        },
+        "primitives-popover--start-near-the-bottom-edge": {
+          "id": "primitives-popover--start-near-the-bottom-edge",
+          "name": "Start, near the bottom edge",
+          "snippet": "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"start\" anchorClass=\"bottom-4 right-6\" />",
+          "template": [
+            "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"start\" anchorClass=\"bottom-4 right-6\" />"
+          ]
+        },
+        "primitives-popover--bottom-clamped-in-the-corner": {
+          "id": "primitives-popover--bottom-clamped-in-the-corner",
+          "name": "Bottom, clamped in the corner",
+          "description": "Centred over an anchor in the corner, the panel is clamped inside the window.",
+          "snippet": "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"bottom\" anchorClass=\"top-4 right-2\" />",
+          "template": [
+            "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"bottom\" anchorClass=\"top-4 right-2\" />"
+          ]
+        },
+        "primitives-popover--bottom-clamped-in-the-left-corner": {
+          "id": "primitives-popover--bottom-clamped-in-the-left-corner",
+          "name": "Bottom, clamped in the left corner",
+          "snippet": "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"bottom\" anchorClass=\"top-4 left-2\" />",
+          "template": [
+            "<script>\n  import PopoverStoryFrame from './PopoverStoryFrame.svelte';\n</script>\n\n<PopoverStoryFrame placement=\"bottom\" anchorClass=\"top-4 left-2\" />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,1 +1,0 @@
-import{n as e,r as t}from"./rolldown-runtime-Dxh6kD9_.js";import{_t as n,vt as r}from"./iframe-CkhF3MVK.js";var i=t({openUrl:()=>a});async function a(e,t){await r(`plugin:opener|open_url`,{url:e,with:t})}async function o(e){return r(`plugin:opener|reveal_item_in_dir`,{paths:typeof e==`string`?[e]:e})}function s(){return(s=e((()=>{n()})))()}export{o as i,s as n,a as r,i as t};

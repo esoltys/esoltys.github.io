@@ -1,0 +1,173 @@
+{
+  "components": {
+    "primitives-popover": {
+      "id": "primitives-popover",
+      "name": "Popover",
+      "path": "./src/lib/components/Popover.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "A small non-modal panel anchored to the control that opened it: a settings drawer, a status detail, a quick form. It opens beside `anchor`, stays inside the window (flipping sides when the preferred one is too tight, and scrolling when taller than the room), and calls `onClose` on Escape or a mousedown outside it. The page stays usable behind it, so it is `role=\"dialog\"` without `aria-modal` and traps no focus. Focus moves into it on open and returns to the anchor on close. Mount it only while open (`{#if open}`). Use `Modal` for a centred, blocking dialog and `ContextMenu` for a menu.",
+      "argTypes": {
+        "anchor": {
+          "name": "anchor",
+          "description": "The control the popover is anchored to; clicks on it don't count as outside clicks.",
+          "type": {
+            "name": "other",
+            "value": "HTMLElement",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "placement": {
+          "name": "placement",
+          "description": "Preferred side of the anchor. Default: `bottom`.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "top",
+              "bottom",
+              "start",
+              "end"
+            ],
+            "required": false
+          },
+          "options": [
+            "top",
+            "bottom",
+            "start",
+            "end"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"top\" | \"bottom\" | \"start\" | \"end\""
+            },
+            "defaultValue": {
+              "summary": "\"bottom\""
+            },
+            "category": "properties"
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Accessible name of the dialog.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "children": {
+          "name": "children",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "widthPx": {
+          "name": "widthPx",
+          "description": "Width in px. Default: 340.",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "340"
+            },
+            "category": "properties"
+          }
+        },
+        "minSpacePx": {
+          "name": "minSpacePx",
+          "description": "Free room the preferred side needs before the popover flips to the other. Default: 240.",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "240"
+            },
+            "category": "properties"
+          }
+        },
+        "zClass": {
+          "name": "zClass",
+          "description": "Stacking layer, for a popover opened over a surface above the default `z-50`.",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"z-50\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type PopoverProps = {\n  /** The control the popover is anchored to; clicks on it don't count as outside clicks. */\n  anchor: HTMLElement;\n  /** Preferred side of the anchor. Default: `bottom`. */\n  placement?: PopoverPlacement = \"bottom\";\n  /** Accessible name of the dialog. */\n  title: string;\n  onClose: () => void;\n  children: Snippet<[]>;\n  /** Width in px. Default: 340. */\n  widthPx?: number = 340;\n  /** Free room the preferred side needs before the popover flips to the other. Default: 240. */\n  minSpacePx?: number = 240;\n  /** Stacking layer, for a popover opened over a surface above the default `z-50`. */\n  zClass?: string = \"z-50\";\n}\n```"
+    }
+  }
+}
