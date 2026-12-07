@@ -6,6 +6,7 @@
       "path": "./src/lib/components/LinkButton.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "A button styled as an inline or standalone text link. `tone` selects its visual role:\n  `plain` (default, inherits text colour and turns accent on hover), `accent` (always accent-text),\n  or `muted` (secondary text, always underlined). Optional `icon` renders alongside the label.",
       "argTypes": {
         "onclick": {
           "name": "onclick",
@@ -21,6 +22,72 @@
             },
             "defaultValue": {},
             "category": "events"
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "type": {
+            "name": "enum",
+            "value": [
+              "plain",
+              "accent",
+              "muted"
+            ],
+            "required": false
+          },
+          "options": [
+            "plain",
+            "accent",
+            "muted"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"plain\" | \"accent\" | \"muted\""
+            },
+            "defaultValue": {
+              "summary": "\"plain\""
+            },
+            "category": "properties"
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "iconPosition": {
+          "name": "iconPosition",
+          "type": {
+            "name": "enum",
+            "value": [
+              "start",
+              "end"
+            ],
+            "required": false
+          },
+          "options": [
+            "start",
+            "end"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"start\" | \"end\""
+            },
+            "defaultValue": {
+              "summary": "\"start\""
+            },
+            "category": "properties"
           }
         },
         "title": {
@@ -76,7 +143,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type LinkButtonProps = {\n  onclick: (e: MouseEvent) => void;\n  title?: string;\n  class?: string = \"\";\n  children: Snippet<[]>;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type LinkButtonProps = {\n  onclick: (e: MouseEvent) => void;\n  tone?: LinkButtonTone = \"plain\";\n  icon?: Snippet<[]>;\n  iconPosition?: \"start\" | \"end\" = \"start\";\n  title?: string;\n  class?: string = \"\";\n  children: Snippet<[]>;\n} & Omit<HTMLButtonAttributes, \"type\" | \"children\" | \"onclick\" | \"class\">\n```"
     }
   }
 }

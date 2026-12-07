@@ -37,6 +37,218 @@
             },
             "\n  >Boards of Canada</LinkButton>\n</p>"
           ]
+        },
+        "primitives-linkbutton--accent": {
+          "id": "primitives-linkbutton--accent",
+          "name": "Accent",
+          "snippet": "<script>\n  import LinkButton from './LinkButton.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<p class=\"text-xs text-brand-text-secondary\">\n  <LinkButton onclick={fn()} title=\"Open ListenBrainz\" tone=\"accent\">ListenBrainz</LinkButton> is an open music listening history tracker.\n</p>",
+          "template": [
+            "<script>\n  import LinkButton from './LinkButton.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<p class=\"text-xs text-brand-text-secondary\">\n  <LinkButton",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": " title=\"Open ListenBrainz\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "tone",
+              "text": " tone=\"accent\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "title",
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">ListenBrainz</LinkButton> is an open music listening history tracker.\n</p>"
+          ]
+        },
+        "primitives-linkbutton--muted": {
+          "id": "primitives-linkbutton--muted",
+          "name": "Muted",
+          "snippet": "<script>\n  import LinkButton from './LinkButton.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<p class=\"text-xs text-brand-text-secondary\">\n  By continuing you agree to our <LinkButton\n    onclick={fn()}\n    title=\"Open Terms of Service\"\n    tone=\"muted\"\n  >Terms of Service</LinkButton>.\n</p>",
+          "template": [
+            "<script>\n  import LinkButton from './LinkButton.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<p class=\"text-xs text-brand-text-secondary\">\n  By continuing you agree to our <LinkButton",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n    onclick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n    title=\"Open Terms of Service\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "tone",
+              "text": "\n    tone=\"muted\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "title",
+                "tone",
+                "children"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >Terms of Service</LinkButton>.\n</p>"
+          ]
+        },
+        "primitives-linkbutton--with-leading-icon": {
+          "id": "primitives-linkbutton--with-leading-icon",
+          "name": "With leading icon",
+          "snippet": "<script>\n  import LinkButton from './LinkButton.svelte';\n  import { PencilSimpleIcon as Pencil } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<LinkButton\n  onclick={fn()}\n  title=\"Open Boards of Canada\"\n  tone=\"accent\"\n  class=\"text-xs\"\n>Edit Markdown{#snippet icon()}<Pencil class=\"w-3 h-3\" />{/snippet}\n</LinkButton>",
+          "template": [
+            "<script>\n  import LinkButton from './LinkButton.svelte';\n  import { PencilSimpleIcon as Pencil } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<LinkButton",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"Open Boards of Canada\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "tone",
+              "text": "\n  tone=\"accent\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "title",
+                "tone",
+                "class",
+                "children",
+                "icon"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  class=\"text-xs\"\n>Edit Markdown{#snippet icon()}<Pencil class=\"w-3 h-3\" />{/snippet}\n</LinkButton>"
+          ]
+        },
+        "primitives-linkbutton--with-trailing-icon": {
+          "id": "primitives-linkbutton--with-trailing-icon",
+          "name": "With trailing icon",
+          "snippet": "<script>\n  import LinkButton from './LinkButton.svelte';\n  import { ArrowUpRightIcon as ArrowUpRight } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<LinkButton\n  onclick={fn()}\n  title=\"Open Boards of Canada\"\n  tone=\"accent\"\n  iconPosition=\"end\"\n  class=\"text-xs\"\n>Get token{#snippet icon()}<ArrowUpRight class=\"w-3 h-3\" />{/snippet}\n</LinkButton>",
+          "template": [
+            "<script>\n  import LinkButton from './LinkButton.svelte';\n  import { ArrowUpRightIcon as ArrowUpRight } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<LinkButton",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"Open Boards of Canada\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "tone",
+              "text": "\n  tone=\"accent\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "iconPosition",
+              "text": "\n  iconPosition=\"end\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "title",
+                "tone",
+                "iconPosition",
+                "class",
+                "children",
+                "icon"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  class=\"text-xs\"\n>Get token{#snippet icon()}<ArrowUpRight class=\"w-3 h-3\" />{/snippet}\n</LinkButton>"
+          ]
+        },
+        "primitives-linkbutton--disabled": {
+          "id": "primitives-linkbutton--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import LinkButton from './LinkButton.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<LinkButton\n  onclick={fn()}\n  title=\"Open Boards of Canada\"\n  disabled\n  class=\"text-xs font-medium text-brand-text-primary\"\n>Add</LinkButton>",
+          "template": [
+            "<script>\n  import LinkButton from './LinkButton.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<LinkButton",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"Open Boards of Canada\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "title",
+                "disabled",
+                "class",
+                "children"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  class=\"text-xs font-medium text-brand-text-primary\"\n>Add</LinkButton>"
+          ]
         }
       }
     }

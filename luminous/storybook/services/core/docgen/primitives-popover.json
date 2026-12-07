@@ -34,21 +34,21 @@
             "name": "enum",
             "value": [
               "start",
+              "end",
               "top",
-              "bottom",
-              "end"
+              "bottom"
             ],
             "required": false
           },
           "options": [
             "start",
+            "end",
             "top",
-            "bottom",
-            "end"
+            "bottom"
           ],
           "table": {
             "type": {
-              "summary": "\"start\" | \"top\" | \"bottom\" | \"end\""
+              "summary": "\"start\" | \"end\" | \"top\" | \"bottom\""
             },
             "defaultValue": {
               "summary": "\"bottom\""

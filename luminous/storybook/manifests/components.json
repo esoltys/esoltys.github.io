@@ -183,6 +183,7 @@
     "primitives-linkbutton": {
       "id": "primitives-linkbutton",
       "name": "LinkButton",
+      "description": "A button styled as an inline or standalone text link. `tone` selects its visual role:\n  `plain` (default, inherits text colour and turns accent on hover), `accent` (always accent-text),\n  or `muted` (secondary text, always underlined). Optional `icon` renders alongside the label.",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-linkbutton.json#/components/primitives-linkbutton"
       },
