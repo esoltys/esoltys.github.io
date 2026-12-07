@@ -84,6 +84,162 @@
             },
             ">\n  {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n</IconActionButton>"
           ]
+        },
+        "primitives-iconactionbutton--ghost": {
+          "id": "primitives-iconactionbutton--ghost",
+          "name": "Ghost",
+          "snippet": "<script>\n  import IconActionButton from './IconActionButton.svelte';\n  import { PencilSimpleIcon } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<IconActionButton\n  onclick={fn()}\n  title=\"Edit album\"\n  disabled={false}\n  variant=\"ghost\"\n>\n  {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n</IconActionButton>",
+          "template": [
+            "<script>\n  import IconActionButton from './IconActionButton.svelte';\n  import { PencilSimpleIcon } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<IconActionButton",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"Edit album\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "variant",
+              "text": "\n  variant=\"ghost\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "title",
+                "disabled",
+                "variant",
+                "icon"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n</IconActionButton>"
+          ]
+        },
+        "primitives-iconactionbutton--sizes": {
+          "id": "primitives-iconactionbutton--sizes",
+          "name": "Sizes",
+          "snippet": "<script lang=\"ts\">\n  import IconActionButton from './IconActionButton.svelte';\n  import { PencilSimpleIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"flex items-center gap-4\">\n  {#each [\"sm\", \"md\", \"lg\"] as const as size (size)}\n    <IconActionButton onclick={() => {}} title=\"Edit album ({size})\" {size}>\n      {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n    </IconActionButton>\n    <IconActionButton onclick={() => {}} title=\"Edit album ({size})\" {size} variant=\"ghost\">\n      {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n    </IconActionButton>\n  {/each}\n</div>",
+          "template": [
+            "<script lang=\"ts\">\n  import IconActionButton from './IconActionButton.svelte';\n  import { PencilSimpleIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"flex items-center gap-4\">\n  {#each [\"sm\", \"md\", \"lg\"] as const as size (size)}\n    <IconActionButton onclick={() => {}} title=\"Edit album ({size})\" {size}>\n      {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n    </IconActionButton>\n    <IconActionButton onclick={() => {}} title=\"Edit album ({size})\" {size} variant=\"ghost\">\n      {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n    </IconActionButton>\n  {/each}\n</div>"
+          ]
+        },
+        "primitives-iconactionbutton--pressed": {
+          "id": "primitives-iconactionbutton--pressed",
+          "name": "Pressed",
+          "snippet": "<script>\n  import IconActionButton from './IconActionButton.svelte';\n  import { PencilSimpleIcon } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<IconActionButton\n  onclick={fn()}\n  title=\"Pin\"\n  disabled={false}\n  variant=\"ghost\"\n  pressed\n>\n  {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n</IconActionButton>",
+          "template": [
+            "<script>\n  import IconActionButton from './IconActionButton.svelte';\n  import { PencilSimpleIcon } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<IconActionButton",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"Pin\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "variant",
+              "text": "\n  variant=\"ghost\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "pressed",
+              "text": "\n  pressed",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "title",
+                "disabled",
+                "variant",
+                "pressed",
+                "icon"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n</IconActionButton>"
+          ]
+        },
+        "primitives-iconactionbutton--pressed-outlined": {
+          "id": "primitives-iconactionbutton--pressed-outlined",
+          "name": "Pressed outlined",
+          "snippet": "<script>\n  import IconActionButton from './IconActionButton.svelte';\n  import { PencilSimpleIcon } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<IconActionButton onclick={fn()} title=\"Pin\" disabled={false} pressed>\n  {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n</IconActionButton>",
+          "template": [
+            "<script>\n  import IconActionButton from './IconActionButton.svelte';\n  import { PencilSimpleIcon } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<IconActionButton",
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": " title=\"Pin\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "pressed",
+              "text": " pressed",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclick",
+                "title",
+                "disabled",
+                "pressed",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n  {#snippet icon()}<PencilSimpleIcon class=\"w-4 h-4\" />{/snippet}\n</IconActionButton>"
+          ]
         }
       }
     }

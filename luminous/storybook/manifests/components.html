@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">48 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">48/48 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/48 without API description</a><span class="filter-pill ok" aria-disabled="true">159 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">19/159 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">48 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">48/48 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/48 without API description</a><span class="filter-pill ok" aria-disabled="true">163 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">19/163 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -3388,14 +3388,15 @@ export type HeartToggleProps = {
       <div class="badges">
         <label for="c-17-primitives-iconactionbutton-props" class="badge ok as-toggle">API description</label>
         <label for="c-17-primitives-iconactionbutton-info" class="badge info as-toggle">1 info</label>
-        <label for="c-17-primitives-iconactionbutton-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-17-primitives-iconactionbutton-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
     </div>
     <div class="meta" title="./src/lib/components/IconActionButton.stories.svelte">primitives-iconactionbutton · ./src/lib/components/IconActionButton.stories.svelte</div>
     
-    <div class="hint">A square, icon-only button for toolbars and row actions. `title` is required: it is the button&#39;s accessible name and its tooltip, since there is no visible text.</div>
+    <div class="hint">An icon-only button for toolbars and row actions. `title` is required: it is the button&#39;s accessible name and its tooltip, since there is no visible text.
+  `variant` picks a bordered circle (&quot;outlined&quot;) or a borderless &quot;ghost&quot;; `size` is 24 / 32 / 40px. `pressed` makes it a toggle (`aria-pressed`).</div>
     
   </div>
 
@@ -3431,6 +3432,10 @@ export type IconActionButtonProps = {
   onclick: (e: MouseEvent) =&gt; void;
   disabled?: boolean = false;
   title: string;
+  variant?: &quot;outlined&quot; | &quot;ghost&quot; = &quot;outlined&quot;;
+  size?: &quot;md&quot; | &quot;sm&quot; | &quot;lg&quot; = &quot;lg&quot;;
+  /** Present for toggles: rendered as `aria-pressed`. Leave undefined for plain actions. */
+  pressed?: boolean;
   icon: Snippet&lt;[]&gt;;
   class?: string = &quot;&quot;;
   buttonEl?: HTMLButtonElement; // bind:buttonEl={...}
@@ -3478,6 +3483,95 @@ export type IconActionButtonProps = {
 &lt;/script&gt;
 
 &lt;IconActionButton onclick={fn()} title=&quot;Edit album&quot; disabled&gt;
+  {#snippet icon()}&lt;PencilSimpleIcon class=&quot;w-4 h-4&quot; /&gt;{/snippet}
+&lt;/IconActionButton&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Ghost</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import IconActionButton from &#39;./IconActionButton.svelte&#39;;
+  import { PencilSimpleIcon } from &#39;phosphor-svelte&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;IconActionButton
+  onclick={fn()}
+  title=&quot;Edit album&quot;
+  disabled={false}
+  variant=&quot;ghost&quot;
+&gt;
+  {#snippet icon()}&lt;PencilSimpleIcon class=&quot;w-4 h-4&quot; /&gt;{/snippet}
+&lt;/IconActionButton&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Sizes</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import IconActionButton from &#39;./IconActionButton.svelte&#39;;
+  import { PencilSimpleIcon } from &#39;phosphor-svelte&#39;;
+&lt;/script&gt;
+
+&lt;div class=&quot;flex items-center gap-4&quot;&gt;
+  {#each [&quot;sm&quot;, &quot;md&quot;, &quot;lg&quot;] as const as size (size)}
+    &lt;IconActionButton onclick={() =&gt; {}} title=&quot;Edit album ({size})&quot; {size}&gt;
+      {#snippet icon()}&lt;PencilSimpleIcon class=&quot;w-4 h-4&quot; /&gt;{/snippet}
+    &lt;/IconActionButton&gt;
+    &lt;IconActionButton onclick={() =&gt; {}} title=&quot;Edit album ({size})&quot; {size} variant=&quot;ghost&quot;&gt;
+      {#snippet icon()}&lt;PencilSimpleIcon class=&quot;w-4 h-4&quot; /&gt;{/snippet}
+    &lt;/IconActionButton&gt;
+  {/each}
+&lt;/div&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Pressed</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import IconActionButton from &#39;./IconActionButton.svelte&#39;;
+  import { PencilSimpleIcon } from &#39;phosphor-svelte&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;IconActionButton
+  onclick={fn()}
+  title=&quot;Pin&quot;
+  disabled={false}
+  variant=&quot;ghost&quot;
+  pressed
+&gt;
+  {#snippet icon()}&lt;PencilSimpleIcon class=&quot;w-4 h-4&quot; /&gt;{/snippet}
+&lt;/IconActionButton&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Pressed outlined</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import IconActionButton from &#39;./IconActionButton.svelte&#39;;
+  import { PencilSimpleIcon } from &#39;phosphor-svelte&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;IconActionButton onclick={fn()} title=&quot;Pin&quot; disabled={false} pressed&gt;
   {#snippet icon()}&lt;PencilSimpleIcon class=&quot;w-4 h-4&quot; /&gt;{/snippet}
 &lt;/IconActionButton&gt;</code></pre>
               

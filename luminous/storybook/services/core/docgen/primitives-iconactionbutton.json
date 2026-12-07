@@ -6,7 +6,7 @@
       "path": "./src/lib/components/IconActionButton.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
-      "description": "A square, icon-only button for toolbars and row actions. `title` is required: it is the button's accessible name and its tooltip, since there is no visible text.",
+      "description": "An icon-only button for toolbars and row actions. `title` is required: it is the button's accessible name and its tooltip, since there is no visible text.\n  `variant` picks a bordered circle (\"outlined\") or a borderless \"ghost\"; `size` is 24 / 32 / 40px. `pressed` makes it a toggle (`aria-pressed`).",
       "argTypes": {
         "onclick": {
           "name": "onclick",
@@ -55,6 +55,74 @@
           "table": {
             "type": {
               "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "type": {
+            "name": "enum",
+            "value": [
+              "outlined",
+              "ghost"
+            ],
+            "required": false
+          },
+          "options": [
+            "outlined",
+            "ghost"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"outlined\" | \"ghost\""
+            },
+            "defaultValue": {
+              "summary": "\"outlined\""
+            },
+            "category": "properties"
+          }
+        },
+        "size": {
+          "name": "size",
+          "type": {
+            "name": "enum",
+            "value": [
+              "md",
+              "sm",
+              "lg"
+            ],
+            "required": false
+          },
+          "options": [
+            "md",
+            "sm",
+            "lg"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"sm\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "\"lg\""
+            },
+            "category": "properties"
+          }
+        },
+        "pressed": {
+          "name": "pressed",
+          "description": "Present for toggles: rendered as `aria-pressed`. Leave undefined for plain actions.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
             },
             "defaultValue": {},
             "category": "properties"
@@ -119,7 +187,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type IconActionButtonProps = {\n  onclick: (e: MouseEvent) => void;\n  disabled?: boolean = false;\n  title: string;\n  icon: Snippet<[]>;\n  class?: string = \"\";\n  buttonEl?: HTMLButtonElement; // bind:buttonEl={...}\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type IconActionButtonProps = {\n  onclick: (e: MouseEvent) => void;\n  disabled?: boolean = false;\n  title: string;\n  variant?: \"outlined\" | \"ghost\" = \"outlined\";\n  size?: \"md\" | \"sm\" | \"lg\" = \"lg\";\n  /** Present for toggles: rendered as `aria-pressed`. Leave undefined for plain actions. */\n  pressed?: boolean;\n  icon: Snippet<[]>;\n  class?: string = \"\";\n  buttonEl?: HTMLButtonElement; // bind:buttonEl={...}\n}\n```"
     }
   }
 }
