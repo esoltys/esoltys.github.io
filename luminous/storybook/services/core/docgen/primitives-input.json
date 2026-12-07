@@ -146,18 +146,18 @@
           "type": {
             "name": "enum",
             "value": [
-              "md",
-              "sm"
+              "sm",
+              "md"
             ],
             "required": false
           },
           "options": [
-            "md",
-            "sm"
+            "sm",
+            "md"
           ],
           "table": {
             "type": {
-              "summary": "\"md\" | \"sm\""
+              "summary": "\"sm\" | \"md\""
             },
             "defaultValue": {
               "summary": "\"md\""

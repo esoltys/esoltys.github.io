@@ -89,20 +89,20 @@
           "type": {
             "name": "enum",
             "value": [
-              "md",
               "sm",
+              "md",
               "lg"
             ],
             "required": false
           },
           "options": [
-            "md",
             "sm",
+            "md",
             "lg"
           ],
           "table": {
             "type": {
-              "summary": "\"md\" | \"sm\" | \"lg\""
+              "summary": "\"sm\" | \"md\" | \"lg\""
             },
             "defaultValue": {
               "summary": "\"lg\""
@@ -187,7 +187,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type IconActionButtonProps = {\n  onclick: (e: MouseEvent) => void;\n  disabled?: boolean = false;\n  title: string;\n  variant?: \"outlined\" | \"ghost\" = \"outlined\";\n  size?: \"md\" | \"sm\" | \"lg\" = \"lg\";\n  /** Present for toggles: rendered as `aria-pressed`. Leave undefined for plain actions. */\n  pressed?: boolean;\n  icon: Snippet<[]>;\n  class?: string = \"\";\n  buttonEl?: HTMLButtonElement; // bind:buttonEl={...}\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type IconActionButtonProps = {\n  onclick: (e: MouseEvent) => void;\n  disabled?: boolean = false;\n  title: string;\n  variant?: \"outlined\" | \"ghost\" = \"outlined\";\n  size?: \"sm\" | \"md\" | \"lg\" = \"lg\";\n  /** Present for toggles: rendered as `aria-pressed`. Leave undefined for plain actions. */\n  pressed?: boolean;\n  icon: Snippet<[]>;\n  class?: string = \"\";\n  buttonEl?: HTMLButtonElement; // bind:buttonEl={...}\n}\n```"
     }
   }
 }
