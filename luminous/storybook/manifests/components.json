@@ -21,6 +21,48 @@
         "$ref": "../services/core/story-docs/foundations-tokens.json#/components/foundations-tokens"
       }
     },
+    "navigation-appshell": {
+      "id": "navigation-appshell",
+      "name": "AppShell",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-appshell.json#/components/navigation-appshell"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-appshell.json#/components/navigation-appshell"
+      }
+    },
+    "navigation-playerbar": {
+      "id": "navigation-playerbar",
+      "name": "PlayerBar",
+      "description": "The playback bar docked at the bottom of the window: the current song, transport controls, the waveform seek bar, volume and the player menu. Its layout follows the window size, from a compact row in a narrow window to a full bar with the live spectrum in a wide one, and it fills the window edge to edge when the window is too short for anything else.",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-playerbar.json#/components/navigation-playerbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-playerbar.json#/components/navigation-playerbar"
+      }
+    },
+    "navigation-sidebar": {
+      "id": "navigation-sidebar",
+      "name": "Sidebar",
+      "description": "The main navigation: the library views, playlists, radio, devices and pinned items. The parent sets its `width`; below the minimum width it collapses to an icon rail.",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-sidebar.json#/components/navigation-sidebar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-sidebar.json#/components/navigation-sidebar"
+      }
+    },
+    "navigation-waveformseekbar": {
+      "id": "navigation-waveformseekbar",
+      "name": "WaveformSeekBar",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-waveformseekbar.json#/components/navigation-waveformseekbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-waveformseekbar.json#/components/navigation-waveformseekbar"
+      }
+    },
     "primitives-button": {
       "id": "primitives-button",
       "name": "Button",
@@ -516,38 +558,6 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/cards-radiostationrowcard.json#/components/cards-radiostationrowcard"
-      }
-    },
-    "navigation-playerbar": {
-      "id": "navigation-playerbar",
-      "name": "PlayerBar",
-      "description": "The playback bar docked at the bottom of the window: the current song, transport controls, the waveform seek bar, volume and the player menu. Its layout follows the window size, from a compact row in a narrow window to a full bar with the live spectrum in a wide one, and it fills the window edge to edge when the window is too short for anything else.",
-      "docgen": {
-        "$ref": "../services/core/docgen/navigation-playerbar.json#/components/navigation-playerbar"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/navigation-playerbar.json#/components/navigation-playerbar"
-      }
-    },
-    "navigation-sidebar": {
-      "id": "navigation-sidebar",
-      "name": "Sidebar",
-      "description": "The main navigation: the library views, playlists, radio, devices and pinned items. The parent sets its `width`; below the minimum width it collapses to an icon rail.",
-      "docgen": {
-        "$ref": "../services/core/docgen/navigation-sidebar.json#/components/navigation-sidebar"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/navigation-sidebar.json#/components/navigation-sidebar"
-      }
-    },
-    "navigation-waveformseekbar": {
-      "id": "navigation-waveformseekbar",
-      "name": "WaveformSeekBar",
-      "docgen": {
-        "$ref": "../services/core/docgen/navigation-waveformseekbar.json#/components/navigation-waveformseekbar"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/navigation-waveformseekbar.json#/components/navigation-waveformseekbar"
       }
     }
   },

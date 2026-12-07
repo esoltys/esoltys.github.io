@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{ft as t,o as n,pt as r}from"./iframe-Dv3X0jRS.js";async function i(){return r(`plugin:app|version`)}var a;function o(){return(o=e((()=>{t(),n(),(function(e){e.Nsis=`nsis`,e.Msi=`msi`,e.Deb=`deb`,e.Rpm=`rpm`,e.AppImage=`appimage`,e.Pacman=`pacman`,e.App=`app`})(a||={})})))()}o();export{i as getVersion};

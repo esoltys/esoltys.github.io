@@ -1,0 +1,75 @@
+{
+  "components": {
+    "navigation-appshell": {
+      "id": "navigation-appshell",
+      "name": "AppShell",
+      "path": "./src/lib/components/AppShell.stories.svelte",
+      "stories": {
+        "navigation-appshell--wide": {
+          "id": "navigation-appshell--wide",
+          "name": "Wide",
+          "description": "Full desktop window (>= 1100px): expanded sidebar, right panel, and PlayerBar with live spectrum.",
+          "snippet": "<script>\n  import AppShell from './AppShell.svelte';\n  import HomeView from './HomeView.svelte';\n</script>\n\n<AppShell>\n  <HomeView />\n</AppShell>",
+          "template": [
+            "<script>\n  import AppShell from './AppShell.svelte';\n  import HomeView from './HomeView.svelte';\n</script>\n\n<AppShell>\n  <HomeView />\n</AppShell>"
+          ]
+        },
+        "navigation-appshell--expanded": {
+          "id": "navigation-appshell--expanded",
+          "name": "Expanded",
+          "description": "Expanded sidebar (1024-1099px): right panel visible, PlayerBar drops live spectrum.",
+          "snippet": "<script>\n  import AppShell from './AppShell.svelte';\n  import HomeView from './HomeView.svelte';\n</script>\n\n<AppShell>\n  <HomeView />\n</AppShell>",
+          "template": [
+            "<script>\n  import AppShell from './AppShell.svelte';\n  import HomeView from './HomeView.svelte';\n</script>\n\n<AppShell>\n  <HomeView />\n</AppShell>"
+          ]
+        },
+        "navigation-appshell--medium": {
+          "id": "navigation-appshell--medium",
+          "name": "Medium",
+          "description": "Medium window (768-1023px): sidebar auto-collapses to its 64px icon rail, right panel stays visible.",
+          "snippet": "<script>\n  import AppShell from './AppShell.svelte';\n  import HomeView from './HomeView.svelte';\n</script>\n\n<AppShell>\n  <HomeView />\n</AppShell>",
+          "template": [
+            "<script>\n  import AppShell from './AppShell.svelte';\n  import HomeView from './HomeView.svelte';\n</script>\n\n<AppShell>\n  <HomeView />\n</AppShell>"
+          ]
+        },
+        "navigation-appshell--compact": {
+          "id": "navigation-appshell--compact",
+          "name": "Compact",
+          "description": "Compact window (640-767px): collapsed sidebar, right panel auto-hides, PlayerBar drops shuffle/repeat.",
+          "snippet": "<script>\n  import AppShell from './AppShell.svelte';\n  import HomeView from './HomeView.svelte';\n</script>\n\n<AppShell>\n  <HomeView />\n</AppShell>",
+          "template": [
+            "<script>\n  import AppShell from './AppShell.svelte';\n  import HomeView from './HomeView.svelte';\n</script>\n\n<AppShell>\n  <HomeView />\n</AppShell>"
+          ]
+        },
+        "navigation-appshell--narrow": {
+          "id": "navigation-appshell--narrow",
+          "name": "Narrow",
+          "description": "Narrow window (< 640px): forced Immersive Mode with compact PlayerBar.",
+          "snippet": "<script>\n  import AppShell from './AppShell.svelte';\n  import HomeView from './HomeView.svelte';\n</script>\n\n<AppShell>\n  <HomeView />\n</AppShell>",
+          "template": [
+            "<script>\n  import AppShell from './AppShell.svelte';\n  import HomeView from './HomeView.svelte';\n</script>\n\n<AppShell>\n  <HomeView />\n</AppShell>"
+          ]
+        },
+        "navigation-appshell--short-playbar-only": {
+          "id": "navigation-appshell--short-playbar-only",
+          "name": "Short (playbar only)",
+          "description": "Short window (< 160px tall): playbar-only mode fills the window edge-to-edge.",
+          "snippet": "<script>\n  import AppShell from './AppShell.svelte';\n  import HomeView from './HomeView.svelte';\n</script>\n\n<AppShell>\n  <HomeView />\n</AppShell>",
+          "template": [
+            "<script>\n  import AppShell from './AppShell.svelte';\n  import HomeView from './HomeView.svelte';\n</script>\n\n<AppShell>\n  <HomeView />\n</AppShell>"
+          ]
+        },
+        "navigation-appshell--miniplayer": {
+          "id": "navigation-appshell--miniplayer",
+          "name": "Miniplayer",
+          "description": "Miniplayer mode: compact floating player window (300x360).",
+          "snippet": "<script>\n  import AppShell from './AppShell.svelte';\n  import HomeView from './HomeView.svelte';\n</script>\n\n<AppShell>\n  <HomeView />\n</AppShell>",
+          "template": [
+            "<script>\n  import AppShell from './AppShell.svelte';\n  import HomeView from './HomeView.svelte';\n</script>\n\n<AppShell>\n  <HomeView />\n</AppShell>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

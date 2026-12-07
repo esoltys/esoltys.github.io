@@ -1,0 +1,56 @@
+{
+  "components": {
+    "navigation-appshell": {
+      "id": "navigation-appshell",
+      "name": "AppShell",
+      "path": "./src/lib/components/AppShell.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Main route content rendered inside `<main>`.",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "shortcutsModalOpen": {
+          "name": "shortcutsModalOpen",
+          "description": "Controls the keyboard shortcuts modal.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties",
+            "jsDocTags": {
+              "bindable": [
+                ""
+              ]
+            }
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type AppShellProps = {\n  /** Main route content rendered inside `<main>`. */\n  children: Snippet<[]>;\n  /** Controls the keyboard shortcuts modal. */\n  shortcutsModalOpen?: boolean = false; // bind:shortcutsModalOpen={...}\n}\n```"
+    }
+  }
+}

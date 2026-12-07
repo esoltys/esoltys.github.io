@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";function t(e){return typeof getComputedStyle<`u`&&getComputedStyle(e).direction===`rtl`}function n(e,t){switch(e){case`ArrowUp`:return 1;case`ArrowDown`:return-1;case`ArrowRight`:return t?-1:1;case`ArrowLeft`:return t?1:-1;default:return 0}}function r(){return(r=e((()=>{})))()}export{t as n,n as r,r as t};
