@@ -727,6 +727,13 @@ a:focus-visible {
 
 .featured-album-title a,
 .featured-album-title a:visited,
+.featured-project-title a,
+.featured-project-title a:visited {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
 /* Trademark mark: small and raised without disturbing the line height. */
 .tm {
   font-size: 0.45em;
@@ -734,13 +741,6 @@ a:focus-visible {
   line-height: 0;
   vertical-align: super;
   margin-left: 0.1em;
-}
-
-.featured-project-title a,
-.featured-project-title a:visited {
-  color: inherit;
-  text-decoration: none;
-  transition: color 0.3s ease;
 }
 
 .featured-album-title a:hover,
