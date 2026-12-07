@@ -143,7 +143,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type LinkButtonProps = {\n  onclick: (e: MouseEvent) => void;\n  tone?: LinkButtonTone = \"plain\";\n  icon?: Snippet<[]>;\n  iconPosition?: \"start\" | \"end\" = \"start\";\n  title?: string;\n  class?: string = \"\";\n  children: Snippet<[]>;\n} & Omit<HTMLButtonAttributes, \"type\" | \"children\" | \"onclick\" | \"class\">\n```"
+      "apiDescription": "## Props\n\n```\nexport type LinkButtonProps = {\n  onclick: (e: MouseEvent) => void;\n  tone?: LinkButtonTone = \"plain\";\n  icon?: Snippet<[]>;\n  iconPosition?: \"start\" | \"end\" = \"start\";\n  title?: string;\n  class?: string = \"\";\n  children: Snippet<[]>;\n} & Omit<HTMLButtonAttributes, \"type\" | \"class\" | \"children\" | \"onclick\">\n```"
     }
   }
 }

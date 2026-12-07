@@ -1,0 +1,382 @@
+{
+  "components": {
+    "primitives-textarea": {
+      "id": "primitives-textarea",
+      "name": "Textarea",
+      "path": "./src/lib/components/Textarea.stories.svelte",
+      "stories": {
+        "primitives-textarea--empty": {
+          "id": "primitives-textarea--empty",
+          "name": "Empty",
+          "snippet": "<script>\n  import Textarea from './Textarea.svelte';\n</script>\n\n<Textarea\n  placeholder=\"Write liner notes or a bio...\"\n  value=\"\"\n  size=\"md\"\n  surface=\"main\"\n  rows={4}\n  mono={false}\n  resize=\"none\"\n  disabled={false}\n/>",
+          "template": [
+            "<script>\n  import Textarea from './Textarea.svelte';\n</script>\n\n<Textarea",
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"Write liner notes or a bio...\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n  value=\"\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "surface",
+              "text": "\n  surface=\"main\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "rows",
+              "text": "\n  rows={4}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "mono",
+              "text": "\n  mono={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "resize",
+              "text": "\n  resize=\"none\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "placeholder",
+                "value",
+                "size",
+                "surface",
+                "rows",
+                "mono",
+                "resize",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-textarea--with-value": {
+          "id": "primitives-textarea--with-value",
+          "name": "With value",
+          "snippet": "<script>\n  import Textarea from './Textarea.svelte';\n</script>\n\n<Textarea\n  placeholder=\"Write liner notes or a bio...\"\n  value=\"Recorded at Ocean Way Studios, 2007.\"\n  size=\"md\"\n  surface=\"main\"\n  rows={4}\n  mono={false}\n  resize=\"none\"\n  disabled={false}\n/>",
+          "template": [
+            "<script>\n  import Textarea from './Textarea.svelte';\n</script>\n\n<Textarea",
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"Write liner notes or a bio...\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n  value=\"Recorded at Ocean Way Studios, 2007.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "surface",
+              "text": "\n  surface=\"main\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "rows",
+              "text": "\n  rows={4}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "mono",
+              "text": "\n  mono={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "resize",
+              "text": "\n  resize=\"none\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "placeholder",
+                "value",
+                "size",
+                "surface",
+                "rows",
+                "mono",
+                "resize",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-textarea--monospace": {
+          "id": "primitives-textarea--monospace",
+          "name": "Monospace",
+          "snippet": "<script>\n  import Textarea from './Textarea.svelte';\n</script>\n\n<Textarea\n  placeholder=\"Write liner notes or a bio...\"\n  value={\"Preamp: -6.2 dB\\nFilter 1: ON PK Fc 105 Hz Gain -4.5 dB Q 1.41\"}\n  size=\"md\"\n  surface=\"main\"\n  rows={5}\n  mono\n  resize=\"y\"\n  disabled={false}\n/>",
+          "template": [
+            "<script>\n  import Textarea from './Textarea.svelte';\n</script>\n\n<Textarea",
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"Write liner notes or a bio...\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n  value={\"Preamp: -6.2 dB\\nFilter 1: ON PK Fc 105 Hz Gain -4.5 dB Q 1.41\"}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "surface",
+              "text": "\n  surface=\"main\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "rows",
+              "text": "\n  rows={5}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "mono",
+              "text": "\n  mono",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "resize",
+              "text": "\n  resize=\"y\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "placeholder",
+                "value",
+                "size",
+                "surface",
+                "rows",
+                "mono",
+                "resize",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-textarea--small-sidebar": {
+          "id": "primitives-textarea--small-sidebar",
+          "name": "Small sidebar",
+          "snippet": "<script>\n  import Textarea from './Textarea.svelte';\n</script>\n\n<Textarea\n  placeholder=\"Write liner notes or a bio...\"\n  value=\"\"\n  size=\"sm\"\n  surface=\"sidebar\"\n  rows={3}\n  mono={false}\n  resize=\"none\"\n  disabled={false}\n/>",
+          "template": [
+            "<script>\n  import Textarea from './Textarea.svelte';\n</script>\n\n<Textarea",
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"Write liner notes or a bio...\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n  value=\"\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "surface",
+              "text": "\n  surface=\"sidebar\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "rows",
+              "text": "\n  rows={3}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "mono",
+              "text": "\n  mono={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "resize",
+              "text": "\n  resize=\"none\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "placeholder",
+                "value",
+                "size",
+                "surface",
+                "rows",
+                "mono",
+                "resize",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-textarea--disabled": {
+          "id": "primitives-textarea--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import Textarea from './Textarea.svelte';\n</script>\n\n<Textarea\n  placeholder=\"Write liner notes or a bio...\"\n  value=\"Read-only notes\"\n  size=\"md\"\n  surface=\"main\"\n  rows={4}\n  mono={false}\n  resize=\"none\"\n  disabled\n/>",
+          "template": [
+            "<script>\n  import Textarea from './Textarea.svelte';\n</script>\n\n<Textarea",
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"Write liner notes or a bio...\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n  value=\"Read-only notes\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "surface",
+              "text": "\n  surface=\"main\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "rows",
+              "text": "\n  rows={4}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "mono",
+              "text": "\n  mono={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "resize",
+              "text": "\n  resize=\"none\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "placeholder",
+                "value",
+                "size",
+                "surface",
+                "rows",
+                "mono",
+                "resize",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

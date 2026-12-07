@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">53 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">53/53 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/53 without API description</a><span class="filter-pill ok" aria-disabled="true">201 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">34/201 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">54 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">54/54 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/54 without API description</a><span class="filter-pill ok" aria-disabled="true">207 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">34/207 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -1652,7 +1652,7 @@ export type ArtistRowCardProps = {
 ```
 export type AutoPlaylistCardProps = {
   label: string;
-  kind: &quot;favourites&quot; | &quot;recently_added&quot; | &quot;most_played&quot; | &quot;history&quot; | &quot;genre&quot; | &quot;decade&quot; | &quot;bpm&quot; | &quot;artist_tag&quot; | &quot;missing_metadata&quot; | &quot;missing_musicbrainz&quot; | &quot;daypart&quot; | &quot;language&quot; | &quot;country&quot;;
+  kind: &quot;country&quot; | &quot;language&quot; | &quot;favourites&quot; | &quot;recently_added&quot; | &quot;most_played&quot; | &quot;history&quot; | &quot;genre&quot; | &quot;decade&quot; | &quot;bpm&quot; | &quot;artist_tag&quot; | &quot;missing_metadata&quot; | &quot;missing_musicbrainz&quot; | &quot;daypart&quot;;
   selector?: string;
   /** For materialized kinds: the backing playlist row id (refreshed at most every 24h). */
   playlistId?: number;
@@ -1828,7 +1828,7 @@ export type AutoPlaylistCardProps = {
 ```
 export type AutoPlaylistRowCardProps = {
   label: string;
-  kind: &quot;favourites&quot; | &quot;recently_added&quot; | &quot;most_played&quot; | &quot;history&quot; | &quot;genre&quot; | &quot;decade&quot; | &quot;bpm&quot; | &quot;artist_tag&quot; | &quot;missing_metadata&quot; | &quot;missing_musicbrainz&quot; | &quot;daypart&quot; | &quot;language&quot; | &quot;country&quot;;
+  kind: &quot;country&quot; | &quot;language&quot; | &quot;favourites&quot; | &quot;recently_added&quot; | &quot;most_played&quot; | &quot;history&quot; | &quot;genre&quot; | &quot;decade&quot; | &quot;bpm&quot; | &quot;artist_tag&quot; | &quot;missing_metadata&quot; | &quot;missing_musicbrainz&quot; | &quot;daypart&quot;;
   selector?: string;
   playlistId?: number;
   updated?: number;
@@ -4169,14 +4169,14 @@ export type InlineMessageProps = {
       <div class="badges">
         <label for="c-21-primitives-input-props" class="badge ok as-toggle">API description</label>
         <label for="c-21-primitives-input-info" class="badge info as-toggle">1 info</label>
-        <label for="c-21-primitives-input-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-21-primitives-input-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
     </div>
     <div class="meta" title="./src/lib/components/Input.stories.svelte">primitives-input · ./src/lib/components/Input.stories.svelte</div>
     
-    <div class="hint">The app&#39;s standard text field. `size` sets its scale and `surface` matches the background it sits on (main view or sidebar). It owns the focus border and the disabled look.</div>
+    <div class="hint">The app&#39;s standard text field. `size` sets its scale and `surface` matches the background it sits on (main view or sidebar). It owns the focus border, disabled look, and optional `leading`/`trailing` icon or action slots.</div>
     
   </div>
 
@@ -4211,23 +4211,21 @@ export type InlineMessageProps = {
 export type InputProps = {
   value?: string | number | null = &quot;&quot;; // bind:value={...}
   type?: string = &quot;text&quot;;
-  id?: string;
-  name?: string;
-  placeholder?: string;
-  disabled?: boolean = false;
-  required?: boolean = false;
   size?: InputSize = &quot;md&quot;;
   surface?: InputSurface = &quot;main&quot;;
   /** Rounds the field fully, matching the rounded-full buttons in compact toolbars. */
   pill?: boolean = false;
   autofocus?: boolean = false;
+  /** Optional decorative icon placed at the inline-start edge inside the field. */
+  leading?: Snippet&lt;[]&gt;;
+  /** Optional icon or interactive button placed at the inline-end edge inside the field. */
+  trailing?: Snippet&lt;[]&gt;;
   class?: string = &quot;&quot;;
   style?: string;
-  oninput?: (e: Event &amp; { currentTarget: HTMLInputElement; }) =&gt; void;
-  onchange?: (e: Event &amp; { currentTarget: HTMLInputElement; }) =&gt; void;
-  onkeydown?: (e: KeyboardEvent &amp; { currentTarget: HTMLInputElement; }) =&gt; void;
-  onfocus?: (e: FocusEvent &amp; { currentTarget: HTMLInputElement; }) =&gt; void;
-}
+} &amp; Omit&lt;
+    HTMLInputAttributes,
+    &quot;value&quot; | &quot;type&quot; | &quot;size&quot; | &quot;class&quot; | &quot;style&quot; | &quot;files&quot;
+  &gt;
 ```</code></pre>
           </div>
         </div>
@@ -4304,6 +4302,40 @@ export type InputProps = {
   disabled={false}
   pill
 /&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">With icons</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import Input from &#39;./Input.svelte&#39;;
+  import { MagnifyingGlassIcon as Search } from &#39;phosphor-svelte&#39;;
+  import X from &#39;./XIcon.svelte&#39;;
+&lt;/script&gt;
+
+&lt;Input
+  size=&quot;md&quot;
+  disabled={false}
+  value=&quot;Radio Paradise&quot;
+  placeholder=&quot;Search stations&quot;
+&gt;
+  {#snippet leading()}
+    &lt;Search class=&quot;w-4 h-4&quot; /&gt;
+  {/snippet}
+  {#snippet trailing()}
+    &lt;button
+      type=&quot;button&quot;
+      aria-label=&quot;Clear search&quot;
+      class=&quot;w-6 h-6 inline-flex items-center justify-center rounded-full text-brand-text-secondary hover:text-brand-text-primary transition-colors&quot;
+    &gt;
+      &lt;X class=&quot;w-3.5 h-3.5&quot; /&gt;
+    &lt;/button&gt;
+  {/snippet}
+&lt;/Input&gt;</code></pre>
               
             </div>
             <div class="note ok">
@@ -4808,7 +4840,7 @@ export type LinkButtonProps = {
   title?: string;
   class?: string = &quot;&quot;;
   children: Snippet&lt;[]&gt;;
-} &amp; Omit&lt;HTMLButtonAttributes, &quot;type&quot; | &quot;children&quot; | &quot;onclick&quot; | &quot;class&quot;&gt;
+} &amp; Omit&lt;HTMLButtonAttributes, &quot;type&quot; | &quot;class&quot; | &quot;children&quot; | &quot;onclick&quot;&gt;
 ```</code></pre>
           </div>
         </div>
@@ -8309,6 +8341,204 @@ export type TabsProps&lt;T extends string&gt; = {
   </div>
 </article>
 <article
+  id="primitives-textarea"
+  class="card 
+  no-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="Textarea">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> Textarea</h2>
+      <div class="badges">
+        <label for="c-45-primitives-textarea-props" class="badge ok as-toggle">API description</label>
+        <label for="c-45-primitives-textarea-info" class="badge info as-toggle">1 info</label>
+        <label for="c-45-primitives-textarea-stories" class="badge ok as-toggle">5 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/lib/components/Textarea.stories.svelte">primitives-textarea · ./src/lib/components/Textarea.stories.svelte</div>
+    
+    <div class="hint">The app&#39;s standard multi-line text field. Mirrors `Input`&#39;s `size` and `surface` props, with optional `mono` typography and `resize` control.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  <input id="c-45-primitives-textarea-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-45-primitives-textarea-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-45-primitives-textarea-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { Textarea } from &#39;my-design-system&#39;;</div>
+    </div>
+        </div>
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">API description</span>
+              <span class="badge ok">svelte</span>
+            </div>
+            <pre><code>## Props
+
+```
+export type TextareaProps = {
+  value?: string | null = &quot;&quot;; // bind:value={...}
+  size?: InputSize = &quot;md&quot;;
+  surface?: InputSurface = &quot;main&quot;;
+  rows?: number;
+  mono?: boolean = false;
+  resize?: TextareaResize = &quot;none&quot;;
+  autofocus?: boolean = false;
+  class?: string = &quot;&quot;;
+  style?: string;
+} &amp; Omit&lt;HTMLTextareaAttributes, &quot;value&quot; | &quot;class&quot; | &quot;style&quot; | &quot;rows&quot;&gt;
+```</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Empty</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import Textarea from &#39;./Textarea.svelte&#39;;
+&lt;/script&gt;
+
+&lt;Textarea
+  placeholder=&quot;Write liner notes or a bio...&quot;
+  value=&quot;&quot;
+  size=&quot;md&quot;
+  surface=&quot;main&quot;
+  rows={4}
+  mono={false}
+  resize=&quot;none&quot;
+  disabled={false}
+/&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">With value</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import Textarea from &#39;./Textarea.svelte&#39;;
+&lt;/script&gt;
+
+&lt;Textarea
+  placeholder=&quot;Write liner notes or a bio...&quot;
+  value=&quot;Recorded at Ocean Way Studios, 2007.&quot;
+  size=&quot;md&quot;
+  surface=&quot;main&quot;
+  rows={4}
+  mono={false}
+  resize=&quot;none&quot;
+  disabled={false}
+/&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Monospace</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import Textarea from &#39;./Textarea.svelte&#39;;
+&lt;/script&gt;
+
+&lt;Textarea
+  placeholder=&quot;Write liner notes or a bio...&quot;
+  value={&quot;Preamp: -6.2 dB\nFilter 1: ON PK Fc 105 Hz Gain -4.5 dB Q 1.41&quot;}
+  size=&quot;md&quot;
+  surface=&quot;main&quot;
+  rows={5}
+  mono
+  resize=&quot;y&quot;
+  disabled={false}
+/&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Small sidebar</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import Textarea from &#39;./Textarea.svelte&#39;;
+&lt;/script&gt;
+
+&lt;Textarea
+  placeholder=&quot;Write liner notes or a bio...&quot;
+  value=&quot;&quot;
+  size=&quot;sm&quot;
+  surface=&quot;sidebar&quot;
+  rows={3}
+  mono={false}
+  resize=&quot;none&quot;
+  disabled={false}
+/&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Disabled</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import Textarea from &#39;./Textarea.svelte&#39;;
+&lt;/script&gt;
+
+&lt;Textarea
+  placeholder=&quot;Write liner notes or a bio...&quot;
+  value=&quot;Read-only notes&quot;
+  size=&quot;md&quot;
+  surface=&quot;main&quot;
+  rows={4}
+  mono={false}
+  resize=&quot;none&quot;
+  disabled
+/&gt;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
   id="foundations-theme"
   class="card 
   no-error
@@ -8324,8 +8554,8 @@ export type TabsProps&lt;T extends string&gt; = {
       <h2><span class="status-dot dot-ok"></span> ThemeContrastPanel</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-45-foundations-theme-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-45-foundations-theme-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-46-foundations-theme-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-46-foundations-theme-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -8338,8 +8568,8 @@ export type TabsProps&lt;T extends string&gt; = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-45-foundations-theme-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-45-foundations-theme-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-46-foundations-theme-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-46-foundations-theme-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -8401,9 +8631,9 @@ export type TabsProps&lt;T extends string&gt; = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TickedRangeSlider</h2>
       <div class="badges">
-        <label for="c-46-primitives-tickedrangeslider-props" class="badge ok as-toggle">API description</label>
-        <label for="c-46-primitives-tickedrangeslider-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-46-primitives-tickedrangeslider-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
+        <label for="c-47-primitives-tickedrangeslider-props" class="badge ok as-toggle">API description</label>
+        <label for="c-47-primitives-tickedrangeslider-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-47-primitives-tickedrangeslider-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
         
         
       </div>
@@ -8416,11 +8646,11 @@ export type TabsProps&lt;T extends string&gt; = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-46-primitives-tickedrangeslider-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-46-primitives-tickedrangeslider-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-47-primitives-tickedrangeslider-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-47-primitives-tickedrangeslider-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-46-primitives-tickedrangeslider-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-47-primitives-tickedrangeslider-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -8590,8 +8820,8 @@ export type TickedRangeSliderProps = {
       <h2><span class="status-dot dot-ok"></span> Toast</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-47-primitives-toast-info" class="badge info as-toggle">1 info</label>
-        <label for="c-47-primitives-toast-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-48-primitives-toast-info" class="badge info as-toggle">1 info</label>
+        <label for="c-48-primitives-toast-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -8604,8 +8834,8 @@ export type TickedRangeSliderProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-47-primitives-toast-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-47-primitives-toast-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-48-primitives-toast-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-48-primitives-toast-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -8765,9 +8995,9 @@ export type TickedRangeSliderProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Toggle</h2>
       <div class="badges">
-        <label for="c-48-primitives-toggle-props" class="badge ok as-toggle">API description</label>
-        <label for="c-48-primitives-toggle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-48-primitives-toggle-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-49-primitives-toggle-props" class="badge ok as-toggle">API description</label>
+        <label for="c-49-primitives-toggle-info" class="badge info as-toggle">1 info</label>
+        <label for="c-49-primitives-toggle-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -8780,11 +9010,11 @@ export type TickedRangeSliderProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-48-primitives-toggle-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-48-primitives-toggle-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-49-primitives-toggle-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-49-primitives-toggle-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-48-primitives-toggle-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-49-primitives-toggle-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -8946,9 +9176,9 @@ export type ToggleProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ToggleChip</h2>
       <div class="badges">
-        <label for="c-49-primitives-togglechip-props" class="badge ok as-toggle">API description</label>
-        <label for="c-49-primitives-togglechip-info" class="badge info as-toggle">1 info</label>
-        <label for="c-49-primitives-togglechip-stories" class="badge ok as-toggle">6 stories · 5 incomplete</label>
+        <label for="c-50-primitives-togglechip-props" class="badge ok as-toggle">API description</label>
+        <label for="c-50-primitives-togglechip-info" class="badge info as-toggle">1 info</label>
+        <label for="c-50-primitives-togglechip-stories" class="badge ok as-toggle">6 stories · 5 incomplete</label>
         
         
       </div>
@@ -8963,11 +9193,11 @@ export type ToggleProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-49-primitives-togglechip-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-49-primitives-togglechip-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-50-primitives-togglechip-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-50-primitives-togglechip-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-49-primitives-togglechip-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-50-primitives-togglechip-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -9198,8 +9428,8 @@ export type ToggleChipProps = {
       <h2><span class="status-dot dot-ok"></span> TokensPanel</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-50-foundations-tokens-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-50-foundations-tokens-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-51-foundations-tokens-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-51-foundations-tokens-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -9212,8 +9442,8 @@ export type ToggleChipProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-50-foundations-tokens-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-50-foundations-tokens-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-51-foundations-tokens-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-51-foundations-tokens-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -9275,9 +9505,9 @@ export type ToggleChipProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ViewModeToggle</h2>
       <div class="badges">
-        <label for="c-51-primitives-viewmodetoggle-props" class="badge ok as-toggle">API description</label>
-        <label for="c-51-primitives-viewmodetoggle-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-51-primitives-viewmodetoggle-stories" class="badge ok as-toggle">2 stories · 2 incomplete</label>
+        <label for="c-52-primitives-viewmodetoggle-props" class="badge ok as-toggle">API description</label>
+        <label for="c-52-primitives-viewmodetoggle-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-52-primitives-viewmodetoggle-stories" class="badge ok as-toggle">2 stories · 2 incomplete</label>
         
         
       </div>
@@ -9290,11 +9520,11 @@ export type ToggleChipProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-51-primitives-viewmodetoggle-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-51-primitives-viewmodetoggle-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-52-primitives-viewmodetoggle-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-52-primitives-viewmodetoggle-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-51-primitives-viewmodetoggle-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-52-primitives-viewmodetoggle-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -9402,8 +9632,8 @@ export type ViewModeToggleProps = {
       <h2><span class="status-dot dot-ok"></span> WaveformSeekBar</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-52-navigation-waveformseekbar-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-52-navigation-waveformseekbar-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-53-navigation-waveformseekbar-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-53-navigation-waveformseekbar-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -9416,8 +9646,8 @@ export type ViewModeToggleProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-52-navigation-waveformseekbar-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-52-navigation-waveformseekbar-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-53-navigation-waveformseekbar-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-53-navigation-waveformseekbar-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   

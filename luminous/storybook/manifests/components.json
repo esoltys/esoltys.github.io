@@ -193,7 +193,7 @@
     "primitives-input": {
       "id": "primitives-input",
       "name": "Input",
-      "description": "The app's standard text field. `size` sets its scale and `surface` matches the background it sits on (main view or sidebar). It owns the focus border and the disabled look.",
+      "description": "The app's standard text field. `size` sets its scale and `surface` matches the background it sits on (main view or sidebar). It owns the focus border, disabled look, and optional `leading`/`trailing` icon or action slots.",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-input.json#/components/primitives-input"
       },
@@ -357,6 +357,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/primitives-tabs.json#/components/primitives-tabs"
+      }
+    },
+    "primitives-textarea": {
+      "id": "primitives-textarea",
+      "name": "Textarea",
+      "description": "The app's standard multi-line text field. Mirrors `Input`'s `size` and `surface` props, with optional `mono` typography and `resize` control.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-textarea.json#/components/primitives-textarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-textarea.json#/components/primitives-textarea"
       }
     },
     "primitives-tickedrangeslider": {

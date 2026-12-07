@@ -1,0 +1,31 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{n as t,t as n}from"./runtime-BBPpYFU7.js";import{At as r,B as i,C as a,Dn as o,Dt as s,E as c,Et as l,Gt as u,Ht as d,J as f,Jt as p,Mt as m,Nt as h,O as g,R as ee,Rt as _,Tt as v,Vt as y,Wt as b,_n as x,dn as S,jt as te,ot as ne,pn as C,qt as re,rn as w,rt as T,ut as E,vn as D,vt as ie,wn as O,x as k,xt as A,z as j,zt as M}from"./chunk-VAS652SN-B0tPWUwQ.js";import{t as N}from"./legacy-H2ZE6CHP.js";import{i as P,n as F,r as I,t as L}from"./create-runtime-stories-B1QdlfdD.js";import{t as ae}from"./radioKeydown-DPBPbbuL.js";import{n as R,t as oe}from"./storyArgs-C5AEKO4Y.js";function z(e,t){let n=r();D(t,!0);let s=a(t,`value`,15),c=a(t,`variant`,3,`list`),m=a(t,`disabled`,3,!1),_=a(t,`class`,3,``),S=C(()=>t.name??`radio-group-${n}`),O=re([]),k=C(()=>{let e=t.options.findIndex(e=>e.value===s()&&!m()&&!e.disabled);return e>=0?e:t.options.findIndex(e=>!m()&&!e.disabled)});function M(e){s(e),t.onchange?.(e)}function N(e,n){return t.optionClass?typeof t.optionClass==`function`?t.optionClass(e,n):t.optionClass:``}function P(e,n){ae(e,n,t.options,m(),M,e=>O[e]?.focus())}var F=l(),I=d(F),L=e=>{var n=V();T(n,23,()=>t.options,e=>String(e.value),(e,n,r)=>{let i=C(()=>s()===p(n).value),a=C(()=>m()||!!p(n).disabled);var c=B(),u=y(c),ee=e=>{var r=l(),o=d(r);ie(o,()=>t.option,()=>p(n),()=>({selected:p(i),disabled:p(a)})),v(e,r)},_=e=>{var t=te();w(()=>A(t,p(n).label)),v(e,t)};E(u,e=>{t.option?e(ee):e(_,-1)}),o(c),g(c,(e,t)=>O[t]=e,e=>O?.[e],()=>[p(r)]),w(e=>{j(c,`aria-checked`,p(i)),c.disabled=p(a),j(c,`tabindex`,p(r)===p(k)?0:-1),f(c,1,`focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50 ${t.option?``:`px-3 py-1 rounded-md text-xs font-semibold transition-colors disabled:opacity-50 disabled:cursor-not-allowed ${p(i)?`bg-brand-accent/20 text-brand-text-primary`:`text-brand-text-secondary hover:text-brand-text-primary`}`} ${e??``}`)},[()=>N(p(n),{selected:p(i),disabled:p(a)})]),h(`click`,c,()=>M(p(n).value)),h(`keydown`,c,e=>P(e,p(r))),v(e,c)}),o(n),w(e=>{j(n,`aria-label`,t.ariaLabel),j(n,`aria-labelledby`,t.ariaLabelledby),f(n,1,e)},[()=>ne(t.option?_():`${/\b(?:inline-)?(?:grid|flex)\b/.test(_())?``:`inline-flex`} rounded-lg bg-brand-main/60 border border-brand-border/40 p-0.5 ${_()}`)]),v(e,n)},R=e=>{var n=V();T(n,21,()=>t.options,e=>String(e.value),(e,t)=>{let n=C(()=>s()===p(t).value),r=C(()=>m()||!!p(t).disabled);var a=W(),c=y(a);ee(c);var l=u(c,2),d=y(l),g=b(d,!0),_=u(d,2),x=e=>{var n=H(),r=b(n,!0);w(()=>A(r,p(t).description)),v(e,n)};E(_,e=>{p(t).description&&e(x)}),o(l);var te=u(l,2),ne=e=>{var n=U(),r=b(n,!0);w(()=>A(r,p(t).trailing)),v(e,n)};E(te,e=>{p(t).trailing&&e(ne)}),o(a),w(()=>{f(a,1,`flex ${p(t).description?`items-start`:`items-center`} gap-2 select-none ${p(r)?`opacity-50 cursor-not-allowed`:`cursor-pointer`}`),j(c,`name`,p(S)),i(c,p(n)),c.disabled=p(r),f(c,1,`w-4 h-4 accent-brand-accent shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50 focus-visible:ring-offset-1 focus-visible:ring-offset-brand-main disabled:cursor-not-allowed ${p(t).description?`mt-0.5`:``}`),A(g,p(t).label)}),h(`change`,c,()=>M(p(t).value)),v(e,a)}),o(n),w(()=>{j(n,`aria-label`,t.ariaLabel),j(n,`aria-labelledby`,t.ariaLabelledby),f(n,1,`flex flex-col gap-2 ${_()??``}`)}),v(e,n)};E(I,e=>{t.option||c()===`segmented`?e(L):e(R,-1)}),v(e,F),x()}var B,V,H,U,W;function G(){return(G=e((()=>{M(),_(),k(),B=s(`<button type="button" role="radio"><!></button>`),V=s(`<div role="radiogroup"></div>`),H=s(`<span class="text-xs text-brand-text-secondary leading-relaxed"> </span>`),U=s(`<span class="text-xs text-brand-text-secondary tabular-nums shrink-0"> </span>`),W=s(`<label><input type="radio"/> <span class="flex-1 min-w-0 flex flex-col"><span class="text-sm text-brand-text-primary truncate"> </span> <!></span> <!></label>`),m([`click`,`keydown`,`change`])})))()}function se(e,t){D(t,!1),c();var n=Q(),r=d(n);Z(r,{name:`List`,get template(){return q},parameters:{__svelteCsf:{rawCode:`<RadioGroup
+  options={args.options}
+  value={args.value}
+  onchange={(v) => {
+    updateArgs(context, { value: v });
+    args.onchange(v);
+  }}
+  ariaLabel={args.ariaLabel}
+  variant={args.variant}
+  disabled={args.disabled}
+/>`}}});var i=u(r,2);{let e=S(()=>({options:Y,value:`internal`,variant:`segmented`,ariaLabel:`Device storage`}));Z(i,{name:`Segmented`,get args(){return p(e)},get template(){return q},parameters:{__svelteCsf:{rawCode:`<RadioGroup
+  options={args.options}
+  value={args.value}
+  onchange={(v) => {
+    updateArgs(context, { value: v });
+    args.onchange(v);
+  }}
+  ariaLabel={args.ariaLabel}
+  variant={args.variant}
+  disabled={args.disabled}
+/>`}}})}var a=u(i,2);Z(a,{name:`Disabled`,args:{disabled:!0},get template(){return q},parameters:{__svelteCsf:{rawCode:`<RadioGroup
+  options={args.options}
+  value={args.value}
+  onchange={(v) => {
+    updateArgs(context, { value: v });
+    args.onchange(v);
+  }}
+  ariaLabel={args.ariaLabel}
+  variant={args.variant}
+  disabled={args.disabled}
+/>`}}}),v(e,n),x()}var K,q,J,Y,X,Z,Q,$,ce,le,ue,de;function fe(){return(fe=e((()=>{n(),M(),_(),N(),I(),G(),oe(),k(),F(),t(),{fn:K}=__STORYBOOK_MODULE_TEST__,q=(e,t=O,n=O)=>{z(e,{get options(){return t().options},get value(){return t().value},onchange:e=>{R(n(),{value:e}),t().onchange(e)},get ariaLabel(){return t().ariaLabel},get variant(){return t().variant},get disabled(){return t().disabled}})},J=[{value:`relative`,label:`Use relative paths`,trailing:`Recommended`},{value:`absolute`,label:`Use absolute paths`}],Y=[{value:`internal`,label:`Internal Storage, 64 GB`},{value:`sd`,label:`SD Card, 256 GB`}],X={title:`Primitives/RadioGroup`,component:z,args:{options:J,value:`relative`,onchange:K(),ariaLabel:`Export path type`,variant:`list`,disabled:!1}},{Story:Z}=P(X),Q=s(`<!> <!> <!>`,1),$=L(se,X),ce=[`List`,`Segmented`,`Disabled`],le={name:`List`,...$.List,tags:[`svelte-csf-v5`]},ue={name:`Segmented`,...$.Segmented,tags:[`svelte-csf-v5`]},de={name:`Disabled`,...$.Disabled,tags:[`svelte-csf-v5`]}})))()}fe();export{de as Disabled,le as List,ue as Segmented,ce as __namedExportsOrder,X as default};

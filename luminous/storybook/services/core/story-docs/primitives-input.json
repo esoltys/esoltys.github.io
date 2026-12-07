@@ -196,6 +196,42 @@
             "\n/>"
           ]
         },
+        "primitives-input--with-icons": {
+          "id": "primitives-input--with-icons",
+          "name": "With icons",
+          "snippet": "<script>\n  import Input from './Input.svelte';\n  import { MagnifyingGlassIcon as Search } from 'phosphor-svelte';\n  import X from './XIcon.svelte';\n</script>\n\n<Input\n  size=\"md\"\n  disabled={false}\n  value=\"Radio Paradise\"\n  placeholder=\"Search stations\"\n>\n  {#snippet leading()}\n    <Search class=\"w-4 h-4\" />\n  {/snippet}\n  {#snippet trailing()}\n    <button\n      type=\"button\"\n      aria-label=\"Clear search\"\n      class=\"w-6 h-6 inline-flex items-center justify-center rounded-full text-brand-text-secondary hover:text-brand-text-primary transition-colors\"\n    >\n      <X class=\"w-3.5 h-3.5\" />\n    </button>\n  {/snippet}\n</Input>",
+          "template": [
+            "<script>\n  import Input from './Input.svelte';\n  import { MagnifyingGlassIcon as Search } from 'phosphor-svelte';\n  import X from './XIcon.svelte';\n</script>\n\n<Input",
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "size",
+                "disabled",
+                "value",
+                "placeholder",
+                "leading",
+                "trailing"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  value=\"Radio Paradise\"\n  placeholder=\"Search stations\"\n>\n  {#snippet leading()}\n    <Search class=\"w-4 h-4\" />\n  {/snippet}\n  {#snippet trailing()}\n    <button\n      type=\"button\"\n      aria-label=\"Clear search\"\n      class=\"w-6 h-6 inline-flex items-center justify-center rounded-full text-brand-text-secondary hover:text-brand-text-primary transition-colors\"\n    >\n      <X class=\"w-3.5 h-3.5\" />\n    </button>\n  {/snippet}\n</Input>"
+          ]
+        },
         "primitives-input--disabled": {
           "id": "primitives-input--disabled",
           "name": "Disabled",

@@ -12,18 +12,18 @@
           "type": {
             "name": "enum",
             "value": [
-              "cards",
-              "rows"
+              "rows",
+              "cards"
             ],
             "required": true
           },
           "options": [
-            "cards",
-            "rows"
+            "rows",
+            "cards"
           ],
           "table": {
             "type": {
-              "summary": "\"cards\" | \"rows\""
+              "summary": "\"rows\" | \"cards\""
             },
             "defaultValue": {},
             "category": "properties"

@@ -29,6 +29,8 @@
           "type": {
             "name": "enum",
             "value": [
+              "country",
+              "language",
               "favourites",
               "recently_added",
               "most_played",
@@ -39,13 +41,13 @@
               "artist_tag",
               "missing_metadata",
               "missing_musicbrainz",
-              "daypart",
-              "language",
-              "country"
+              "daypart"
             ],
             "required": true
           },
           "options": [
+            "country",
+            "language",
             "favourites",
             "recently_added",
             "most_played",
@@ -56,13 +58,11 @@
             "artist_tag",
             "missing_metadata",
             "missing_musicbrainz",
-            "daypart",
-            "language",
-            "country"
+            "daypart"
           ],
           "table": {
             "type": {
-              "summary": "\"favourites\" | \"recently_added\" | \"most_played\" | \"history\" | \"genre\" | \"decade\" | \"bpm\" | \"artist_tag\" | \"missing_metadata\" | \"missing_musicbrainz\" | \"daypart\" | \"language\" | \"country\""
+              "summary": "\"country\" | \"language\" | \"favourites\" | \"recently_added\" | \"most_played\" | \"history\" | \"genre\" | \"decade\" | \"bpm\" | \"artist_tag\" | \"missing_metadata\" | \"missing_musicbrainz\" | \"daypart\""
             },
             "defaultValue": {},
             "category": "properties"
@@ -169,7 +169,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type AutoPlaylistRowCardProps = {\n  label: string;\n  kind: \"favourites\" | \"recently_added\" | \"most_played\" | \"history\" | \"genre\" | \"decade\" | \"bpm\" | \"artist_tag\" | \"missing_metadata\" | \"missing_musicbrainz\" | \"daypart\" | \"language\" | \"country\";\n  selector?: string;\n  playlistId?: number;\n  updated?: number;\n  trackCount: number;\n  onClick: () => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type AutoPlaylistRowCardProps = {\n  label: string;\n  kind: \"country\" | \"language\" | \"favourites\" | \"recently_added\" | \"most_played\" | \"history\" | \"genre\" | \"decade\" | \"bpm\" | \"artist_tag\" | \"missing_metadata\" | \"missing_musicbrainz\" | \"daypart\";\n  selector?: string;\n  playlistId?: number;\n  updated?: number;\n  trackCount: number;\n  onClick: () => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n}\n```"
     }
   }
 }
