@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">54 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">54/54 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/54 without API description</a><span class="filter-pill ok" aria-disabled="true">210 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">34/210 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">54 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">54/54 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/54 without API description</a><span class="filter-pill ok" aria-disabled="true">210 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">34/210 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -9780,7 +9780,66 @@ export type ViewModeToggleProps = {
 </article>
     </div>
     
+    <h2 class="section-title">Unattached Docs</h2>
+    <div class="grid" role="list">
+      
+<article
+  class="card is-doc no-doc-error"
+  role="listitem"
+  aria-label="Docs">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> Introduction</h2>
+      <div class="badges">
+        
+        <label for="doc-0-introduction-docs-content" class="badge ok as-toggle">view content</label>
+      </div>
+    </div>
+    <div class="meta" title="./.storybook/Introduction.mdx">introduction--docs · ./.storybook/Introduction.mdx</div>
+    <div># Luminous Music Player — Component Library Welcome to the interactive component library f...</div>
+  </div>
+
+  <!-- Hidden toggles must be siblings BEFORE .panels -->
+  
+  <input id="doc-0-introduction-docs-content" class="tg tg-content" type="checkbox" hidden />
+
+  <div class="panels">
     
+    
+        <div class="panel panel-content">
+          <div class="mdx-content">
+            <pre><code>import { Meta } from &quot;@storybook/addon-docs/blocks&quot;;
+
+&lt;Meta title=&quot;Introduction&quot; /&gt;
+
+# Luminous Music Player — Component Library
+
+Welcome to the interactive component library for [Luminous Music Player](https://esoltys.dev/luminous/), your personal home for the music you already own.
+
+These stories render the live Svelte 5 components against Luminous&#39;s own design tokens, theme derivation, and a mocked Tauri backend so every state, theme, and layout tier can be inspected directly in the browser.
+
+## Toolbar Controls
+
+Use the toolbar above the canvas to inspect any component under real app conditions:
+
+- **Theme** — Switch between _System: Dark_, _System: Light_, and Luminous&#39;s built-in themes.
+- **Artwork** — Apply sample album covers to preview live artwork-derived palette extraction (automatically selects the _Luminous_ dynamic theme).
+- **Direction** — Toggle between Left-to-right (`en-CA`) and Right-to-left (`ar`) layouts.
+- **Motion** — Preview full motion or reduced-motion transitions.
+- **Viewport** — Resize the canvas to Luminous&#39;s window layout tiers (`Miniplayer`, `Narrow`, `Compact`, `Medium`, `Expanded`, `Short`, `Wide`).
+
+## Library Structure
+
+- **Foundations** — Design tokens, colour scales, and theme contrast verification.
+- **Navigation** — Sidebars, headers, tabs, and routing chrome.
+- **Primitives** — Buttons, sliders, inputs, badges, and core interactive controls.
+- **Cards** — Album, artist, playlist, and radio card variants.
+</code></pre>
+          </div>
+        </div>
+  </div>
+</article>
+    </div>
     
   </div>
 </main>
