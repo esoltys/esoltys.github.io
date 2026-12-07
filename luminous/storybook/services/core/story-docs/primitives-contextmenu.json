@@ -86,6 +86,47 @@
             },
             ">\n  <ContextMenuItem icon={PlayIcon} label=\"Play\" accent isDefault onclick={fn()} />\n  <ContextMenuSubmenu icon={PlaylistIcon} label=\"Add to playlist\">\n    {#snippet children(close)}\n      <ContextMenuItem icon={PlusIcon} label=\"New playlist…\" onclick={close} />\n      <ContextMenuDivider />\n      <ContextMenuItem icon={MusicNotesIcon} label=\"Late night drives\" onclick={close} />\n      <ContextMenuItem icon={MusicNotesIcon} label=\"Morning coffee\" onclick={close} />\n    {/snippet}\n  </ContextMenuSubmenu>\n  <ContextMenuDivider />\n  <ContextMenuItem icon={TrashIcon} label=\"Remove from library\" destructive onclick={fn()} />\n</ContextMenu>"
           ]
+        },
+        "primitives-contextmenu--trailing-content-and-checked-rows": {
+          "id": "primitives-contextmenu--trailing-content-and-checked-rows",
+          "name": "Trailing content and checked rows",
+          "description": "`trailing` puts a badge or count at the row's end; `checked` makes a row a\n     checkbox (or, with `radio`, one choice among several) with a check mark.",
+          "snippet": "<script>\n  import ContextMenu from './ContextMenu.svelte';\n  import ContextMenuItem from './ContextMenuItem.svelte';\n  import ContextMenuDivider from './ContextMenuDivider.svelte';\n  import { fn } from 'storybook/test';\n  import { RadioIcon, MusicNotesIcon } from 'phosphor-svelte';\n</script>\n\n<ContextMenu x={24} y={24} onClose={fn()}>\n  <ContextMenuItem icon={RadioIcon} label=\"Late night drives\" accent truncate onclick={fn()}>\n    {#snippet trailing()}\n      <span class=\"label-small text-brand-accent-text px-1 py-0.5 rounded bg-brand-accent/15\">\n        Active\n      </span>\n    {/snippet}\n  </ContextMenuItem>\n  <ContextMenuItem icon={MusicNotesIcon} label=\"Morning coffee\" truncate onclick={fn()} />\n  <ContextMenuDivider />\n  <ContextMenuItem label=\"Show track numbers\" checked onclick={fn()} />\n  <ContextMenuItem label=\"Show bitrate\" checked={false} onclick={fn()} />\n  <ContextMenuDivider />\n  <ContextMenuItem label=\"Compact\" radio checked onclick={fn()} />\n  <ContextMenuItem label=\"Comfortable\" radio checked={false} onclick={fn()} />\n</ContextMenu>",
+          "template": [
+            "<script>\n  import ContextMenu from './ContextMenu.svelte';\n  import ContextMenuItem from './ContextMenuItem.svelte';\n  import ContextMenuDivider from './ContextMenuDivider.svelte';\n  import { fn } from 'storybook/test';\n  import { RadioIcon, MusicNotesIcon } from 'phosphor-svelte';\n</script>\n\n<ContextMenu",
+            {
+              "kind": "prop",
+              "arg": "x",
+              "text": " x={24}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "y",
+              "text": " y={24}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onClose",
+              "text": " onClose={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "x",
+                "y",
+                "onClose",
+                "children"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n  <ContextMenuItem icon={RadioIcon} label=\"Late night drives\" accent truncate onclick={fn()}>\n    {#snippet trailing()}\n      <span class=\"label-small text-brand-accent-text px-1 py-0.5 rounded bg-brand-accent/15\">\n        Active\n      </span>\n    {/snippet}\n  </ContextMenuItem>\n  <ContextMenuItem icon={MusicNotesIcon} label=\"Morning coffee\" truncate onclick={fn()} />\n  <ContextMenuDivider />\n  <ContextMenuItem label=\"Show track numbers\" checked onclick={fn()} />\n  <ContextMenuItem label=\"Show bitrate\" checked={false} onclick={fn()} />\n  <ContextMenuDivider />\n  <ContextMenuItem label=\"Compact\" radio checked onclick={fn()} />\n  <ContextMenuItem label=\"Comfortable\" radio checked={false} onclick={fn()} />\n</ContextMenu>"
+          ]
         }
       }
     }

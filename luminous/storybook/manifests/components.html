@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">49 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">49/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/49 without API description</a><span class="filter-pill ok" aria-disabled="true">171 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">19/171 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">49 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">49/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/49 without API description</a><span class="filter-pill ok" aria-disabled="true">172 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">19/172 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -2447,7 +2447,7 @@ export type ConfirmDialogProps = {
       <div class="badges">
         <label for="c-11-primitives-contextmenu-props" class="badge ok as-toggle">API description</label>
         <label for="c-11-primitives-contextmenu-info" class="badge info as-toggle">1 info</label>
-        <label for="c-11-primitives-contextmenu-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-11-primitives-contextmenu-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -2569,6 +2569,40 @@ export type ContextMenuProps = {
   &lt;/ContextMenuSubmenu&gt;
   &lt;ContextMenuDivider /&gt;
   &lt;ContextMenuItem icon={TrashIcon} label=&quot;Remove from library&quot; destructive onclick={fn()} /&gt;
+&lt;/ContextMenu&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Trailing content and checked rows</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              <div class="hint">`trailing` puts a badge or count at the row&#39;s end; `checked` makes a row a
+     checkbox (or, with `radio`, one choice among several) with a check mark.</div>
+              <pre><code>&lt;script&gt;
+  import ContextMenu from &#39;./ContextMenu.svelte&#39;;
+  import ContextMenuItem from &#39;./ContextMenuItem.svelte&#39;;
+  import ContextMenuDivider from &#39;./ContextMenuDivider.svelte&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+  import { RadioIcon, MusicNotesIcon } from &#39;phosphor-svelte&#39;;
+&lt;/script&gt;
+
+&lt;ContextMenu x={24} y={24} onClose={fn()}&gt;
+  &lt;ContextMenuItem icon={RadioIcon} label=&quot;Late night drives&quot; accent truncate onclick={fn()}&gt;
+    {#snippet trailing()}
+      &lt;span class=&quot;label-small text-brand-accent-text px-1 py-0.5 rounded bg-brand-accent/15&quot;&gt;
+        Active
+      &lt;/span&gt;
+    {/snippet}
+  &lt;/ContextMenuItem&gt;
+  &lt;ContextMenuItem icon={MusicNotesIcon} label=&quot;Morning coffee&quot; truncate onclick={fn()} /&gt;
+  &lt;ContextMenuDivider /&gt;
+  &lt;ContextMenuItem label=&quot;Show track numbers&quot; checked onclick={fn()} /&gt;
+  &lt;ContextMenuItem label=&quot;Show bitrate&quot; checked={false} onclick={fn()} /&gt;
+  &lt;ContextMenuDivider /&gt;
+  &lt;ContextMenuItem label=&quot;Compact&quot; radio checked onclick={fn()} /&gt;
+  &lt;ContextMenuItem label=&quot;Comfortable&quot; radio checked={false} onclick={fn()} /&gt;
 &lt;/ContextMenu&gt;</code></pre>
               
             </div>
