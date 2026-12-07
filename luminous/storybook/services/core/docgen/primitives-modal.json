@@ -46,24 +46,24 @@
           "type": {
             "name": "enum",
             "value": [
+              "lg",
               "md",
               "sm",
-              "lg",
               "xl",
               "full"
             ],
             "required": false
           },
           "options": [
+            "lg",
             "md",
             "sm",
-            "lg",
             "xl",
             "full"
           ],
           "table": {
             "type": {
-              "summary": "\"md\" | \"sm\" | \"lg\" | \"xl\" | \"full\""
+              "summary": "\"lg\" | \"md\" | \"sm\" | \"xl\" | \"full\""
             },
             "defaultValue": {
               "summary": "\"md\""

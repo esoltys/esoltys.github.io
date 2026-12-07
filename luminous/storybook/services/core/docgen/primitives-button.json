@@ -6,7 +6,7 @@
       "path": "./src/lib/components/Button.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
-      "description": "The app's standard text button. `variant` sets its role (primary, secondary, accent-soft, info, warning) and `size` its scale. It owns the disabled look, so call sites only pick a variant.",
+      "description": "The app's standard text button. `variant` sets its role (primary, secondary, ghost, accent-soft, info, warning) and `size` its scale (lg, md, sm). It owns the disabled look, so call sites only pick a variant.",
       "argTypes": {
         "onclick": {
           "name": "onclick",
@@ -91,6 +91,7 @@
             "value": [
               "primary",
               "secondary",
+              "ghost",
               "accent-soft",
               "info",
               "warning"
@@ -100,13 +101,14 @@
           "options": [
             "primary",
             "secondary",
+            "ghost",
             "accent-soft",
             "info",
             "warning"
           ],
           "table": {
             "type": {
-              "summary": "\"primary\" | \"secondary\" | \"accent-soft\" | \"info\" | \"warning\""
+              "summary": "\"primary\" | \"secondary\" | \"ghost\" | \"accent-soft\" | \"info\" | \"warning\""
             },
             "defaultValue": {
               "summary": "\"secondary\""
@@ -119,18 +121,20 @@
           "type": {
             "name": "enum",
             "value": [
+              "lg",
               "md",
               "sm"
             ],
             "required": false
           },
           "options": [
+            "lg",
             "md",
             "sm"
           ],
           "table": {
             "type": {
-              "summary": "\"md\" | \"sm\""
+              "summary": "\"lg\" | \"md\" | \"sm\""
             },
             "defaultValue": {
               "summary": "\"md\""
@@ -158,6 +162,7 @@
         },
         "aria-label": {
           "name": "aria-label",
+          "description": "Defines a string value that labels the current element.",
           "type": {
             "name": "string",
             "required": false
@@ -170,7 +175,12 @@
               "summary": "string"
             },
             "defaultValue": {},
-            "category": "properties"
+            "category": "properties",
+            "jsDocTags": {
+              "see": [
+                "aria-labelledby."
+              ]
+            }
           }
         },
         "class": {
@@ -209,7 +219,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type ButtonProps = {\n  onclick?: (e: MouseEvent) => void;\n  type?: \"button\" | \"submit\" = \"button\";\n  disabled?: boolean = false;\n  title?: string;\n  variant?: ButtonVariant = \"secondary\";\n  size?: ButtonSize = \"md\";\n  /** Set for a toggle button; rendered as `aria-pressed` and drawn as visibly pressed. */\n  pressed?: boolean;\n  \"aria-label\"?: string;\n  class?: string = \"\";\n  children: Snippet<[]>;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type ButtonProps = {\n  onclick?: (e: MouseEvent) => void;\n  type?: \"button\" | \"submit\" = \"button\";\n  disabled?: boolean = false;\n  title?: string;\n  variant?: ButtonVariant = \"secondary\";\n  size?: ButtonSize = \"md\";\n  /** Set for a toggle button; rendered as `aria-pressed` and drawn as visibly pressed. */\n  pressed?: boolean;\n  /**\n   * Defines a string value that labels the current element.\n   *\n   * @see aria-labelledby.\n   */\n  \"aria-label\"?: string;\n  class?: string = \"\";\n  children: Snippet<[]>;\n} & Omit<HTMLButtonAttributes, \"class\" | \"children\" | \"type\">\n```"
     }
   }
 }

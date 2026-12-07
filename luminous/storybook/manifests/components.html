@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">54 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">54/54 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/54 without API description</a><span class="filter-pill ok" aria-disabled="true">207 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">34/207 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">54 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">54/54 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">5/54 without API description</a><span class="filter-pill ok" aria-disabled="true">209 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">34/209 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -1937,14 +1937,14 @@ export type AutoPlaylistRowCardProps = {
       <div class="badges">
         <label for="c-8-primitives-button-props" class="badge ok as-toggle">API description</label>
         <label for="c-8-primitives-button-info" class="badge info as-toggle">1 info</label>
-        <label for="c-8-primitives-button-stories" class="badge ok as-toggle">9 stories</label>
+        <label for="c-8-primitives-button-stories" class="badge ok as-toggle">11 stories</label>
         
         
       </div>
     </div>
     <div class="meta" title="./src/lib/components/Button.stories.svelte">primitives-button · ./src/lib/components/Button.stories.svelte</div>
     
-    <div class="hint">The app&#39;s standard text button. `variant` sets its role (primary, secondary, accent-soft, info, warning) and `size` its scale. It owns the disabled look, so call sites only pick a variant.</div>
+    <div class="hint">The app&#39;s standard text button. `variant` sets its role (primary, secondary, ghost, accent-soft, info, warning) and `size` its scale (lg, md, sm). It owns the disabled look, so call sites only pick a variant.</div>
     
   </div>
 
@@ -1985,10 +1985,15 @@ export type ButtonProps = {
   size?: ButtonSize = &quot;md&quot;;
   /** Set for a toggle button; rendered as `aria-pressed` and drawn as visibly pressed. */
   pressed?: boolean;
+  /**
+   * Defines a string value that labels the current element.
+   *
+   * @see aria-labelledby.
+   */
   &quot;aria-label&quot;?: string;
   class?: string = &quot;&quot;;
   children: Snippet&lt;[]&gt;;
-}
+} &amp; Omit&lt;HTMLButtonAttributes, &quot;class&quot; | &quot;children&quot; | &quot;type&quot;&gt;
 ```</code></pre>
           </div>
         </div>
@@ -2028,6 +2033,21 @@ export type ButtonProps = {
 &lt;/script&gt;
 
 &lt;Button onclick={fn()} variant=&quot;secondary&quot; size=&quot;md&quot; disabled={false}&gt;Add to queue&lt;/Button&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Ghost</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import Button from &#39;./Button.svelte&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;Button onclick={fn()} variant=&quot;ghost&quot; size=&quot;md&quot; disabled={false}&gt;Add to queue&lt;/Button&gt;</code></pre>
               
             </div>
             <div class="note ok">
@@ -2073,6 +2093,21 @@ export type ButtonProps = {
 &lt;/script&gt;
 
 &lt;Button onclick={fn()} variant=&quot;warning&quot; size=&quot;md&quot; disabled={false}&gt;Add to queue&lt;/Button&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Large</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import Button from &#39;./Button.svelte&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;Button onclick={fn()} variant=&quot;primary&quot; size=&quot;lg&quot; disabled={false}&gt;Add to queue&lt;/Button&gt;</code></pre>
               
             </div>
             <div class="note ok">
@@ -3887,8 +3922,8 @@ export type IconActionButtonProps = {
   onclick: (e: MouseEvent) =&gt; void;
   disabled?: boolean = false;
   title: string;
-  variant?: &quot;outlined&quot; | &quot;ghost&quot; = &quot;outlined&quot;;
-  size?: &quot;md&quot; | &quot;sm&quot; | &quot;lg&quot; = &quot;lg&quot;;
+  variant?: &quot;ghost&quot; | &quot;outlined&quot; = &quot;outlined&quot;;
+  size?: &quot;lg&quot; | &quot;md&quot; | &quot;sm&quot; = &quot;lg&quot;;
   /** Present for toggles: rendered as `aria-pressed`. Leave undefined for plain actions. */
   pressed?: boolean;
   icon: Snippet&lt;[]&gt;;
@@ -4840,7 +4875,7 @@ export type LinkButtonProps = {
   title?: string;
   class?: string = &quot;&quot;;
   children: Snippet&lt;[]&gt;;
-} &amp; Omit&lt;HTMLButtonAttributes, &quot;type&quot; | &quot;class&quot; | &quot;children&quot; | &quot;onclick&quot;&gt;
+} &amp; Omit&lt;HTMLButtonAttributes, &quot;class&quot; | &quot;children&quot; | &quot;type&quot; | &quot;onclick&quot;&gt;
 ```</code></pre>
           </div>
         </div>
