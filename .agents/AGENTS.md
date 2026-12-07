@@ -67,7 +67,7 @@ This is the `esoltys.github.io` repository on the `main` branch. GitHub Pages se
 - Keep JS progressive: the page should remain usable if `script.js` fails or is blocked.
 - Guard desktop-only effects with media queries as currently done (`min-width: 769px`).
 - Use `requestAnimationFrame` for scroll-driven visual updates.
-- Avoid storing user data or adding tracking beyond the existing GoatCounter script unless explicitly requested.
+- Avoid storing user data or adding client-side tracking unless explicitly requested.
 
 ## Content model
 
@@ -108,7 +108,6 @@ When changing Luminous copy:
 
 - Tabler Icons webfont via jsDelivr CDN.
 - Google Fonts for typography.
-- GoatCounter analytics: `https://esoltys.goatcounter.com/count` loaded from `//gc.zgo.at/count.js`.
 - External profile/music links to LinkedIn, GitHub, Substack, Instagram, Threads, Bluesky, Mastodon, YouTube Music, Spotify, Apple Music, Bandcamp, Unstream, and !earshot.
 
 Be careful when editing external URLs: preserve exact playlist/profile IDs and use HTTPS where available.
