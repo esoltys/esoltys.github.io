@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">57 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">57/57 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/57 without API description</a><span class="filter-pill ok" aria-disabled="true">212 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">34/212 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">57 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">57/57 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/57 without API description</a><span class="filter-pill ok" aria-disabled="true">213 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">35/213 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -7494,7 +7494,7 @@ export type RadioStationRowCardProps = {
       <div class="badges">
         <label for="c-41-primitives-segmentedtoggle-props" class="badge ok as-toggle">API description</label>
         <label for="c-41-primitives-segmentedtoggle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-41-primitives-segmentedtoggle-stories" class="badge ok as-toggle">5 stories · 5 incomplete</label>
+        <label for="c-41-primitives-segmentedtoggle-stories" class="badge ok as-toggle">6 stories · 6 incomplete</label>
         
         
       </div>
@@ -7504,7 +7504,9 @@ export type RadioStationRowCardProps = {
     <div class="hint">Single-choice segmented control with two or more options and a sliding pill indicator.
   Equal grid columns ensure unequal label widths (across translations) never drift the pill.
   Semantics: a `role=&quot;group&quot;` of `aria-pressed` buttons. A tab strip that switches panels is
-  `Tabs`, not this. Options may carry an icon; the pill hides when `value` matches no option.</div>
+  `Tabs`, not this. Options may carry an icon and/or label; when every option omits `label`,
+  the control renders compact square icon-only segments (`ariaLabel` provides the accessible
+  name and default `title` tooltip). The pill hides when `value` matches no option.</div>
     
   </div>
 
@@ -7544,6 +7546,10 @@ export type SegmentedToggleProps&lt;T extends string&gt; = {
   disabled?: boolean = false;
   /** `md` is the default; `sm` is for dense rows. */
   size?: &quot;md&quot; | &quot;sm&quot; = &quot;md&quot;;
+  /** Background surface token; `&quot;sidebar&quot;` gives subtle contrast on `bg-brand-main` headers. */
+  surface?: &quot;main&quot; | &quot;sidebar&quot; = &quot;main&quot;;
+  /** Marks the control as a guided-tour anchor (`data-walkthrough-target`). */
+  walkthroughTarget?: string;
   class?: string = &quot;&quot;;
 }
 ```</code></pre>
@@ -7713,6 +7719,37 @@ export type SegmentedToggleProps&lt;T extends string&gt; = {
   ariaLabel=&quot;Loudness mode&quot;
   disabled={true}
   class=&quot;w-[200px]&quot;
+/&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Icon only</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import SegmentedToggle from &#39;./SegmentedToggle.svelte&#39;;
+  import { SquaresFourIcon, RowsIcon } from &#39;phosphor-svelte&#39;;
+  import { updateArgs } from &#39;../testing/storyArgs&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+
+  const iconOptions = [
+    { value: &quot;cards&quot;, icon: SquaresFourIcon, ariaLabel: &quot;Card view&quot; },
+    { value: &quot;rows&quot;, icon: RowsIcon, ariaLabel: &quot;Row view&quot; },
+  ] as const;
+  type IconMode = (typeof iconOptions)[number][&quot;value&quot;];
+&lt;/script&gt;
+
+&lt;SegmentedToggle
+  options={iconOptions}
+  value={&quot;cards&quot; as IconMode}
+  onchange={(v) =&gt; {
+    updateArgs(context, { value: v });
+    fn()(v);
+  }}
+  ariaLabel=&quot;View mode&quot;
 /&gt;</code></pre>
               <div class="snippet-warning">Identifier not resolved: `context`.</div>
             </div>
@@ -9768,7 +9805,7 @@ export type ToggleChipProps = {
       <h2><span class="status-dot dot-ok"></span> ViewModeToggle</h2>
       <div class="badges">
         <label for="c-55-primitives-viewmodetoggle-props" class="badge ok as-toggle">API description</label>
-        <label for="c-55-primitives-viewmodetoggle-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-55-primitives-viewmodetoggle-info" class="badge info as-toggle">1 info</label>
         <label for="c-55-primitives-viewmodetoggle-stories" class="badge ok as-toggle">2 stories · 2 incomplete</label>
         
         
@@ -9776,7 +9813,8 @@ export type ToggleChipProps = {
     </div>
     <div class="meta" title="./src/lib/components/ViewModeToggle.stories.svelte">primitives-viewmodetoggle · ./src/lib/components/ViewModeToggle.stories.svelte</div>
     
-    
+    <div class="hint">Cards / rows view-mode toggle shared by every collection view that offers both layouts.
+  Thin domain wrapper around `SegmentedToggle` for `CollectionViewMode` and localized labels.</div>
     
   </div>
 
@@ -9793,10 +9831,6 @@ export type ToggleChipProps = {
     
         <div class="panel panel-info">
           
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
-    </div>
     <div class="note info">
       <div class="note-title">Info</div>
       <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { ViewModeToggle } from &#39;my-design-system&#39;;</div>

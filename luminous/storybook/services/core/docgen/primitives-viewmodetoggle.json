@@ -6,6 +6,7 @@
       "path": "./src/lib/components/ViewModeToggle.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Cards / rows view-mode toggle shared by every collection view that offers both layouts.\n  Thin domain wrapper around `SegmentedToggle` for `CollectionViewMode` and localized labels.",
       "argTypes": {
         "mode": {
           "name": "mode",

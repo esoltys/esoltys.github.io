@@ -173,6 +173,35 @@
             },
             "\n  class=\"w-[200px]\"\n/>"
           ]
+        },
+        "primitives-segmentedtoggle--icon-only": {
+          "id": "primitives-segmentedtoggle--icon-only",
+          "name": "Icon only",
+          "snippet": "<script lang=\"ts\">\n  import SegmentedToggle from './SegmentedToggle.svelte';\n  import { SquaresFourIcon, RowsIcon } from 'phosphor-svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n\n  const iconOptions = [\n    { value: \"cards\", icon: SquaresFourIcon, ariaLabel: \"Card view\" },\n    { value: \"rows\", icon: RowsIcon, ariaLabel: \"Row view\" },\n  ] as const;\n  type IconMode = (typeof iconOptions)[number][\"value\"];\n</script>\n\n<SegmentedToggle\n  options={iconOptions}\n  value={\"cards\" as IconMode}\n  onchange={(v) => {\n    updateArgs(context, { value: v });\n    fn()(v);\n  }}\n  ariaLabel=\"View mode\"\n/>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script lang=\"ts\">\n  import SegmentedToggle from './SegmentedToggle.svelte';\n  import { SquaresFourIcon, RowsIcon } from 'phosphor-svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n\n  const iconOptions = [\n    { value: \"cards\", icon: SquaresFourIcon, ariaLabel: \"Card view\" },\n    { value: \"rows\", icon: RowsIcon, ariaLabel: \"Row view\" },\n  ] as const;\n  type IconMode = (typeof iconOptions)[number][\"value\"];\n</script>\n\n<SegmentedToggle\n  options={iconOptions}\n  value={",
+            {
+              "kind": "value",
+              "arg": "value",
+              "text": "\"cards\""
+            },
+            " as IconMode}\n  onchange={(v) => {\n    updateArgs(context, { value: v });\n    ",
+            {
+              "kind": "value",
+              "arg": "onchange",
+              "text": "fn()"
+            },
+            "(v);\n  }}\n  ",
+            {
+              "kind": "attrvalue",
+              "before": "ariaLabel={",
+              "after": "}",
+              "arg": "ariaLabel",
+              "text": "ariaLabel=\"View mode\""
+            },
+            "\n/>"
+          ]
         }
       }
     }
