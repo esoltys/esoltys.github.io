@@ -1,0 +1,140 @@
+{
+  "components": {
+    "primitives-actionpill": {
+      "id": "primitives-actionpill",
+      "name": "ActionPill",
+      "path": "./src/lib/components/ActionPill.stories.svelte",
+      "stories": {
+        "primitives-actionpill--default": {
+          "id": "primitives-actionpill--default",
+          "name": "Default",
+          "snippet": "<script>\n  import ActionPill from './ActionPill.svelte';\n  import { SparkleIcon as Sparkle } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<ActionPill\n  badge=\"New Release\"\n  label=\"Inferno\"\n  meta=\"Nov 14, 2026\"\n  external\n  actionTitle=\"Open release on MusicBrainz\"\n  dismissTitle=\"Dismiss\"\n  onclick={fn()}\n  onDismiss={fn()}\n>\n  {#snippet icon()}<Sparkle\n      class=\"w-3.5 h-3.5 text-brand-accent shrink-0\"\n      weight=\"fill\"\n    />{/snippet}\n</ActionPill>",
+          "template": [
+            "<script>\n  import ActionPill from './ActionPill.svelte';\n  import { SparkleIcon as Sparkle } from 'phosphor-svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<ActionPill",
+            {
+              "kind": "prop",
+              "arg": "badge",
+              "text": "\n  badge=\"New Release\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"Inferno\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "meta",
+              "text": "\n  meta=\"Nov 14, 2026\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "external",
+              "text": "\n  external",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "actionTitle",
+              "text": "\n  actionTitle=\"Open release on MusicBrainz\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "dismissTitle",
+              "text": "\n  dismissTitle=\"Dismiss\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onDismiss",
+              "text": "\n  onDismiss={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "badge",
+                "label",
+                "meta",
+                "external",
+                "actionTitle",
+                "dismissTitle",
+                "onclick",
+                "onDismiss",
+                "icon"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  {#snippet icon()}<Sparkle\n      class=\"w-3.5 h-3.5 text-brand-accent shrink-0\"\n      weight=\"fill\"\n    />{/snippet}\n</ActionPill>"
+          ]
+        },
+        "primitives-actionpill--static-without-dismiss": {
+          "id": "primitives-actionpill--static-without-dismiss",
+          "name": "Static without dismiss",
+          "snippet": "<script>\n  import ActionPill from './ActionPill.svelte';\n</script>\n\n<ActionPill\n  badge=\"Tip\"\n  label=\"Drag tracks to reorder\"\n  external={false}\n  actionTitle=\"Open release on MusicBrainz\"\n  dismissTitle=\"Dismiss\"\n/>",
+          "template": [
+            "<script>\n  import ActionPill from './ActionPill.svelte';\n</script>\n\n<ActionPill",
+            {
+              "kind": "prop",
+              "arg": "badge",
+              "text": "\n  badge=\"Tip\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"Drag tracks to reorder\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "external",
+              "text": "\n  external={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "actionTitle",
+              "text": "\n  actionTitle=\"Open release on MusicBrainz\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "dismissTitle",
+              "text": "\n  dismissTitle=\"Dismiss\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "badge",
+                "label",
+                "external",
+                "actionTitle",
+                "dismissTitle"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

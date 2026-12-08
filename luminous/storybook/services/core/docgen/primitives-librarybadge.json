@@ -88,7 +88,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type LibraryBadgeProps = {\n  directory: BadgeSource;\n  size?: \"sm\" | \"xs\" = \"sm\";\n  showName?: boolean = true;\n  class?: string = \"\";\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type LibraryBadgeProps = {\n  directory: BadgeSource;\n  size?: StatusPillSize = \"sm\";\n  showName?: boolean = true;\n  class?: string = \"\";\n}\n```"
     }
   }
 }

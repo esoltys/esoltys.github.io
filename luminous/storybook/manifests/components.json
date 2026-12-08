@@ -103,6 +103,17 @@
         "$ref": "../services/core/story-docs/navigation-waveformseekbar.json#/components/navigation-waveformseekbar"
       }
     },
+    "primitives-actionpill": {
+      "id": "primitives-actionpill",
+      "name": "ActionPill",
+      "description": "Compact accent pill for announcements or highlighted items, with an optional leading icon,\n  badge label, clickable primary label + metadata, external-link indicator, and dismiss button.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-actionpill.json#/components/primitives-actionpill"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-actionpill.json#/components/primitives-actionpill"
+      }
+    },
     "primitives-button": {
       "id": "primitives-button",
       "name": "Button",
@@ -167,14 +178,15 @@
         "$ref": "../services/core/story-docs/primitives-contextmenu.json#/components/primitives-contextmenu"
       }
     },
-    "primitives-deviceprogressring": {
-      "id": "primitives-deviceprogressring",
-      "name": "DeviceProgressRing",
+    "primitives-cornerflag": {
+      "id": "primitives-cornerflag",
+      "name": "CornerFlag",
+      "description": "Diagonal top-end corner flag overlay with an icon snippet.\n  Mirrors automatically in RTL layouts.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-deviceprogressring.json#/components/primitives-deviceprogressring"
+        "$ref": "../services/core/docgen/primitives-cornerflag.json#/components/primitives-cornerflag"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-deviceprogressring.json#/components/primitives-deviceprogressring"
+        "$ref": "../services/core/story-docs/primitives-cornerflag.json#/components/primitives-cornerflag"
       }
     },
     "primitives-emptystate": {
@@ -284,16 +296,6 @@
         "$ref": "../services/core/story-docs/primitives-modal.json#/components/primitives-modal"
       }
     },
-    "primitives-newreleasepill": {
-      "id": "primitives-newreleasepill",
-      "name": "NewReleasePill",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-newreleasepill.json#/components/primitives-newreleasepill"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-newreleasepill.json#/components/primitives-newreleasepill"
-      }
-    },
     "primitives-popover": {
       "id": "primitives-popover",
       "name": "Popover",
@@ -303,6 +305,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/primitives-popover.json#/components/primitives-popover"
+      }
+    },
+    "primitives-progressring": {
+      "id": "primitives-progressring",
+      "name": "ProgressRing",
+      "description": "Circular determinate SVG progress ring filled to `fraction` (clamped to 0–1).\n  Set `backdropClass` when overlaying an icon so the ring masks what is behind it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-progressring.json#/components/primitives-progressring"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-progressring.json#/components/primitives-progressring"
       }
     },
     "primitives-qualitybadge": {
@@ -366,6 +379,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/primitives-starrating.json#/components/primitives-starrating"
+      }
+    },
+    "primitives-statuspill": {
+      "id": "primitives-statuspill",
+      "name": "StatusPill",
+      "description": "Compact status pill with an optional leading icon, optional label, customisable\n  border colour, and muted/dashed disconnected styling.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-statuspill.json#/components/primitives-statuspill"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-statuspill.json#/components/primitives-statuspill"
       }
     },
     "primitives-tabs": {

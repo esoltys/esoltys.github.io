@@ -1,0 +1,112 @@
+{
+  "components": {
+    "primitives-cornerflag": {
+      "id": "primitives-cornerflag",
+      "name": "CornerFlag",
+      "path": "./src/lib/components/CornerFlag.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Diagonal top-end corner flag overlay with an icon snippet.\n  Mirrors automatically in RTL layouts.",
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "size": {
+          "name": "size",
+          "type": {
+            "name": "enum",
+            "value": [
+              "lg",
+              "md",
+              "sm",
+              "xs"
+            ],
+            "required": false
+          },
+          "options": [
+            "lg",
+            "md",
+            "sm",
+            "xs"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"lg\" | \"md\" | \"sm\" | \"xs\""
+            },
+            "defaultValue": {
+              "summary": "\"md\""
+            },
+            "category": "properties"
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[string]>",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[string]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type CornerFlagProps = {\n  title: string;\n  size?: CornerFlagSize = \"md\";\n  icon: Snippet<[string]>;\n  class?: string = \"\";\n  \"data-testid\"?: string;\n}\n```"
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "components": {
+    "primitives-actionpill": {
+      "id": "primitives-actionpill",
+      "name": "ActionPill",
+      "path": "./src/lib/components/ActionPill.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Compact accent pill for announcements or highlighted items, with an optional leading icon,\n  badge label, clickable primary label + metadata, external-link indicator, and dismiss button.",
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "badge": {
+          "name": "badge",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "meta": {
+          "name": "meta",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "onclick": {
+          "name": "onclick",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "actionTitle": {
+          "name": "actionTitle",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "external": {
+          "name": "external",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "onDismiss": {
+          "name": "onDismiss",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "dismissTitle": {
+          "name": "dismissTitle",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Dismiss\""
+            },
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type ActionPillProps = {\n  label: string;\n  badge?: string;\n  meta?: string;\n  icon?: Snippet<[]>;\n  onclick?: () => void;\n  actionTitle?: string;\n  external?: boolean = false;\n  onDismiss?: () => void;\n  dismissTitle?: string = \"Dismiss\";\n  class?: string = \"\";\n}\n```"
+    }
+  }
+}

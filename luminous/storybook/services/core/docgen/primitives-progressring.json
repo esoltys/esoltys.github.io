@@ -1,0 +1,142 @@
+{
+  "components": {
+    "primitives-progressring": {
+      "id": "primitives-progressring",
+      "name": "ProgressRing",
+      "path": "./src/lib/components/ProgressRing.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Circular determinate SVG progress ring filled to `fraction` (clamped to 0–1).\n  Set `backdropClass` when overlaying an icon so the ring masks what is behind it.",
+      "argTypes": {
+        "fraction": {
+          "name": "fraction",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "backdropClass": {
+          "name": "backdropClass",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "trackClass": {
+          "name": "trackClass",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"stroke-brand-border\""
+            },
+            "category": "properties"
+          }
+        },
+        "fillClass": {
+          "name": "fillClass",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"stroke-brand-accent-text transition-all duration-300 ease-out\""
+            },
+            "category": "properties"
+          }
+        },
+        "strokeWidth": {
+          "name": "strokeWidth",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "2.5"
+            },
+            "category": "properties"
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type ProgressRingProps = {\n  fraction: number;\n  class?: string = \"\";\n  backdropClass?: string;\n  trackClass?: string = \"stroke-brand-border\";\n  fillClass?: string = \"stroke-brand-accent-text transition-all duration-300 ease-out\";\n  strokeWidth?: number = 2.5;\n  \"data-testid\"?: string;\n}\n```"
+    }
+  }
+}

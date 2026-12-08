@@ -1,0 +1,146 @@
+{
+  "components": {
+    "primitives-statuspill": {
+      "id": "primitives-statuspill",
+      "name": "StatusPill",
+      "path": "./src/lib/components/StatusPill.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Compact status pill with an optional leading icon, optional label, customisable\n  border colour, and muted/dashed disconnected styling.",
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "size": {
+          "name": "size",
+          "type": {
+            "name": "enum",
+            "value": [
+              "sm",
+              "xs"
+            ],
+            "required": false
+          },
+          "options": [
+            "sm",
+            "xs"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"xs\""
+            },
+            "defaultValue": {
+              "summary": "\"sm\""
+            },
+            "category": "properties"
+          }
+        },
+        "muted": {
+          "name": "muted",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "borderColor": {
+          "name": "borderColor",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "null"
+            },
+            "category": "properties"
+          }
+        },
+        "title": {
+          "name": "title",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[string]>",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[string]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type StatusPillProps = {\n  label?: string;\n  size?: StatusPillSize = \"sm\";\n  muted?: boolean = false;\n  borderColor?: string | null = null;\n  title?: string;\n  icon?: Snippet<[string]>;\n  class?: string = \"\";\n}\n```"
+    }
+  }
+}

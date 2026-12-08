@@ -1,0 +1,172 @@
+{
+  "components": {
+    "primitives-statuspill": {
+      "id": "primitives-statuspill",
+      "name": "StatusPill",
+      "path": "./src/lib/components/StatusPill.stories.svelte",
+      "stories": {
+        "primitives-statuspill--default": {
+          "id": "primitives-statuspill--default",
+          "name": "Default",
+          "snippet": "<script>\n  import StatusPill from './StatusPill.svelte';\n  import { FolderIcon } from 'phosphor-svelte';\n</script>\n\n<StatusPill label=\"Music\" size=\"sm\" muted={false}>\n  {#snippet icon(iconClass)}<FolderIcon class={iconClass} />{/snippet}\n</StatusPill>",
+          "template": [
+            "<script>\n  import StatusPill from './StatusPill.svelte';\n  import { FolderIcon } from 'phosphor-svelte';\n</script>\n\n<StatusPill",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": " label=\"Music\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "muted",
+              "text": " muted={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "size",
+                "muted",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n  {#snippet icon(iconClass)}<FolderIcon class={iconClass} />{/snippet}\n</StatusPill>"
+          ]
+        },
+        "primitives-statuspill--custom-border": {
+          "id": "primitives-statuspill--custom-border",
+          "name": "Custom border",
+          "snippet": "<script>\n  import StatusPill from './StatusPill.svelte';\n  import { FolderIcon } from 'phosphor-svelte';\n</script>\n\n<StatusPill label=\"NAS\" size=\"sm\" muted={false} borderColor=\"#38bdf8\">\n  {#snippet icon(iconClass)}<FolderIcon class={iconClass} />{/snippet}\n</StatusPill>",
+          "template": [
+            "<script>\n  import StatusPill from './StatusPill.svelte';\n  import { FolderIcon } from 'phosphor-svelte';\n</script>\n\n<StatusPill",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": " label=\"NAS\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "muted",
+              "text": " muted={false}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "borderColor",
+              "text": " borderColor=\"#38bdf8\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "size",
+                "muted",
+                "borderColor",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n  {#snippet icon(iconClass)}<FolderIcon class={iconClass} />{/snippet}\n</StatusPill>"
+          ]
+        },
+        "primitives-statuspill--muted": {
+          "id": "primitives-statuspill--muted",
+          "name": "Muted",
+          "snippet": "<script>\n  import StatusPill from './StatusPill.svelte';\n  import { WarningIcon } from 'phosphor-svelte';\n</script>\n\n<StatusPill label=\"Disconnected\" size=\"sm\" muted>\n  {#snippet icon(iconClass)}<WarningIcon class={iconClass} />{/snippet}\n</StatusPill>",
+          "template": [
+            "<script>\n  import StatusPill from './StatusPill.svelte';\n  import { WarningIcon } from 'phosphor-svelte';\n</script>\n\n<StatusPill",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": " label=\"Disconnected\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "muted",
+              "text": " muted",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "size",
+                "muted",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n  {#snippet icon(iconClass)}<WarningIcon class={iconClass} />{/snippet}\n</StatusPill>"
+          ]
+        },
+        "primitives-statuspill--icon-only": {
+          "id": "primitives-statuspill--icon-only",
+          "name": "Icon only",
+          "snippet": "<script>\n  import StatusPill from './StatusPill.svelte';\n  import { FolderIcon } from 'phosphor-svelte';\n</script>\n\n<StatusPill size=\"sm\" muted={false}>\n  {#snippet icon(iconClass)}<FolderIcon class={iconClass} />{/snippet}\n</StatusPill>",
+          "template": [
+            "<script>\n  import StatusPill from './StatusPill.svelte';\n  import { FolderIcon } from 'phosphor-svelte';\n</script>\n\n<StatusPill",
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "muted",
+              "text": " muted={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "size",
+                "muted",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n  {#snippet icon(iconClass)}<FolderIcon class={iconClass} />{/snippet}\n</StatusPill>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

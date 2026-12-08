@@ -1,0 +1,78 @@
+{
+  "components": {
+    "primitives-cornerflag": {
+      "id": "primitives-cornerflag",
+      "name": "CornerFlag",
+      "path": "./src/lib/components/CornerFlag.stories.svelte",
+      "stories": {
+        "primitives-cornerflag--default": {
+          "id": "primitives-cornerflag--default",
+          "name": "Default",
+          "snippet": "<script>\n  import CornerFlag from './CornerFlag.svelte';\n  import { HeartIcon as Heart } from 'phosphor-svelte';\n</script>\n\n<div class=\"relative w-24 h-24 rounded-lg bg-brand-sidebar border border-brand-border\">\n  <CornerFlag size=\"md\" title=\"Favourite\">\n    {#snippet icon(iconClass)}<Heart weight=\"fill\" class={iconClass} />{/snippet}\n  </CornerFlag>\n</div>",
+          "template": [
+            "<script>\n  import CornerFlag from './CornerFlag.svelte';\n  import { HeartIcon as Heart } from 'phosphor-svelte';\n</script>\n\n<div class=\"relative w-24 h-24 rounded-lg bg-brand-sidebar border border-brand-border\">\n  <CornerFlag",
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": " title=\"Favourite\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "size",
+                "title",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n    {#snippet icon(iconClass)}<Heart weight=\"fill\" class={iconClass} />{/snippet}\n  </CornerFlag>\n</div>"
+          ]
+        },
+        "primitives-cornerflag--starred": {
+          "id": "primitives-cornerflag--starred",
+          "name": "Starred",
+          "snippet": "<script>\n  import CornerFlag from './CornerFlag.svelte';\n  import { StarIcon as Star } from 'phosphor-svelte';\n</script>\n\n<div class=\"relative w-24 h-24 rounded-lg bg-brand-sidebar border border-brand-border\">\n  <CornerFlag size=\"lg\" title=\"Featured\">\n    {#snippet icon(iconClass)}<Star weight=\"fill\" class={iconClass} />{/snippet}\n  </CornerFlag>\n</div>",
+          "template": [
+            "<script>\n  import CornerFlag from './CornerFlag.svelte';\n  import { StarIcon as Star } from 'phosphor-svelte';\n</script>\n\n<div class=\"relative w-24 h-24 rounded-lg bg-brand-sidebar border border-brand-border\">\n  <CornerFlag",
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": " title=\"Featured\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "size",
+                "title",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">\n    {#snippet icon(iconClass)}<Star weight=\"fill\" class={iconClass} />{/snippet}\n  </CornerFlag>\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,147 @@
+{
+  "components": {
+    "primitives-progressring": {
+      "id": "primitives-progressring",
+      "name": "ProgressRing",
+      "path": "./src/lib/components/ProgressRing.stories.svelte",
+      "stories": {
+        "primitives-progressring--starting": {
+          "id": "primitives-progressring--starting",
+          "name": "Starting",
+          "snippet": "<script>\n  import ProgressRing from './ProgressRing.svelte';\n</script>\n\n<ProgressRing fraction={0.05} class=\"w-8 h-8\" />",
+          "template": [
+            "<script>\n  import ProgressRing from './ProgressRing.svelte';\n</script>\n\n<ProgressRing",
+            {
+              "kind": "prop",
+              "arg": "fraction",
+              "text": " fraction={0.05}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "class",
+              "text": " class=\"w-8 h-8\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "fraction",
+                "class"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "primitives-progressring--partway": {
+          "id": "primitives-progressring--partway",
+          "name": "Partway",
+          "snippet": "<script>\n  import ProgressRing from './ProgressRing.svelte';\n</script>\n\n<ProgressRing fraction={0.4} class=\"w-8 h-8\" />",
+          "template": [
+            "<script>\n  import ProgressRing from './ProgressRing.svelte';\n</script>\n\n<ProgressRing",
+            {
+              "kind": "prop",
+              "arg": "fraction",
+              "text": " fraction={0.4}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "class",
+              "text": " class=\"w-8 h-8\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "fraction",
+                "class"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "primitives-progressring--nearly-done": {
+          "id": "primitives-progressring--nearly-done",
+          "name": "Nearly done",
+          "snippet": "<script>\n  import ProgressRing from './ProgressRing.svelte';\n</script>\n\n<ProgressRing fraction={0.95} class=\"w-8 h-8\" />",
+          "template": [
+            "<script>\n  import ProgressRing from './ProgressRing.svelte';\n</script>\n\n<ProgressRing",
+            {
+              "kind": "prop",
+              "arg": "fraction",
+              "text": " fraction={0.95}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "class",
+              "text": " class=\"w-8 h-8\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "fraction",
+                "class"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "primitives-progressring--with-backdrop": {
+          "id": "primitives-progressring--with-backdrop",
+          "name": "With backdrop",
+          "snippet": "<script>\n  import ProgressRing from './ProgressRing.svelte';\n</script>\n\n<ProgressRing\n  fraction={0.65}\n  class=\"w-8 h-8\"\n  backdropClass=\"fill-brand-sidebar\"\n/>",
+          "template": [
+            "<script>\n  import ProgressRing from './ProgressRing.svelte';\n</script>\n\n<ProgressRing",
+            {
+              "kind": "prop",
+              "arg": "fraction",
+              "text": "\n  fraction={0.65}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "class",
+              "text": "\n  class=\"w-8 h-8\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "backdropClass",
+              "text": "\n  backdropClass=\"fill-brand-sidebar\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "fraction",
+                "class",
+                "backdropClass"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
