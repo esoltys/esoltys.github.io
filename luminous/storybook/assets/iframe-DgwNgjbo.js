@@ -1,1 +1,0 @@
-import{t as e}from"./iframe-DEn3Fivg.js";e();
