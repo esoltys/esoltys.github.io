@@ -30,18 +30,18 @@
           "type": {
             "name": "enum",
             "value": [
-              "cards",
-              "rows"
+              "rows",
+              "cards"
             ],
             "required": false
           },
           "options": [
-            "cards",
-            "rows"
+            "rows",
+            "cards"
           ],
           "table": {
             "type": {
-              "summary": "\"cards\" | \"rows\""
+              "summary": "\"rows\" | \"cards\""
             },
             "defaultValue": {
               "summary": "\"cards\""
