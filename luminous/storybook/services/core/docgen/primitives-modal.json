@@ -42,15 +42,14 @@
         },
         "size": {
           "name": "size",
-          "description": "Width preset (`sm`..`full`, defaults to `md`).",
+          "description": "Width preset (`sm`..`xl`, defaults to `md`).",
           "type": {
             "name": "enum",
             "value": [
               "lg",
               "md",
               "sm",
-              "xl",
-              "full"
+              "xl"
             ],
             "required": false
           },
@@ -58,12 +57,11 @@
             "lg",
             "md",
             "sm",
-            "xl",
-            "full"
+            "xl"
           ],
           "table": {
             "type": {
-              "summary": "\"lg\" | \"md\" | \"sm\" | \"xl\" | \"full\""
+              "summary": "\"lg\" | \"md\" | \"sm\" | \"xl\""
             },
             "defaultValue": {
               "summary": "\"md\""
@@ -251,7 +249,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type ModalProps = {\n  onClose: () => void;\n  onKeydown?: (e: KeyboardEvent) => void;\n  /** Width preset (`sm`..`full`, defaults to `md`). */\n  size?: ModalSize = \"md\";\n  /** Explicit Tailwind `max-w-*` class; overrides `size` when set. */\n  maxWidth?: string;\n  class?: string = \"\";\n  closeOnBackdropClick?: boolean = false;\n  /** Renders the standard header and labels the dialog with it. */\n  title?: string;\n  subtitle?: string;\n  /** Leading header icon, e.g. `<Sliders class=\"w-4 h-4 text-brand-accent-text\" />`. */\n  icon?: Snippet<[]>;\n  /** Extra header controls, placed before the close button. */\n  headerActions?: Snippet<[]>;\n  /** Disables the header's close button (Escape and the backdrop still call `onClose`). */\n  closeDisabled?: boolean = false;\n  /** Labels the dialog when there is no `title` and the body has its own heading. */\n  ariaLabelledby?: string;\n  children: Snippet<[]>;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type ModalProps = {\n  onClose: () => void;\n  onKeydown?: (e: KeyboardEvent) => void;\n  /** Width preset (`sm`..`xl`, defaults to `md`). */\n  size?: ModalSize = \"md\";\n  /** Explicit Tailwind `max-w-*` class; overrides `size` when set. */\n  maxWidth?: string;\n  class?: string = \"\";\n  closeOnBackdropClick?: boolean = false;\n  /** Renders the standard header and labels the dialog with it. */\n  title?: string;\n  subtitle?: string;\n  /** Leading header icon, e.g. `<Sliders class=\"w-4 h-4 text-brand-accent-text\" />`. */\n  icon?: Snippet<[]>;\n  /** Extra header controls, placed before the close button. */\n  headerActions?: Snippet<[]>;\n  /** Disables the header's close button (Escape and the backdrop still call `onClose`). */\n  closeDisabled?: boolean = false;\n  /** Labels the dialog when there is no `title` and the body has its own heading. */\n  ariaLabelledby?: string;\n  children: Snippet<[]>;\n}\n```"
     }
   }
 }

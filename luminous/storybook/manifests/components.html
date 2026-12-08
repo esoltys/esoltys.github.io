@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">57 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">57/57 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/57 without API description</a><span class="filter-pill ok" aria-disabled="true">213 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">35/213 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">57 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">57/57 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/57 without API description</a><span class="filter-pill ok" aria-disabled="true">209 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">35/209 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -1937,14 +1937,14 @@ export type AutoPlaylistRowCardProps = {
       <div class="badges">
         <label for="c-8-primitives-button-props" class="badge ok as-toggle">API description</label>
         <label for="c-8-primitives-button-info" class="badge info as-toggle">1 info</label>
-        <label for="c-8-primitives-button-stories" class="badge ok as-toggle">11 stories</label>
+        <label for="c-8-primitives-button-stories" class="badge ok as-toggle">9 stories</label>
         
         
       </div>
     </div>
     <div class="meta" title="./src/lib/components/Button.stories.svelte">primitives-button · ./src/lib/components/Button.stories.svelte</div>
     
-    <div class="hint">The app&#39;s standard text button. `variant` sets its role (primary, secondary, ghost, accent-soft, info, warning) and `size` its scale (lg, md, sm). It owns the disabled look, so call sites only pick a variant.</div>
+    <div class="hint">The app&#39;s standard text button. `variant` sets its role (primary, secondary, ghost, accent-soft) and `size` its scale (lg, md, sm). It owns the disabled look, so call sites only pick a variant.</div>
     
   </div>
 
@@ -2067,36 +2067,6 @@ export type ButtonProps = {
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Info</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>&lt;script&gt;
-  import Button from &#39;./Button.svelte&#39;;
-  import { fn } from &#39;storybook/test&#39;;
-&lt;/script&gt;
-
-&lt;Button onclick={fn()} variant=&quot;info&quot; size=&quot;md&quot; disabled={false}&gt;Add to queue&lt;/Button&gt;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Warning</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>&lt;script&gt;
-  import Button from &#39;./Button.svelte&#39;;
-  import { fn } from &#39;storybook/test&#39;;
-&lt;/script&gt;
-
-&lt;Button onclick={fn()} variant=&quot;warning&quot; size=&quot;md&quot; disabled={false}&gt;Add to queue&lt;/Button&gt;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
                 <span class="ex-name">Large</span>
                 <span class="badge ok">story ok</span>
               </div>
@@ -2198,7 +2168,7 @@ export type ButtonProps = {
       <div class="badges">
         <label for="c-9-primitives-cardbadge-props" class="badge ok as-toggle">API description</label>
         <label for="c-9-primitives-cardbadge-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-9-primitives-cardbadge-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-9-primitives-cardbadge-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -2245,8 +2215,6 @@ export type CardBadgeProps = {
   icon: Component&lt;{ class?: string | undefined; }, {}, string&gt;;
   label: string;
   title?: string;
-  /** Spins the icon (e.g. a refresh/auto-refill indicator). */
-  spin?: boolean = false;
   /** Background/text color classes — defaults to the generic accent pill when omitted. */
   colorClass?: string = &quot;bg-brand-accent text-brand-accent-contrast&quot;;
 }
@@ -2274,7 +2242,7 @@ export type CardBadgeProps = {
 &lt;/script&gt;
 
 &lt;div class=&quot;relative h-48 w-48 rounded-lg border border-brand-border bg-brand-sidebar&quot;&gt;
-  &lt;CardBadge icon={SparkleIcon} label=&quot;Smart&quot; spin={false} /&gt;
+  &lt;CardBadge icon={SparkleIcon} label=&quot;Smart&quot; /&gt;
 &lt;/div&gt;</code></pre>
               
             </div>
@@ -2294,26 +2262,8 @@ export type CardBadgeProps = {
   &lt;CardBadge
     icon={FileAudioIcon}
     label=&quot;File&quot;
-    spin={false}
     colorClass=&quot;bg-brand-main text-brand-text-primary border border-brand-border&quot;
   /&gt;
-&lt;/div&gt;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Spinning icon</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>&lt;script&gt;
-  import CardBadge from &#39;./CardBadge.svelte&#39;;
-  import { ArrowsClockwiseIcon } from &#39;phosphor-svelte&#39;;
-&lt;/script&gt;
-
-&lt;div class=&quot;relative h-48 w-48 rounded-lg border border-brand-border bg-brand-sidebar&quot;&gt;
-  &lt;CardBadge icon={ArrowsClockwiseIcon} label=&quot;Refreshing&quot; spin /&gt;
 &lt;/div&gt;</code></pre>
               
             </div>
@@ -4341,7 +4291,7 @@ export type InlineMessageProps = {
       <div class="badges">
         <label for="c-22-primitives-input-props" class="badge ok as-toggle">API description</label>
         <label for="c-22-primitives-input-info" class="badge info as-toggle">1 info</label>
-        <label for="c-22-primitives-input-stories" class="badge ok as-toggle">6 stories</label>
+        <label for="c-22-primitives-input-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -4385,8 +4335,6 @@ export type InputProps = {
   type?: string = &quot;text&quot;;
   size?: InputSize = &quot;md&quot;;
   surface?: InputSurface = &quot;main&quot;;
-  /** Rounds the field fully, matching the rounded-full buttons in compact toolbars. */
-  pill?: boolean = false;
   autofocus?: boolean = false;
   /** Optional decorative icon placed at the inline-start edge inside the field. */
   leading?: Snippet&lt;[]&gt;;
@@ -4454,26 +4402,6 @@ export type InputProps = {
 &lt;/script&gt;
 
 &lt;Input placeholder=&quot;Album title&quot; value=&quot;2007&quot; size=&quot;sm&quot; disabled={false} /&gt;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Pill search</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>&lt;script&gt;
-  import Input from &#39;./Input.svelte&#39;;
-&lt;/script&gt;
-
-&lt;Input
-  placeholder=&quot;Search your library&quot;
-  value=&quot;&quot;
-  size=&quot;md&quot;
-  disabled={false}
-  pill
-/&gt;</code></pre>
               
             </div>
             <div class="note ok">
@@ -4890,7 +4818,7 @@ export type KnobProps = {
 ```
 export type LibraryBadgeProps = {
   directory: BadgeSource;
-  size?: &quot;md&quot; | &quot;sm&quot; | &quot;xs&quot; = &quot;sm&quot;;
+  size?: &quot;sm&quot; | &quot;xs&quot; = &quot;sm&quot;;
   showName?: boolean = true;
   class?: string = &quot;&quot;;
 }
@@ -4997,7 +4925,7 @@ export type LibraryBadgeProps = {
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Medium</span>
+                <span class="ex-name">Extra small</span>
                 <span class="badge ok">story ok</span>
               </div>
               
@@ -5014,7 +4942,7 @@ export type LibraryBadgeProps = {
         color: null,
         is_available: true,
       }}
-  size=&quot;md&quot;
+  size=&quot;xs&quot;
   showName
 /&gt;</code></pre>
               
@@ -5399,7 +5327,7 @@ export type LoadingSpinnerProps = {
 export type ModalProps = {
   onClose: () =&gt; void;
   onKeydown?: (e: KeyboardEvent) =&gt; void;
-  /** Width preset (`sm`..`full`, defaults to `md`). */
+  /** Width preset (`sm`..`xl`, defaults to `md`). */
   size?: ModalSize = &quot;md&quot;;
   /** Explicit Tailwind `max-w-*` class; overrides `size` when set. */
   maxWidth?: string;
@@ -5443,12 +5371,7 @@ export type ModalProps = {
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;Modal
-  onClose={fn()}
-  closeOnBackdropClick
-  maxWidth=&quot;max-w-lg&quot;
-  title=&quot;Remove from library?&quot;
-&gt;
+&lt;Modal onClose={fn()} closeOnBackdropClick title=&quot;Remove from library?&quot;&gt;
   {#snippet icon()}
     &lt;FolderSimple class=&quot;w-4 h-4 text-brand-accent-text&quot; /&gt;
   {/snippet}
@@ -5481,7 +5404,6 @@ export type ModalProps = {
 &lt;Modal
   onClose={fn()}
   closeOnBackdropClick
-  maxWidth=&quot;max-w-lg&quot;
   title=&quot;Edit folder&quot;
   subtitle=&quot;D:MusicLossless&quot;
 &gt;
@@ -5517,8 +5439,8 @@ export type ModalProps = {
 &lt;Modal
   onClose={fn()}
   closeOnBackdropClick
-  maxWidth=&quot;max-w-3xl&quot;
   title=&quot;Remove from library?&quot;
+  size=&quot;xl&quot;
 &gt;
   {#snippet icon()}
     &lt;FolderSimple class=&quot;w-4 h-4 text-brand-accent-text&quot; /&gt;

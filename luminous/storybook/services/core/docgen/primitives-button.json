@@ -6,7 +6,7 @@
       "path": "./src/lib/components/Button.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
-      "description": "The app's standard text button. `variant` sets its role (primary, secondary, ghost, accent-soft, info, warning) and `size` its scale (lg, md, sm). It owns the disabled look, so call sites only pick a variant.",
+      "description": "The app's standard text button. `variant` sets its role (primary, secondary, ghost, accent-soft) and `size` its scale (lg, md, sm). It owns the disabled look, so call sites only pick a variant.",
       "argTypes": {
         "onclick": {
           "name": "onclick",
@@ -92,9 +92,7 @@
               "primary",
               "secondary",
               "ghost",
-              "accent-soft",
-              "info",
-              "warning"
+              "accent-soft"
             ],
             "required": false
           },
@@ -102,13 +100,11 @@
             "primary",
             "secondary",
             "ghost",
-            "accent-soft",
-            "info",
-            "warning"
+            "accent-soft"
           ],
           "table": {
             "type": {
-              "summary": "\"primary\" | \"secondary\" | \"ghost\" | \"accent-soft\" | \"info\" | \"warning\""
+              "summary": "\"primary\" | \"secondary\" | \"ghost\" | \"accent-soft\""
             },
             "defaultValue": {
               "summary": "\"secondary\""

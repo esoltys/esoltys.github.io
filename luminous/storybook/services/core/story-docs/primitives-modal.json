@@ -8,49 +8,42 @@
         "primitives-modal--confirmation": {
           "id": "primitives-modal--confirmation",
           "name": "Confirmation",
-          "snippet": "<script>\n  import Modal from './Modal.svelte';\n  import { FolderSimple } from 'phosphor-svelte';\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Modal\n  onClose={fn()}\n  closeOnBackdropClick\n  maxWidth=\"max-w-lg\"\n  title=\"Remove from library?\"\n>\n  {#snippet icon()}\n    <FolderSimple class=\"w-4 h-4 text-brand-accent-text\" />\n  {/snippet}\n  <div class=\"p-6 space-y-4\">\n    <p class=\"text-sm text-brand-text-secondary\">\n      The files stay on disk. You can add the folder again at any time.\n    </p>\n    <div class=\"flex justify-end gap-2\">\n      <Button onclick={fn()}>Cancel</Button>\n      <Button variant=\"accent-soft\" onclick={fn()}>Remove</Button>\n    </div>\n  </div>\n</Modal>",
+          "snippet": "<script>\n  import Modal from './Modal.svelte';\n  import { FolderSimple } from 'phosphor-svelte';\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Modal onClose={fn()} closeOnBackdropClick title=\"Remove from library?\">\n  {#snippet icon()}\n    <FolderSimple class=\"w-4 h-4 text-brand-accent-text\" />\n  {/snippet}\n  <div class=\"p-6 space-y-4\">\n    <p class=\"text-sm text-brand-text-secondary\">\n      The files stay on disk. You can add the folder again at any time.\n    </p>\n    <div class=\"flex justify-end gap-2\">\n      <Button onclick={fn()}>Cancel</Button>\n      <Button variant=\"accent-soft\" onclick={fn()}>Remove</Button>\n    </div>\n  </div>\n</Modal>",
           "template": [
             "<script>\n  import Modal from './Modal.svelte';\n  import { FolderSimple } from 'phosphor-svelte';\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Modal",
             {
               "kind": "prop",
               "arg": "onClose",
-              "text": "\n  onClose={fn()}",
-              "space": "\n  "
+              "text": " onClose={fn()}",
+              "space": " "
             },
             {
               "kind": "prop",
               "arg": "closeOnBackdropClick",
-              "text": "\n  closeOnBackdropClick",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "maxWidth",
-              "text": "\n  maxWidth=\"max-w-lg\"",
-              "space": "\n  "
+              "text": " closeOnBackdropClick",
+              "space": " "
             },
             {
               "kind": "prop",
               "arg": "title",
-              "text": "\n  title=\"Remove from library?\"",
-              "space": "\n  "
+              "text": " title=\"Remove from library?\"",
+              "space": " "
             },
             {
               "kind": "props",
               "except": [
                 "onClose",
                 "closeOnBackdropClick",
-                "maxWidth",
                 "title",
                 "icon",
                 "children"
               ],
-              "separator": "\n  ",
+              "separator": " ",
               "spread": true,
               "text": "",
-              "space": "\n  "
+              "space": " "
             },
-            "\n>\n  {#snippet icon()}\n    <FolderSimple class=\"w-4 h-4 text-brand-accent-text\" />\n  {/snippet}\n  <div class=\"p-6 space-y-4\">\n    <p class=\"text-sm text-brand-text-secondary\">\n      The files stay on disk. You can add the folder again at any time.\n    </p>\n    <div class=\"flex justify-end gap-2\">\n      <Button ",
+            ">\n  {#snippet icon()}\n    <FolderSimple class=\"w-4 h-4 text-brand-accent-text\" />\n  {/snippet}\n  <div class=\"p-6 space-y-4\">\n    <p class=\"text-sm text-brand-text-secondary\">\n      The files stay on disk. You can add the folder again at any time.\n    </p>\n    <div class=\"flex justify-end gap-2\">\n      <Button ",
             {
               "kind": "attrvalue",
               "name": "onclick",
@@ -74,7 +67,7 @@
         "primitives-modal--with-subtitle": {
           "id": "primitives-modal--with-subtitle",
           "name": "With subtitle",
-          "snippet": "<script>\n  import Modal from './Modal.svelte';\n  import { FolderSimple } from 'phosphor-svelte';\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Modal\n  onClose={fn()}\n  closeOnBackdropClick\n  maxWidth=\"max-w-lg\"\n  title=\"Edit folder\"\n  subtitle=\"D:MusicLossless\"\n>\n  {#snippet icon()}\n    <FolderSimple class=\"w-4 h-4 text-brand-accent-text\" />\n  {/snippet}\n  <div class=\"p-6 space-y-4\">\n    <p class=\"text-sm text-brand-text-secondary\">\n      The files stay on disk. You can add the folder again at any time.\n    </p>\n    <div class=\"flex justify-end gap-2\">\n      <Button onclick={fn()}>Cancel</Button>\n      <Button variant=\"accent-soft\" onclick={fn()}>Remove</Button>\n    </div>\n  </div>\n</Modal>",
+          "snippet": "<script>\n  import Modal from './Modal.svelte';\n  import { FolderSimple } from 'phosphor-svelte';\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Modal\n  onClose={fn()}\n  closeOnBackdropClick\n  title=\"Edit folder\"\n  subtitle=\"D:MusicLossless\"\n>\n  {#snippet icon()}\n    <FolderSimple class=\"w-4 h-4 text-brand-accent-text\" />\n  {/snippet}\n  <div class=\"p-6 space-y-4\">\n    <p class=\"text-sm text-brand-text-secondary\">\n      The files stay on disk. You can add the folder again at any time.\n    </p>\n    <div class=\"flex justify-end gap-2\">\n      <Button onclick={fn()}>Cancel</Button>\n      <Button variant=\"accent-soft\" onclick={fn()}>Remove</Button>\n    </div>\n  </div>\n</Modal>",
           "template": [
             "<script>\n  import Modal from './Modal.svelte';\n  import { FolderSimple } from 'phosphor-svelte';\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Modal",
             {
@@ -87,12 +80,6 @@
               "kind": "prop",
               "arg": "closeOnBackdropClick",
               "text": "\n  closeOnBackdropClick",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "maxWidth",
-              "text": "\n  maxWidth=\"max-w-lg\"",
               "space": "\n  "
             },
             {
@@ -112,7 +99,6 @@
               "except": [
                 "onClose",
                 "closeOnBackdropClick",
-                "maxWidth",
                 "title",
                 "subtitle",
                 "icon",
@@ -147,7 +133,7 @@
         "primitives-modal--wide": {
           "id": "primitives-modal--wide",
           "name": "Wide",
-          "snippet": "<script>\n  import Modal from './Modal.svelte';\n  import { FolderSimple } from 'phosphor-svelte';\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Modal\n  onClose={fn()}\n  closeOnBackdropClick\n  maxWidth=\"max-w-3xl\"\n  title=\"Remove from library?\"\n>\n  {#snippet icon()}\n    <FolderSimple class=\"w-4 h-4 text-brand-accent-text\" />\n  {/snippet}\n  <div class=\"p-6 space-y-4\">\n    <p class=\"text-sm text-brand-text-secondary\">\n      The files stay on disk. You can add the folder again at any time.\n    </p>\n    <div class=\"flex justify-end gap-2\">\n      <Button onclick={fn()}>Cancel</Button>\n      <Button variant=\"accent-soft\" onclick={fn()}>Remove</Button>\n    </div>\n  </div>\n</Modal>",
+          "snippet": "<script>\n  import Modal from './Modal.svelte';\n  import { FolderSimple } from 'phosphor-svelte';\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Modal\n  onClose={fn()}\n  closeOnBackdropClick\n  title=\"Remove from library?\"\n  size=\"xl\"\n>\n  {#snippet icon()}\n    <FolderSimple class=\"w-4 h-4 text-brand-accent-text\" />\n  {/snippet}\n  <div class=\"p-6 space-y-4\">\n    <p class=\"text-sm text-brand-text-secondary\">\n      The files stay on disk. You can add the folder again at any time.\n    </p>\n    <div class=\"flex justify-end gap-2\">\n      <Button onclick={fn()}>Cancel</Button>\n      <Button variant=\"accent-soft\" onclick={fn()}>Remove</Button>\n    </div>\n  </div>\n</Modal>",
           "template": [
             "<script>\n  import Modal from './Modal.svelte';\n  import { FolderSimple } from 'phosphor-svelte';\n  import Button from './Button.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<Modal",
             {
@@ -164,14 +150,14 @@
             },
             {
               "kind": "prop",
-              "arg": "maxWidth",
-              "text": "\n  maxWidth=\"max-w-3xl\"",
+              "arg": "title",
+              "text": "\n  title=\"Remove from library?\"",
               "space": "\n  "
             },
             {
               "kind": "prop",
-              "arg": "title",
-              "text": "\n  title=\"Remove from library?\"",
+              "arg": "size",
+              "text": "\n  size=\"xl\"",
               "space": "\n  "
             },
             {
@@ -179,8 +165,8 @@
               "except": [
                 "onClose",
                 "closeOnBackdropClick",
-                "maxWidth",
                 "title",
+                "size",
                 "icon",
                 "children"
               ],

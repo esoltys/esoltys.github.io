@@ -122,19 +122,17 @@
             "name": "enum",
             "value": [
               "none",
-              "both",
               "y"
             ],
             "required": false
           },
           "options": [
             "none",
-            "both",
             "y"
           ],
           "table": {
             "type": {
-              "summary": "\"none\" | \"both\" | \"y\""
+              "summary": "\"none\" | \"y\""
             },
             "defaultValue": {
               "summary": "\"none\""

@@ -161,10 +161,10 @@
             "\n/>"
           ]
         },
-        "primitives-librarybadge--medium": {
-          "id": "primitives-librarybadge--medium",
-          "name": "Medium",
-          "snippet": "<script>\n  import LibraryBadge from './LibraryBadge.svelte';\n</script>\n\n<LibraryBadge\n  directory={{\n        path: \"D:/Music\",\n        nickname: \"Music\",\n        icon: null,\n        color: null,\n        is_available: true,\n      }}\n  size=\"md\"\n  showName\n/>",
+        "primitives-librarybadge--extra-small": {
+          "id": "primitives-librarybadge--extra-small",
+          "name": "Extra small",
+          "snippet": "<script>\n  import LibraryBadge from './LibraryBadge.svelte';\n</script>\n\n<LibraryBadge\n  directory={{\n        path: \"D:/Music\",\n        nickname: \"Music\",\n        icon: null,\n        color: null,\n        is_available: true,\n      }}\n  size=\"xs\"\n  showName\n/>",
           "template": [
             "<script>\n  import LibraryBadge from './LibraryBadge.svelte';\n</script>\n\n<LibraryBadge",
             {
@@ -176,7 +176,7 @@
             {
               "kind": "prop",
               "arg": "size",
-              "text": "\n  size=\"md\"",
+              "text": "\n  size=\"xs\"",
               "space": "\n  "
             },
             {

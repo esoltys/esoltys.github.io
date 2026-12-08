@@ -106,7 +106,7 @@
     "primitives-button": {
       "id": "primitives-button",
       "name": "Button",
-      "description": "The app's standard text button. `variant` sets its role (primary, secondary, ghost, accent-soft, info, warning) and `size` its scale (lg, md, sm). It owns the disabled look, so call sites only pick a variant.",
+      "description": "The app's standard text button. `variant` sets its role (primary, secondary, ghost, accent-soft) and `size` its scale (lg, md, sm). It owns the disabled look, so call sites only pick a variant.",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-button.json#/components/primitives-button"
       },

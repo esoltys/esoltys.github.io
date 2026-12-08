@@ -30,20 +30,18 @@
           "type": {
             "name": "enum",
             "value": [
-              "md",
               "sm",
               "xs"
             ],
             "required": false
           },
           "options": [
-            "md",
             "sm",
             "xs"
           ],
           "table": {
             "type": {
-              "summary": "\"md\" | \"sm\" | \"xs\""
+              "summary": "\"sm\" | \"xs\""
             },
             "defaultValue": {
               "summary": "\"sm\""
@@ -90,7 +88,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type LibraryBadgeProps = {\n  directory: BadgeSource;\n  size?: \"md\" | \"sm\" | \"xs\" = \"sm\";\n  showName?: boolean = true;\n  class?: string = \"\";\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type LibraryBadgeProps = {\n  directory: BadgeSource;\n  size?: \"sm\" | \"xs\" = \"sm\";\n  showName?: boolean = true;\n  class?: string = \"\";\n}\n```"
     }
   }
 }

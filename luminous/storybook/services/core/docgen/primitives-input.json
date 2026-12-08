@@ -100,26 +100,6 @@
             "category": "properties"
           }
         },
-        "pill": {
-          "name": "pill",
-          "description": "Rounds the field fully, matching the rounded-full buttons in compact toolbars.",
-          "type": {
-            "name": "boolean",
-            "required": false
-          },
-          "control": {
-            "type": "boolean"
-          },
-          "table": {
-            "type": {
-              "summary": "boolean"
-            },
-            "defaultValue": {
-              "summary": "false"
-            },
-            "category": "properties"
-          }
-        },
         "autofocus": {
           "name": "autofocus",
           "type": {
@@ -210,7 +190,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type InputProps = {\n  value?: string | number | null = \"\"; // bind:value={...}\n  type?: string = \"text\";\n  size?: InputSize = \"md\";\n  surface?: InputSurface = \"main\";\n  /** Rounds the field fully, matching the rounded-full buttons in compact toolbars. */\n  pill?: boolean = false;\n  autofocus?: boolean = false;\n  /** Optional decorative icon placed at the inline-start edge inside the field. */\n  leading?: Snippet<[]>;\n  /** Optional icon or interactive button placed at the inline-end edge inside the field. */\n  trailing?: Snippet<[]>;\n  class?: string = \"\";\n  style?: string;\n} & Omit<\n    HTMLInputAttributes,\n    \"value\" | \"type\" | \"size\" | \"class\" | \"style\" | \"files\"\n  >\n```"
+      "apiDescription": "## Props\n\n```\nexport type InputProps = {\n  value?: string | number | null = \"\"; // bind:value={...}\n  type?: string = \"text\";\n  size?: InputSize = \"md\";\n  surface?: InputSurface = \"main\";\n  autofocus?: boolean = false;\n  /** Optional decorative icon placed at the inline-start edge inside the field. */\n  leading?: Snippet<[]>;\n  /** Optional icon or interactive button placed at the inline-end edge inside the field. */\n  trailing?: Snippet<[]>;\n  class?: string = \"\";\n  style?: string;\n} & Omit<\n    HTMLInputAttributes,\n    \"value\" | \"type\" | \"size\" | \"class\" | \"style\" | \"files\"\n  >\n```"
     }
   }
 }

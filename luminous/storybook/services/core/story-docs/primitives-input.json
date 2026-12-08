@@ -143,59 +143,6 @@
             " />"
           ]
         },
-        "primitives-input--pill-search": {
-          "id": "primitives-input--pill-search",
-          "name": "Pill search",
-          "snippet": "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input\n  placeholder=\"Search your library\"\n  value=\"\"\n  size=\"md\"\n  disabled={false}\n  pill\n/>",
-          "template": [
-            "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input",
-            {
-              "kind": "prop",
-              "arg": "placeholder",
-              "text": "\n  placeholder=\"Search your library\"",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "value",
-              "text": "\n  value=\"\"",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "size",
-              "text": "\n  size=\"md\"",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "disabled",
-              "text": "\n  disabled={false}",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "pill",
-              "text": "\n  pill",
-              "space": "\n  "
-            },
-            {
-              "kind": "props",
-              "except": [
-                "placeholder",
-                "value",
-                "size",
-                "disabled",
-                "pill"
-              ],
-              "separator": "\n  ",
-              "spread": true,
-              "text": "",
-              "space": "\n  "
-            },
-            "\n/>"
-          ]
-        },
         "primitives-input--with-icons": {
           "id": "primitives-input--with-icons",
           "name": "With icons",

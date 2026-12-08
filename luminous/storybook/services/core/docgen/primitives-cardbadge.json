@@ -57,26 +57,6 @@
             "category": "properties"
           }
         },
-        "spin": {
-          "name": "spin",
-          "description": "Spins the icon (e.g. a refresh/auto-refill indicator).",
-          "type": {
-            "name": "boolean",
-            "required": false
-          },
-          "control": {
-            "type": "boolean"
-          },
-          "table": {
-            "type": {
-              "summary": "boolean"
-            },
-            "defaultValue": {
-              "summary": "false"
-            },
-            "category": "properties"
-          }
-        },
         "colorClass": {
           "name": "colorClass",
           "description": "Background/text color classes — defaults to the generic accent pill when omitted.",
@@ -98,7 +78,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type CardBadgeProps = {\n  icon: Component<{ class?: string | undefined; }, {}, string>;\n  label: string;\n  title?: string;\n  /** Spins the icon (e.g. a refresh/auto-refill indicator). */\n  spin?: boolean = false;\n  /** Background/text color classes — defaults to the generic accent pill when omitted. */\n  colorClass?: string = \"bg-brand-accent text-brand-accent-contrast\";\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type CardBadgeProps = {\n  icon: Component<{ class?: string | undefined; }, {}, string>;\n  label: string;\n  title?: string;\n  /** Background/text color classes — defaults to the generic accent pill when omitted. */\n  colorClass?: string = \"bg-brand-accent text-brand-accent-contrast\";\n}\n```"
     }
   }
 }

@@ -8,7 +8,7 @@
         "primitives-cardbadge--accent": {
           "id": "primitives-cardbadge--accent",
           "name": "Accent",
-          "snippet": "<script>\n  import CardBadge from './CardBadge.svelte';\n  import { SparkleIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"relative h-48 w-48 rounded-lg border border-brand-border bg-brand-sidebar\">\n  <CardBadge icon={SparkleIcon} label=\"Smart\" spin={false} />\n</div>",
+          "snippet": "<script>\n  import CardBadge from './CardBadge.svelte';\n  import { SparkleIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"relative h-48 w-48 rounded-lg border border-brand-border bg-brand-sidebar\">\n  <CardBadge icon={SparkleIcon} label=\"Smart\" />\n</div>",
           "template": [
             "<script>\n  import CardBadge from './CardBadge.svelte';\n  import { SparkleIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"relative h-48 w-48 rounded-lg border border-brand-border bg-brand-sidebar\">\n  <CardBadge",
             {
@@ -24,17 +24,10 @@
               "space": " "
             },
             {
-              "kind": "prop",
-              "arg": "spin",
-              "text": " spin={false}",
-              "space": " "
-            },
-            {
               "kind": "props",
               "except": [
                 "icon",
-                "label",
-                "spin"
+                "label"
               ],
               "separator": " ",
               "spread": true,
@@ -47,7 +40,7 @@
         "primitives-cardbadge--custom-colour": {
           "id": "primitives-cardbadge--custom-colour",
           "name": "Custom colour",
-          "snippet": "<script>\n  import CardBadge from './CardBadge.svelte';\n  import { FileAudioIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"relative h-48 w-48 rounded-lg border border-brand-border bg-brand-sidebar\">\n  <CardBadge\n    icon={FileAudioIcon}\n    label=\"File\"\n    spin={false}\n    colorClass=\"bg-brand-main text-brand-text-primary border border-brand-border\"\n  />\n</div>",
+          "snippet": "<script>\n  import CardBadge from './CardBadge.svelte';\n  import { FileAudioIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"relative h-48 w-48 rounded-lg border border-brand-border bg-brand-sidebar\">\n  <CardBadge\n    icon={FileAudioIcon}\n    label=\"File\"\n    colorClass=\"bg-brand-main text-brand-text-primary border border-brand-border\"\n  />\n</div>",
           "template": [
             "<script>\n  import CardBadge from './CardBadge.svelte';\n  import { FileAudioIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"relative h-48 w-48 rounded-lg border border-brand-border bg-brand-sidebar\">\n  <CardBadge",
             {
@@ -64,12 +57,6 @@
             },
             {
               "kind": "prop",
-              "arg": "spin",
-              "text": "\n    spin={false}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
               "arg": "colorClass",
               "text": "\n    colorClass=\"bg-brand-main text-brand-text-primary border border-brand-border\"",
               "space": "\n    "
@@ -79,7 +66,6 @@
               "except": [
                 "icon",
                 "label",
-                "spin",
                 "colorClass"
               ],
               "separator": "\n    ",
@@ -88,45 +74,6 @@
               "space": "\n    "
             },
             "\n  />\n</div>"
-          ]
-        },
-        "primitives-cardbadge--spinning-icon": {
-          "id": "primitives-cardbadge--spinning-icon",
-          "name": "Spinning icon",
-          "snippet": "<script>\n  import CardBadge from './CardBadge.svelte';\n  import { ArrowsClockwiseIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"relative h-48 w-48 rounded-lg border border-brand-border bg-brand-sidebar\">\n  <CardBadge icon={ArrowsClockwiseIcon} label=\"Refreshing\" spin />\n</div>",
-          "template": [
-            "<script>\n  import CardBadge from './CardBadge.svelte';\n  import { ArrowsClockwiseIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"relative h-48 w-48 rounded-lg border border-brand-border bg-brand-sidebar\">\n  <CardBadge",
-            {
-              "kind": "prop",
-              "arg": "icon",
-              "text": " icon={ArrowsClockwiseIcon}",
-              "space": " "
-            },
-            {
-              "kind": "prop",
-              "arg": "label",
-              "text": " label=\"Refreshing\"",
-              "space": " "
-            },
-            {
-              "kind": "prop",
-              "arg": "spin",
-              "text": " spin",
-              "space": " "
-            },
-            {
-              "kind": "props",
-              "except": [
-                "icon",
-                "label",
-                "spin"
-              ],
-              "separator": " ",
-              "spread": true,
-              "text": "",
-              "space": " "
-            },
-            " />\n</div>"
           ]
         }
       }
