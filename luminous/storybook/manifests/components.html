@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">57 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">57/57 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/57 without API description</a><span class="filter-pill ok" aria-disabled="true">209 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">35/209 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">56 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">56/56 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/56 without API description</a><span class="filter-pill ok" aria-disabled="true">208 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">38/208 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -3660,185 +3660,6 @@ export type FormFieldProps = {
   </div>
 </article>
 <article
-  id="primitives-hearttoggle"
-  class="card 
-  no-error
-  has-info
-  no-story-error
-  has-story-warning
-  
-  no-doc-error"
-  role="listitem"
-  aria-label="HeartToggle">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-ok"></span> HeartToggle</h2>
-      <div class="badges">
-        <label for="c-18-primitives-hearttoggle-props" class="badge ok as-toggle">API description</label>
-        <label for="c-18-primitives-hearttoggle-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-18-primitives-hearttoggle-stories" class="badge ok as-toggle">4 stories · 4 incomplete</label>
-        
-        
-      </div>
-    </div>
-    <div class="meta" title="./src/lib/components/HeartToggle.stories.svelte">primitives-hearttoggle · ./src/lib/components/HeartToggle.stories.svelte</div>
-    
-    
-    
-  </div>
-
-  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  
-  <input id="c-18-primitives-hearttoggle-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-18-primitives-hearttoggle-stories" class="tg tg-stories" type="checkbox" hidden />
-  
-  
-  <input id="c-18-primitives-hearttoggle-props" class="tg tg-props" type="checkbox" hidden />
-
-  <div class="panels">
-    
-    
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
-    </div>
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { HeartToggle } from &#39;my-design-system&#39;;</div>
-    </div>
-        </div>
-    
-        <div class="panel panel-props">
-          <div class="note ok">
-            <div class="row">
-              <span class="ex-name">API description</span>
-              <span class="badge ok">svelte</span>
-            </div>
-            <pre><code>## Props
-
-```
-export type HeartToggleProps = {
-  /** Tri-state loved: 1 = loved, 0 = neutral, -1 = hated. */
-  loved?: number;
-  /** Backwards-compatible boolean favourite flag. */
-  favorite?: boolean;
-  onToggle?: () =&gt; void;
-  onSetLoved?: (loved: number) =&gt; void;
-  sizeClass?: string = &quot;w-4 h-4&quot;;
-}
-```</code></pre>
-          </div>
-        </div>
-    
-        <div class="panel panel-stories">
-          
-          
-          
-          
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Neutral</span>
-                <span class="badge info">incomplete example</span>
-              </div>
-              
-              
-              <pre><code>&lt;script&gt;
-  import HeartToggle from &#39;./HeartToggle.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
-&lt;/script&gt;
-
-&lt;HeartToggle
-  loved={0}
-  sizeClass=&quot;w-6 h-6&quot;
-  onSetLoved={(loved) =&gt; {
-    updateArgs(context, { loved });
-    fn()?.(loved);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Loved</span>
-                <span class="badge info">incomplete example</span>
-              </div>
-              
-              
-              <pre><code>&lt;script&gt;
-  import HeartToggle from &#39;./HeartToggle.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
-&lt;/script&gt;
-
-&lt;HeartToggle
-  loved={1}
-  sizeClass=&quot;w-6 h-6&quot;
-  onSetLoved={(loved) =&gt; {
-    updateArgs(context, { loved });
-    fn()?.(loved);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Hated</span>
-                <span class="badge info">incomplete example</span>
-              </div>
-              
-              
-              <pre><code>&lt;script&gt;
-  import HeartToggle from &#39;./HeartToggle.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
-&lt;/script&gt;
-
-&lt;HeartToggle
-  loved={-1}
-  sizeClass=&quot;w-6 h-6&quot;
-  onSetLoved={(loved) =&gt; {
-    updateArgs(context, { loved });
-    fn()?.(loved);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Reduced motion</span>
-                <span class="badge info">incomplete example</span>
-              </div>
-              
-              <div class="hint">With reduced motion, loving a song still answers the click, but gently:
-     the heart fades up over 150ms instead of pulsing, and the burst ring is
-     left out. Fewer and gentler, never zero (docs/UI_CONVENTIONS.md).</div>
-              <pre><code>&lt;script&gt;
-  import HeartToggle from &#39;./HeartToggle.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
-&lt;/script&gt;
-
-&lt;HeartToggle
-  loved={0}
-  sizeClass=&quot;w-6 h-6&quot;
-  onSetLoved={(loved) =&gt; {
-    updateArgs(context, { loved });
-    fn()?.(loved);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
-            </div>
-        </div>
-    
-    
-  </div>
-</article>
-<article
   id="primitives-iconactionbutton"
   class="card 
   no-error
@@ -3853,9 +3674,9 @@ export type HeartToggleProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> IconActionButton</h2>
       <div class="badges">
-        <label for="c-19-primitives-iconactionbutton-props" class="badge ok as-toggle">API description</label>
-        <label for="c-19-primitives-iconactionbutton-info" class="badge info as-toggle">1 info</label>
-        <label for="c-19-primitives-iconactionbutton-stories" class="badge ok as-toggle">7 stories</label>
+        <label for="c-18-primitives-iconactionbutton-props" class="badge ok as-toggle">API description</label>
+        <label for="c-18-primitives-iconactionbutton-info" class="badge info as-toggle">1 info</label>
+        <label for="c-18-primitives-iconactionbutton-stories" class="badge ok as-toggle">7 stories</label>
         
         
       </div>
@@ -3869,11 +3690,11 @@ export type HeartToggleProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-19-primitives-iconactionbutton-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-19-primitives-iconactionbutton-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-18-primitives-iconactionbutton-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-18-primitives-iconactionbutton-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-19-primitives-iconactionbutton-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-18-primitives-iconactionbutton-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -4095,8 +3916,8 @@ export type IconActionButtonProps = {
       <h2><span class="status-dot dot-ok"></span> IconsPanel</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-20-foundations-icons-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-20-foundations-icons-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-19-foundations-icons-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-19-foundations-icons-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -4109,8 +3930,8 @@ export type IconActionButtonProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-20-foundations-icons-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-20-foundations-icons-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-19-foundations-icons-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-19-foundations-icons-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -4172,9 +3993,9 @@ export type IconActionButtonProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> InlineMessage</h2>
       <div class="badges">
-        <label for="c-21-primitives-inlinemessage-props" class="badge ok as-toggle">API description</label>
-        <label for="c-21-primitives-inlinemessage-info" class="badge info as-toggle">1 info</label>
-        <label for="c-21-primitives-inlinemessage-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-20-primitives-inlinemessage-props" class="badge ok as-toggle">API description</label>
+        <label for="c-20-primitives-inlinemessage-info" class="badge info as-toggle">1 info</label>
+        <label for="c-20-primitives-inlinemessage-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -4190,11 +4011,11 @@ export type IconActionButtonProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-21-primitives-inlinemessage-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-21-primitives-inlinemessage-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-20-primitives-inlinemessage-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-20-primitives-inlinemessage-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-21-primitives-inlinemessage-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-20-primitives-inlinemessage-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -4288,9 +4109,9 @@ export type InlineMessageProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Input</h2>
       <div class="badges">
-        <label for="c-22-primitives-input-props" class="badge ok as-toggle">API description</label>
-        <label for="c-22-primitives-input-info" class="badge info as-toggle">1 info</label>
-        <label for="c-22-primitives-input-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-21-primitives-input-props" class="badge ok as-toggle">API description</label>
+        <label for="c-21-primitives-input-info" class="badge info as-toggle">1 info</label>
+        <label for="c-21-primitives-input-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -4303,11 +4124,11 @@ export type InlineMessageProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-22-primitives-input-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-22-primitives-input-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-21-primitives-input-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-21-primitives-input-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-22-primitives-input-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-21-primitives-input-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -4471,9 +4292,9 @@ export type InputProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Knob</h2>
       <div class="badges">
-        <label for="c-23-primitives-knob-props" class="badge ok as-toggle">API description</label>
-        <label for="c-23-primitives-knob-info" class="badge info as-toggle">1 info</label>
-        <label for="c-23-primitives-knob-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-22-primitives-knob-props" class="badge ok as-toggle">API description</label>
+        <label for="c-22-primitives-knob-info" class="badge info as-toggle">1 info</label>
+        <label for="c-22-primitives-knob-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -4490,11 +4311,11 @@ export type InputProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-23-primitives-knob-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-23-primitives-knob-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-22-primitives-knob-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-22-primitives-knob-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-23-primitives-knob-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-22-primitives-knob-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -4693,8 +4514,8 @@ export type KnobProps = {
       <h2><span class="status-dot dot-ok"></span> LayoutPanel</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-24-foundations-layout-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-24-foundations-layout-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-23-foundations-layout-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-23-foundations-layout-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -4707,8 +4528,8 @@ export type KnobProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-24-foundations-layout-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-24-foundations-layout-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-23-foundations-layout-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-23-foundations-layout-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -4770,9 +4591,9 @@ export type KnobProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> LibraryBadge</h2>
       <div class="badges">
-        <label for="c-25-primitives-librarybadge-props" class="badge ok as-toggle">API description</label>
-        <label for="c-25-primitives-librarybadge-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-25-primitives-librarybadge-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-24-primitives-librarybadge-props" class="badge ok as-toggle">API description</label>
+        <label for="c-24-primitives-librarybadge-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-24-primitives-librarybadge-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -4785,11 +4606,11 @@ export type KnobProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-25-primitives-librarybadge-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-25-primitives-librarybadge-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-24-primitives-librarybadge-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-24-primitives-librarybadge-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-25-primitives-librarybadge-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-24-primitives-librarybadge-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -4966,9 +4787,9 @@ export type LibraryBadgeProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> LinkButton</h2>
       <div class="badges">
-        <label for="c-26-primitives-linkbutton-props" class="badge ok as-toggle">API description</label>
-        <label for="c-26-primitives-linkbutton-info" class="badge info as-toggle">1 info</label>
-        <label for="c-26-primitives-linkbutton-stories" class="badge ok as-toggle">6 stories</label>
+        <label for="c-25-primitives-linkbutton-props" class="badge ok as-toggle">API description</label>
+        <label for="c-25-primitives-linkbutton-info" class="badge info as-toggle">1 info</label>
+        <label for="c-25-primitives-linkbutton-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
@@ -4983,11 +4804,11 @@ export type LibraryBadgeProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-26-primitives-linkbutton-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-26-primitives-linkbutton-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-25-primitives-linkbutton-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-25-primitives-linkbutton-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-26-primitives-linkbutton-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-25-primitives-linkbutton-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5172,9 +4993,9 @@ export type LinkButtonProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> LoadingSpinner</h2>
       <div class="badges">
-        <label for="c-27-primitives-loadingspinner-props" class="badge ok as-toggle">API description</label>
-        <label for="c-27-primitives-loadingspinner-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-27-primitives-loadingspinner-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-26-primitives-loadingspinner-props" class="badge ok as-toggle">API description</label>
+        <label for="c-26-primitives-loadingspinner-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-26-primitives-loadingspinner-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -5187,11 +5008,11 @@ export type LinkButtonProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-27-primitives-loadingspinner-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-27-primitives-loadingspinner-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-26-primitives-loadingspinner-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-26-primitives-loadingspinner-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-27-primitives-loadingspinner-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-26-primitives-loadingspinner-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5280,9 +5101,9 @@ export type LoadingSpinnerProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Modal</h2>
       <div class="badges">
-        <label for="c-28-primitives-modal-props" class="badge ok as-toggle">API description</label>
-        <label for="c-28-primitives-modal-info" class="badge info as-toggle">1 info</label>
-        <label for="c-28-primitives-modal-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-27-primitives-modal-props" class="badge ok as-toggle">API description</label>
+        <label for="c-27-primitives-modal-info" class="badge info as-toggle">1 info</label>
+        <label for="c-27-primitives-modal-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -5297,11 +5118,11 @@ export type LoadingSpinnerProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-28-primitives-modal-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-28-primitives-modal-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-27-primitives-modal-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-27-primitives-modal-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-28-primitives-modal-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-27-primitives-modal-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5477,8 +5298,8 @@ export type ModalProps = {
       <h2><span class="status-dot dot-ok"></span> MotionPanel</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-29-foundations-motion-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-29-foundations-motion-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-28-foundations-motion-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-28-foundations-motion-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -5491,8 +5312,8 @@ export type ModalProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-29-foundations-motion-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-29-foundations-motion-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-28-foundations-motion-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-28-foundations-motion-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -5554,9 +5375,9 @@ export type ModalProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> NewReleasePill</h2>
       <div class="badges">
-        <label for="c-30-primitives-newreleasepill-props" class="badge ok as-toggle">API description</label>
-        <label for="c-30-primitives-newreleasepill-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-30-primitives-newreleasepill-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-29-primitives-newreleasepill-props" class="badge ok as-toggle">API description</label>
+        <label for="c-29-primitives-newreleasepill-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-29-primitives-newreleasepill-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -5569,11 +5390,11 @@ export type ModalProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-30-primitives-newreleasepill-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-30-primitives-newreleasepill-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-29-primitives-newreleasepill-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-29-primitives-newreleasepill-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-30-primitives-newreleasepill-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-29-primitives-newreleasepill-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5702,9 +5523,9 @@ export type NewReleasePillProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> PinnedSongCard</h2>
       <div class="badges">
-        <label for="c-31-cards-pinnedsongcard-props" class="badge ok as-toggle">API description</label>
-        <label for="c-31-cards-pinnedsongcard-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-31-cards-pinnedsongcard-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-30-cards-pinnedsongcard-props" class="badge ok as-toggle">API description</label>
+        <label for="c-30-cards-pinnedsongcard-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-30-cards-pinnedsongcard-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -5717,11 +5538,11 @@ export type NewReleasePillProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-31-cards-pinnedsongcard-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-31-cards-pinnedsongcard-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-30-cards-pinnedsongcard-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-30-cards-pinnedsongcard-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-31-cards-pinnedsongcard-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-30-cards-pinnedsongcard-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5847,9 +5668,9 @@ export type PinnedSongCardProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> PinnedSongRowCard</h2>
       <div class="badges">
-        <label for="c-32-cards-pinnedsongrowcard-props" class="badge ok as-toggle">API description</label>
-        <label for="c-32-cards-pinnedsongrowcard-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-32-cards-pinnedsongrowcard-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-31-cards-pinnedsongrowcard-props" class="badge ok as-toggle">API description</label>
+        <label for="c-31-cards-pinnedsongrowcard-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-31-cards-pinnedsongrowcard-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -5862,11 +5683,11 @@ export type PinnedSongCardProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-32-cards-pinnedsongrowcard-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-32-cards-pinnedsongrowcard-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-31-cards-pinnedsongrowcard-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-31-cards-pinnedsongrowcard-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-32-cards-pinnedsongrowcard-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-31-cards-pinnedsongrowcard-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5947,8 +5768,8 @@ export type PinnedSongRowCardProps = {
       <h2><span class="status-dot dot-ok"></span> PlayerBar</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-33-navigation-playerbar-info" class="badge info as-toggle">1 info</label>
-        <label for="c-33-navigation-playerbar-stories" class="badge ok as-toggle">8 stories</label>
+        <label for="c-32-navigation-playerbar-info" class="badge info as-toggle">1 info</label>
+        <label for="c-32-navigation-playerbar-stories" class="badge ok as-toggle">8 stories</label>
         
         
       </div>
@@ -5961,8 +5782,8 @@ export type PinnedSongRowCardProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-33-navigation-playerbar-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-33-navigation-playerbar-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-32-navigation-playerbar-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-32-navigation-playerbar-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -6152,9 +5973,9 @@ export type PinnedSongRowCardProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> PlaylistCard</h2>
       <div class="badges">
-        <label for="c-34-cards-playlistcard-props" class="badge ok as-toggle">API description</label>
-        <label for="c-34-cards-playlistcard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-34-cards-playlistcard-stories" class="badge ok as-toggle">6 stories</label>
+        <label for="c-33-cards-playlistcard-props" class="badge ok as-toggle">API description</label>
+        <label for="c-33-cards-playlistcard-info" class="badge info as-toggle">1 info</label>
+        <label for="c-33-cards-playlistcard-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
@@ -6167,11 +5988,11 @@ export type PinnedSongRowCardProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-34-cards-playlistcard-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-34-cards-playlistcard-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-33-cards-playlistcard-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-33-cards-playlistcard-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-34-cards-playlistcard-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-33-cards-playlistcard-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -6389,9 +6210,9 @@ export type PlaylistCardProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> PlaylistRowCard</h2>
       <div class="badges">
-        <label for="c-35-cards-playlistrowcard-props" class="badge ok as-toggle">API description</label>
-        <label for="c-35-cards-playlistrowcard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-35-cards-playlistrowcard-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-34-cards-playlistrowcard-props" class="badge ok as-toggle">API description</label>
+        <label for="c-34-cards-playlistrowcard-info" class="badge info as-toggle">1 info</label>
+        <label for="c-34-cards-playlistrowcard-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -6404,11 +6225,11 @@ export type PlaylistCardProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-35-cards-playlistrowcard-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-35-cards-playlistrowcard-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-34-cards-playlistrowcard-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-34-cards-playlistrowcard-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-35-cards-playlistrowcard-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-34-cards-playlistrowcard-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -6546,9 +6367,9 @@ export type PlaylistRowCardProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Popover</h2>
       <div class="badges">
-        <label for="c-36-primitives-popover-props" class="badge ok as-toggle">API description</label>
-        <label for="c-36-primitives-popover-info" class="badge info as-toggle">1 info</label>
-        <label for="c-36-primitives-popover-stories" class="badge ok as-toggle">8 stories</label>
+        <label for="c-35-primitives-popover-props" class="badge ok as-toggle">API description</label>
+        <label for="c-35-primitives-popover-info" class="badge info as-toggle">1 info</label>
+        <label for="c-35-primitives-popover-stories" class="badge ok as-toggle">8 stories</label>
         
         
       </div>
@@ -6561,11 +6382,11 @@ export type PlaylistRowCardProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-36-primitives-popover-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-36-primitives-popover-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-35-primitives-popover-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-35-primitives-popover-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-36-primitives-popover-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-35-primitives-popover-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -6746,9 +6567,9 @@ export type PopoverProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> QualityBadge</h2>
       <div class="badges">
-        <label for="c-37-primitives-qualitybadge-props" class="badge ok as-toggle">API description</label>
-        <label for="c-37-primitives-qualitybadge-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-37-primitives-qualitybadge-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-36-primitives-qualitybadge-props" class="badge ok as-toggle">API description</label>
+        <label for="c-36-primitives-qualitybadge-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-36-primitives-qualitybadge-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -6761,11 +6582,11 @@ export type PopoverProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-37-primitives-qualitybadge-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-37-primitives-qualitybadge-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-36-primitives-qualitybadge-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-36-primitives-qualitybadge-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-37-primitives-qualitybadge-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-36-primitives-qualitybadge-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -6882,9 +6703,9 @@ export type QualityBadgeProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> RadioGroup</h2>
       <div class="badges">
-        <label for="c-38-primitives-radiogroup-props" class="badge ok as-toggle">API description</label>
-        <label for="c-38-primitives-radiogroup-info" class="badge info as-toggle">1 info</label>
-        <label for="c-38-primitives-radiogroup-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
+        <label for="c-37-primitives-radiogroup-props" class="badge ok as-toggle">API description</label>
+        <label for="c-37-primitives-radiogroup-info" class="badge info as-toggle">1 info</label>
+        <label for="c-37-primitives-radiogroup-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
         
         
       </div>
@@ -6901,11 +6722,11 @@ export type QualityBadgeProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-38-primitives-radiogroup-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-38-primitives-radiogroup-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-37-primitives-radiogroup-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-37-primitives-radiogroup-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-38-primitives-radiogroup-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-37-primitives-radiogroup-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -7061,9 +6882,9 @@ export type RadioGroupProps&lt;T extends string | number | boolean&gt; = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> RadioStationCard</h2>
       <div class="badges">
-        <label for="c-39-cards-radiostationcard-props" class="badge ok as-toggle">API description</label>
-        <label for="c-39-cards-radiostationcard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-39-cards-radiostationcard-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-38-cards-radiostationcard-props" class="badge ok as-toggle">API description</label>
+        <label for="c-38-cards-radiostationcard-info" class="badge info as-toggle">1 info</label>
+        <label for="c-38-cards-radiostationcard-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -7076,11 +6897,11 @@ export type RadioGroupProps&lt;T extends string | number | boolean&gt; = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-39-cards-radiostationcard-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-39-cards-radiostationcard-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-38-cards-radiostationcard-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-38-cards-radiostationcard-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-39-cards-radiostationcard-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-38-cards-radiostationcard-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -7256,9 +7077,9 @@ export type RadioStationCardProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> RadioStationRowCard</h2>
       <div class="badges">
-        <label for="c-40-cards-radiostationrowcard-props" class="badge ok as-toggle">API description</label>
-        <label for="c-40-cards-radiostationrowcard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-40-cards-radiostationrowcard-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-39-cards-radiostationrowcard-props" class="badge ok as-toggle">API description</label>
+        <label for="c-39-cards-radiostationrowcard-info" class="badge info as-toggle">1 info</label>
+        <label for="c-39-cards-radiostationrowcard-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -7271,11 +7092,11 @@ export type RadioStationCardProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-40-cards-radiostationrowcard-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-40-cards-radiostationrowcard-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-39-cards-radiostationrowcard-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-39-cards-radiostationrowcard-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-40-cards-radiostationrowcard-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-39-cards-radiostationrowcard-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -7414,9 +7235,9 @@ export type RadioStationRowCardProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> SegmentedToggle</h2>
       <div class="badges">
-        <label for="c-41-primitives-segmentedtoggle-props" class="badge ok as-toggle">API description</label>
-        <label for="c-41-primitives-segmentedtoggle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-41-primitives-segmentedtoggle-stories" class="badge ok as-toggle">6 stories · 6 incomplete</label>
+        <label for="c-40-primitives-segmentedtoggle-props" class="badge ok as-toggle">API description</label>
+        <label for="c-40-primitives-segmentedtoggle-info" class="badge info as-toggle">1 info</label>
+        <label for="c-40-primitives-segmentedtoggle-stories" class="badge ok as-toggle">6 stories · 6 incomplete</label>
         
         
       </div>
@@ -7434,11 +7255,11 @@ export type RadioStationRowCardProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-41-primitives-segmentedtoggle-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-41-primitives-segmentedtoggle-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-40-primitives-segmentedtoggle-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-40-primitives-segmentedtoggle-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-41-primitives-segmentedtoggle-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-40-primitives-segmentedtoggle-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -7695,9 +7516,9 @@ export type SegmentedToggleProps&lt;T extends string&gt; = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Select</h2>
       <div class="badges">
-        <label for="c-42-primitives-select-props" class="badge ok as-toggle">API description</label>
-        <label for="c-42-primitives-select-info" class="badge info as-toggle">1 info</label>
-        <label for="c-42-primitives-select-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-41-primitives-select-props" class="badge ok as-toggle">API description</label>
+        <label for="c-41-primitives-select-info" class="badge info as-toggle">1 info</label>
+        <label for="c-41-primitives-select-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -7710,11 +7531,11 @@ export type SegmentedToggleProps&lt;T extends string&gt; = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-42-primitives-select-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-42-primitives-select-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-41-primitives-select-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-41-primitives-select-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-42-primitives-select-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-41-primitives-select-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -7831,9 +7652,9 @@ export type SelectProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Sidebar</h2>
       <div class="badges">
-        <label for="c-43-navigation-sidebar-props" class="badge ok as-toggle">API description</label>
-        <label for="c-43-navigation-sidebar-info" class="badge info as-toggle">1 info</label>
-        <label for="c-43-navigation-sidebar-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-42-navigation-sidebar-props" class="badge ok as-toggle">API description</label>
+        <label for="c-42-navigation-sidebar-info" class="badge info as-toggle">1 info</label>
+        <label for="c-42-navigation-sidebar-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -7846,11 +7667,11 @@ export type SelectProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-43-navigation-sidebar-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-43-navigation-sidebar-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-42-navigation-sidebar-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-42-navigation-sidebar-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-43-navigation-sidebar-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-42-navigation-sidebar-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -7931,7 +7752,7 @@ export type SidebarProps = {
   no-error
   has-info
   no-story-error
-  no-story-warning
+  has-story-warning
   
   no-doc-error"
   role="listitem"
@@ -7940,9 +7761,9 @@ export type SidebarProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> SongRating</h2>
       <div class="badges">
-        <label for="c-44-primitives-songrating-props" class="badge ok as-toggle">API description</label>
-        <label for="c-44-primitives-songrating-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-44-primitives-songrating-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-43-primitives-songrating-props" class="badge ok as-toggle">API description</label>
+        <label for="c-43-primitives-songrating-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-43-primitives-songrating-stories" class="badge ok as-toggle">7 stories · 7 incomplete</label>
         
         
       </div>
@@ -7955,11 +7776,11 @@ export type SidebarProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-44-primitives-songrating-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-44-primitives-songrating-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-43-primitives-songrating-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-43-primitives-songrating-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-44-primitives-songrating-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-43-primitives-songrating-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -8012,12 +7833,13 @@ export type SongRatingProps = {
             <div class="note ok">
               <div class="row">
                 <span class="ex-name">Heart style</span>
-                <span class="badge ok">story ok</span>
+                <span class="badge info">incomplete example</span>
               </div>
               
               
               <pre><code>&lt;script&gt;
   import SongRating from &#39;./SongRating.svelte&#39;;
+  import { updateArgs } from &#39;../testing/storyArgs&#39;;
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
@@ -8026,20 +7848,116 @@ export type SongRatingProps = {
   loved={1}
   size=&quot;sm&quot;
   isAlbum={false}
-  onRate={fn()}
-  onSetLoved={fn()}
+  onRate={(rating) =&gt; {
+    updateArgs(context, { rating });
+    fn()?.(rating);
+  }}
+  onSetLoved={(loved) =&gt; {
+    updateArgs(context, { loved });
+    fn()?.(loved);
+  }}
 /&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Heart neutral</span>
+                <span class="badge info">incomplete example</span>
+              </div>
               
+              
+              <pre><code>&lt;script&gt;
+  import SongRating from &#39;./SongRating.svelte&#39;;
+  import { updateArgs } from &#39;../testing/storyArgs&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;SongRating
+  rating={4}
+  loved={0}
+  size=&quot;sm&quot;
+  isAlbum={false}
+  onRate={(rating) =&gt; {
+    updateArgs(context, { rating });
+    fn()?.(rating);
+  }}
+  onSetLoved={(loved) =&gt; {
+    updateArgs(context, { loved });
+    fn()?.(loved);
+  }}
+/&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Heart hated</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import SongRating from &#39;./SongRating.svelte&#39;;
+  import { updateArgs } from &#39;../testing/storyArgs&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;SongRating
+  rating={4}
+  loved={-1}
+  size=&quot;sm&quot;
+  isAlbum={false}
+  onRate={(rating) =&gt; {
+    updateArgs(context, { rating });
+    fn()?.(rating);
+  }}
+  onSetLoved={(loved) =&gt; {
+    updateArgs(context, { loved });
+    fn()?.(loved);
+  }}
+/&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Reduced motion</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              <div class="hint">With reduced motion, loving a song still answers the click, but gently:
+     the heart fades up over 150ms instead of pulsing, and the burst ring is
+     left out. Fewer and gentler, never zero (docs/UI_CONVENTIONS.md).</div>
+              <pre><code>&lt;script&gt;
+  import SongRating from &#39;./SongRating.svelte&#39;;
+  import { updateArgs } from &#39;../testing/storyArgs&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;SongRating
+  rating={4}
+  loved={0}
+  size=&quot;sm&quot;
+  isAlbum={false}
+  onRate={(rating) =&gt; {
+    updateArgs(context, { rating });
+    fn()?.(rating);
+  }}
+  onSetLoved={(loved) =&gt; {
+    updateArgs(context, { loved });
+    fn()?.(loved);
+  }}
+/&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
                 <span class="ex-name">Stars style</span>
-                <span class="badge ok">story ok</span>
+                <span class="badge info">incomplete example</span>
               </div>
               
               
               <pre><code>&lt;script&gt;
   import SongRating from &#39;./SongRating.svelte&#39;;
+  import { updateArgs } from &#39;../testing/storyArgs&#39;;
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
@@ -8048,20 +7966,27 @@ export type SongRatingProps = {
   loved={1}
   size=&quot;sm&quot;
   isAlbum={false}
-  onRate={fn()}
-  onSetLoved={fn()}
+  onRate={(rating) =&gt; {
+    updateArgs(context, { rating });
+    fn()?.(rating);
+  }}
+  onSetLoved={(loved) =&gt; {
+    updateArgs(context, { loved });
+    fn()?.(loved);
+  }}
 /&gt;</code></pre>
-              
+              <div class="snippet-warning">Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
                 <span class="ex-name">Both styles</span>
-                <span class="badge ok">story ok</span>
+                <span class="badge info">incomplete example</span>
               </div>
               
               
               <pre><code>&lt;script&gt;
   import SongRating from &#39;./SongRating.svelte&#39;;
+  import { updateArgs } from &#39;../testing/storyArgs&#39;;
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
@@ -8070,20 +7995,27 @@ export type SongRatingProps = {
   loved={1}
   size=&quot;sm&quot;
   isAlbum={false}
-  onRate={fn()}
-  onSetLoved={fn()}
+  onRate={(rating) =&gt; {
+    updateArgs(context, { rating });
+    fn()?.(rating);
+  }}
+  onSetLoved={(loved) =&gt; {
+    updateArgs(context, { loved });
+    fn()?.(loved);
+  }}
 /&gt;</code></pre>
-              
+              <div class="snippet-warning">Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
                 <span class="ex-name">Album</span>
-                <span class="badge ok">story ok</span>
+                <span class="badge info">incomplete example</span>
               </div>
               
               
               <pre><code>&lt;script&gt;
   import SongRating from &#39;./SongRating.svelte&#39;;
+  import { updateArgs } from &#39;../testing/storyArgs&#39;;
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
@@ -8092,10 +8024,16 @@ export type SongRatingProps = {
   loved={1}
   size=&quot;sm&quot;
   isAlbum
-  onRate={fn()}
-  onSetLoved={fn()}
+  onRate={(rating) =&gt; {
+    updateArgs(context, { rating });
+    fn()?.(rating);
+  }}
+  onSetLoved={(loved) =&gt; {
+    updateArgs(context, { loved });
+    fn()?.(loved);
+  }}
 /&gt;</code></pre>
-              
+              <div class="snippet-warning">Identifier not resolved: `context`.</div>
             </div>
         </div>
     
@@ -8117,9 +8055,9 @@ export type SongRatingProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> StarRating</h2>
       <div class="badges">
-        <label for="c-45-primitives-starrating-props" class="badge ok as-toggle">API description</label>
-        <label for="c-45-primitives-starrating-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-45-primitives-starrating-stories" class="badge ok as-toggle">4 stories · 3 incomplete</label>
+        <label for="c-44-primitives-starrating-props" class="badge ok as-toggle">API description</label>
+        <label for="c-44-primitives-starrating-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-44-primitives-starrating-stories" class="badge ok as-toggle">4 stories · 3 incomplete</label>
         
         
       </div>
@@ -8132,11 +8070,11 @@ export type SongRatingProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-45-primitives-starrating-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-45-primitives-starrating-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-44-primitives-starrating-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-44-primitives-starrating-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-45-primitives-starrating-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-44-primitives-starrating-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -8293,9 +8231,9 @@ export type StarRatingProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Tabs</h2>
       <div class="badges">
-        <label for="c-46-primitives-tabs-props" class="badge ok as-toggle">API description</label>
-        <label for="c-46-primitives-tabs-info" class="badge info as-toggle">1 info</label>
-        <label for="c-46-primitives-tabs-stories" class="badge ok as-toggle">4 stories · 4 incomplete</label>
+        <label for="c-45-primitives-tabs-props" class="badge ok as-toggle">API description</label>
+        <label for="c-45-primitives-tabs-info" class="badge info as-toggle">1 info</label>
+        <label for="c-45-primitives-tabs-stories" class="badge ok as-toggle">4 stories · 4 incomplete</label>
         
         
       </div>
@@ -8308,11 +8246,11 @@ export type StarRatingProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-46-primitives-tabs-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-46-primitives-tabs-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-45-primitives-tabs-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-45-primitives-tabs-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-46-primitives-tabs-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-45-primitives-tabs-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -8498,9 +8436,9 @@ export type TabsProps&lt;T extends string&gt; = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Textarea</h2>
       <div class="badges">
-        <label for="c-47-primitives-textarea-props" class="badge ok as-toggle">API description</label>
-        <label for="c-47-primitives-textarea-info" class="badge info as-toggle">1 info</label>
-        <label for="c-47-primitives-textarea-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-46-primitives-textarea-props" class="badge ok as-toggle">API description</label>
+        <label for="c-46-primitives-textarea-info" class="badge info as-toggle">1 info</label>
+        <label for="c-46-primitives-textarea-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -8513,11 +8451,11 @@ export type TabsProps&lt;T extends string&gt; = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-47-primitives-textarea-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-47-primitives-textarea-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-46-primitives-textarea-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-46-primitives-textarea-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-47-primitives-textarea-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-46-primitives-textarea-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -8697,8 +8635,8 @@ export type TextareaProps = {
       <h2><span class="status-dot dot-ok"></span> ThemeContrastPanel</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-48-foundations-theme-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-48-foundations-theme-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-47-foundations-theme-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-47-foundations-theme-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -8711,8 +8649,8 @@ export type TextareaProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-48-foundations-theme-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-48-foundations-theme-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-47-foundations-theme-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-47-foundations-theme-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -8774,9 +8712,9 @@ export type TextareaProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TickedRangeSlider</h2>
       <div class="badges">
-        <label for="c-49-primitives-tickedrangeslider-props" class="badge ok as-toggle">API description</label>
-        <label for="c-49-primitives-tickedrangeslider-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-49-primitives-tickedrangeslider-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
+        <label for="c-48-primitives-tickedrangeslider-props" class="badge ok as-toggle">API description</label>
+        <label for="c-48-primitives-tickedrangeslider-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-48-primitives-tickedrangeslider-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
         
         
       </div>
@@ -8789,11 +8727,11 @@ export type TextareaProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-49-primitives-tickedrangeslider-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-49-primitives-tickedrangeslider-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-48-primitives-tickedrangeslider-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-48-primitives-tickedrangeslider-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-49-primitives-tickedrangeslider-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-48-primitives-tickedrangeslider-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -8963,8 +8901,8 @@ export type TickedRangeSliderProps = {
       <h2><span class="status-dot dot-ok"></span> Toast</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-50-primitives-toast-info" class="badge info as-toggle">1 info</label>
-        <label for="c-50-primitives-toast-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-49-primitives-toast-info" class="badge info as-toggle">1 info</label>
+        <label for="c-49-primitives-toast-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -8977,8 +8915,8 @@ export type TickedRangeSliderProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-50-primitives-toast-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-50-primitives-toast-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-49-primitives-toast-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-49-primitives-toast-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -9138,9 +9076,9 @@ export type TickedRangeSliderProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Toggle</h2>
       <div class="badges">
-        <label for="c-51-primitives-toggle-props" class="badge ok as-toggle">API description</label>
-        <label for="c-51-primitives-toggle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-51-primitives-toggle-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-50-primitives-toggle-props" class="badge ok as-toggle">API description</label>
+        <label for="c-50-primitives-toggle-info" class="badge info as-toggle">1 info</label>
+        <label for="c-50-primitives-toggle-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -9153,11 +9091,11 @@ export type TickedRangeSliderProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-51-primitives-toggle-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-51-primitives-toggle-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-50-primitives-toggle-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-50-primitives-toggle-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-51-primitives-toggle-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-50-primitives-toggle-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -9319,9 +9257,9 @@ export type ToggleProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ToggleChip</h2>
       <div class="badges">
-        <label for="c-52-primitives-togglechip-props" class="badge ok as-toggle">API description</label>
-        <label for="c-52-primitives-togglechip-info" class="badge info as-toggle">1 info</label>
-        <label for="c-52-primitives-togglechip-stories" class="badge ok as-toggle">6 stories · 5 incomplete</label>
+        <label for="c-51-primitives-togglechip-props" class="badge ok as-toggle">API description</label>
+        <label for="c-51-primitives-togglechip-info" class="badge info as-toggle">1 info</label>
+        <label for="c-51-primitives-togglechip-stories" class="badge ok as-toggle">6 stories · 5 incomplete</label>
         
         
       </div>
@@ -9335,11 +9273,11 @@ export type ToggleProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-52-primitives-togglechip-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-52-primitives-togglechip-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-51-primitives-togglechip-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-51-primitives-togglechip-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-52-primitives-togglechip-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-51-primitives-togglechip-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -9566,8 +9504,8 @@ export type ToggleChipProps = {
       <h2><span class="status-dot dot-ok"></span> TokensPanel</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-53-foundations-tokens-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-53-foundations-tokens-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-52-foundations-tokens-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-52-foundations-tokens-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -9580,8 +9518,8 @@ export type ToggleChipProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-53-foundations-tokens-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-53-foundations-tokens-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-52-foundations-tokens-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-52-foundations-tokens-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -9644,8 +9582,8 @@ export type ToggleChipProps = {
       <h2><span class="status-dot dot-ok"></span> TypographyPanel</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-54-foundations-typography-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-54-foundations-typography-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-53-foundations-typography-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-53-foundations-typography-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -9658,8 +9596,8 @@ export type ToggleChipProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-54-foundations-typography-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-54-foundations-typography-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-53-foundations-typography-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-53-foundations-typography-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -9721,9 +9659,9 @@ export type ToggleChipProps = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ViewModeToggle</h2>
       <div class="badges">
-        <label for="c-55-primitives-viewmodetoggle-props" class="badge ok as-toggle">API description</label>
-        <label for="c-55-primitives-viewmodetoggle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-55-primitives-viewmodetoggle-stories" class="badge ok as-toggle">2 stories · 2 incomplete</label>
+        <label for="c-54-primitives-viewmodetoggle-props" class="badge ok as-toggle">API description</label>
+        <label for="c-54-primitives-viewmodetoggle-info" class="badge info as-toggle">1 info</label>
+        <label for="c-54-primitives-viewmodetoggle-stories" class="badge ok as-toggle">2 stories · 2 incomplete</label>
         
         
       </div>
@@ -9737,11 +9675,11 @@ export type ToggleChipProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-55-primitives-viewmodetoggle-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-55-primitives-viewmodetoggle-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-54-primitives-viewmodetoggle-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-54-primitives-viewmodetoggle-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-55-primitives-viewmodetoggle-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-54-primitives-viewmodetoggle-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -9845,8 +9783,8 @@ export type ViewModeToggleProps = {
       <h2><span class="status-dot dot-ok"></span> WaveformSeekBar</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-56-navigation-waveformseekbar-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-56-navigation-waveformseekbar-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-55-navigation-waveformseekbar-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-55-navigation-waveformseekbar-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -9859,8 +9797,8 @@ export type ViewModeToggleProps = {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-56-navigation-waveformseekbar-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-56-navigation-waveformseekbar-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-55-navigation-waveformseekbar-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-55-navigation-waveformseekbar-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   

@@ -198,16 +198,6 @@
         "$ref": "../services/core/story-docs/primitives-formfield.json#/components/primitives-formfield"
       }
     },
-    "primitives-hearttoggle": {
-      "id": "primitives-hearttoggle",
-      "name": "HeartToggle",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-hearttoggle.json#/components/primitives-hearttoggle"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-hearttoggle.json#/components/primitives-hearttoggle"
-      }
-    },
     "primitives-iconactionbutton": {
       "id": "primitives-iconactionbutton",
       "name": "IconActionButton",

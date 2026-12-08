@@ -8,9 +8,10 @@
         "primitives-songrating--heart-style": {
           "id": "primitives-songrating--heart-style",
           "name": "Heart style",
-          "snippet": "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating\n  rating={4}\n  loved={1}\n  size=\"sm\"\n  isAlbum={false}\n  onRate={fn()}\n  onSetLoved={fn()}\n/>",
+          "snippet": "<script>\n  import SongRating from './SongRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating\n  rating={4}\n  loved={1}\n  size=\"sm\"\n  isAlbum={false}\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    fn()?.(rating);\n  }}\n  onSetLoved={(loved) => {\n    updateArgs(context, { loved });\n    fn()?.(loved);\n  }}\n/>",
+          "warning": "Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating",
+            "<script>\n  import SongRating from './SongRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating",
             {
               "kind": "prop",
               "arg": "rating",
@@ -36,15 +37,64 @@
               "space": "\n  "
             },
             {
-              "kind": "prop",
+              "kind": "props",
+              "except": [
+                "rating",
+                "loved",
+                "size",
+                "isAlbum",
+                "onRate",
+                "onSetLoved"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    ",
+            {
+              "kind": "value",
               "arg": "onRate",
-              "text": "\n  onRate={fn()}",
+              "text": "fn()"
+            },
+            "?.(rating);\n  }}\n  onSetLoved={(loved) => {\n    updateArgs(context, { loved });\n    ",
+            {
+              "kind": "value",
+              "arg": "onSetLoved",
+              "text": "fn()"
+            },
+            "?.(loved);\n  }}\n/>"
+          ]
+        },
+        "primitives-songrating--heart-neutral": {
+          "id": "primitives-songrating--heart-neutral",
+          "name": "Heart neutral",
+          "snippet": "<script>\n  import SongRating from './SongRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating\n  rating={4}\n  loved={0}\n  size=\"sm\"\n  isAlbum={false}\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    fn()?.(rating);\n  }}\n  onSetLoved={(loved) => {\n    updateArgs(context, { loved });\n    fn()?.(loved);\n  }}\n/>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import SongRating from './SongRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating",
+            {
+              "kind": "prop",
+              "arg": "rating",
+              "text": "\n  rating={4}",
               "space": "\n  "
             },
             {
               "kind": "prop",
-              "arg": "onSetLoved",
-              "text": "\n  onSetLoved={fn()}",
+              "arg": "loved",
+              "text": "\n  loved={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "isAlbum",
+              "text": "\n  isAlbum={false}",
               "space": "\n  "
             },
             {
@@ -62,15 +112,151 @@
               "text": "",
               "space": "\n  "
             },
-            "\n/>"
+            "\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    ",
+            {
+              "kind": "value",
+              "arg": "onRate",
+              "text": "fn()"
+            },
+            "?.(rating);\n  }}\n  onSetLoved={(loved) => {\n    updateArgs(context, { loved });\n    ",
+            {
+              "kind": "value",
+              "arg": "onSetLoved",
+              "text": "fn()"
+            },
+            "?.(loved);\n  }}\n/>"
+          ]
+        },
+        "primitives-songrating--heart-hated": {
+          "id": "primitives-songrating--heart-hated",
+          "name": "Heart hated",
+          "snippet": "<script>\n  import SongRating from './SongRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating\n  rating={4}\n  loved={-1}\n  size=\"sm\"\n  isAlbum={false}\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    fn()?.(rating);\n  }}\n  onSetLoved={(loved) => {\n    updateArgs(context, { loved });\n    fn()?.(loved);\n  }}\n/>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import SongRating from './SongRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating",
+            {
+              "kind": "prop",
+              "arg": "rating",
+              "text": "\n  rating={4}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "loved",
+              "text": "\n  loved={-1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "isAlbum",
+              "text": "\n  isAlbum={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "rating",
+                "loved",
+                "size",
+                "isAlbum",
+                "onRate",
+                "onSetLoved"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    ",
+            {
+              "kind": "value",
+              "arg": "onRate",
+              "text": "fn()"
+            },
+            "?.(rating);\n  }}\n  onSetLoved={(loved) => {\n    updateArgs(context, { loved });\n    ",
+            {
+              "kind": "value",
+              "arg": "onSetLoved",
+              "text": "fn()"
+            },
+            "?.(loved);\n  }}\n/>"
+          ]
+        },
+        "primitives-songrating--reduced-motion": {
+          "id": "primitives-songrating--reduced-motion",
+          "name": "Reduced motion",
+          "description": "With reduced motion, loving a song still answers the click, but gently:\n     the heart fades up over 150ms instead of pulsing, and the burst ring is\n     left out. Fewer and gentler, never zero (docs/UI_CONVENTIONS.md).",
+          "snippet": "<script>\n  import SongRating from './SongRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating\n  rating={4}\n  loved={0}\n  size=\"sm\"\n  isAlbum={false}\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    fn()?.(rating);\n  }}\n  onSetLoved={(loved) => {\n    updateArgs(context, { loved });\n    fn()?.(loved);\n  }}\n/>",
+          "warning": "Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import SongRating from './SongRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating",
+            {
+              "kind": "prop",
+              "arg": "rating",
+              "text": "\n  rating={4}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "loved",
+              "text": "\n  loved={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "isAlbum",
+              "text": "\n  isAlbum={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "rating",
+                "loved",
+                "size",
+                "isAlbum",
+                "onRate",
+                "onSetLoved"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    ",
+            {
+              "kind": "value",
+              "arg": "onRate",
+              "text": "fn()"
+            },
+            "?.(rating);\n  }}\n  onSetLoved={(loved) => {\n    updateArgs(context, { loved });\n    ",
+            {
+              "kind": "value",
+              "arg": "onSetLoved",
+              "text": "fn()"
+            },
+            "?.(loved);\n  }}\n/>"
           ]
         },
         "primitives-songrating--stars-style": {
           "id": "primitives-songrating--stars-style",
           "name": "Stars style",
-          "snippet": "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating\n  rating={4}\n  loved={1}\n  size=\"sm\"\n  isAlbum={false}\n  onRate={fn()}\n  onSetLoved={fn()}\n/>",
+          "snippet": "<script>\n  import SongRating from './SongRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating\n  rating={4}\n  loved={1}\n  size=\"sm\"\n  isAlbum={false}\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    fn()?.(rating);\n  }}\n  onSetLoved={(loved) => {\n    updateArgs(context, { loved });\n    fn()?.(loved);\n  }}\n/>",
+          "warning": "Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating",
+            "<script>\n  import SongRating from './SongRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating",
             {
               "kind": "prop",
               "arg": "rating",
@@ -96,18 +282,6 @@
               "space": "\n  "
             },
             {
-              "kind": "prop",
-              "arg": "onRate",
-              "text": "\n  onRate={fn()}",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "onSetLoved",
-              "text": "\n  onSetLoved={fn()}",
-              "space": "\n  "
-            },
-            {
               "kind": "props",
               "except": [
                 "rating",
@@ -122,15 +296,28 @@
               "text": "",
               "space": "\n  "
             },
-            "\n/>"
+            "\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    ",
+            {
+              "kind": "value",
+              "arg": "onRate",
+              "text": "fn()"
+            },
+            "?.(rating);\n  }}\n  onSetLoved={(loved) => {\n    updateArgs(context, { loved });\n    ",
+            {
+              "kind": "value",
+              "arg": "onSetLoved",
+              "text": "fn()"
+            },
+            "?.(loved);\n  }}\n/>"
           ]
         },
         "primitives-songrating--both-styles": {
           "id": "primitives-songrating--both-styles",
           "name": "Both styles",
-          "snippet": "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating\n  rating={4}\n  loved={1}\n  size=\"sm\"\n  isAlbum={false}\n  onRate={fn()}\n  onSetLoved={fn()}\n/>",
+          "snippet": "<script>\n  import SongRating from './SongRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating\n  rating={4}\n  loved={1}\n  size=\"sm\"\n  isAlbum={false}\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    fn()?.(rating);\n  }}\n  onSetLoved={(loved) => {\n    updateArgs(context, { loved });\n    fn()?.(loved);\n  }}\n/>",
+          "warning": "Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating",
+            "<script>\n  import SongRating from './SongRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating",
             {
               "kind": "prop",
               "arg": "rating",
@@ -156,18 +343,6 @@
               "space": "\n  "
             },
             {
-              "kind": "prop",
-              "arg": "onRate",
-              "text": "\n  onRate={fn()}",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "onSetLoved",
-              "text": "\n  onSetLoved={fn()}",
-              "space": "\n  "
-            },
-            {
               "kind": "props",
               "except": [
                 "rating",
@@ -182,15 +357,28 @@
               "text": "",
               "space": "\n  "
             },
-            "\n/>"
+            "\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    ",
+            {
+              "kind": "value",
+              "arg": "onRate",
+              "text": "fn()"
+            },
+            "?.(rating);\n  }}\n  onSetLoved={(loved) => {\n    updateArgs(context, { loved });\n    ",
+            {
+              "kind": "value",
+              "arg": "onSetLoved",
+              "text": "fn()"
+            },
+            "?.(loved);\n  }}\n/>"
           ]
         },
         "primitives-songrating--album": {
           "id": "primitives-songrating--album",
           "name": "Album",
-          "snippet": "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating\n  rating={3.5}\n  loved={1}\n  size=\"sm\"\n  isAlbum\n  onRate={fn()}\n  onSetLoved={fn()}\n/>",
+          "snippet": "<script>\n  import SongRating from './SongRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating\n  rating={3.5}\n  loved={1}\n  size=\"sm\"\n  isAlbum\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    fn()?.(rating);\n  }}\n  onSetLoved={(loved) => {\n    updateArgs(context, { loved });\n    fn()?.(loved);\n  }}\n/>",
+          "warning": "Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import SongRating from './SongRating.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating",
+            "<script>\n  import SongRating from './SongRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<SongRating",
             {
               "kind": "prop",
               "arg": "rating",
@@ -216,18 +404,6 @@
               "space": "\n  "
             },
             {
-              "kind": "prop",
-              "arg": "onRate",
-              "text": "\n  onRate={fn()}",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "onSetLoved",
-              "text": "\n  onSetLoved={fn()}",
-              "space": "\n  "
-            },
-            {
               "kind": "props",
               "except": [
                 "rating",
@@ -242,7 +418,19 @@
               "text": "",
               "space": "\n  "
             },
-            "\n/>"
+            "\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    ",
+            {
+              "kind": "value",
+              "arg": "onRate",
+              "text": "fn()"
+            },
+            "?.(rating);\n  }}\n  onSetLoved={(loved) => {\n    updateArgs(context, { loved });\n    ",
+            {
+              "kind": "value",
+              "arg": "onSetLoved",
+              "text": "fn()"
+            },
+            "?.(loved);\n  }}\n/>"
           ]
         }
       }
