@@ -1,7 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{Dn as t,Dt as n,E as r,Gt as i,Ht as a,Rt as o,T as s,Tt as c,Vt as l,_n as u,vn as d,wn as f,x as p,zt as m}from"./chunk-VAS652SN-B0tPWUwQ.js";import{t as h}from"./legacy-H2ZE6CHP.js";import{i as g,n as _,r as v,t as y}from"./create-runtime-stories-B1QdlfdD.js";import{n as b,t as x}from"./PlainChipInput-Cifgch7J.js";function S(e,t){d(t,!1),r();var n=D(),o=a(n);T(o,{name:`With values`,parameters:{__svelteCsf:{rawCode:`<div class="w-96">
-  <PlainChipInput {...args} />
-</div>`}}});var s=i(o,2);T(s,{name:`Empty`,args:{value:``},parameters:{__svelteCsf:{rawCode:`<div class="w-96">
-  <PlainChipInput {...args} />
-</div>`}}});var l=i(s,2);T(l,{name:`Disabled`,args:{disabled:!0},parameters:{__svelteCsf:{rawCode:`<div class="w-96">
-  <PlainChipInput {...args} />
-</div>`}}}),c(e,n),u()}var C,w,T,E,D,O,k,A,j,M;function N(){return(N=e((()=>{m(),o(),h(),v(),b(),p(),_(),C=(e,n=f)=>{var r=E(),i=l(r);x(i,s(n)),t(r),c(e,r)},w={title:`Primitives/PlainChipInput`,component:x,render:C,args:{value:`Boards of Canada; Bonobo`,placeholder:`Add an artist`,disabled:!1},parameters:{docs:{description:{component:``}}}},{Story:T}=g(w),E=n(`<div class="w-96"><!></div>`),D=n(`<!> <!> <!>`,1),O=y(S,w),k=[`WithValues`,`Empty`,`Disabled`],A={name:`With values`,...O.WithValues,tags:[`svelte-csf-v5`]},j={name:`Empty`,...O.Empty,tags:[`svelte-csf-v5`]},M={name:`Disabled`,...O.Disabled,tags:[`svelte-csf-v5`]}})))()}N();export{M as Disabled,j as Empty,A as WithValues,k as __namedExportsOrder,w as default};
