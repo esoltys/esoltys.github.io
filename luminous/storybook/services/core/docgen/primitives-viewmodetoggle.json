@@ -30,8 +30,8 @@
             "category": "properties"
           }
         },
-        "onChange": {
-          "name": "onChange",
+        "onchange": {
+          "name": "onchange",
           "type": {
             "name": "function",
             "raw": "(mode: CollectionViewMode) => void",
@@ -65,7 +65,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type ViewModeToggleProps = {\n  mode: CollectionViewMode;\n  onChange: (mode: CollectionViewMode) => void;\n  /** Marks the pill as a guided-tour anchor (`data-walkthrough-target`). */\n  walkthroughTarget?: string;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type ViewModeToggleProps = {\n  mode: CollectionViewMode;\n  onchange: (mode: CollectionViewMode) => void;\n  /** Marks the pill as a guided-tour anchor (`data-walkthrough-target`). */\n  walkthroughTarget?: string;\n}\n```"
     }
   }
 }

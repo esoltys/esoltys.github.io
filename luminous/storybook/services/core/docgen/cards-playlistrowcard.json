@@ -26,8 +26,8 @@
             "category": "properties"
           }
         },
-        "onClick": {
-          "name": "onClick",
+        "onclick": {
+          "name": "onclick",
           "type": {
             "name": "function",
             "raw": "() => void",
@@ -77,7 +77,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type PlaylistRowCardProps = {\n  playlist: Playlist;\n  onClick: () => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n  /** Replaces the song/item count, e.g. \"43 stations\" for a radio station list. */\n  countLabel?: string;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type PlaylistRowCardProps = {\n  playlist: Playlist;\n  onclick: () => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n  /** Replaces the song/item count, e.g. \"43 stations\" for a radio station list. */\n  countLabel?: string;\n}\n```"
     }
   }
 }

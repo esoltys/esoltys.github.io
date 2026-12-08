@@ -8,7 +8,7 @@
         "cards-autoplaylistrowcard--favourites": {
           "id": "cards-autoplaylistrowcard--favourites",
           "name": "Favourites",
-          "snippet": "<script>\n  import AutoPlaylistRowCard from './AutoPlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AutoPlaylistRowCard\n    label=\"Favourites\"\n    kind=\"favourites\"\n    trackCount={128}\n    onClick={fn()}\n  />\n</div>",
+          "snippet": "<script>\n  import AutoPlaylistRowCard from './AutoPlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AutoPlaylistRowCard\n    label=\"Favourites\"\n    kind=\"favourites\"\n    trackCount={128}\n    onclick={fn()}\n  />\n</div>",
           "template": [
             "<script>\n  import AutoPlaylistRowCard from './AutoPlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AutoPlaylistRowCard",
             {
@@ -31,8 +31,8 @@
             },
             {
               "kind": "prop",
-              "arg": "onClick",
-              "text": "\n    onClick={fn()}",
+              "arg": "onclick",
+              "text": "\n    onclick={fn()}",
               "space": "\n    "
             },
             {
@@ -41,7 +41,7 @@
                 "label",
                 "kind",
                 "trackCount",
-                "onClick"
+                "onclick"
               ],
               "separator": "\n    ",
               "spread": true,
@@ -54,7 +54,7 @@
         "cards-autoplaylistrowcard--genre": {
           "id": "cards-autoplaylistrowcard--genre",
           "name": "Genre",
-          "snippet": "<script>\n  import AutoPlaylistRowCard from './AutoPlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AutoPlaylistRowCard\n    label=\"Folk Metal\"\n    kind=\"genre\"\n    trackCount={128}\n    onClick={fn()}\n    selector=\"Folk Metal\"\n  />\n</div>",
+          "snippet": "<script>\n  import AutoPlaylistRowCard from './AutoPlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AutoPlaylistRowCard\n    label=\"Folk Metal\"\n    kind=\"genre\"\n    trackCount={128}\n    onclick={fn()}\n    selector=\"Folk Metal\"\n  />\n</div>",
           "template": [
             "<script>\n  import AutoPlaylistRowCard from './AutoPlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AutoPlaylistRowCard",
             {
@@ -77,8 +77,8 @@
             },
             {
               "kind": "prop",
-              "arg": "onClick",
-              "text": "\n    onClick={fn()}",
+              "arg": "onclick",
+              "text": "\n    onclick={fn()}",
               "space": "\n    "
             },
             {
@@ -93,7 +93,7 @@
                 "label",
                 "kind",
                 "trackCount",
-                "onClick",
+                "onclick",
                 "selector"
               ],
               "separator": "\n    ",
@@ -107,7 +107,7 @@
         "cards-autoplaylistrowcard--decade": {
           "id": "cards-autoplaylistrowcard--decade",
           "name": "Decade",
-          "snippet": "<script>\n  import AutoPlaylistRowCard from './AutoPlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AutoPlaylistRowCard\n    label=\"1990s\"\n    kind=\"decade\"\n    trackCount={128}\n    onClick={fn()}\n    selector=\"1990\"\n  />\n</div>",
+          "snippet": "<script>\n  import AutoPlaylistRowCard from './AutoPlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AutoPlaylistRowCard\n    label=\"1990s\"\n    kind=\"decade\"\n    trackCount={128}\n    onclick={fn()}\n    selector=\"1990\"\n  />\n</div>",
           "template": [
             "<script>\n  import AutoPlaylistRowCard from './AutoPlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <AutoPlaylistRowCard",
             {
@@ -130,8 +130,8 @@
             },
             {
               "kind": "prop",
-              "arg": "onClick",
-              "text": "\n    onClick={fn()}",
+              "arg": "onclick",
+              "text": "\n    onclick={fn()}",
               "space": "\n    "
             },
             {
@@ -146,7 +146,7 @@
                 "label",
                 "kind",
                 "trackCount",
-                "onClick",
+                "onclick",
                 "selector"
               ],
               "separator": "\n    ",

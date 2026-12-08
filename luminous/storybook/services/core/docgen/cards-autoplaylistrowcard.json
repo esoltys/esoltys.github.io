@@ -136,8 +136,8 @@
             "category": "properties"
           }
         },
-        "onClick": {
-          "name": "onClick",
+        "onclick": {
+          "name": "onclick",
           "type": {
             "name": "function",
             "raw": "() => void",
@@ -169,7 +169,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type AutoPlaylistRowCardProps = {\n  label: string;\n  kind: \"country\" | \"language\" | \"favourites\" | \"recently_added\" | \"most_played\" | \"history\" | \"genre\" | \"decade\" | \"bpm\" | \"artist_tag\" | \"missing_metadata\" | \"missing_musicbrainz\" | \"daypart\";\n  selector?: string;\n  playlistId?: number;\n  updated?: number;\n  trackCount: number;\n  onClick: () => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type AutoPlaylistRowCardProps = {\n  label: string;\n  kind: \"country\" | \"language\" | \"favourites\" | \"recently_added\" | \"most_played\" | \"history\" | \"genre\" | \"decade\" | \"bpm\" | \"artist_tag\" | \"missing_metadata\" | \"missing_musicbrainz\" | \"daypart\";\n  selector?: string;\n  playlistId?: number;\n  updated?: number;\n  trackCount: number;\n  onclick: () => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n}\n```"
     }
   }
 }

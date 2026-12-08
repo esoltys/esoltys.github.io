@@ -8,7 +8,7 @@
         "cards-playlistcard--custom": {
           "id": "cards-playlistcard--custom",
           "name": "Custom",
-          "snippet": "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { samplePlaylist as playlist } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard playlist={playlist} widthClass=\"w-48\" onClick={fn()} />",
+          "snippet": "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { samplePlaylist as playlist } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard playlist={playlist} widthClass=\"w-48\" onclick={fn()} />",
           "template": [
             "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { samplePlaylist as playlist } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard",
             {
@@ -25,8 +25,8 @@
             },
             {
               "kind": "prop",
-              "arg": "onClick",
-              "text": " onClick={fn()}",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
               "space": " "
             },
             {
@@ -34,7 +34,7 @@
               "except": [
                 "playlist",
                 "widthClass",
-                "onClick"
+                "onclick"
               ],
               "separator": " ",
               "spread": true,
@@ -47,7 +47,7 @@
         "cards-playlistcard--smart": {
           "id": "cards-playlistcard--smart",
           "name": "Smart",
-          "snippet": "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard\n  playlist={{\n  id: 7,\n  name: \"Rated 4 stars and up\",\n  dynamic_enabled: true,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: false,\n  kind: \"smart\",\n}}\n  widthClass=\"w-48\"\n  onClick={fn()}\n/>",
+          "snippet": "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard\n  playlist={{\n  id: 7,\n  name: \"Rated 4 stars and up\",\n  dynamic_enabled: true,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: false,\n  kind: \"smart\",\n}}\n  widthClass=\"w-48\"\n  onclick={fn()}\n/>",
           "template": [
             "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard",
             {
@@ -64,8 +64,8 @@
             },
             {
               "kind": "prop",
-              "arg": "onClick",
-              "text": "\n  onClick={fn()}",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
               "space": "\n  "
             },
             {
@@ -73,7 +73,7 @@
               "except": [
                 "playlist",
                 "widthClass",
-                "onClick"
+                "onclick"
               ],
               "separator": "\n  ",
               "spread": true,
@@ -86,7 +86,7 @@
         "cards-playlistcard--queue": {
           "id": "cards-playlistcard--queue",
           "name": "Queue",
-          "snippet": "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard\n  playlist={{\n  id: 1,\n  name: \"Queue\",\n  dynamic_enabled: false,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: true,\n  kind: \"queue\",\n}}\n  widthClass=\"w-48\"\n  onClick={fn()}\n/>",
+          "snippet": "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard\n  playlist={{\n  id: 1,\n  name: \"Queue\",\n  dynamic_enabled: false,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: true,\n  kind: \"queue\",\n}}\n  widthClass=\"w-48\"\n  onclick={fn()}\n/>",
           "template": [
             "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard",
             {
@@ -103,8 +103,8 @@
             },
             {
               "kind": "prop",
-              "arg": "onClick",
-              "text": "\n  onClick={fn()}",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
               "space": "\n  "
             },
             {
@@ -112,7 +112,7 @@
               "except": [
                 "playlist",
                 "widthClass",
-                "onClick"
+                "onclick"
               ],
               "separator": "\n  ",
               "spread": true,
@@ -125,7 +125,7 @@
         "cards-playlistcard--linked-to-a-file": {
           "id": "cards-playlistcard--linked-to-a-file",
           "name": "Linked to a file",
-          "snippet": "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard\n  playlist={{\n  id: 7,\n  name: \"Late night drives\",\n  dynamic_enabled: false,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: false,\n  kind: \"custom\",\n  source_path: \"D:/Music/Playlists/late-night-drives.m3u8\",\n}}\n  widthClass=\"w-48\"\n  onClick={fn()}\n/>",
+          "snippet": "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard\n  playlist={{\n  id: 7,\n  name: \"Late night drives\",\n  dynamic_enabled: false,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: false,\n  kind: \"custom\",\n  source_path: \"D:/Music/Playlists/late-night-drives.m3u8\",\n}}\n  widthClass=\"w-48\"\n  onclick={fn()}\n/>",
           "template": [
             "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard",
             {
@@ -142,8 +142,8 @@
             },
             {
               "kind": "prop",
-              "arg": "onClick",
-              "text": "\n  onClick={fn()}",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
               "space": "\n  "
             },
             {
@@ -151,7 +151,7 @@
               "except": [
                 "playlist",
                 "widthClass",
-                "onClick"
+                "onclick"
               ],
               "separator": "\n  ",
               "spread": true,
@@ -164,7 +164,7 @@
         "cards-playlistcard--file-conflict": {
           "id": "cards-playlistcard--file-conflict",
           "name": "File conflict",
-          "snippet": "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard\n  playlist={{\n  id: 7,\n  name: \"Late night drives\",\n  dynamic_enabled: false,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: false,\n  kind: \"custom\",\n  source_path: \"D:/Music/Playlists/late-night-drives.m3u8\",\n  source_conflict: true,\n}}\n  widthClass=\"w-48\"\n  onClick={fn()}\n/>",
+          "snippet": "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard\n  playlist={{\n  id: 7,\n  name: \"Late night drives\",\n  dynamic_enabled: false,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: false,\n  kind: \"custom\",\n  source_path: \"D:/Music/Playlists/late-night-drives.m3u8\",\n  source_conflict: true,\n}}\n  widthClass=\"w-48\"\n  onclick={fn()}\n/>",
           "template": [
             "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard",
             {
@@ -181,8 +181,8 @@
             },
             {
               "kind": "prop",
-              "arg": "onClick",
-              "text": "\n  onClick={fn()}",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
               "space": "\n  "
             },
             {
@@ -190,7 +190,7 @@
               "except": [
                 "playlist",
                 "widthClass",
-                "onClick"
+                "onclick"
               ],
               "separator": "\n  ",
               "spread": true,
@@ -203,7 +203,7 @@
         "cards-playlistcard--empty": {
           "id": "cards-playlistcard--empty",
           "name": "Empty",
-          "snippet": "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard\n  playlist={{\n  id: 7,\n  name: \"New playlist\",\n  dynamic_enabled: false,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 0,\n  is_queue: false,\n  kind: \"custom\",\n}}\n  widthClass=\"w-48\"\n  onClick={fn()}\n/>",
+          "snippet": "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard\n  playlist={{\n  id: 7,\n  name: \"New playlist\",\n  dynamic_enabled: false,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 0,\n  is_queue: false,\n  kind: \"custom\",\n}}\n  widthClass=\"w-48\"\n  onclick={fn()}\n/>",
           "template": [
             "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard",
             {
@@ -220,8 +220,8 @@
             },
             {
               "kind": "prop",
-              "arg": "onClick",
-              "text": "\n  onClick={fn()}",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
               "space": "\n  "
             },
             {
@@ -229,7 +229,7 @@
               "except": [
                 "playlist",
                 "widthClass",
-                "onClick"
+                "onclick"
               ],
               "separator": "\n  ",
               "spread": true,

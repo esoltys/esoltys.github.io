@@ -8,7 +8,7 @@
         "cards-playlistrowcard--custom": {
           "id": "cards-playlistrowcard--custom",
           "name": "Custom",
-          "snippet": "<script>\n  import PlaylistRowCard from './PlaylistRowCard.svelte';\n  import { samplePlaylist as playlist } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <PlaylistRowCard playlist={playlist} onClick={fn()} />\n</div>",
+          "snippet": "<script>\n  import PlaylistRowCard from './PlaylistRowCard.svelte';\n  import { samplePlaylist as playlist } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <PlaylistRowCard playlist={playlist} onclick={fn()} />\n</div>",
           "template": [
             "<script>\n  import PlaylistRowCard from './PlaylistRowCard.svelte';\n  import { samplePlaylist as playlist } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <PlaylistRowCard",
             {
@@ -19,15 +19,15 @@
             },
             {
               "kind": "prop",
-              "arg": "onClick",
-              "text": " onClick={fn()}",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
               "space": " "
             },
             {
               "kind": "props",
               "except": [
                 "playlist",
-                "onClick"
+                "onclick"
               ],
               "separator": " ",
               "spread": true,
@@ -40,7 +40,7 @@
         "cards-playlistrowcard--smart": {
           "id": "cards-playlistrowcard--smart",
           "name": "Smart",
-          "snippet": "<script>\n  import PlaylistRowCard from './PlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <PlaylistRowCard\n    playlist={{\n  id: 7,\n  name: \"Rated 4 stars and up\",\n  dynamic_enabled: true,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: false,\n  kind: \"smart\",\n}}\n    onClick={fn()}\n  />\n</div>",
+          "snippet": "<script>\n  import PlaylistRowCard from './PlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <PlaylistRowCard\n    playlist={{\n  id: 7,\n  name: \"Rated 4 stars and up\",\n  dynamic_enabled: true,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: false,\n  kind: \"smart\",\n}}\n    onclick={fn()}\n  />\n</div>",
           "template": [
             "<script>\n  import PlaylistRowCard from './PlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <PlaylistRowCard",
             {
@@ -51,15 +51,15 @@
             },
             {
               "kind": "prop",
-              "arg": "onClick",
-              "text": "\n    onClick={fn()}",
+              "arg": "onclick",
+              "text": "\n    onclick={fn()}",
               "space": "\n    "
             },
             {
               "kind": "props",
               "except": [
                 "playlist",
-                "onClick"
+                "onclick"
               ],
               "separator": "\n    ",
               "spread": true,
@@ -73,7 +73,7 @@
           "id": "cards-playlistrowcard--station-list",
           "name": "Station list",
           "description": "Radio's My Stations shows saved station lists as playlists, counted in\n     stations rather than songs.",
-          "snippet": "<script>\n  import PlaylistRowCard from './PlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <PlaylistRowCard\n    playlist={{\n  id: 7,\n  name: \"Morning stations\",\n  dynamic_enabled: false,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: false,\n  kind: \"custom\",\n}}\n    onClick={fn()}\n    countLabel=\"12 stations\"\n  />\n</div>",
+          "snippet": "<script>\n  import PlaylistRowCard from './PlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <PlaylistRowCard\n    playlist={{\n  id: 7,\n  name: \"Morning stations\",\n  dynamic_enabled: false,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: false,\n  kind: \"custom\",\n}}\n    onclick={fn()}\n    countLabel=\"12 stations\"\n  />\n</div>",
           "template": [
             "<script>\n  import PlaylistRowCard from './PlaylistRowCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<div class=\"w-96\">\n  <PlaylistRowCard",
             {
@@ -84,8 +84,8 @@
             },
             {
               "kind": "prop",
-              "arg": "onClick",
-              "text": "\n    onClick={fn()}",
+              "arg": "onclick",
+              "text": "\n    onclick={fn()}",
               "space": "\n    "
             },
             {
@@ -98,7 +98,7 @@
               "kind": "props",
               "except": [
                 "playlist",
-                "onClick",
+                "onclick",
                 "countLabel"
               ],
               "separator": "\n    ",

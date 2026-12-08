@@ -26,8 +26,8 @@
             "category": "properties"
           }
         },
-        "onClick": {
-          "name": "onClick",
+        "onclick": {
+          "name": "onclick",
           "type": {
             "name": "function",
             "raw": "() => void",
@@ -76,25 +76,9 @@
             "defaultValue": {},
             "category": "events"
           }
-        },
-        "onContextMenu": {
-          "name": "onContextMenu",
-          "type": {
-            "name": "function",
-            "raw": "(e: MouseEvent) => void",
-            "required": false
-          },
-          "control": false,
-          "table": {
-            "type": {
-              "summary": "(e: MouseEvent) => void"
-            },
-            "defaultValue": {},
-            "category": "events"
-          }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type PlaylistCardProps = {\n  playlist: Playlist;\n  onClick: () => void;\n  widthClass?: string = \"w-full\";\n  oncontextmenu?: (e: MouseEvent) => void;\n  onContextMenu?: (e: MouseEvent) => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type PlaylistCardProps = {\n  playlist: Playlist;\n  onclick: () => void;\n  widthClass?: string = \"w-full\";\n  oncontextmenu?: (e: MouseEvent) => void;\n}\n```"
     }
   }
 }

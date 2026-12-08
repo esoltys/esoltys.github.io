@@ -42,8 +42,8 @@
             "category": "properties"
           }
         },
-        "onChange": {
-          "name": "onChange",
+        "onchange": {
+          "name": "onchange",
           "type": {
             "name": "function",
             "raw": "(value: T) => void",
@@ -95,7 +95,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type TabsProps<T extends string> = {\n  options: TabOption[];\n  value: T;\n  onChange: (value: T) => void;\n  ariaLabel: string;\n  disabled?: boolean = false;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type TabsProps<T extends string> = {\n  options: TabOption[];\n  value: T;\n  onchange: (value: T) => void;\n  ariaLabel: string;\n  disabled?: boolean = false;\n}\n```"
     }
   }
 }

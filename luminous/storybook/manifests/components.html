@@ -1659,9 +1659,8 @@ export type AutoPlaylistCardProps = {
   /** For materialized kinds: when this playlist&#39;s songs were last (re)generated. */
   updated?: number;
   trackCount: number;
-  onClick: () =&gt; void;
+  onclick: () =&gt; void;
   oncontextmenu?: (e: MouseEvent) =&gt; void;
-  onContextMenu?: (e: MouseEvent) =&gt; void;
   widthClass?: string = &quot;w-full&quot;;
 }
 ```</code></pre>
@@ -1692,7 +1691,7 @@ export type AutoPlaylistCardProps = {
   kind=&quot;favourites&quot;
   trackCount={128}
   widthClass=&quot;w-48&quot;
-  onClick={fn()}
+  onclick={fn()}
 /&gt;</code></pre>
               
             </div>
@@ -1713,7 +1712,7 @@ export type AutoPlaylistCardProps = {
   kind=&quot;genre&quot;
   trackCount={128}
   widthClass=&quot;w-48&quot;
-  onClick={fn()}
+  onclick={fn()}
   selector=&quot;Folk Metal&quot;
 /&gt;</code></pre>
               
@@ -1735,7 +1734,7 @@ export type AutoPlaylistCardProps = {
   kind=&quot;decade&quot;
   trackCount={128}
   widthClass=&quot;w-48&quot;
-  onClick={fn()}
+  onclick={fn()}
   selector=&quot;1990&quot;
 /&gt;</code></pre>
               
@@ -1757,7 +1756,7 @@ export type AutoPlaylistCardProps = {
   kind=&quot;most_played&quot;
   trackCount={50}
   widthClass=&quot;w-48&quot;
-  onClick={fn()}
+  onclick={fn()}
 /&gt;</code></pre>
               
             </div>
@@ -1833,7 +1832,7 @@ export type AutoPlaylistRowCardProps = {
   playlistId?: number;
   updated?: number;
   trackCount: number;
-  onClick: () =&gt; void;
+  onclick: () =&gt; void;
   oncontextmenu?: (e: MouseEvent) =&gt; void;
 }
 ```</code></pre>
@@ -1864,7 +1863,7 @@ export type AutoPlaylistRowCardProps = {
     label=&quot;Favourites&quot;
     kind=&quot;favourites&quot;
     trackCount={128}
-    onClick={fn()}
+    onclick={fn()}
   /&gt;
 &lt;/div&gt;</code></pre>
               
@@ -1886,7 +1885,7 @@ export type AutoPlaylistRowCardProps = {
     label=&quot;Folk Metal&quot;
     kind=&quot;genre&quot;
     trackCount={128}
-    onClick={fn()}
+    onclick={fn()}
     selector=&quot;Folk Metal&quot;
   /&gt;
 &lt;/div&gt;</code></pre>
@@ -1909,7 +1908,7 @@ export type AutoPlaylistRowCardProps = {
     label=&quot;1990s&quot;
     kind=&quot;decade&quot;
     trackCount={128}
-    onClick={fn()}
+    onclick={fn()}
     selector=&quot;1990&quot;
   /&gt;
 &lt;/div&gt;</code></pre>
@@ -6196,10 +6195,9 @@ export type PinnedSongRowCardProps = {
 ```
 export type PlaylistCardProps = {
   playlist: Playlist;
-  onClick: () =&gt; void;
+  onclick: () =&gt; void;
   widthClass?: string = &quot;w-full&quot;;
   oncontextmenu?: (e: MouseEvent) =&gt; void;
-  onContextMenu?: (e: MouseEvent) =&gt; void;
 }
 ```</code></pre>
           </div>
@@ -6225,7 +6223,7 @@ export type PlaylistCardProps = {
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;PlaylistCard playlist={playlist} widthClass=&quot;w-48&quot; onClick={fn()} /&gt;</code></pre>
+&lt;PlaylistCard playlist={playlist} widthClass=&quot;w-48&quot; onclick={fn()} /&gt;</code></pre>
               
             </div>
             <div class="note ok">
@@ -6252,7 +6250,7 @@ export type PlaylistCardProps = {
   kind: &quot;smart&quot;,
 }}
   widthClass=&quot;w-48&quot;
-  onClick={fn()}
+  onclick={fn()}
 /&gt;</code></pre>
               
             </div>
@@ -6280,7 +6278,7 @@ export type PlaylistCardProps = {
   kind: &quot;queue&quot;,
 }}
   widthClass=&quot;w-48&quot;
-  onClick={fn()}
+  onclick={fn()}
 /&gt;</code></pre>
               
             </div>
@@ -6309,7 +6307,7 @@ export type PlaylistCardProps = {
   source_path: &quot;D:/Music/Playlists/late-night-drives.m3u8&quot;,
 }}
   widthClass=&quot;w-48&quot;
-  onClick={fn()}
+  onclick={fn()}
 /&gt;</code></pre>
               
             </div>
@@ -6339,7 +6337,7 @@ export type PlaylistCardProps = {
   source_conflict: true,
 }}
   widthClass=&quot;w-48&quot;
-  onClick={fn()}
+  onclick={fn()}
 /&gt;</code></pre>
               
             </div>
@@ -6367,7 +6365,7 @@ export type PlaylistCardProps = {
   kind: &quot;custom&quot;,
 }}
   widthClass=&quot;w-48&quot;
-  onClick={fn()}
+  onclick={fn()}
 /&gt;</code></pre>
               
             </div>
@@ -6434,7 +6432,7 @@ export type PlaylistCardProps = {
 ```
 export type PlaylistRowCardProps = {
   playlist: Playlist;
-  onClick: () =&gt; void;
+  onclick: () =&gt; void;
   oncontextmenu?: (e: MouseEvent) =&gt; void;
   /** Replaces the song/item count, e.g. &quot;43 stations&quot; for a radio station list. */
   countLabel?: string;
@@ -6464,7 +6462,7 @@ export type PlaylistRowCardProps = {
 &lt;/script&gt;
 
 &lt;div class=&quot;w-96&quot;&gt;
-  &lt;PlaylistRowCard playlist={playlist} onClick={fn()} /&gt;
+  &lt;PlaylistRowCard playlist={playlist} onclick={fn()} /&gt;
 &lt;/div&gt;</code></pre>
               
             </div>
@@ -6492,7 +6490,7 @@ export type PlaylistRowCardProps = {
   is_queue: false,
   kind: &quot;smart&quot;,
 }}
-    onClick={fn()}
+    onclick={fn()}
   /&gt;
 &lt;/div&gt;</code></pre>
               
@@ -6522,7 +6520,7 @@ export type PlaylistRowCardProps = {
   is_queue: false,
   kind: &quot;custom&quot;,
 }}
-    onClick={fn()}
+    onclick={fn()}
     countLabel=&quot;12 stations&quot;
   /&gt;
 &lt;/div&gt;</code></pre>
@@ -8339,7 +8337,7 @@ export type StarRatingProps = {
 export type TabsProps&lt;T extends string&gt; = {
   options: TabOption[];
   value: T;
-  onChange: (value: T) =&gt; void;
+  onchange: (value: T) =&gt; void;
   ariaLabel: string;
   disabled?: boolean = false;
 }
@@ -8378,7 +8376,7 @@ export type TabsProps&lt;T extends string&gt; = {
   value=&quot;all&quot;
   ariaLabel=&quot;Fill mode&quot;
   disabled={false}
-  onChange={(value) =&gt; {
+  onchange={(value) =&gt; {
     updateArgs(context, { value });
     fn()(value);
   }}
@@ -8409,7 +8407,7 @@ export type TabsProps&lt;T extends string&gt; = {
   value=&quot;discover&quot;
   ariaLabel=&quot;Fill mode&quot;
   disabled={false}
-  onChange={(value) =&gt; {
+  onchange={(value) =&gt; {
     updateArgs(context, { value });
     fn()(value);
   }}
@@ -8442,7 +8440,7 @@ export type TabsProps&lt;T extends string&gt; = {
   value=&quot;all&quot;
   ariaLabel=&quot;Fill mode&quot;
   disabled={false}
-  onChange={(value) =&gt; {
+  onchange={(value) =&gt; {
     updateArgs(context, { value });
     fn()(value);
   }}
@@ -8473,7 +8471,7 @@ export type TabsProps&lt;T extends string&gt; = {
   value=&quot;all&quot;
   ariaLabel=&quot;Fill mode&quot;
   disabled
-  onChange={(value) =&gt; {
+  onchange={(value) =&gt; {
     updateArgs(context, { value });
     fn()(value);
   }}
@@ -9767,7 +9765,7 @@ export type ToggleChipProps = {
 ```
 export type ViewModeToggleProps = {
   mode: CollectionViewMode;
-  onChange: (mode: CollectionViewMode) =&gt; void;
+  onchange: (mode: CollectionViewMode) =&gt; void;
   /** Marks the pill as a guided-tour anchor (`data-walkthrough-target`). */
   walkthroughTarget?: string;
 }
@@ -9797,7 +9795,7 @@ export type ViewModeToggleProps = {
 
 &lt;ViewModeToggle
   mode=&quot;cards&quot;
-  onChange={(mode) =&gt; {
+  onchange={(mode) =&gt; {
     updateArgs(context, { mode });
     fn()(mode);
   }}
@@ -9819,7 +9817,7 @@ export type ViewModeToggleProps = {
 
 &lt;ViewModeToggle
   mode=&quot;rows&quot;
-  onChange={(mode) =&gt; {
+  onchange={(mode) =&gt; {
     updateArgs(context, { mode });
     fn()(mode);
   }}
