@@ -180,7 +180,7 @@
     "primitives-emptystate": {
       "id": "primitives-emptystate",
       "name": "EmptyState",
-      "description": "The placeholder for a view with nothing to show: an icon, a title and an optional subtitle. `card` puts it on a card surface, and `pulse` (on by default) animates the icon.",
+      "description": "The placeholder for a view with nothing to show: an icon, a title, an optional subtitle, and\n  optional extra content (`children`). `card` puts it on a card surface, and `pulse` (on by\n  default) animates the icon.",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-emptystate.json#/components/primitives-emptystate"
       },

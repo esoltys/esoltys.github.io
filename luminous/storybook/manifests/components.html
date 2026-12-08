@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">58 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">58/58 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/58 without API description</a><span class="filter-pill ok" aria-disabled="true">214 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">34/214 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">58 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">58/58 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/58 without API description</a><span class="filter-pill ok" aria-disabled="true">215 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">34/215 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -3386,14 +3386,16 @@ export type DiscoverArtistCardProps = {
       <div class="badges">
         <label for="c-16-primitives-emptystate-props" class="badge ok as-toggle">API description</label>
         <label for="c-16-primitives-emptystate-info" class="badge info as-toggle">1 info</label>
-        <label for="c-16-primitives-emptystate-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-16-primitives-emptystate-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
     </div>
     <div class="meta" title="./src/lib/components/EmptyState.stories.svelte">primitives-emptystate · ./src/lib/components/EmptyState.stories.svelte</div>
     
-    <div class="hint">The placeholder for a view with nothing to show: an icon, a title and an optional subtitle. `card` puts it on a card surface, and `pulse` (on by default) animates the icon.</div>
+    <div class="hint">The placeholder for a view with nothing to show: an icon, a title, an optional subtitle, and
+  optional extra content (`children`). `card` puts it on a card surface, and `pulse` (on by
+  default) animates the icon.</div>
     
   </div>
 
@@ -3429,11 +3431,11 @@ export type EmptyStateProps = {
   icon: Component&lt;{ class?: string | undefined; }, {}, string&gt;;
   title: string;
   subtitle?: string;
-  /** Whether the icon plays its bounce/pulse animation. */
+  /** Whether the icon plays its pulse animation. */
   pulse?: boolean = true;
   /** Wraps the content in the dashed-border &quot;card&quot; treatment used in grid empty states. */
   card?: boolean = false;
-  subtitleClass?: string = &quot;text-xs text-brand-text-secondary font-medium&quot;;
+  children?: Snippet&lt;[]&gt;;
 }
 ```</code></pre>
           </div>
@@ -3528,6 +3530,32 @@ export type EmptyStateProps = {
   pulse={false}
   card={false}
 /&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">With actions</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import EmptyState from &#39;./EmptyState.svelte&#39;;
+  import Button from &#39;./Button.svelte&#39;;
+  import { VinylRecordIcon } from &#39;phosphor-svelte&#39;;
+&lt;/script&gt;
+
+&lt;EmptyState
+  icon={VinylRecordIcon}
+  title=&quot;No albums yet&quot;
+  subtitle=&quot;Add a music folder in Settings to fill your library.&quot;
+  pulse={false}
+  card
+&gt;
+  &lt;div class=&quot;mt-4&quot;&gt;
+    &lt;Button variant=&quot;primary&quot; size=&quot;sm&quot;&gt;Open Settings&lt;/Button&gt;
+  &lt;/div&gt;
+&lt;/EmptyState&gt;</code></pre>
               
             </div>
         </div>

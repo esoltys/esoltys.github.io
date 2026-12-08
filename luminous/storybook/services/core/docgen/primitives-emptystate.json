@@ -6,7 +6,7 @@
       "path": "./src/lib/components/EmptyState.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
-      "description": "The placeholder for a view with nothing to show: an icon, a title and an optional subtitle. `card` puts it on a card surface, and `pulse` (on by default) animates the icon.",
+      "description": "The placeholder for a view with nothing to show: an icon, a title, an optional subtitle, and\n  optional extra content (`children`). `card` puts it on a card surface, and `pulse` (on by\n  default) animates the icon.",
       "argTypes": {
         "icon": {
           "name": "icon",
@@ -60,7 +60,7 @@
         },
         "pulse": {
           "name": "pulse",
-          "description": "Whether the icon plays its bounce/pulse animation.",
+          "description": "Whether the icon plays its pulse animation.",
           "type": {
             "name": "boolean",
             "required": false
@@ -98,27 +98,24 @@
             "category": "properties"
           }
         },
-        "subtitleClass": {
-          "name": "subtitleClass",
+        "children": {
+          "name": "children",
           "type": {
-            "name": "string",
+            "name": "other",
+            "value": "Snippet<[]>",
             "required": false
           },
-          "control": {
-            "type": "text"
-          },
+          "control": false,
           "table": {
             "type": {
-              "summary": "string"
+              "summary": "Snippet<[]>"
             },
-            "defaultValue": {
-              "summary": "\"text-xs text-brand-text-secondary font-medium\""
-            },
-            "category": "properties"
+            "defaultValue": {},
+            "category": "slots"
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type EmptyStateProps = {\n  icon: Component<{ class?: string | undefined; }, {}, string>;\n  title: string;\n  subtitle?: string;\n  /** Whether the icon plays its bounce/pulse animation. */\n  pulse?: boolean = true;\n  /** Wraps the content in the dashed-border \"card\" treatment used in grid empty states. */\n  card?: boolean = false;\n  subtitleClass?: string = \"text-xs text-brand-text-secondary font-medium\";\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type EmptyStateProps = {\n  icon: Component<{ class?: string | undefined; }, {}, string>;\n  title: string;\n  subtitle?: string;\n  /** Whether the icon plays its pulse animation. */\n  pulse?: boolean = true;\n  /** Wraps the content in the dashed-border \"card\" treatment used in grid empty states. */\n  card?: boolean = false;\n  children?: Snippet<[]>;\n}\n```"
     }
   }
 }
