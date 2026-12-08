@@ -328,7 +328,7 @@
     "primitives-radiogroup": {
       "id": "primitives-radiogroup",
       "name": "RadioGroup",
-      "description": "Single-choice radio group supporting native radio lists (`variant=\"list\"`), segmented pill groups\n  (`variant=\"segmented\"`), and custom card options via the `option` snippet.\n  Owns `role=\"radiogroup\"`, unique `name` generation, `aria-checked`, disabled state, and\n  RTL-aware roving-focus arrow-key navigation.",
+      "description": "Single-choice radio group supporting native radio lists (`variant=\"list\"`), segmented pill groups\n  (`variant=\"segmented\"`), and custom card options via the `option` snippet.\n  Owns `role=\"radiogroup\"`, unique `name` generation, `aria-checked`, disabled state, and\n  RTL-aware roving-focus arrow-key navigation. When `value` matches no option, all options render\n  unchecked and roving focus starts on the first enabled option.",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-radiogroup.json#/components/primitives-radiogroup"
       },
@@ -435,7 +435,7 @@
     "primitives-togglechip": {
       "id": "primitives-togglechip",
       "name": "ToggleChip",
-      "description": "Free-standing pill toggle chip.\n  Renders `aria-pressed` by default, or `role=\"radio\"` with `aria-checked` when used inside `ToggleChipGroup`.\n  Selected state pairs a filled accent background with an inset ring in the primary text colour so selection is never colour-only.",
+      "description": "Free-standing pill toggle chip with `aria-pressed`.\n  Exports `toggleChipClasses` so `ToggleChipGroup` (composed on `RadioGroup`) shares identical chip styling.",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-togglechip.json#/components/primitives-togglechip"
       },

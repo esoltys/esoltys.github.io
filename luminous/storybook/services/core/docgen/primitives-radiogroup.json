@@ -6,7 +6,7 @@
       "path": "./src/lib/components/RadioGroup.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
-      "description": "Single-choice radio group supporting native radio lists (`variant=\"list\"`), segmented pill groups\n  (`variant=\"segmented\"`), and custom card options via the `option` snippet.\n  Owns `role=\"radiogroup\"`, unique `name` generation, `aria-checked`, disabled state, and\n  RTL-aware roving-focus arrow-key navigation.",
+      "description": "Single-choice radio group supporting native radio lists (`variant=\"list\"`), segmented pill groups\n  (`variant=\"segmented\"`), and custom card options via the `option` snippet.\n  Owns `role=\"radiogroup\"`, unique `name` generation, `aria-checked`, disabled state, and\n  RTL-aware roving-focus arrow-key navigation. When `value` matches no option, all options render\n  unchecked and roving focus starts on the first enabled option.",
       "argTypes": {
         "options": {
           "name": "options",
@@ -157,6 +157,23 @@
             "category": "properties"
           }
         },
+        "testIdPrefix": {
+          "name": "testIdPrefix",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
         "class": {
           "name": "class",
           "type": {
@@ -211,7 +228,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type RadioGroupProps<T extends string | number | boolean> = {\n  options: readonly RadioOption<T>[];\n  value?: T; // bind:value={...}\n  onchange?: (value: T) => void;\n  variant?: \"list\" | \"segmented\" = \"list\";\n  name?: string;\n  ariaLabel?: string;\n  ariaLabelledby?: string;\n  disabled?: boolean = false;\n  class?: string = \"\";\n  /** Custom inner markup for each option button (e.g., rich cards). */\n  option?: Snippet<[RadioOption<T>, { selected: boolean; disabled: boolean; }]>;\n  /** Class applied to each `<button role=\"radio\">` when using `option` snippet or `segmented`. */\n  optionClass?: string | ((opt: RadioOption<T>, state: { selected: boolean; disabled: boolean; }) => string);\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type RadioGroupProps<T extends string | number | boolean> = {\n  options: readonly RadioOption<T>[];\n  value?: T; // bind:value={...}\n  onchange?: (value: T) => void;\n  variant?: \"list\" | \"segmented\" = \"list\";\n  name?: string;\n  ariaLabel?: string;\n  ariaLabelledby?: string;\n  disabled?: boolean = false;\n  testIdPrefix?: string;\n  class?: string = \"\";\n  /** Custom inner markup for each option button (e.g., rich cards). */\n  option?: Snippet<[RadioOption<T>, { selected: boolean; disabled: boolean; }]>;\n  /** Class applied to each `<button role=\"radio\">` when using `option` snippet or `segmented`. */\n  optionClass?: string | ((opt: RadioOption<T>, state: { selected: boolean; disabled: boolean; }) => string);\n}\n```"
     }
   }
 }

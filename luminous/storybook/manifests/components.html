@@ -6896,7 +6896,8 @@ export type QualityBadgeProps = {
     <div class="hint">Single-choice radio group supporting native radio lists (`variant=&quot;list&quot;`), segmented pill groups
   (`variant=&quot;segmented&quot;`), and custom card options via the `option` snippet.
   Owns `role=&quot;radiogroup&quot;`, unique `name` generation, `aria-checked`, disabled state, and
-  RTL-aware roving-focus arrow-key navigation.</div>
+  RTL-aware roving-focus arrow-key navigation. When `value` matches no option, all options render
+  unchecked and roving focus starts on the first enabled option.</div>
     
   </div>
 
@@ -6937,6 +6938,7 @@ export type RadioGroupProps&lt;T extends string | number | boolean&gt; = {
   ariaLabel?: string;
   ariaLabelledby?: string;
   disabled?: boolean = false;
+  testIdPrefix?: string;
   class?: string = &quot;&quot;;
   /** Custom inner markup for each option button (e.g., rich cards). */
   option?: Snippet&lt;[RadioOption&lt;T&gt;, { selected: boolean; disabled: boolean; }]&gt;;
@@ -9328,9 +9330,8 @@ export type ToggleProps = {
     </div>
     <div class="meta" title="./src/lib/components/ToggleChip.stories.svelte">primitives-togglechip · ./src/lib/components/ToggleChip.stories.svelte</div>
     
-    <div class="hint">Free-standing pill toggle chip.
-  Renders `aria-pressed` by default, or `role=&quot;radio&quot;` with `aria-checked` when used inside `ToggleChipGroup`.
-  Selected state pairs a filled accent background with an inset ring in the primary text colour so selection is never colour-only.</div>
+    <div class="hint">Free-standing pill toggle chip with `aria-pressed`.
+  Exports `toggleChipClasses` so `ToggleChipGroup` (composed on `RadioGroup`) shares identical chip styling.</div>
     
   </div>
 
@@ -9368,10 +9369,6 @@ export type ToggleChipProps = {
   size?: ToggleChipSize = &quot;md&quot;;
   disabled?: boolean = false;
   title?: string;
-  /** Set to `&quot;radio&quot;` inside a `ToggleChipGroup` so `aria-checked` is emitted instead of `aria-pressed`. */
-  role?: &quot;radio&quot;;
-  tabindex?: number;
-  onkeydown?: (e: KeyboardEvent &amp; { currentTarget: HTMLButtonElement; }) =&gt; void;
   &quot;aria-label&quot;?: string;
   &quot;data-testid&quot;?: string;
   class?: string = &quot;&quot;;
