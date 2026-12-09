@@ -234,6 +234,25 @@ document.querySelectorAll(".shot-light").forEach((img) => {
   img.addEventListener("error", () => img.remove());
 });
 
+// A campaign id in the page address (esoltys.dev/luminous/?cid=threads) goes on the Store buttons,
+// so Partner Center's Custom campaign performance report shows which link an install came from.
+// Without a valid cid the buttons keep their own ids (website_cta_psi, website_cta_download).
+function initCampaignId() {
+  const cid = new URLSearchParams(location.search).get("cid");
+  if (!cid || !/^[A-Za-z0-9_.-]{1,64}$/.test(cid)) return;
+  for (const badge of document.querySelectorAll("ms-store-badge")) {
+    badge.setAttribute("cid", cid);
+    // The fallback link inside the badge, shown until (or if) the badge script loads.
+    const link = badge.querySelector("a[href]");
+    if (link) {
+      const url = new URL(link.href);
+      url.searchParams.set("cid", cid);
+      link.href = url.href;
+    }
+  }
+}
+
+initCampaignId();
 initLanguageSwitch();
 initThemeToggle();
 document.querySelectorAll("[data-theme-cycle]").forEach(initThemeCycle);
