@@ -10094,11 +10094,12 @@ export type ViewModeToggleProps = {
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Not seekable</span>
+                <span class="ex-name">Live stream (not seekable)</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              <div class="hint">A track the backend can&#39;t seek: still announces the position, but is out of the tab order.</div>
+              <div class="hint">A live radio stream the backend can&#39;t seek: shows the live-stream bar,
+     still announces elapsed position, and stays out of the tab order.</div>
               <pre><code>&lt;script&gt;
   import WaveformSeekBar from &#39;./WaveformSeekBar.svelte&#39;;
 &lt;/script&gt;

@@ -13,10 +13,10 @@
             "<script>\n  import WaveformSeekBar from './WaveformSeekBar.svelte';\n</script>\n\n<div class=\"flex w-96\">\n  <WaveformSeekBar />\n</div>"
           ]
         },
-        "navigation-waveformseekbar--not-seekable": {
-          "id": "navigation-waveformseekbar--not-seekable",
-          "name": "Not seekable",
-          "description": "A track the backend can't seek: still announces the position, but is out of the tab order.",
+        "navigation-waveformseekbar--live-stream-not-seekable": {
+          "id": "navigation-waveformseekbar--live-stream-not-seekable",
+          "name": "Live stream (not seekable)",
+          "description": "A live radio stream the backend can't seek: shows the live-stream bar,\n     still announces elapsed position, and stays out of the tab order.",
           "snippet": "<script>\n  import WaveformSeekBar from './WaveformSeekBar.svelte';\n</script>\n\n<div class=\"flex w-96\">\n  <WaveformSeekBar />\n</div>",
           "template": [
             "<script>\n  import WaveformSeekBar from './WaveformSeekBar.svelte';\n</script>\n\n<div class=\"flex w-96\">\n  <WaveformSeekBar />\n</div>"
