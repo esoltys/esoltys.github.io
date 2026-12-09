@@ -6,7 +6,7 @@
       "path": "./src/lib/components/StarRating.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
-      "description": "Half-star rating control (`0.5`–`5.0` in `0.5` steps, or `-1` unrated) with RTL-aware\n  hit regions, optional read-only display when `onRate` is omitted, and hover/focus reveal.",
+      "description": "Half-star rating control (`0.5`–`5.0` in `0.5` steps, or `-1` unrated) with RTL-aware\n  hit regions, optional read-only display when `onRate` is omitted, and hover/focus reveal.\n  The clear (\"none\") button stays in the DOM for accessibility but only appears on hover or\n  focus-within when a rating is set (`rating > 0`).",
       "argTypes": {
         "rating": {
           "name": "rating",

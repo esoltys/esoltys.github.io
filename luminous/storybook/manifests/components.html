@@ -8153,7 +8153,9 @@ export type SongRatingProps = {
     <div class="meta" title="./src/lib/components/StarRating.stories.svelte">primitives-starrating · ./src/lib/components/StarRating.stories.svelte</div>
     
     <div class="hint">Half-star rating control (`0.5`–`5.0` in `0.5` steps, or `-1` unrated) with RTL-aware
-  hit regions, optional read-only display when `onRate` is omitted, and hover/focus reveal.</div>
+  hit regions, optional read-only display when `onRate` is omitted, and hover/focus reveal.
+  The clear (&quot;none&quot;) button stays in the DOM for accessibility but only appears on hover or
+  focus-within when a rating is set (`rating &gt; 0`).</div>
     
   </div>
 
