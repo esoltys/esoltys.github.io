@@ -6,6 +6,7 @@
       "path": "./src/lib/components/PinnedSongCard.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Grid card for a pinned song on Home, displaying square cover art, track title, and artist\n  with plain/framed card appearance support.",
       "argTypes": {
         "song": {
           "name": "song",

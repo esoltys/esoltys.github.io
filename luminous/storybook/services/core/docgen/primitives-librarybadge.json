@@ -6,6 +6,7 @@
       "path": "./src/lib/components/LibraryBadge.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Music folder badge showing the directory's custom icon, colour, and nickname/path,\n  or a muted warning state when `directory.is_available` is `false`.",
       "argTypes": {
         "directory": {
           "name": "directory",
@@ -51,6 +52,7 @@
         },
         "showName": {
           "name": "showName",
+          "description": "Renders icon-only when `false`.",
           "type": {
             "name": "boolean",
             "required": false
@@ -88,7 +90,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type LibraryBadgeProps = {\n  directory: BadgeSource;\n  size?: StatusPillSize = \"sm\";\n  showName?: boolean = true;\n  class?: string = \"\";\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type LibraryBadgeProps = {\n  directory: BadgeSource;\n  size?: StatusPillSize = \"sm\";\n  /** Renders icon-only when `false`. */\n  showName?: boolean = true;\n  class?: string = \"\";\n}\n```"
     }
   }
 }

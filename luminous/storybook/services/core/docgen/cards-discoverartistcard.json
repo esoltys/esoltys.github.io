@@ -6,6 +6,7 @@
       "path": "./src/lib/components/DiscoverArtistCard.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Artist recommendation card for the Discover view, showing the artist name, recommendation\n  reason, external ListenBrainz/MusicBrainz links, and feedback actions.",
       "argTypes": {
         "item": {
           "name": "item",
@@ -27,6 +28,7 @@
         },
         "mode": {
           "name": "mode",
+          "description": "`\"rows\"` renders the compact row variant instead of a grid card.",
           "type": {
             "name": "enum",
             "value": [
@@ -66,7 +68,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type DiscoverArtistCardProps = {\n  item: DiscoverRecommendation;\n  mode?: CollectionViewMode = \"cards\";\n  onFeedback: (item: DiscoverRecommendation, kind: DiscoverFeedbackKind | null) => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type DiscoverArtistCardProps = {\n  item: DiscoverRecommendation;\n  /** `\"rows\"` renders the compact row variant instead of a grid card. */\n  mode?: CollectionViewMode = \"cards\";\n  onFeedback: (item: DiscoverRecommendation, kind: DiscoverFeedbackKind | null) => void;\n}\n```"
     }
   }
 }

@@ -6,6 +6,7 @@
       "path": "./src/lib/components/SongRating.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Adaptive rating control that renders `StarRating`, `HeartToggle`, or both according to\n  `prefs.ratingStyle` (or always stars when `isAlbum` is `true`, since albums have no love flag).",
       "argTypes": {
         "rating": {
           "name": "rating",

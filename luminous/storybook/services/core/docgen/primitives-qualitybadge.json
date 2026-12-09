@@ -6,6 +6,7 @@
       "path": "./src/lib/components/QualityBadge.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Audio quality tier badge for the currently playing track (`Hi-Res`, `HQ`, `SQ`, `LQ`).\n\n  Unlike a generic status pill/chip, it accepts no label or colour props and renders nothing\n  when no song is loaded. Instead, it reads `playerStore.audioPipeline?.quality_tier` (falling\n  back to `playerStore.currentSong`'s format, sample rate, bit depth, and bitrate):\n  - **Hi-Res**: lossless (`flac`, `alac`, `wav`, `wave`, `aiff`, `aif`, `dsf`, `dff`) above 48 kHz or 16-bit (solid accent fill)\n  - **HQ**: standard lossless (tinted accent)\n  - **SQ**: lossy at 256 kbps or higher (neutral chip, semibold)\n  - **LQ**: lossy below 256 kbps (neutral chip, medium)\n\n  When `interactive` is `true` (default), clicking the badge opens `AudioPipelinePopover`\n  anchored to it to inspect the live signal path. When `false`, it renders a static `<span>`\n  with the tier's description as a `title` tooltip.",
       "argTypes": {
         "class": {
           "name": "class",
@@ -28,6 +29,7 @@
         },
         "interactive": {
           "name": "interactive",
+          "description": "When true (default), renders a button that opens `AudioPipelinePopover` on click; when false, renders a static `<span>` with a tier tooltip.",
           "type": {
             "name": "boolean",
             "required": false
@@ -46,7 +48,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type QualityBadgeProps = {\n  class?: string = \"\";\n  interactive?: boolean = true;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type QualityBadgeProps = {\n  class?: string = \"\";\n  /** When true (default), renders a button that opens `AudioPipelinePopover` on click; when false, renders a static `<span>` with a tier tooltip. */\n  interactive?: boolean = true;\n}\n```"
     }
   }
 }

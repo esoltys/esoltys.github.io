@@ -6,6 +6,7 @@
       "path": "./src/lib/components/CardBadge.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Small corner badge pill overlaid at the top-end of a card (e.g. PlaylistCard's Smart and File badges).\n  Positions itself relative to the nearest positioned ancestor.",
       "argTypes": {
         "icon": {
           "name": "icon",

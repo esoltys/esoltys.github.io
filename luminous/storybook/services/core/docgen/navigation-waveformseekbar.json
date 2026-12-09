@@ -6,6 +6,7 @@
       "path": "./src/lib/components/WaveformSeekBar.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Canvas-backed seek bar synced to `playerStore`, rendering either a classic amplitude waveform,\n  a three-band frequency waveform, or a flat progress bar (falling back to a narrow bar below\n  450px). Supports pointer scrubbing, keyboard seeking (Arrow keys = 5s, Page Up/Down = 10s),\n  and an animated live-stream indicator when playing radio. Takes no props.",
       "argTypes": {}
     }
   }

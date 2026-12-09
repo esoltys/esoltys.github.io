@@ -6,6 +6,7 @@
       "path": "./src/lib/components/AppShell.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Top-level application shell framing the sidebar, top navigation, main route content,\n  collapsible right panel, bottom player dock (or miniplayer/immersive modes), and global\n  overlays (tag editor, welcome/walkthrough, update modal, keyboard shortcuts, and toasts).",
       "argTypes": {
         "children": {
           "name": "children",

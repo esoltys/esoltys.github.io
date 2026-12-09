@@ -6,6 +6,7 @@
       "path": "./src/lib/components/FormField.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Labeled form field wrapper with an optional `HelpTip` tooltip icon and `col-span-2` grid support.",
       "argTypes": {
         "label": {
           "name": "label",

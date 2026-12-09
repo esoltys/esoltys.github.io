@@ -6,6 +6,7 @@
       "path": "./src/lib/components/ConfirmDialog.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Confirmation modal built on `Modal` with cancel and confirm actions, Enter-to-confirm handling,\n  and an optional warning icon for destructive or risky choices (`danger`).",
       "argTypes": {
         "title": {
           "name": "title",

@@ -6,6 +6,7 @@
       "path": "./src/lib/components/AddonThemeCard.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Storefront and selector card for a downloadable add-on theme. Adaptive overlays preview the\n  user's active theme palette; fixed themes preview their own palette. Once owned, clicking\n  anywhere on the card selects or toggles the theme.",
       "argTypes": {
         "entry": {
           "name": "entry",

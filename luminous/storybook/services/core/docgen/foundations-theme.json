@@ -6,6 +6,7 @@
       "path": "./src/lib/testing/ThemeContrastPanel.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Storybook-only panel: the live theme's text colours on bg-main with their contrast ratios,\n  the cover the Luminous theme is reading, and two effects that change under reduced motion.\n  Colours are read back from the page, so the panel shows what ThemeStore actually painted.",
       "argTypes": {}
     }
   }

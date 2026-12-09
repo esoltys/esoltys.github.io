@@ -6,6 +6,7 @@
       "path": "./src/lib/components/AutoPlaylistRowCard.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Compact row variant of `AutoPlaylistCard`, showing the kind icon, localized title/subtitle,\n  track count, and optional last-updated date for materialized playlists.",
       "argTypes": {
         "label": {
           "name": "label",
@@ -87,6 +88,7 @@
         },
         "playlistId": {
           "name": "playlistId",
+          "description": "For materialized kinds: the backing playlist row id.",
           "type": {
             "name": "number",
             "required": false
@@ -104,6 +106,7 @@
         },
         "updated": {
           "name": "updated",
+          "description": "For materialized kinds: unix timestamp when this playlist's songs were last (re)generated.",
           "type": {
             "name": "number",
             "required": false
@@ -169,7 +172,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type AutoPlaylistRowCardProps = {\n  label: string;\n  kind: \"country\" | \"language\" | \"favourites\" | \"recently_added\" | \"most_played\" | \"history\" | \"genre\" | \"decade\" | \"bpm\" | \"artist_tag\" | \"missing_metadata\" | \"missing_musicbrainz\" | \"daypart\";\n  selector?: string;\n  playlistId?: number;\n  updated?: number;\n  trackCount: number;\n  onclick: () => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type AutoPlaylistRowCardProps = {\n  label: string;\n  kind: \"country\" | \"language\" | \"favourites\" | \"recently_added\" | \"most_played\" | \"history\" | \"genre\" | \"decade\" | \"bpm\" | \"artist_tag\" | \"missing_metadata\" | \"missing_musicbrainz\" | \"daypart\";\n  selector?: string;\n  /** For materialized kinds: the backing playlist row id. */\n  playlistId?: number;\n  /** For materialized kinds: unix timestamp when this playlist's songs were last (re)generated. */\n  updated?: number;\n  trackCount: number;\n  onclick: () => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n}\n```"
     }
   }
 }

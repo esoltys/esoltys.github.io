@@ -14,6 +14,7 @@
     "foundations-theme": {
       "id": "foundations-theme",
       "name": "ThemeContrastPanel",
+      "description": "Storybook-only panel: the live theme's text colours on bg-main with their contrast ratios,\n  the cover the Luminous theme is reading, and two effects that change under reduced motion.\n  Colours are read back from the page, so the panel shows what ThemeStore actually painted.",
       "docgen": {
         "$ref": "../services/core/docgen/foundations-theme.json#/components/foundations-theme"
       },
@@ -64,6 +65,7 @@
     "navigation-appshell": {
       "id": "navigation-appshell",
       "name": "AppShell",
+      "description": "Top-level application shell framing the sidebar, top navigation, main route content,\n  collapsible right panel, bottom player dock (or miniplayer/immersive modes), and global\n  overlays (tag editor, welcome/walkthrough, update modal, keyboard shortcuts, and toasts).",
       "docgen": {
         "$ref": "../services/core/docgen/navigation-appshell.json#/components/navigation-appshell"
       },
@@ -96,6 +98,7 @@
     "navigation-waveformseekbar": {
       "id": "navigation-waveformseekbar",
       "name": "WaveformSeekBar",
+      "description": "Canvas-backed seek bar synced to `playerStore`, rendering either a classic amplitude waveform,\n  a three-band frequency waveform, or a flat progress bar (falling back to a narrow bar below\n  450px). Supports pointer scrubbing, keyboard seeking (Arrow keys = 5s, Page Up/Down = 10s),\n  and an animated live-stream indicator when playing radio. Takes no props.",
       "docgen": {
         "$ref": "../services/core/docgen/navigation-waveformseekbar.json#/components/navigation-waveformseekbar"
       },
@@ -128,6 +131,7 @@
     "primitives-cardbadge": {
       "id": "primitives-cardbadge",
       "name": "CardBadge",
+      "description": "Small corner badge pill overlaid at the top-end of a card (e.g. PlaylistCard's Smart and File badges).\n  Positions itself relative to the nearest positioned ancestor.",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-cardbadge.json#/components/primitives-cardbadge"
       },
@@ -160,6 +164,7 @@
     "primitives-confirmdialog": {
       "id": "primitives-confirmdialog",
       "name": "ConfirmDialog",
+      "description": "Confirmation modal built on `Modal` with cancel and confirm actions, Enter-to-confirm handling,\n  and an optional warning icon for destructive or risky choices (`danger`).",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-confirmdialog.json#/components/primitives-confirmdialog"
       },
@@ -203,6 +208,7 @@
     "primitives-formfield": {
       "id": "primitives-formfield",
       "name": "FormField",
+      "description": "Labeled form field wrapper with an optional `HelpTip` tooltip icon and `col-span-2` grid support.",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-formfield.json#/components/primitives-formfield"
       },
@@ -257,6 +263,7 @@
     "primitives-librarybadge": {
       "id": "primitives-librarybadge",
       "name": "LibraryBadge",
+      "description": "Music folder badge showing the directory's custom icon, colour, and nickname/path,\n  or a muted warning state when `directory.is_available` is `false`.",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-librarybadge.json#/components/primitives-librarybadge"
       },
@@ -278,6 +285,7 @@
     "primitives-loadingspinner": {
       "id": "primitives-loadingspinner",
       "name": "LoadingSpinner",
+      "description": "Inline spinning progress indicator paired with a muted status label.",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-loadingspinner.json#/components/primitives-loadingspinner"
       },
@@ -321,6 +329,7 @@
     "primitives-qualitybadge": {
       "id": "primitives-qualitybadge",
       "name": "QualityBadge",
+      "description": "Audio quality tier badge for the currently playing track (`Hi-Res`, `HQ`, `SQ`, `LQ`).\n\n  Unlike a generic status pill/chip, it accepts no label or colour props and renders nothing\n  when no song is loaded. Instead, it reads `playerStore.audioPipeline?.quality_tier` (falling\n  back to `playerStore.currentSong`'s format, sample rate, bit depth, and bitrate):\n  - **Hi-Res**: lossless (`flac`, `alac`, `wav`, `wave`, `aiff`, `aif`, `dsf`, `dff`) above 48 kHz or 16-bit (solid accent fill)\n  - **HQ**: standard lossless (tinted accent)\n  - **SQ**: lossy at 256 kbps or higher (neutral chip, semibold)\n  - **LQ**: lossy below 256 kbps (neutral chip, medium)\n\n  When `interactive` is `true` (default), clicking the badge opens `AudioPipelinePopover`\n  anchored to it to inspect the live signal path. When `false`, it renders a static `<span>`\n  with the tier's description as a `title` tooltip.",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-qualitybadge.json#/components/primitives-qualitybadge"
       },
@@ -364,6 +373,7 @@
     "primitives-songrating": {
       "id": "primitives-songrating",
       "name": "SongRating",
+      "description": "Adaptive rating control that renders `StarRating`, `HeartToggle`, or both according to\n  `prefs.ratingStyle` (or always stars when `isAlbum` is `true`, since albums have no love flag).",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-songrating.json#/components/primitives-songrating"
       },
@@ -374,6 +384,7 @@
     "primitives-starrating": {
       "id": "primitives-starrating",
       "name": "StarRating",
+      "description": "Half-star rating control (`0.5`–`5.0` in `0.5` steps, or `-1` unrated) with RTL-aware\n  hit regions, optional read-only display when `onRate` is omitted, and hover/focus reveal.",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-starrating.json#/components/primitives-starrating"
       },
@@ -417,6 +428,7 @@
     "primitives-tickedrangeslider": {
       "id": "primitives-tickedrangeslider",
       "name": "TickedRangeSlider",
+      "description": "Horizontal range slider with accent active fill and aligned numeric ticks.\n  Uses one-way `value` so off-grid backend values (e.g. an imported -3.78 dB preamp) are not\n  snapped on mount by the browser's `step` attribute. It follows the page's direction like a\n  native slider: in a right-to-left locale the minimum is at the right, and the fill\n  (`range-fill`) and the ticks (placed from the inline start) mirror with the thumb.",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-tickedrangeslider.json#/components/primitives-tickedrangeslider"
       },
@@ -471,6 +483,7 @@
     "cards-addonthemecard": {
       "id": "cards-addonthemecard",
       "name": "AddonThemeCard",
+      "description": "Storefront and selector card for a downloadable add-on theme. Adaptive overlays preview the\n  user's active theme palette; fixed themes preview their own palette. Once owned, clicking\n  anywhere on the card selects or toggles the theme.",
       "docgen": {
         "$ref": "../services/core/docgen/cards-addonthemecard.json#/components/cards-addonthemecard"
       },
@@ -525,6 +538,7 @@
     "cards-autoplaylistcard": {
       "id": "cards-autoplaylistcard",
       "name": "AutoPlaylistCard",
+      "description": "Grid card for a system-generated auto playlist (favourites, recently added, genre, decade,\n  BPM, daypart, etc.), displaying a cover stack, kind icon, localized subtitle, and track count.",
       "docgen": {
         "$ref": "../services/core/docgen/cards-autoplaylistcard.json#/components/cards-autoplaylistcard"
       },
@@ -535,6 +549,7 @@
     "cards-autoplaylistrowcard": {
       "id": "cards-autoplaylistrowcard",
       "name": "AutoPlaylistRowCard",
+      "description": "Compact row variant of `AutoPlaylistCard`, showing the kind icon, localized title/subtitle,\n  track count, and optional last-updated date for materialized playlists.",
       "docgen": {
         "$ref": "../services/core/docgen/cards-autoplaylistrowcard.json#/components/cards-autoplaylistrowcard"
       },
@@ -545,6 +560,7 @@
     "cards-discoverartistcard": {
       "id": "cards-discoverartistcard",
       "name": "DiscoverArtistCard",
+      "description": "Artist recommendation card for the Discover view, showing the artist name, recommendation\n  reason, external ListenBrainz/MusicBrainz links, and feedback actions.",
       "docgen": {
         "$ref": "../services/core/docgen/cards-discoverartistcard.json#/components/cards-discoverartistcard"
       },
@@ -555,6 +571,7 @@
     "cards-pinnedsongcard": {
       "id": "cards-pinnedsongcard",
       "name": "PinnedSongCard",
+      "description": "Grid card for a pinned song on Home, displaying square cover art, track title, and artist\n  with plain/framed card appearance support.",
       "docgen": {
         "$ref": "../services/core/docgen/cards-pinnedsongcard.json#/components/cards-pinnedsongcard"
       },
@@ -565,6 +582,7 @@
     "cards-pinnedsongrowcard": {
       "id": "cards-pinnedsongrowcard",
       "name": "PinnedSongRowCard",
+      "description": "Compact row variant of `PinnedSongCard`, pairing a square cover thumbnail with the track\n  title and artist.",
       "docgen": {
         "$ref": "../services/core/docgen/cards-pinnedsongrowcard.json#/components/cards-pinnedsongrowcard"
       },

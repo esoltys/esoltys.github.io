@@ -6,6 +6,7 @@
       "path": "./src/lib/components/TickedRangeSlider.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Horizontal range slider with accent active fill and aligned numeric ticks.\n  Uses one-way `value` so off-grid backend values (e.g. an imported -3.78 dB preamp) are not\n  snapped on mount by the browser's `step` attribute. It follows the page's direction like a\n  native slider: in a right-to-left locale the minimum is at the right, and the fill\n  (`range-fill`) and the ticks (placed from the inline start) mirror with the thumb.",
       "argTypes": {
         "id": {
           "name": "id",
@@ -95,6 +96,7 @@
         },
         "tickCount": {
           "name": "tickCount",
+          "description": "Number of intervals between `min` and `max` (renders `tickCount + 1` tick marks).",
           "type": {
             "name": "number",
             "required": true
@@ -144,6 +146,7 @@
         },
         "formatTick": {
           "name": "formatTick",
+          "description": "Formats each tick value into a display label. Defaults to `String(val)`.",
           "type": {
             "name": "function",
             "raw": "(val: number) => string",
@@ -237,7 +240,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type TickedRangeSliderProps = {\n  id?: string;\n  min: number;\n  max: number;\n  step: number | \"any\";\n  value: number;\n  tickCount: number;\n  oninput?: (value: number) => void;\n  onchange?: (value: number) => void;\n  formatTick?: (val: number) => string = function;\n  tickRowClass?: string = \"h-4\";\n  tickBarClass?: string = \"mb-0.5\";\n  tickLabelClass?: string = \"\";\n  class?: string = \"\";\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type TickedRangeSliderProps = {\n  id?: string;\n  min: number;\n  max: number;\n  step: number | \"any\";\n  value: number;\n  /** Number of intervals between `min` and `max` (renders `tickCount + 1` tick marks). */\n  tickCount: number;\n  oninput?: (value: number) => void;\n  onchange?: (value: number) => void;\n  /** Formats each tick value into a display label. Defaults to `String(val)`. */\n  formatTick?: (val: number) => string = function;\n  tickRowClass?: string = \"h-4\";\n  tickBarClass?: string = \"mb-0.5\";\n  tickLabelClass?: string = \"\";\n  class?: string = \"\";\n}\n```"
     }
   }
 }

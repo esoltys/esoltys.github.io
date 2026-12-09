@@ -6,6 +6,7 @@
       "path": "./src/lib/components/LoadingSpinner.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Inline spinning progress indicator paired with a muted status label.",
       "argTypes": {
         "label": {
           "name": "label",

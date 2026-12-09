@@ -6,6 +6,7 @@
       "path": "./src/lib/components/PinnedSongRowCard.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Compact row variant of `PinnedSongCard`, pairing a square cover thumbnail with the track\n  title and artist.",
       "argTypes": {
         "song": {
           "name": "song",

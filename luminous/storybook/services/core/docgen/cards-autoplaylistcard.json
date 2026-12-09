@@ -6,6 +6,7 @@
       "path": "./src/lib/components/AutoPlaylistCard.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
+      "description": "Grid card for a system-generated auto playlist (favourites, recently added, genre, decade,\n  BPM, daypart, etc.), displaying a cover stack, kind icon, localized subtitle, and track count.",
       "argTypes": {
         "label": {
           "name": "label",

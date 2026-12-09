@@ -104,6 +104,31 @@
             },
             " />"
           ]
+        },
+        "primitives-qualitybadge--static-non-interactive": {
+          "id": "primitives-qualitybadge--static-non-interactive",
+          "name": "Static (non-interactive)",
+          "snippet": "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge interactive={false} />",
+          "template": [
+            "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge",
+            {
+              "kind": "prop",
+              "arg": "interactive",
+              "text": " interactive={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "interactive"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
         }
       }
     }
