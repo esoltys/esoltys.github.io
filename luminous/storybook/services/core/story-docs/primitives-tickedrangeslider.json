@@ -8,227 +8,29 @@
         "primitives-tickedrangeslider--centred": {
           "id": "primitives-tickedrangeslider--centred",
           "name": "Centred",
-          "snippet": "<script lang=\"ts\">\n  import TickedRangeSlider from './TickedRangeSlider.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<!-- Labelled the way the equalizer labels its preamp slider. -->\n<div class=\"w-80 flex flex-col gap-1\">\n  <label for=\"preamp\" class=\"text-xs font-semibold text-brand-text-secondary\">Preamp</label>\n  <TickedRangeSlider\n    id=\"preamp\"\n    min={-24}\n    max={12}\n    step={0.5}\n    value={0}\n    tickCount={6}\n    formatTick={(v: number) => `${v > 0 ? \"+\" : \"\"}${v}`}\n    oninput={(v) => {\n      updateArgs(context, { value: v });\n      fn()?.(v);\n    }}\n  />\n</div>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import TickedRangeSlider from './TickedRangeSlider.svelte';\n</script>\n\n<!-- Labelled the way the equalizer labels its preamp slider. -->\n<div class=\"w-80 flex flex-col gap-1\">\n  <label for=\"preamp\" class=\"text-xs font-semibold text-brand-text-secondary\">Preamp</label>\n  <ControlledStory {args} {context}>\n    {#snippet children(props, set)}\n      <TickedRangeSlider\n        {...props}\n        oninput={(v) => {\n          set({ value: v });\n          props.oninput?.(v);\n        }}\n      />\n    {/snippet}\n  </ControlledStory>\n</div>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script lang=\"ts\">\n  import TickedRangeSlider from './TickedRangeSlider.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<!-- Labelled the way the equalizer labels its preamp slider. -->\n<div class=\"w-80 flex flex-col gap-1\">\n  <label for=\"preamp\" class=\"text-xs font-semibold text-brand-text-secondary\">Preamp</label>\n  <TickedRangeSlider",
-            {
-              "kind": "prop",
-              "arg": "id",
-              "text": "\n    id=\"preamp\"",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "min",
-              "text": "\n    min={-24}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "max",
-              "text": "\n    max={12}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "step",
-              "text": "\n    step={0.5}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "value",
-              "text": "\n    value={0}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "tickCount",
-              "text": "\n    tickCount={6}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "formatTick",
-              "text": "\n    formatTick={(v: number) => `${v > 0 ? \"+\" : \"\"}${v}`}",
-              "space": "\n    "
-            },
-            {
-              "kind": "props",
-              "except": [
-                "id",
-                "min",
-                "max",
-                "step",
-                "value",
-                "tickCount",
-                "formatTick",
-                "oninput"
-              ],
-              "separator": "\n    ",
-              "spread": true,
-              "text": "",
-              "space": "\n    "
-            },
-            "\n    oninput={(v) => {\n      updateArgs(context, { value: v });\n      ",
-            {
-              "kind": "value",
-              "arg": "oninput",
-              "text": "fn()"
-            },
-            "?.(v);\n    }}\n  />\n</div>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import TickedRangeSlider from './TickedRangeSlider.svelte';\n</script>\n\n<!-- Labelled the way the equalizer labels its preamp slider. -->\n<div class=\"w-80 flex flex-col gap-1\">\n  <label for=\"preamp\" class=\"text-xs font-semibold text-brand-text-secondary\">Preamp</label>\n  <ControlledStory {args} {context}>\n    {#snippet children(props, set)}\n      <TickedRangeSlider\n        {...props}\n        oninput={(v) => {\n          set({ value: v });\n          props.oninput?.(v);\n        }}\n      />\n    {/snippet}\n  </ControlledStory>\n</div>"
           ]
         },
         "primitives-tickedrangeslider--boosted": {
           "id": "primitives-tickedrangeslider--boosted",
           "name": "Boosted",
-          "snippet": "<script lang=\"ts\">\n  import TickedRangeSlider from './TickedRangeSlider.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<!-- Labelled the way the equalizer labels its preamp slider. -->\n<div class=\"w-80 flex flex-col gap-1\">\n  <label for=\"preamp\" class=\"text-xs font-semibold text-brand-text-secondary\">Preamp</label>\n  <TickedRangeSlider\n    id=\"preamp\"\n    min={-24}\n    max={12}\n    step={0.5}\n    value={6}\n    tickCount={6}\n    formatTick={(v: number) => `${v > 0 ? \"+\" : \"\"}${v}`}\n    oninput={(v) => {\n      updateArgs(context, { value: v });\n      fn()?.(v);\n    }}\n  />\n</div>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import TickedRangeSlider from './TickedRangeSlider.svelte';\n</script>\n\n<!-- Labelled the way the equalizer labels its preamp slider. -->\n<div class=\"w-80 flex flex-col gap-1\">\n  <label for=\"preamp\" class=\"text-xs font-semibold text-brand-text-secondary\">Preamp</label>\n  <ControlledStory {args} {context}>\n    {#snippet children(props, set)}\n      <TickedRangeSlider\n        {...props}\n        oninput={(v) => {\n          set({ value: v });\n          props.oninput?.(v);\n        }}\n      />\n    {/snippet}\n  </ControlledStory>\n</div>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script lang=\"ts\">\n  import TickedRangeSlider from './TickedRangeSlider.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<!-- Labelled the way the equalizer labels its preamp slider. -->\n<div class=\"w-80 flex flex-col gap-1\">\n  <label for=\"preamp\" class=\"text-xs font-semibold text-brand-text-secondary\">Preamp</label>\n  <TickedRangeSlider",
-            {
-              "kind": "prop",
-              "arg": "id",
-              "text": "\n    id=\"preamp\"",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "min",
-              "text": "\n    min={-24}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "max",
-              "text": "\n    max={12}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "step",
-              "text": "\n    step={0.5}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "value",
-              "text": "\n    value={6}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "tickCount",
-              "text": "\n    tickCount={6}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "formatTick",
-              "text": "\n    formatTick={(v: number) => `${v > 0 ? \"+\" : \"\"}${v}`}",
-              "space": "\n    "
-            },
-            {
-              "kind": "props",
-              "except": [
-                "id",
-                "min",
-                "max",
-                "step",
-                "value",
-                "tickCount",
-                "formatTick",
-                "oninput"
-              ],
-              "separator": "\n    ",
-              "spread": true,
-              "text": "",
-              "space": "\n    "
-            },
-            "\n    oninput={(v) => {\n      updateArgs(context, { value: v });\n      ",
-            {
-              "kind": "value",
-              "arg": "oninput",
-              "text": "fn()"
-            },
-            "?.(v);\n    }}\n  />\n</div>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import TickedRangeSlider from './TickedRangeSlider.svelte';\n</script>\n\n<!-- Labelled the way the equalizer labels its preamp slider. -->\n<div class=\"w-80 flex flex-col gap-1\">\n  <label for=\"preamp\" class=\"text-xs font-semibold text-brand-text-secondary\">Preamp</label>\n  <ControlledStory {args} {context}>\n    {#snippet children(props, set)}\n      <TickedRangeSlider\n        {...props}\n        oninput={(v) => {\n          set({ value: v });\n          props.oninput?.(v);\n        }}\n      />\n    {/snippet}\n  </ControlledStory>\n</div>"
           ]
         },
         "primitives-tickedrangeslider--off-grid-value": {
           "id": "primitives-tickedrangeslider--off-grid-value",
           "name": "Off-grid value",
           "description": "A value off the step grid (an imported preset's -3.78 dB) is kept, not\n     snapped to the nearest step.",
-          "snippet": "<script lang=\"ts\">\n  import TickedRangeSlider from './TickedRangeSlider.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<!-- Labelled the way the equalizer labels its preamp slider. -->\n<div class=\"w-80 flex flex-col gap-1\">\n  <label for=\"preamp\" class=\"text-xs font-semibold text-brand-text-secondary\">Preamp</label>\n  <TickedRangeSlider\n    id=\"preamp\"\n    min={-24}\n    max={12}\n    step={0.5}\n    value={-3.78}\n    tickCount={6}\n    formatTick={(v: number) => `${v > 0 ? \"+\" : \"\"}${v}`}\n    oninput={(v) => {\n      updateArgs(context, { value: v });\n      fn()?.(v);\n    }}\n  />\n</div>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import TickedRangeSlider from './TickedRangeSlider.svelte';\n</script>\n\n<!-- Labelled the way the equalizer labels its preamp slider. -->\n<div class=\"w-80 flex flex-col gap-1\">\n  <label for=\"preamp\" class=\"text-xs font-semibold text-brand-text-secondary\">Preamp</label>\n  <ControlledStory {args} {context}>\n    {#snippet children(props, set)}\n      <TickedRangeSlider\n        {...props}\n        oninput={(v) => {\n          set({ value: v });\n          props.oninput?.(v);\n        }}\n      />\n    {/snippet}\n  </ControlledStory>\n</div>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script lang=\"ts\">\n  import TickedRangeSlider from './TickedRangeSlider.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<!-- Labelled the way the equalizer labels its preamp slider. -->\n<div class=\"w-80 flex flex-col gap-1\">\n  <label for=\"preamp\" class=\"text-xs font-semibold text-brand-text-secondary\">Preamp</label>\n  <TickedRangeSlider",
-            {
-              "kind": "prop",
-              "arg": "id",
-              "text": "\n    id=\"preamp\"",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "min",
-              "text": "\n    min={-24}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "max",
-              "text": "\n    max={12}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "step",
-              "text": "\n    step={0.5}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "value",
-              "text": "\n    value={-3.78}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "tickCount",
-              "text": "\n    tickCount={6}",
-              "space": "\n    "
-            },
-            {
-              "kind": "prop",
-              "arg": "formatTick",
-              "text": "\n    formatTick={(v: number) => `${v > 0 ? \"+\" : \"\"}${v}`}",
-              "space": "\n    "
-            },
-            {
-              "kind": "props",
-              "except": [
-                "id",
-                "min",
-                "max",
-                "step",
-                "value",
-                "tickCount",
-                "formatTick",
-                "oninput"
-              ],
-              "separator": "\n    ",
-              "spread": true,
-              "text": "",
-              "space": "\n    "
-            },
-            "\n    oninput={(v) => {\n      updateArgs(context, { value: v });\n      ",
-            {
-              "kind": "value",
-              "arg": "oninput",
-              "text": "fn()"
-            },
-            "?.(v);\n    }}\n  />\n</div>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import TickedRangeSlider from './TickedRangeSlider.svelte';\n</script>\n\n<!-- Labelled the way the equalizer labels its preamp slider. -->\n<div class=\"w-80 flex flex-col gap-1\">\n  <label for=\"preamp\" class=\"text-xs font-semibold text-brand-text-secondary\">Preamp</label>\n  <ControlledStory {args} {context}>\n    {#snippet children(props, set)}\n      <TickedRangeSlider\n        {...props}\n        oninput={(v) => {\n          set({ value: v });\n          props.oninput?.(v);\n        }}\n      />\n    {/snippet}\n  </ControlledStory>\n</div>"
           ]
         }
       }

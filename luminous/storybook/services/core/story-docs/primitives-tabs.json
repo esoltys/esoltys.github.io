@@ -8,217 +8,37 @@
         "primitives-tabs--first-selected": {
           "id": "primitives-tabs--first-selected",
           "name": "First selected",
-          "snippet": "<script>\n  import Tabs from './Tabs.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Tabs\n  options={[\n    { value: \"all\", label: \"All\", title: \"Every song\" },\n    { value: \"favourites\", label: \"Favourites\", title: \"Songs you have rated highly\" },\n    { value: \"familiar\", label: \"Familiar\", title: \"Songs you play often\" },\n    { value: \"discover\", label: \"Discover\", title: \"Songs you have not played much\" },\n    { value: \"deep_cuts\", label: \"Deep Cuts\", title: \"Rarely played songs\" },\n  ]}\n  value=\"all\"\n  ariaLabel=\"Fill mode\"\n  disabled={false}\n  onchange={(value) => {\n    updateArgs(context, { value });\n    fn()(value);\n  }}\n/>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import Tabs from './Tabs.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Tabs",
-            {
-              "kind": "prop",
-              "arg": "options",
-              "text": "\n  options={[\n    { value: \"all\", label: \"All\", title: \"Every song\" },\n    { value: \"favourites\", label: \"Favourites\", title: \"Songs you have rated highly\" },\n    { value: \"familiar\", label: \"Familiar\", title: \"Songs you play often\" },\n    { value: \"discover\", label: \"Discover\", title: \"Songs you have not played much\" },\n    { value: \"deep_cuts\", label: \"Deep Cuts\", title: \"Rarely played songs\" },\n  ]}",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "value",
-              "text": "\n  value=\"all\"",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "ariaLabel",
-              "text": "\n  ariaLabel=\"Fill mode\"",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "disabled",
-              "text": "\n  disabled={false}",
-              "space": "\n  "
-            },
-            {
-              "kind": "props",
-              "except": [
-                "options",
-                "value",
-                "ariaLabel",
-                "disabled",
-                "onchange"
-              ],
-              "separator": "\n  ",
-              "spread": true,
-              "text": "",
-              "space": "\n  "
-            },
-            "\n  onchange={(value) => {\n    updateArgs(context, { value });\n    ",
-            {
-              "kind": "value",
-              "arg": "onchange",
-              "text": "fn()"
-            },
-            "(value);\n  }}\n/>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-tabs--middle-selected": {
           "id": "primitives-tabs--middle-selected",
           "name": "Middle selected",
-          "snippet": "<script>\n  import Tabs from './Tabs.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Tabs\n  options={[\n    { value: \"all\", label: \"All\", title: \"Every song\" },\n    { value: \"favourites\", label: \"Favourites\", title: \"Songs you have rated highly\" },\n    { value: \"familiar\", label: \"Familiar\", title: \"Songs you play often\" },\n    { value: \"discover\", label: \"Discover\", title: \"Songs you have not played much\" },\n    { value: \"deep_cuts\", label: \"Deep Cuts\", title: \"Rarely played songs\" },\n  ]}\n  value=\"discover\"\n  ariaLabel=\"Fill mode\"\n  disabled={false}\n  onchange={(value) => {\n    updateArgs(context, { value });\n    fn()(value);\n  }}\n/>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import Tabs from './Tabs.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Tabs",
-            {
-              "kind": "prop",
-              "arg": "options",
-              "text": "\n  options={[\n    { value: \"all\", label: \"All\", title: \"Every song\" },\n    { value: \"favourites\", label: \"Favourites\", title: \"Songs you have rated highly\" },\n    { value: \"familiar\", label: \"Familiar\", title: \"Songs you play often\" },\n    { value: \"discover\", label: \"Discover\", title: \"Songs you have not played much\" },\n    { value: \"deep_cuts\", label: \"Deep Cuts\", title: \"Rarely played songs\" },\n  ]}",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "value",
-              "text": "\n  value=\"discover\"",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "ariaLabel",
-              "text": "\n  ariaLabel=\"Fill mode\"",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "disabled",
-              "text": "\n  disabled={false}",
-              "space": "\n  "
-            },
-            {
-              "kind": "props",
-              "except": [
-                "options",
-                "value",
-                "ariaLabel",
-                "disabled",
-                "onchange"
-              ],
-              "separator": "\n  ",
-              "spread": true,
-              "text": "",
-              "space": "\n  "
-            },
-            "\n  onchange={(value) => {\n    updateArgs(context, { value });\n    ",
-            {
-              "kind": "value",
-              "arg": "onchange",
-              "text": "fn()"
-            },
-            "(value);\n  }}\n/>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-tabs--two-tabs": {
           "id": "primitives-tabs--two-tabs",
           "name": "Two tabs",
-          "snippet": "<script lang=\"ts\">\n  import Tabs from './Tabs.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n\n  const options = [\n    { value: \"all\", label: \"All\", title: \"Every song\" },\n    { value: \"favourites\", label: \"Favourites\", title: \"Songs you have rated highly\" },\n    { value: \"familiar\", label: \"Familiar\", title: \"Songs you play often\" },\n    { value: \"discover\", label: \"Discover\", title: \"Songs you have not played much\" },\n    { value: \"deep_cuts\", label: \"Deep Cuts\", title: \"Rarely played songs\" },\n  ];\n</script>\n\n<Tabs\n  options={options.slice(0, 2)}\n  value=\"all\"\n  ariaLabel=\"Fill mode\"\n  disabled={false}\n  onchange={(value) => {\n    updateArgs(context, { value });\n    fn()(value);\n  }}\n/>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`. Incomplete snippet: `options` could not be resolved statically.",
           "template": [
-            "<script lang=\"ts\">\n  import Tabs from './Tabs.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n\n  const options = [\n    { value: \"all\", label: \"All\", title: \"Every song\" },\n    { value: \"favourites\", label: \"Favourites\", title: \"Songs you have rated highly\" },\n    { value: \"familiar\", label: \"Familiar\", title: \"Songs you play often\" },\n    { value: \"discover\", label: \"Discover\", title: \"Songs you have not played much\" },\n    { value: \"deep_cuts\", label: \"Deep Cuts\", title: \"Rarely played songs\" },\n  ];\n</script>\n\n<Tabs",
-            {
-              "kind": "prop",
-              "arg": "options",
-              "text": "\n  options={options.slice(0, 2)}",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "value",
-              "text": "\n  value=\"all\"",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "ariaLabel",
-              "text": "\n  ariaLabel=\"Fill mode\"",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "disabled",
-              "text": "\n  disabled={false}",
-              "space": "\n  "
-            },
-            {
-              "kind": "props",
-              "except": [
-                "options",
-                "value",
-                "ariaLabel",
-                "disabled",
-                "onchange"
-              ],
-              "separator": "\n  ",
-              "spread": true,
-              "text": "",
-              "space": "\n  "
-            },
-            "\n  onchange={(value) => {\n    updateArgs(context, { value });\n    ",
-            {
-              "kind": "value",
-              "arg": "onchange",
-              "text": "fn()"
-            },
-            "(value);\n  }}\n/>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-tabs--disabled": {
           "id": "primitives-tabs--disabled",
           "name": "Disabled",
-          "snippet": "<script>\n  import Tabs from './Tabs.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Tabs\n  options={[\n    { value: \"all\", label: \"All\", title: \"Every song\" },\n    { value: \"favourites\", label: \"Favourites\", title: \"Songs you have rated highly\" },\n    { value: \"familiar\", label: \"Familiar\", title: \"Songs you play often\" },\n    { value: \"discover\", label: \"Discover\", title: \"Songs you have not played much\" },\n    { value: \"deep_cuts\", label: \"Deep Cuts\", title: \"Rarely played songs\" },\n  ]}\n  value=\"all\"\n  ariaLabel=\"Fill mode\"\n  disabled\n  onchange={(value) => {\n    updateArgs(context, { value });\n    fn()(value);\n  }}\n/>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import Tabs from './Tabs.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Tabs",
-            {
-              "kind": "prop",
-              "arg": "options",
-              "text": "\n  options={[\n    { value: \"all\", label: \"All\", title: \"Every song\" },\n    { value: \"favourites\", label: \"Favourites\", title: \"Songs you have rated highly\" },\n    { value: \"familiar\", label: \"Familiar\", title: \"Songs you play often\" },\n    { value: \"discover\", label: \"Discover\", title: \"Songs you have not played much\" },\n    { value: \"deep_cuts\", label: \"Deep Cuts\", title: \"Rarely played songs\" },\n  ]}",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "value",
-              "text": "\n  value=\"all\"",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "ariaLabel",
-              "text": "\n  ariaLabel=\"Fill mode\"",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "disabled",
-              "text": "\n  disabled",
-              "space": "\n  "
-            },
-            {
-              "kind": "props",
-              "except": [
-                "options",
-                "value",
-                "ariaLabel",
-                "disabled",
-                "onchange"
-              ],
-              "separator": "\n  ",
-              "spread": true,
-              "text": "",
-              "space": "\n  "
-            },
-            "\n  onchange={(value) => {\n    updateArgs(context, { value });\n    ",
-            {
-              "kind": "value",
-              "arg": "onchange",
-              "text": "fn()"
-            },
-            "(value);\n  }}\n/>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         }
       }

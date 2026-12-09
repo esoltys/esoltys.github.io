@@ -8,142 +8,28 @@
         "primitives-starrating--rated": {
           "id": "primitives-starrating--rated",
           "name": "Rated",
-          "snippet": "<script>\n  import StarRating from './StarRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<StarRating\n  rating={3.5}\n  size=\"sm\"\n  revealOnInteract={false}\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    fn()?.(rating);\n  }}\n/>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import StarRating from './StarRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <StarRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import StarRating from './StarRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<StarRating",
-            {
-              "kind": "prop",
-              "arg": "rating",
-              "text": "\n  rating={3.5}",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "size",
-              "text": "\n  size=\"sm\"",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "revealOnInteract",
-              "text": "\n  revealOnInteract={false}",
-              "space": "\n  "
-            },
-            {
-              "kind": "props",
-              "except": [
-                "rating",
-                "size",
-                "revealOnInteract",
-                "onRate"
-              ],
-              "separator": "\n  ",
-              "spread": true,
-              "text": "",
-              "space": "\n  "
-            },
-            "\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    ",
-            {
-              "kind": "value",
-              "arg": "onRate",
-              "text": "fn()"
-            },
-            "?.(rating);\n  }}\n/>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import StarRating from './StarRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <StarRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-starrating--unrated": {
           "id": "primitives-starrating--unrated",
           "name": "Unrated",
-          "snippet": "<script>\n  import StarRating from './StarRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<StarRating\n  rating={-1}\n  size=\"sm\"\n  revealOnInteract={false}\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    fn()?.(rating);\n  }}\n/>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import StarRating from './StarRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <StarRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import StarRating from './StarRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<StarRating",
-            {
-              "kind": "prop",
-              "arg": "rating",
-              "text": "\n  rating={-1}",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "size",
-              "text": "\n  size=\"sm\"",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "revealOnInteract",
-              "text": "\n  revealOnInteract={false}",
-              "space": "\n  "
-            },
-            {
-              "kind": "props",
-              "except": [
-                "rating",
-                "size",
-                "revealOnInteract",
-                "onRate"
-              ],
-              "separator": "\n  ",
-              "spread": true,
-              "text": "",
-              "space": "\n  "
-            },
-            "\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    ",
-            {
-              "kind": "value",
-              "arg": "onRate",
-              "text": "fn()"
-            },
-            "?.(rating);\n  }}\n/>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import StarRating from './StarRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <StarRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-starrating--medium": {
           "id": "primitives-starrating--medium",
           "name": "Medium",
-          "snippet": "<script>\n  import StarRating from './StarRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<StarRating\n  rating={3.5}\n  size=\"md\"\n  revealOnInteract={false}\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    fn()?.(rating);\n  }}\n/>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import StarRating from './StarRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <StarRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import StarRating from './StarRating.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<StarRating",
-            {
-              "kind": "prop",
-              "arg": "rating",
-              "text": "\n  rating={3.5}",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "size",
-              "text": "\n  size=\"md\"",
-              "space": "\n  "
-            },
-            {
-              "kind": "prop",
-              "arg": "revealOnInteract",
-              "text": "\n  revealOnInteract={false}",
-              "space": "\n  "
-            },
-            {
-              "kind": "props",
-              "except": [
-                "rating",
-                "size",
-                "revealOnInteract",
-                "onRate"
-              ],
-              "separator": "\n  ",
-              "spread": true,
-              "text": "",
-              "space": "\n  "
-            },
-            "\n  onRate={(rating) => {\n    updateArgs(context, { rating });\n    ",
-            {
-              "kind": "value",
-              "arg": "onRate",
-              "text": "fn()"
-            },
-            "?.(rating);\n  }}\n/>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import StarRating from './StarRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <StarRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-starrating--read-only": {

@@ -8,276 +8,46 @@
         "primitives-checkbox--unchecked": {
           "id": "primitives-checkbox--unchecked",
           "name": "Unchecked",
-          "snippet": "<script>\n  import Checkbox from './Checkbox.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Checkbox\n  checked={false}\n  onchange={(v) => {\n    updateArgs(context, { checked: v });\n    fn()(v);\n  }}\n  label=\"Include lyrics when cleaning tags\"\n  description={undefined}\n  disabled={false}\n  indeterminate={false}\n/>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import Checkbox from './Checkbox.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Checkbox\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "checked={",
-              "after": "}",
-              "arg": "checked",
-              "text": "checked={false}"
-            },
-            "\n  onchange={(v) => {\n    updateArgs(context, { checked: v });\n    ",
-            {
-              "kind": "value",
-              "arg": "onchange",
-              "text": "fn()"
-            },
-            "(v);\n  }}\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "label={",
-              "after": "}",
-              "arg": "label",
-              "text": "label=\"Include lyrics when cleaning tags\""
-            },
-            "\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "description={",
-              "after": "}",
-              "arg": "description",
-              "text": "description={undefined}"
-            },
-            "\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "disabled={",
-              "after": "}",
-              "arg": "disabled",
-              "text": "disabled={false}"
-            },
-            "\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "indeterminate={",
-              "after": "}",
-              "arg": "indeterminate",
-              "text": "indeterminate={false}"
-            },
-            "\n/>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-checkbox--checked": {
           "id": "primitives-checkbox--checked",
           "name": "Checked",
-          "snippet": "<script>\n  import Checkbox from './Checkbox.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Checkbox\n  checked={true}\n  onchange={(v) => {\n    updateArgs(context, { checked: v });\n    fn()(v);\n  }}\n  label=\"Include lyrics when cleaning tags\"\n  description={undefined}\n  disabled={false}\n  indeterminate={false}\n/>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import Checkbox from './Checkbox.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Checkbox\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "checked={",
-              "after": "}",
-              "arg": "checked",
-              "text": "checked={true}"
-            },
-            "\n  onchange={(v) => {\n    updateArgs(context, { checked: v });\n    ",
-            {
-              "kind": "value",
-              "arg": "onchange",
-              "text": "fn()"
-            },
-            "(v);\n  }}\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "label={",
-              "after": "}",
-              "arg": "label",
-              "text": "label=\"Include lyrics when cleaning tags\""
-            },
-            "\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "description={",
-              "after": "}",
-              "arg": "description",
-              "text": "description={undefined}"
-            },
-            "\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "disabled={",
-              "after": "}",
-              "arg": "disabled",
-              "text": "disabled={false}"
-            },
-            "\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "indeterminate={",
-              "after": "}",
-              "arg": "indeterminate",
-              "text": "indeterminate={false}"
-            },
-            "\n/>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-checkbox--indeterminate": {
           "id": "primitives-checkbox--indeterminate",
           "name": "Indeterminate",
-          "snippet": "<script>\n  import Checkbox from './Checkbox.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Checkbox\n  checked={false}\n  onchange={(v) => {\n    updateArgs(context, { checked: v });\n    fn()(v);\n  }}\n  label=\"Include lyrics when cleaning tags\"\n  description={undefined}\n  disabled={false}\n  indeterminate={true}\n/>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import Checkbox from './Checkbox.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Checkbox\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "checked={",
-              "after": "}",
-              "arg": "checked",
-              "text": "checked={false}"
-            },
-            "\n  onchange={(v) => {\n    updateArgs(context, { checked: v });\n    ",
-            {
-              "kind": "value",
-              "arg": "onchange",
-              "text": "fn()"
-            },
-            "(v);\n  }}\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "label={",
-              "after": "}",
-              "arg": "label",
-              "text": "label=\"Include lyrics when cleaning tags\""
-            },
-            "\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "description={",
-              "after": "}",
-              "arg": "description",
-              "text": "description={undefined}"
-            },
-            "\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "disabled={",
-              "after": "}",
-              "arg": "disabled",
-              "text": "disabled={false}"
-            },
-            "\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "indeterminate={",
-              "after": "}",
-              "arg": "indeterminate",
-              "text": "indeterminate={true}"
-            },
-            "\n/>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-checkbox--with-description": {
           "id": "primitives-checkbox--with-description",
           "name": "With description",
-          "snippet": "<script>\n  import Checkbox from './Checkbox.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Checkbox\n  checked={true}\n  onchange={(v) => {\n    updateArgs(context, { checked: v });\n    fn()(v);\n  }}\n  label=\"Include lyrics when cleaning tags\"\n  description=\"Also remove synced LRC sidecar files from the album folder.\"\n  disabled={false}\n  indeterminate={false}\n/>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import Checkbox from './Checkbox.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Checkbox\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "checked={",
-              "after": "}",
-              "arg": "checked",
-              "text": "checked={true}"
-            },
-            "\n  onchange={(v) => {\n    updateArgs(context, { checked: v });\n    ",
-            {
-              "kind": "value",
-              "arg": "onchange",
-              "text": "fn()"
-            },
-            "(v);\n  }}\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "label={",
-              "after": "}",
-              "arg": "label",
-              "text": "label=\"Include lyrics when cleaning tags\""
-            },
-            "\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "description={",
-              "after": "}",
-              "arg": "description",
-              "text": "description=\"Also remove synced LRC sidecar files from the album folder.\""
-            },
-            "\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "disabled={",
-              "after": "}",
-              "arg": "disabled",
-              "text": "disabled={false}"
-            },
-            "\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "indeterminate={",
-              "after": "}",
-              "arg": "indeterminate",
-              "text": "indeterminate={false}"
-            },
-            "\n/>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-checkbox--disabled": {
           "id": "primitives-checkbox--disabled",
           "name": "Disabled",
-          "snippet": "<script>\n  import Checkbox from './Checkbox.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Checkbox\n  checked={true}\n  onchange={(v) => {\n    updateArgs(context, { checked: v });\n    fn()(v);\n  }}\n  label=\"Include lyrics when cleaning tags\"\n  description={undefined}\n  disabled={true}\n  indeterminate={false}\n/>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import Checkbox from './Checkbox.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<Checkbox\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "checked={",
-              "after": "}",
-              "arg": "checked",
-              "text": "checked={true}"
-            },
-            "\n  onchange={(v) => {\n    updateArgs(context, { checked: v });\n    ",
-            {
-              "kind": "value",
-              "arg": "onchange",
-              "text": "fn()"
-            },
-            "(v);\n  }}\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "label={",
-              "after": "}",
-              "arg": "label",
-              "text": "label=\"Include lyrics when cleaning tags\""
-            },
-            "\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "description={",
-              "after": "}",
-              "arg": "description",
-              "text": "description={undefined}"
-            },
-            "\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "disabled={",
-              "after": "}",
-              "arg": "disabled",
-              "text": "disabled={true}"
-            },
-            "\n  ",
-            {
-              "kind": "attrvalue",
-              "before": "indeterminate={",
-              "after": "}",
-              "arg": "indeterminate",
-              "text": "indeterminate={false}"
-            },
-            "\n/>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         }
       }

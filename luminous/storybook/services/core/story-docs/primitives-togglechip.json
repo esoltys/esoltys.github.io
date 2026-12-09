@@ -8,196 +8,46 @@
         "primitives-togglechip--unpressed": {
           "id": "primitives-togglechip--unpressed",
           "name": "Unpressed",
-          "snippet": "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(false)}\n  size={(\"md\" as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(false)}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !false });\n    (fn() as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script lang=\"ts\">\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={Boolean(props.pressed)}\n      size={(props.size as \"sm\" | \"md\") ?? \"md\"}\n      disabled={Boolean(props.disabled)}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        (props.onclick as ((e: MouseEvent) => void) | undefined)?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(",
-            {
-              "kind": "value",
-              "arg": "pressed",
-              "text": "false"
-            },
-            ")}\n  size={(",
-            {
-              "kind": "value",
-              "arg": "size",
-              "text": "\"md\""
-            },
-            " as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(",
-            {
-              "kind": "value",
-              "arg": "disabled",
-              "text": "false"
-            },
-            ")}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !",
-            {
-              "kind": "value",
-              "arg": "pressed",
-              "text": "false"
-            },
-            " });\n    (",
-            {
-              "kind": "value",
-              "arg": "onclick",
-              "text": "fn()"
-            },
-            " as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>"
+            "<script lang=\"ts\">\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={Boolean(props.pressed)}\n      size={(props.size as \"sm\" | \"md\") ?? \"md\"}\n      disabled={Boolean(props.disabled)}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        (props.onclick as ((e: MouseEvent) => void) | undefined)?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-togglechip--pressed": {
           "id": "primitives-togglechip--pressed",
           "name": "Pressed",
-          "snippet": "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(true)}\n  size={(\"md\" as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(false)}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !true });\n    (fn() as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script lang=\"ts\">\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={Boolean(props.pressed)}\n      size={(props.size as \"sm\" | \"md\") ?? \"md\"}\n      disabled={Boolean(props.disabled)}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        (props.onclick as ((e: MouseEvent) => void) | undefined)?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(",
-            {
-              "kind": "value",
-              "arg": "pressed",
-              "text": "true"
-            },
-            ")}\n  size={(",
-            {
-              "kind": "value",
-              "arg": "size",
-              "text": "\"md\""
-            },
-            " as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(",
-            {
-              "kind": "value",
-              "arg": "disabled",
-              "text": "false"
-            },
-            ")}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !",
-            {
-              "kind": "value",
-              "arg": "pressed",
-              "text": "true"
-            },
-            " });\n    (",
-            {
-              "kind": "value",
-              "arg": "onclick",
-              "text": "fn()"
-            },
-            " as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>"
+            "<script lang=\"ts\">\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={Boolean(props.pressed)}\n      size={(props.size as \"sm\" | \"md\") ?? \"md\"}\n      disabled={Boolean(props.disabled)}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        (props.onclick as ((e: MouseEvent) => void) | undefined)?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-togglechip--small": {
           "id": "primitives-togglechip--small",
           "name": "Small",
-          "snippet": "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(true)}\n  size={(\"sm\" as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(false)}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !true });\n    (fn() as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script lang=\"ts\">\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={Boolean(props.pressed)}\n      size={(props.size as \"sm\" | \"md\") ?? \"md\"}\n      disabled={Boolean(props.disabled)}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        (props.onclick as ((e: MouseEvent) => void) | undefined)?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(",
-            {
-              "kind": "value",
-              "arg": "pressed",
-              "text": "true"
-            },
-            ")}\n  size={(",
-            {
-              "kind": "value",
-              "arg": "size",
-              "text": "\"sm\""
-            },
-            " as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(",
-            {
-              "kind": "value",
-              "arg": "disabled",
-              "text": "false"
-            },
-            ")}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !",
-            {
-              "kind": "value",
-              "arg": "pressed",
-              "text": "true"
-            },
-            " });\n    (",
-            {
-              "kind": "value",
-              "arg": "onclick",
-              "text": "fn()"
-            },
-            " as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>"
+            "<script lang=\"ts\">\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={Boolean(props.pressed)}\n      size={(props.size as \"sm\" | \"md\") ?? \"md\"}\n      disabled={Boolean(props.disabled)}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        (props.onclick as ((e: MouseEvent) => void) | undefined)?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-togglechip--disabled": {
           "id": "primitives-togglechip--disabled",
           "name": "Disabled",
-          "snippet": "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(false)}\n  size={(\"md\" as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(true)}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !false });\n    (fn() as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script lang=\"ts\">\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={Boolean(props.pressed)}\n      size={(props.size as \"sm\" | \"md\") ?? \"md\"}\n      disabled={Boolean(props.disabled)}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        (props.onclick as ((e: MouseEvent) => void) | undefined)?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(",
-            {
-              "kind": "value",
-              "arg": "pressed",
-              "text": "false"
-            },
-            ")}\n  size={(",
-            {
-              "kind": "value",
-              "arg": "size",
-              "text": "\"md\""
-            },
-            " as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(",
-            {
-              "kind": "value",
-              "arg": "disabled",
-              "text": "true"
-            },
-            ")}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !",
-            {
-              "kind": "value",
-              "arg": "pressed",
-              "text": "false"
-            },
-            " });\n    (",
-            {
-              "kind": "value",
-              "arg": "onclick",
-              "text": "fn()"
-            },
-            " as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>"
+            "<script lang=\"ts\">\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={Boolean(props.pressed)}\n      size={(props.size as \"sm\" | \"md\") ?? \"md\"}\n      disabled={Boolean(props.disabled)}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        (props.onclick as ((e: MouseEvent) => void) | undefined)?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-togglechip--disabled-pressed": {
           "id": "primitives-togglechip--disabled-pressed",
           "name": "Disabled pressed",
-          "snippet": "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(true)}\n  size={(\"md\" as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(true)}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !true });\n    (fn() as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>",
-          "warning": "Identifier not resolved: `context`.",
+          "snippet": "<script lang=\"ts\">\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={Boolean(props.pressed)}\n      size={(props.size as \"sm\" | \"md\") ?? \"md\"}\n      disabled={Boolean(props.disabled)}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        (props.onclick as ((e: MouseEvent) => void) | undefined)?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script lang=\"ts\">\n  import ToggleChip from './ToggleChip.svelte';\n  import { updateArgs } from '../testing/storyArgs';\n  import { fn } from 'storybook/test';\n</script>\n\n<ToggleChip\n  pressed={Boolean(",
-            {
-              "kind": "value",
-              "arg": "pressed",
-              "text": "true"
-            },
-            ")}\n  size={(",
-            {
-              "kind": "value",
-              "arg": "size",
-              "text": "\"md\""
-            },
-            " as \"sm\" | \"md\") ?? \"md\"}\n  disabled={Boolean(",
-            {
-              "kind": "value",
-              "arg": "disabled",
-              "text": "true"
-            },
-            ")}\n  onclick={(e) => {\n    updateArgs(context, { pressed: !",
-            {
-              "kind": "value",
-              "arg": "pressed",
-              "text": "true"
-            },
-            " });\n    (",
-            {
-              "kind": "value",
-              "arg": "onclick",
-              "text": "fn()"
-            },
-            " as ((e: MouseEvent) => void) | undefined)?.(e);\n  }}\n>\n  Ignored (4)\n</ToggleChip>"
+            "<script lang=\"ts\">\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={Boolean(props.pressed)}\n      size={(props.size as \"sm\" | \"md\") ?? \"md\"}\n      disabled={Boolean(props.disabled)}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        (props.onclick as ((e: MouseEvent) => void) | undefined)?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-togglechip--single-choice-group": {

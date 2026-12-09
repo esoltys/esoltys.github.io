@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">58 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">58/58 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/58 without API description</a><span class="filter-pill ok" aria-disabled="true">216 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">38/216 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">58 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">58/58 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/58 without API description</a><span class="filter-pill ok" aria-disabled="true">216 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">43/216 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -2488,23 +2488,26 @@ export type CheckboxProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import Checkbox from &#39;./Checkbox.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;Checkbox
-  checked={false}
-  onchange={(v) =&gt; {
-    updateArgs(context, { checked: v });
-    fn()(v);
-  }}
-  label=&quot;Include lyrics when cleaning tags&quot;
-  description={undefined}
-  disabled={false}
-  indeterminate={false}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;Checkbox
+      checked={props.checked}
+      onchange={(v) =&gt; {
+        set({ checked: v });
+        props.onchange(v);
+      }}
+      label={props.label}
+      description={props.description}
+      disabled={props.disabled}
+      indeterminate={props.indeterminate}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -2514,23 +2517,26 @@ export type CheckboxProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import Checkbox from &#39;./Checkbox.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;Checkbox
-  checked={true}
-  onchange={(v) =&gt; {
-    updateArgs(context, { checked: v });
-    fn()(v);
-  }}
-  label=&quot;Include lyrics when cleaning tags&quot;
-  description={undefined}
-  disabled={false}
-  indeterminate={false}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;Checkbox
+      checked={props.checked}
+      onchange={(v) =&gt; {
+        set({ checked: v });
+        props.onchange(v);
+      }}
+      label={props.label}
+      description={props.description}
+      disabled={props.disabled}
+      indeterminate={props.indeterminate}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -2540,23 +2546,26 @@ export type CheckboxProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import Checkbox from &#39;./Checkbox.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;Checkbox
-  checked={false}
-  onchange={(v) =&gt; {
-    updateArgs(context, { checked: v });
-    fn()(v);
-  }}
-  label=&quot;Include lyrics when cleaning tags&quot;
-  description={undefined}
-  disabled={false}
-  indeterminate={true}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;Checkbox
+      checked={props.checked}
+      onchange={(v) =&gt; {
+        set({ checked: v });
+        props.onchange(v);
+      }}
+      label={props.label}
+      description={props.description}
+      disabled={props.disabled}
+      indeterminate={props.indeterminate}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -2566,23 +2575,26 @@ export type CheckboxProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import Checkbox from &#39;./Checkbox.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;Checkbox
-  checked={true}
-  onchange={(v) =&gt; {
-    updateArgs(context, { checked: v });
-    fn()(v);
-  }}
-  label=&quot;Include lyrics when cleaning tags&quot;
-  description=&quot;Also remove synced LRC sidecar files from the album folder.&quot;
-  disabled={false}
-  indeterminate={false}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;Checkbox
+      checked={props.checked}
+      onchange={(v) =&gt; {
+        set({ checked: v });
+        props.onchange(v);
+      }}
+      label={props.label}
+      description={props.description}
+      disabled={props.disabled}
+      indeterminate={props.indeterminate}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -2592,23 +2604,26 @@ export type CheckboxProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import Checkbox from &#39;./Checkbox.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;Checkbox
-  checked={true}
-  onchange={(v) =&gt; {
-    updateArgs(context, { checked: v });
-    fn()(v);
-  }}
-  label=&quot;Include lyrics when cleaning tags&quot;
-  description={undefined}
-  disabled={true}
-  indeterminate={false}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;Checkbox
+      checked={props.checked}
+      onchange={(v) =&gt; {
+        set({ checked: v });
+        props.onchange(v);
+      }}
+      label={props.label}
+      description={props.description}
+      disabled={props.disabled}
+      indeterminate={props.indeterminate}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
         </div>
     
@@ -6899,26 +6914,26 @@ export type RadioGroupProps&lt;T extends string | number | boolean&gt; = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import RadioGroup from &#39;./RadioGroup.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;RadioGroup
-  options={[
-    { value: &quot;relative&quot;, label: &quot;Use relative paths&quot;, trailing: &quot;Recommended&quot; },
-    { value: &quot;absolute&quot;, label: &quot;Use absolute paths&quot; },
-  ]}
-  value=&quot;relative&quot;
-  onchange={(v) =&gt; {
-    updateArgs(context, { value: v });
-    fn()(v);
-  }}
-  ariaLabel=&quot;Export path type&quot;
-  variant=&quot;list&quot;
-  disabled={false}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;RadioGroup
+      options={props.options}
+      value={props.value}
+      onchange={(v) =&gt; {
+        set({ value: v });
+        props.onchange(v);
+      }}
+      ariaLabel={props.ariaLabel}
+      variant={props.variant}
+      disabled={props.disabled}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -6928,26 +6943,26 @@ export type RadioGroupProps&lt;T extends string | number | boolean&gt; = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import RadioGroup from &#39;./RadioGroup.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;RadioGroup
-  options={[
-    { value: &quot;internal&quot;, label: &quot;Internal Storage, 64 GB&quot; },
-    { value: &quot;sd&quot;, label: &quot;SD Card, 256 GB&quot; },
-  ]}
-  value=&quot;internal&quot;
-  onchange={(v) =&gt; {
-    updateArgs(context, { value: v });
-    fn()(v);
-  }}
-  ariaLabel=&quot;Device storage&quot;
-  variant=&quot;segmented&quot;
-  disabled={false}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;RadioGroup
+      options={props.options}
+      value={props.value}
+      onchange={(v) =&gt; {
+        set({ value: v });
+        props.onchange(v);
+      }}
+      ariaLabel={props.ariaLabel}
+      variant={props.variant}
+      disabled={props.disabled}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -6957,26 +6972,26 @@ export type RadioGroupProps&lt;T extends string | number | boolean&gt; = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import RadioGroup from &#39;./RadioGroup.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;RadioGroup
-  options={[
-    { value: &quot;relative&quot;, label: &quot;Use relative paths&quot;, trailing: &quot;Recommended&quot; },
-    { value: &quot;absolute&quot;, label: &quot;Use absolute paths&quot; },
-  ]}
-  value=&quot;relative&quot;
-  onchange={(v) =&gt; {
-    updateArgs(context, { value: v });
-    fn()(v);
-  }}
-  ariaLabel=&quot;Export path type&quot;
-  variant=&quot;list&quot;
-  disabled={true}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;RadioGroup
+      options={props.options}
+      value={props.value}
+      onchange={(v) =&gt; {
+        set({ value: v });
+        props.onchange(v);
+      }}
+      ariaLabel={props.ariaLabel}
+      variant={props.variant}
+      disabled={props.disabled}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
         </div>
     
@@ -7429,30 +7444,23 @@ export type SegmentedToggleProps&lt;T extends string&gt; = {
               </div>
               
               
-              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import SegmentedToggle from &#39;./SegmentedToggle.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
-
-  const options = [
-    { value: &quot;track&quot;, label: &quot;Track&quot; },
-    { value: &quot;album&quot;, label: &quot;Album&quot; },
-  ] as const;
-  type Mode = (typeof options)[number][&quot;value&quot;];
 &lt;/script&gt;
 
-&lt;SegmentedToggle
-  {options}
-  value={&quot;track&quot; as Mode}
-  onchange={(v) =&gt; {
-    updateArgs(context, { value: v });
-    fn()(v);
-  }}
-  ariaLabel=&quot;Loudness mode&quot;
-  disabled={false}
-  class=&quot;w-[200px]&quot;
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;SegmentedToggle
+      {...props}
+      onchange={(v) =&gt; {
+        set({ value: v });
+        props.onchange(v);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -7461,30 +7469,23 @@ export type SegmentedToggleProps&lt;T extends string&gt; = {
               </div>
               
               
-              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import SegmentedToggle from &#39;./SegmentedToggle.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
-
-  const options = [
-    { value: &quot;track&quot;, label: &quot;Track&quot; },
-    { value: &quot;album&quot;, label: &quot;Album&quot; },
-  ] as const;
-  type Mode = (typeof options)[number][&quot;value&quot;];
 &lt;/script&gt;
 
-&lt;SegmentedToggle
-  {options}
-  value={&quot;album&quot; as Mode}
-  onchange={(v) =&gt; {
-    updateArgs(context, { value: v });
-    fn()(v);
-  }}
-  ariaLabel=&quot;Loudness mode&quot;
-  disabled={false}
-  class=&quot;w-[200px]&quot;
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;SegmentedToggle
+      {...props}
+      onchange={(v) =&gt; {
+        set({ value: v });
+        props.onchange(v);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -7493,29 +7494,23 @@ export type SegmentedToggleProps&lt;T extends string&gt; = {
               </div>
               
               
-              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import SegmentedToggle from &#39;./SegmentedToggle.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
-
-  const ranges = [
-    { value: &quot;week&quot;, label: &quot;Past 7 Days&quot; },
-    { value: &quot;month&quot;, label: &quot;Past 28 Days&quot; },
-    { value: &quot;year&quot;, label: &quot;Past Year&quot; },
-  ] as const;
-  type Range = (typeof ranges)[number][&quot;value&quot;];
 &lt;/script&gt;
 
-&lt;SegmentedToggle
-  options={ranges}
-  value={&quot;week&quot; as Range}
-  onchange={(v) =&gt; {
-    updateArgs(context, { value: v });
-    fn()(v);
-  }}
-  ariaLabel=&quot;Range&quot;
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;SegmentedToggle
+      {...props}
+      onchange={(v) =&gt; {
+        set({ value: v });
+        props.onchange(v);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -7524,30 +7519,23 @@ export type SegmentedToggleProps&lt;T extends string&gt; = {
               </div>
               
               
-              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import SegmentedToggle from &#39;./SegmentedToggle.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
-
-  const ranges = [
-    { value: &quot;week&quot;, label: &quot;Past 7 Days&quot; },
-    { value: &quot;month&quot;, label: &quot;Past 28 Days&quot; },
-    { value: &quot;year&quot;, label: &quot;Past Year&quot; },
-  ] as const;
-  type Range = (typeof ranges)[number][&quot;value&quot;];
 &lt;/script&gt;
 
-&lt;SegmentedToggle
-  size=&quot;sm&quot;
-  options={ranges}
-  value={&quot;week&quot; as Range}
-  onchange={(v) =&gt; {
-    updateArgs(context, { value: v });
-    fn()(v);
-  }}
-  ariaLabel=&quot;Range&quot;
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;SegmentedToggle
+      {...props}
+      onchange={(v) =&gt; {
+        set({ value: v });
+        props.onchange(v);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -7556,30 +7544,23 @@ export type SegmentedToggleProps&lt;T extends string&gt; = {
               </div>
               
               
-              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import SegmentedToggle from &#39;./SegmentedToggle.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
-
-  const options = [
-    { value: &quot;track&quot;, label: &quot;Track&quot; },
-    { value: &quot;album&quot;, label: &quot;Album&quot; },
-  ] as const;
-  type Mode = (typeof options)[number][&quot;value&quot;];
 &lt;/script&gt;
 
-&lt;SegmentedToggle
-  {options}
-  value={&quot;track&quot; as Mode}
-  onchange={(v) =&gt; {
-    updateArgs(context, { value: v });
-    fn()(v);
-  }}
-  ariaLabel=&quot;Loudness mode&quot;
-  disabled={true}
-  class=&quot;w-[200px]&quot;
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;SegmentedToggle
+      {...props}
+      onchange={(v) =&gt; {
+        set({ value: v });
+        props.onchange(v);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -7588,29 +7569,23 @@ export type SegmentedToggleProps&lt;T extends string&gt; = {
               </div>
               
               
-              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import SegmentedToggle from &#39;./SegmentedToggle.svelte&#39;;
-  import { SquaresFourIcon, RowsIcon } from &#39;phosphor-svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
-
-  const iconOptions = [
-    { value: &quot;cards&quot;, icon: SquaresFourIcon, ariaLabel: &quot;Card view&quot; },
-    { value: &quot;rows&quot;, icon: RowsIcon, ariaLabel: &quot;Row view&quot; },
-  ] as const;
-  type IconMode = (typeof iconOptions)[number][&quot;value&quot;];
 &lt;/script&gt;
 
-&lt;SegmentedToggle
-  options={iconOptions}
-  value={&quot;cards&quot; as IconMode}
-  onchange={(v) =&gt; {
-    updateArgs(context, { value: v });
-    fn()(v);
-  }}
-  ariaLabel=&quot;View mode&quot;
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;SegmentedToggle
+      {...props}
+      onchange={(v) =&gt; {
+        set({ value: v });
+        props.onchange(v);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
         </div>
     
@@ -7951,26 +7926,26 @@ export type SongRatingProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import SongRating from &#39;./SongRating.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;SongRating
-  rating={4}
-  loved={1}
-  size=&quot;sm&quot;
-  isAlbum={false}
-  onRate={(rating) =&gt; {
-    updateArgs(context, { rating });
-    fn()?.(rating);
-  }}
-  onSetLoved={(loved) =&gt; {
-    updateArgs(context, { loved });
-    fn()?.(loved);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;SongRating
+      {...props}
+      onRate={(rating) =&gt; {
+        set({ rating });
+        props.onRate?.(rating);
+      }}
+      onSetLoved={(loved) =&gt; {
+        set({ loved });
+        props.onSetLoved?.(loved);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -7980,26 +7955,26 @@ export type SongRatingProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import SongRating from &#39;./SongRating.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;SongRating
-  rating={4}
-  loved={0}
-  size=&quot;sm&quot;
-  isAlbum={false}
-  onRate={(rating) =&gt; {
-    updateArgs(context, { rating });
-    fn()?.(rating);
-  }}
-  onSetLoved={(loved) =&gt; {
-    updateArgs(context, { loved });
-    fn()?.(loved);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;SongRating
+      {...props}
+      onRate={(rating) =&gt; {
+        set({ rating });
+        props.onRate?.(rating);
+      }}
+      onSetLoved={(loved) =&gt; {
+        set({ loved });
+        props.onSetLoved?.(loved);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -8009,26 +7984,26 @@ export type SongRatingProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import SongRating from &#39;./SongRating.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;SongRating
-  rating={4}
-  loved={-1}
-  size=&quot;sm&quot;
-  isAlbum={false}
-  onRate={(rating) =&gt; {
-    updateArgs(context, { rating });
-    fn()?.(rating);
-  }}
-  onSetLoved={(loved) =&gt; {
-    updateArgs(context, { loved });
-    fn()?.(loved);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;SongRating
+      {...props}
+      onRate={(rating) =&gt; {
+        set({ rating });
+        props.onRate?.(rating);
+      }}
+      onSetLoved={(loved) =&gt; {
+        set({ loved });
+        props.onSetLoved?.(loved);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -8040,26 +8015,26 @@ export type SongRatingProps = {
      the heart fades up over 150ms instead of pulsing, and the burst ring is
      left out. Fewer and gentler, never zero (docs/UI_CONVENTIONS.md).</div>
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import SongRating from &#39;./SongRating.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;SongRating
-  rating={4}
-  loved={0}
-  size=&quot;sm&quot;
-  isAlbum={false}
-  onRate={(rating) =&gt; {
-    updateArgs(context, { rating });
-    fn()?.(rating);
-  }}
-  onSetLoved={(loved) =&gt; {
-    updateArgs(context, { loved });
-    fn()?.(loved);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;SongRating
+      {...props}
+      onRate={(rating) =&gt; {
+        set({ rating });
+        props.onRate?.(rating);
+      }}
+      onSetLoved={(loved) =&gt; {
+        set({ loved });
+        props.onSetLoved?.(loved);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -8069,26 +8044,26 @@ export type SongRatingProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import SongRating from &#39;./SongRating.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;SongRating
-  rating={4}
-  loved={1}
-  size=&quot;sm&quot;
-  isAlbum={false}
-  onRate={(rating) =&gt; {
-    updateArgs(context, { rating });
-    fn()?.(rating);
-  }}
-  onSetLoved={(loved) =&gt; {
-    updateArgs(context, { loved });
-    fn()?.(loved);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;SongRating
+      {...props}
+      onRate={(rating) =&gt; {
+        set({ rating });
+        props.onRate?.(rating);
+      }}
+      onSetLoved={(loved) =&gt; {
+        set({ loved });
+        props.onSetLoved?.(loved);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -8098,26 +8073,26 @@ export type SongRatingProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import SongRating from &#39;./SongRating.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;SongRating
-  rating={4}
-  loved={1}
-  size=&quot;sm&quot;
-  isAlbum={false}
-  onRate={(rating) =&gt; {
-    updateArgs(context, { rating });
-    fn()?.(rating);
-  }}
-  onSetLoved={(loved) =&gt; {
-    updateArgs(context, { loved });
-    fn()?.(loved);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;SongRating
+      {...props}
+      onRate={(rating) =&gt; {
+        set({ rating });
+        props.onRate?.(rating);
+      }}
+      onSetLoved={(loved) =&gt; {
+        set({ loved });
+        props.onSetLoved?.(loved);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -8127,26 +8102,26 @@ export type SongRatingProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import SongRating from &#39;./SongRating.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;SongRating
-  rating={3.5}
-  loved={1}
-  size=&quot;sm&quot;
-  isAlbum
-  onRate={(rating) =&gt; {
-    updateArgs(context, { rating });
-    fn()?.(rating);
-  }}
-  onSetLoved={(loved) =&gt; {
-    updateArgs(context, { loved });
-    fn()?.(loved);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;SongRating
+      {...props}
+      onRate={(rating) =&gt; {
+        set({ rating });
+        props.onRate?.(rating);
+      }}
+      onSetLoved={(loved) =&gt; {
+        set({ loved });
+        props.onSetLoved?.(loved);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
         </div>
     
@@ -8243,21 +8218,22 @@ export type StarRatingProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import StarRating from &#39;./StarRating.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;StarRating
-  rating={3.5}
-  size=&quot;sm&quot;
-  revealOnInteract={false}
-  onRate={(rating) =&gt; {
-    updateArgs(context, { rating });
-    fn()?.(rating);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;StarRating
+      {...props}
+      onRate={(rating) =&gt; {
+        set({ rating });
+        props.onRate?.(rating);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -8267,21 +8243,22 @@ export type StarRatingProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import StarRating from &#39;./StarRating.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;StarRating
-  rating={-1}
-  size=&quot;sm&quot;
-  revealOnInteract={false}
-  onRate={(rating) =&gt; {
-    updateArgs(context, { rating });
-    fn()?.(rating);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;StarRating
+      {...props}
+      onRate={(rating) =&gt; {
+        set({ rating });
+        props.onRate?.(rating);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -8291,21 +8268,22 @@ export type StarRatingProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import StarRating from &#39;./StarRating.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;StarRating
-  rating={3.5}
-  size=&quot;md&quot;
-  revealOnInteract={false}
-  onRate={(rating) =&gt; {
-    updateArgs(context, { rating });
-    fn()?.(rating);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;StarRating
+      {...props}
+      onRate={(rating) =&gt; {
+        set({ rating });
+        props.onRate?.(rating);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -8558,28 +8536,22 @@ export type TabsProps&lt;T extends string&gt; = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import Tabs from &#39;./Tabs.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;Tabs
-  options={[
-    { value: &quot;all&quot;, label: &quot;All&quot;, title: &quot;Every song&quot; },
-    { value: &quot;favourites&quot;, label: &quot;Favourites&quot;, title: &quot;Songs you have rated highly&quot; },
-    { value: &quot;familiar&quot;, label: &quot;Familiar&quot;, title: &quot;Songs you play often&quot; },
-    { value: &quot;discover&quot;, label: &quot;Discover&quot;, title: &quot;Songs you have not played much&quot; },
-    { value: &quot;deep_cuts&quot;, label: &quot;Deep Cuts&quot;, title: &quot;Rarely played songs&quot; },
-  ]}
-  value=&quot;all&quot;
-  ariaLabel=&quot;Fill mode&quot;
-  disabled={false}
-  onchange={(value) =&gt; {
-    updateArgs(context, { value });
-    fn()(value);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;Tabs
+      {...props}
+      onchange={(value) =&gt; {
+        set({ value });
+        props.onchange(value);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -8589,28 +8561,22 @@ export type TabsProps&lt;T extends string&gt; = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import Tabs from &#39;./Tabs.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;Tabs
-  options={[
-    { value: &quot;all&quot;, label: &quot;All&quot;, title: &quot;Every song&quot; },
-    { value: &quot;favourites&quot;, label: &quot;Favourites&quot;, title: &quot;Songs you have rated highly&quot; },
-    { value: &quot;familiar&quot;, label: &quot;Familiar&quot;, title: &quot;Songs you play often&quot; },
-    { value: &quot;discover&quot;, label: &quot;Discover&quot;, title: &quot;Songs you have not played much&quot; },
-    { value: &quot;deep_cuts&quot;, label: &quot;Deep Cuts&quot;, title: &quot;Rarely played songs&quot; },
-  ]}
-  value=&quot;discover&quot;
-  ariaLabel=&quot;Fill mode&quot;
-  disabled={false}
-  onchange={(value) =&gt; {
-    updateArgs(context, { value });
-    fn()(value);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;Tabs
+      {...props}
+      onchange={(value) =&gt; {
+        set({ value });
+        props.onchange(value);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -8619,31 +8585,23 @@ export type TabsProps&lt;T extends string&gt; = {
               </div>
               
               
-              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import Tabs from &#39;./Tabs.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
-
-  const options = [
-    { value: &quot;all&quot;, label: &quot;All&quot;, title: &quot;Every song&quot; },
-    { value: &quot;favourites&quot;, label: &quot;Favourites&quot;, title: &quot;Songs you have rated highly&quot; },
-    { value: &quot;familiar&quot;, label: &quot;Familiar&quot;, title: &quot;Songs you play often&quot; },
-    { value: &quot;discover&quot;, label: &quot;Discover&quot;, title: &quot;Songs you have not played much&quot; },
-    { value: &quot;deep_cuts&quot;, label: &quot;Deep Cuts&quot;, title: &quot;Rarely played songs&quot; },
-  ];
 &lt;/script&gt;
 
-&lt;Tabs
-  options={options.slice(0, 2)}
-  value=&quot;all&quot;
-  ariaLabel=&quot;Fill mode&quot;
-  disabled={false}
-  onchange={(value) =&gt; {
-    updateArgs(context, { value });
-    fn()(value);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;Tabs
+      {...props}
+      onchange={(value) =&gt; {
+        set({ value });
+        props.onchange(value);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`. Incomplete snippet: `options` could not be resolved statically.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -8653,28 +8611,22 @@ export type TabsProps&lt;T extends string&gt; = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import Tabs from &#39;./Tabs.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;Tabs
-  options={[
-    { value: &quot;all&quot;, label: &quot;All&quot;, title: &quot;Every song&quot; },
-    { value: &quot;favourites&quot;, label: &quot;Favourites&quot;, title: &quot;Songs you have rated highly&quot; },
-    { value: &quot;familiar&quot;, label: &quot;Familiar&quot;, title: &quot;Songs you play often&quot; },
-    { value: &quot;discover&quot;, label: &quot;Discover&quot;, title: &quot;Songs you have not played much&quot; },
-    { value: &quot;deep_cuts&quot;, label: &quot;Deep Cuts&quot;, title: &quot;Rarely played songs&quot; },
-  ]}
-  value=&quot;all&quot;
-  ariaLabel=&quot;Fill mode&quot;
-  disabled
-  onchange={(value) =&gt; {
-    updateArgs(context, { value });
-    fn()(value);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;Tabs
+      {...props}
+      onchange={(value) =&gt; {
+        set({ value });
+        props.onchange(value);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
         </div>
     
@@ -9050,30 +9002,27 @@ export type TickedRangeSliderProps = {
               </div>
               
               
-              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import TickedRangeSlider from &#39;./TickedRangeSlider.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
 &lt;!-- Labelled the way the equalizer labels its preamp slider. --&gt;
 &lt;div class=&quot;w-80 flex flex-col gap-1&quot;&gt;
   &lt;label for=&quot;preamp&quot; class=&quot;text-xs font-semibold text-brand-text-secondary&quot;&gt;Preamp&lt;/label&gt;
-  &lt;TickedRangeSlider
-    id=&quot;preamp&quot;
-    min={-24}
-    max={12}
-    step={0.5}
-    value={0}
-    tickCount={6}
-    formatTick={(v: number) =&gt; `${v &gt; 0 ? &quot;+&quot; : &quot;&quot;}${v}`}
-    oninput={(v) =&gt; {
-      updateArgs(context, { value: v });
-      fn()?.(v);
-    }}
-  /&gt;
+  &lt;ControlledStory {args} {context}&gt;
+    {#snippet children(props, set)}
+      &lt;TickedRangeSlider
+        {...props}
+        oninput={(v) =&gt; {
+          set({ value: v });
+          props.oninput?.(v);
+        }}
+      /&gt;
+    {/snippet}
+  &lt;/ControlledStory&gt;
 &lt;/div&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -9082,30 +9031,27 @@ export type TickedRangeSliderProps = {
               </div>
               
               
-              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import TickedRangeSlider from &#39;./TickedRangeSlider.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
 &lt;!-- Labelled the way the equalizer labels its preamp slider. --&gt;
 &lt;div class=&quot;w-80 flex flex-col gap-1&quot;&gt;
   &lt;label for=&quot;preamp&quot; class=&quot;text-xs font-semibold text-brand-text-secondary&quot;&gt;Preamp&lt;/label&gt;
-  &lt;TickedRangeSlider
-    id=&quot;preamp&quot;
-    min={-24}
-    max={12}
-    step={0.5}
-    value={6}
-    tickCount={6}
-    formatTick={(v: number) =&gt; `${v &gt; 0 ? &quot;+&quot; : &quot;&quot;}${v}`}
-    oninput={(v) =&gt; {
-      updateArgs(context, { value: v });
-      fn()?.(v);
-    }}
-  /&gt;
+  &lt;ControlledStory {args} {context}&gt;
+    {#snippet children(props, set)}
+      &lt;TickedRangeSlider
+        {...props}
+        oninput={(v) =&gt; {
+          set({ value: v });
+          props.oninput?.(v);
+        }}
+      /&gt;
+    {/snippet}
+  &lt;/ControlledStory&gt;
 &lt;/div&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -9115,30 +9061,27 @@ export type TickedRangeSliderProps = {
               
               <div class="hint">A value off the step grid (an imported preset&#39;s -3.78 dB) is kept, not
      snapped to the nearest step.</div>
-              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import TickedRangeSlider from &#39;./TickedRangeSlider.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
 &lt;!-- Labelled the way the equalizer labels its preamp slider. --&gt;
 &lt;div class=&quot;w-80 flex flex-col gap-1&quot;&gt;
   &lt;label for=&quot;preamp&quot; class=&quot;text-xs font-semibold text-brand-text-secondary&quot;&gt;Preamp&lt;/label&gt;
-  &lt;TickedRangeSlider
-    id=&quot;preamp&quot;
-    min={-24}
-    max={12}
-    step={0.5}
-    value={-3.78}
-    tickCount={6}
-    formatTick={(v: number) =&gt; `${v &gt; 0 ? &quot;+&quot; : &quot;&quot;}${v}`}
-    oninput={(v) =&gt; {
-      updateArgs(context, { value: v });
-      fn()?.(v);
-    }}
-  /&gt;
+  &lt;ControlledStory {args} {context}&gt;
+    {#snippet children(props, set)}
+      &lt;TickedRangeSlider
+        {...props}
+        oninput={(v) =&gt; {
+          set({ value: v });
+          props.oninput?.(v);
+        }}
+      /&gt;
+    {/snippet}
+  &lt;/ControlledStory&gt;
 &lt;/div&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
         </div>
     
@@ -9327,7 +9270,7 @@ export type TickedRangeSliderProps = {
   no-error
   has-info
   no-story-error
-  no-story-warning
+  has-story-warning
   
   no-doc-error"
   role="listitem"
@@ -9338,7 +9281,7 @@ export type TickedRangeSliderProps = {
       <div class="badges">
         <label for="c-52-primitives-toggle-props" class="badge ok as-toggle">API description</label>
         <label for="c-52-primitives-toggle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-52-primitives-toggle-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-52-primitives-toggle-stories" class="badge ok as-toggle">5 stories · 5 incomplete</label>
         
         
       </div>
@@ -9402,100 +9345,127 @@ export type ToggleProps = {
             <div class="note ok">
               <div class="row">
                 <span class="ex-name">On</span>
-                <span class="badge ok">story ok</span>
+                <span class="badge info">incomplete example</span>
               </div>
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import Toggle from &#39;./Toggle.svelte&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;Toggle
-  checked
-  onchange={fn()}
-  label=&quot;Crossfade between tracks&quot;
-  disabled={false}
-/&gt;</code></pre>
-              
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;Toggle
+      {...props}
+      onchange={(checked) =&gt; {
+        set({ checked });
+        props.onchange(checked);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
                 <span class="ex-name">Off</span>
-                <span class="badge ok">story ok</span>
+                <span class="badge info">incomplete example</span>
               </div>
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import Toggle from &#39;./Toggle.svelte&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;Toggle
-  checked={false}
-  onchange={fn()}
-  label=&quot;Crossfade between tracks&quot;
-  disabled={false}
-/&gt;</code></pre>
-              
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;Toggle
+      {...props}
+      onchange={(checked) =&gt; {
+        set({ checked });
+        props.onchange(checked);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
                 <span class="ex-name">Custom state text</span>
-                <span class="badge ok">story ok</span>
+                <span class="badge info">incomplete example</span>
               </div>
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import Toggle from &#39;./Toggle.svelte&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;Toggle
-  checked
-  onchange={fn()}
-  label=&quot;Crossfade between tracks&quot;
-  disabled={false}
-  onText=&quot;Online&quot;
-  offText=&quot;Offline&quot;
-/&gt;</code></pre>
-              
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;Toggle
+      {...props}
+      onchange={(checked) =&gt; {
+        set({ checked });
+        props.onchange(checked);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
                 <span class="ex-name">Without state text</span>
-                <span class="badge ok">story ok</span>
+                <span class="badge info">incomplete example</span>
               </div>
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import Toggle from &#39;./Toggle.svelte&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;Toggle
-  checked
-  onchange={fn()}
-  label=&quot;Crossfade between tracks&quot;
-  disabled={false}
-  showOnOffLabel={false}
-/&gt;</code></pre>
-              
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;Toggle
+      {...props}
+      onchange={(checked) =&gt; {
+        set({ checked });
+        props.onchange(checked);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
                 <span class="ex-name">Disabled</span>
-                <span class="badge ok">story ok</span>
+                <span class="badge info">incomplete example</span>
               </div>
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import Toggle from &#39;./Toggle.svelte&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;Toggle checked onchange={fn()} label=&quot;Crossfade between tracks&quot; disabled /&gt;</code></pre>
-              
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;Toggle
+      {...props}
+      onchange={(checked) =&gt; {
+        set({ checked });
+        props.onchange(checked);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
         </div>
     
@@ -9589,23 +9559,26 @@ export type ToggleChipProps = {
               
               
               <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import ToggleChip from &#39;./ToggleChip.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;ToggleChip
-  pressed={Boolean(false)}
-  size={(&quot;md&quot; as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
-  disabled={Boolean(false)}
-  onclick={(e) =&gt; {
-    updateArgs(context, { pressed: !false });
-    (fn() as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
-  }}
-&gt;
-  Ignored (4)
-&lt;/ToggleChip&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;ToggleChip
+      pressed={Boolean(props.pressed)}
+      size={(props.size as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
+      disabled={Boolean(props.disabled)}
+      onclick={(e) =&gt; {
+        set({ pressed: !props.pressed });
+        (props.onclick as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
+      }}
+    &gt;
+      Ignored (4)
+    &lt;/ToggleChip&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -9615,23 +9588,26 @@ export type ToggleChipProps = {
               
               
               <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import ToggleChip from &#39;./ToggleChip.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;ToggleChip
-  pressed={Boolean(true)}
-  size={(&quot;md&quot; as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
-  disabled={Boolean(false)}
-  onclick={(e) =&gt; {
-    updateArgs(context, { pressed: !true });
-    (fn() as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
-  }}
-&gt;
-  Ignored (4)
-&lt;/ToggleChip&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;ToggleChip
+      pressed={Boolean(props.pressed)}
+      size={(props.size as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
+      disabled={Boolean(props.disabled)}
+      onclick={(e) =&gt; {
+        set({ pressed: !props.pressed });
+        (props.onclick as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
+      }}
+    &gt;
+      Ignored (4)
+    &lt;/ToggleChip&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -9641,23 +9617,26 @@ export type ToggleChipProps = {
               
               
               <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import ToggleChip from &#39;./ToggleChip.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;ToggleChip
-  pressed={Boolean(true)}
-  size={(&quot;sm&quot; as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
-  disabled={Boolean(false)}
-  onclick={(e) =&gt; {
-    updateArgs(context, { pressed: !true });
-    (fn() as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
-  }}
-&gt;
-  Ignored (4)
-&lt;/ToggleChip&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;ToggleChip
+      pressed={Boolean(props.pressed)}
+      size={(props.size as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
+      disabled={Boolean(props.disabled)}
+      onclick={(e) =&gt; {
+        set({ pressed: !props.pressed });
+        (props.onclick as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
+      }}
+    &gt;
+      Ignored (4)
+    &lt;/ToggleChip&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -9667,23 +9646,26 @@ export type ToggleChipProps = {
               
               
               <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import ToggleChip from &#39;./ToggleChip.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;ToggleChip
-  pressed={Boolean(false)}
-  size={(&quot;md&quot; as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
-  disabled={Boolean(true)}
-  onclick={(e) =&gt; {
-    updateArgs(context, { pressed: !false });
-    (fn() as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
-  }}
-&gt;
-  Ignored (4)
-&lt;/ToggleChip&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;ToggleChip
+      pressed={Boolean(props.pressed)}
+      size={(props.size as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
+      disabled={Boolean(props.disabled)}
+      onclick={(e) =&gt; {
+        set({ pressed: !props.pressed });
+        (props.onclick as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
+      }}
+    &gt;
+      Ignored (4)
+    &lt;/ToggleChip&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -9693,23 +9675,26 @@ export type ToggleChipProps = {
               
               
               <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import ToggleChip from &#39;./ToggleChip.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;ToggleChip
-  pressed={Boolean(true)}
-  size={(&quot;md&quot; as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
-  disabled={Boolean(true)}
-  onclick={(e) =&gt; {
-    updateArgs(context, { pressed: !true });
-    (fn() as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
-  }}
-&gt;
-  Ignored (4)
-&lt;/ToggleChip&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;ToggleChip
+      pressed={Boolean(props.pressed)}
+      size={(props.size as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
+      disabled={Boolean(props.disabled)}
+      onclick={(e) =&gt; {
+        set({ pressed: !props.pressed });
+        (props.onclick as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
+      }}
+    &gt;
+      Ignored (4)
+    &lt;/ToggleChip&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -9986,19 +9971,22 @@ export type ViewModeToggleProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import ViewModeToggle from &#39;./ViewModeToggle.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;ViewModeToggle
-  mode=&quot;cards&quot;
-  onchange={(mode) =&gt; {
-    updateArgs(context, { mode });
-    fn()(mode);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;ViewModeToggle
+      {...props}
+      onchange={(mode) =&gt; {
+        set({ mode });
+        props.onchange(mode);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
             <div class="note ok">
               <div class="row">
@@ -10008,19 +9996,22 @@ export type ViewModeToggleProps = {
               
               
               <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import ViewModeToggle from &#39;./ViewModeToggle.svelte&#39;;
-  import { updateArgs } from &#39;../testing/storyArgs&#39;;
-  import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;ViewModeToggle
-  mode=&quot;rows&quot;
-  onchange={(mode) =&gt; {
-    updateArgs(context, { mode });
-    fn()(mode);
-  }}
-/&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `context`.</div>
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;ViewModeToggle
+      {...props}
+      onchange={(mode) =&gt; {
+        set({ mode });
+        props.onchange(mode);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
             </div>
         </div>
     
