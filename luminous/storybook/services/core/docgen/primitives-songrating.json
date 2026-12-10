@@ -83,18 +83,18 @@
           "type": {
             "name": "enum",
             "value": [
-              "sm",
-              "md"
+              "md",
+              "sm"
             ],
             "required": false
           },
           "options": [
-            "sm",
-            "md"
+            "md",
+            "sm"
           ],
           "table": {
             "type": {
-              "summary": "\"sm\" | \"md\""
+              "summary": "\"md\" | \"sm\""
             },
             "defaultValue": {
               "summary": "\"sm\""
@@ -163,7 +163,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type SongRatingProps = {\n  /** Current rating: -1 (unrated) or 0.5–5.0 in half-star steps. */\n  rating: number;\n  onRate?: (rating: number) => void = function;\n  /** Current loved state for tracks: 1 (loved), 0 (neutral), -1 (hated). */\n  loved?: number;\n  onSetLoved?: (loved: number) => void;\n  size?: \"sm\" | \"md\" = \"sm\";\n  /** If true, strictly render stars (albums don't have a love flag). */\n  isAlbum?: boolean = false;\n  /** Hide the stars while unrated until the surrounding `group` is hovered or focused (see StarRating). */\n  revealOnInteract?: boolean = false;\n  /** Suppress star ratings (e.g. in narrow layouts) while keeping the heart toggle when active. */\n  hideStars?: boolean = false;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type SongRatingProps = {\n  /** Current rating: -1 (unrated) or 0.5–5.0 in half-star steps. */\n  rating: number;\n  onRate?: (rating: number) => void = function;\n  /** Current loved state for tracks: 1 (loved), 0 (neutral), -1 (hated). */\n  loved?: number;\n  onSetLoved?: (loved: number) => void;\n  size?: \"md\" | \"sm\" = \"sm\";\n  /** If true, strictly render stars (albums don't have a love flag). */\n  isAlbum?: boolean = false;\n  /** Hide the stars while unrated until the surrounding `group` is hovered or focused (see StarRating). */\n  revealOnInteract?: boolean = false;\n  /** Suppress star ratings (e.g. in narrow layouts) while keeping the heart toggle when active. */\n  hideStars?: boolean = false;\n}\n```"
     }
   }
 }

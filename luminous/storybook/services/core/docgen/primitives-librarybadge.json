@@ -31,18 +31,18 @@
           "type": {
             "name": "enum",
             "value": [
-              "xs",
-              "sm"
+              "sm",
+              "xs"
             ],
             "required": false
           },
           "options": [
-            "xs",
-            "sm"
+            "sm",
+            "xs"
           ],
           "table": {
             "type": {
-              "summary": "\"xs\" | \"sm\""
+              "summary": "\"sm\" | \"xs\""
             },
             "defaultValue": {
               "summary": "\"sm\""
