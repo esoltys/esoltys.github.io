@@ -3847,18 +3847,18 @@ export type IconActionButtonProps = {
   type?: &quot;button&quot; | &quot;submit&quot; = &quot;button&quot;;
   disabled?: boolean = false;
   title: string;
-  variant?: &quot;ghost&quot; | &quot;outlined&quot; = &quot;outlined&quot;;
-  size?: &quot;lg&quot; | &quot;md&quot; | &quot;sm&quot; = &quot;lg&quot;;
+  variant?: &quot;outlined&quot; | &quot;ghost&quot; = &quot;outlined&quot;;
+  size?: &quot;sm&quot; | &quot;md&quot; | &quot;lg&quot; = &quot;lg&quot;;
   /** Present for toggles: rendered as `aria-pressed`. Leave undefined for plain actions. */
   pressed?: boolean;
   /** Present for menu/popup triggers: rendered as `aria-haspopup`. */
-  haspopup?: &quot;dialog&quot; | Booleanish | &quot;grid&quot; | &quot;listbox&quot; | &quot;menu&quot; | &quot;tree&quot; | null;
+  haspopup?: Booleanish | &quot;menu&quot; | &quot;listbox&quot; | &quot;tree&quot; | &quot;grid&quot; | &quot;dialog&quot; | null;
   /** Present for menu/popup triggers: rendered as `aria-expanded`. */
   expanded?: boolean;
   icon: Snippet&lt;[]&gt;;
   class?: string = &quot;&quot;;
   buttonEl?: HTMLButtonElement | null; // bind:buttonEl={...}
-} &amp; Omit&lt;HTMLButtonAttributes, &quot;class&quot; | &quot;children&quot; | &quot;type&quot; | &quot;title&quot; | &quot;aria-expanded&quot; | &quot;aria-haspopup&quot; | &quot;aria-label&quot; | &quot;aria-pressed&quot; | &quot;onclick&quot;&gt;
+} &amp; Omit&lt;HTMLButtonAttributes, &quot;class&quot; | &quot;children&quot; | &quot;type&quot; | &quot;title&quot; | &quot;onclick&quot; | &quot;aria-label&quot; | &quot;aria-pressed&quot; | &quot;aria-haspopup&quot; | &quot;aria-expanded&quot;&gt;
 ```</code></pre>
           </div>
         </div>
@@ -5160,7 +5160,7 @@ export type LinkButtonProps = {
 ```
 export type LoadingSpinnerProps = {
   label: string;
-  size?: &quot;md&quot; | &quot;sm&quot; = &quot;md&quot;;
+  size?: &quot;sm&quot; | &quot;md&quot; = &quot;md&quot;;
 }
 ```</code></pre>
           </div>
@@ -7419,7 +7419,7 @@ export type SegmentedToggleProps&lt;T extends string&gt; = {
   ariaLabel: string;
   disabled?: boolean = false;
   /** `md` is the default; `sm` is for dense rows. */
-  size?: &quot;md&quot; | &quot;sm&quot; = &quot;md&quot;;
+  size?: &quot;sm&quot; | &quot;md&quot; = &quot;md&quot;;
   /** Background surface token; `&quot;sidebar&quot;` gives subtle contrast on `bg-brand-main` headers. */
   surface?: &quot;main&quot; | &quot;sidebar&quot; = &quot;main&quot;;
   /** Marks the control as a guided-tour anchor (`data-walkthrough-target`). */
@@ -7901,11 +7901,13 @@ export type SongRatingProps = {
   /** Current loved state for tracks: 1 (loved), 0 (neutral), -1 (hated). */
   loved?: number;
   onSetLoved?: (loved: number) =&gt; void;
-  size?: &quot;md&quot; | &quot;sm&quot; = &quot;sm&quot;;
+  size?: &quot;sm&quot; | &quot;md&quot; = &quot;sm&quot;;
   /** If true, strictly render stars (albums don&#39;t have a love flag). */
   isAlbum?: boolean = false;
   /** Hide the stars while unrated until the surrounding `group` is hovered or focused (see StarRating). */
   revealOnInteract?: boolean = false;
+  /** Suppress star ratings (e.g. in narrow layouts) while keeping the heart toggle when active. */
+  hideStars?: boolean = false;
 }
 ```</code></pre>
           </div>
@@ -8192,7 +8194,7 @@ export type StarRatingProps = {
   rating: number;
   /** When provided, the stars are interactive; omitted = read-only display. */
   onRate?: (rating: number) =&gt; void;
-  size?: &quot;md&quot; | &quot;sm&quot; = &quot;sm&quot;;
+  size?: &quot;sm&quot; | &quot;md&quot; = &quot;sm&quot;;
   /**
    * While unrated, keep the control&#39;s space but hide it until an ancestor with the Tailwind
    * `group` class is hovered or has focus within, or the control itself has focus. Hidden stars

@@ -48,18 +48,18 @@
           "type": {
             "name": "enum",
             "value": [
-              "md",
-              "sm"
+              "sm",
+              "md"
             ],
             "required": false
           },
           "options": [
-            "md",
-            "sm"
+            "sm",
+            "md"
           ],
           "table": {
             "type": {
-              "summary": "\"md\" | \"sm\""
+              "summary": "\"sm\" | \"md\""
             },
             "defaultValue": {
               "summary": "\"sm\""
@@ -88,7 +88,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type StarRatingProps = {\n  /** Current rating: -1 (unrated) or 0.5–5.0 in half-star steps. */\n  rating: number;\n  /** When provided, the stars are interactive; omitted = read-only display. */\n  onRate?: (rating: number) => void;\n  size?: \"md\" | \"sm\" = \"sm\";\n  /**\n   * While unrated, keep the control's space but hide it until an ancestor with the Tailwind\n   * `group` class is hovered or has focus within, or the control itself has focus. Hidden stars\n   * stay in the tab order, so keyboard users reach them (focus reveals them). A rated item\n   * always shows its stars.\n   */\n  revealOnInteract?: boolean = false;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type StarRatingProps = {\n  /** Current rating: -1 (unrated) or 0.5–5.0 in half-star steps. */\n  rating: number;\n  /** When provided, the stars are interactive; omitted = read-only display. */\n  onRate?: (rating: number) => void;\n  size?: \"sm\" | \"md\" = \"sm\";\n  /**\n   * While unrated, keep the control's space but hide it until an ancestor with the Tailwind\n   * `group` class is hovered or has focus within, or the control itself has focus. Hidden stars\n   * stay in the tab order, so keyboard users reach them (focus reveals them). A rated item\n   * always shows its stars.\n   */\n  revealOnInteract?: boolean = false;\n}\n```"
     }
   }
 }
