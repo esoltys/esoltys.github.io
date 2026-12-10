@@ -21,7 +21,7 @@ const page = read("luminous/index.html");
 const homePage = read("index.html");
 
 // Same order as SUPPORTED_LANGS in luminous/main.js; English lives in the markup.
-const LANGS = ["fr", "de", "es", "it", "ru", "uk"];
+const LANGS = ["fr", "de", "es", "it", "ru", "uk", "pt", "hi", "zh", "ar"];
 
 // --- Translation keys ---------------------------------------------------------
 

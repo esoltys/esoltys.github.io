@@ -53,6 +53,24 @@
   --font-display: "Fira Sans", system-ui, sans-serif;
 }
 
+/* Fira Sans and Expose have no Devanagari, Han or Arabic glyphs. Use the system's
+   own fonts for these scripts (no web font to download) so the whole page, headings
+   included, renders in one face per script. */
+:root:lang(hi) {
+  --font-body: "Nirmala UI", "Noto Sans Devanagari", "Mangal", system-ui, sans-serif;
+  --font-display: var(--font-body);
+}
+
+:root:lang(zh) {
+  --font-body: "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", "Noto Sans SC", system-ui, sans-serif;
+  --font-display: var(--font-body);
+}
+
+:root:lang(ar) {
+  --font-body: "Segoe UI", "Noto Sans Arabic", Tahoma, system-ui, sans-serif;
+  --font-display: var(--font-body);
+}
+
 [data-theme="light"] {
   color-scheme: light;
 }
@@ -161,7 +179,7 @@ a:hover {
 .skip-link {
   position: absolute;
   top: 8px;
-  left: 8px;
+  inset-inline-start: 8px;
   z-index: 100;
   padding: 8px 16px;
   border-radius: var(--radius-pill);
@@ -255,7 +273,7 @@ a:hover {
   font-weight: 400;
   line-height: 0;
   vertical-align: super;
-  margin-left: 0.1em;
+  margin-inline-start: 0.1em;
 }
 
 .site-header__actions {
@@ -323,7 +341,7 @@ a:hover {
 .lang-menu__list {
   position: absolute;
   top: calc(100% + 8px);
-  right: 0;
+  inset-inline-end: 0;
   z-index: 20;
   display: grid;
   min-width: 168px;
@@ -858,7 +876,7 @@ ms-store-badge:defined > .store-badge-fallback {
 
 .release-list li {
   position: relative;
-  padding-left: 16px;
+  padding-inline-start: 16px;
   text-wrap: pretty;
 }
 
@@ -866,7 +884,7 @@ ms-store-badge:defined > .store-badge-fallback {
   content: "";
   position: absolute;
   top: 0.65em;
-  left: 2px;
+  inset-inline-start: 2px;
   width: 5px;
   height: 5px;
   border-radius: 50%;
