@@ -11,11 +11,11 @@ export default {
   "hero.sub": "Pensato per chi vuole la comodità di un'app di streaming moderna senza rinunciare a possedere la propria musica.",
   "hero.getStarted": "Inizia",
   "hero.moreOptions": "Altre opzioni di download",
-  "hero.caption": "Gratuito e open source. Fatto in Canada 🍁 Disponibile in sette lingue.",
+  "hero.caption": "Gratuito e open source. Fatto in Canada 🍁 Disponibile in undici lingue.",
   "hero.imgAlt": "Schermata Home di Luminous",
 
 
-  "download.release": "Ultima versione: 2026.12.0",
+  "download.release": "Ultima versione: 2026.12.1",
   "download.store.desc": "Windows 10 e 11: si installa e si aggiorna da solo.",
   "download.portable.title": "ZIP portatile",
   "download.portable.desc": "Senza installazione: Luminous e i suoi dati restano insieme, anche su una chiavetta USB.",
@@ -52,7 +52,7 @@ export default {
   "highlights.library.missingDrive": "Protezione per le unità mancanti: se scolleghi un disco esterno, i tuoi brani restano nella libreria finché non decidi tu",
   "highlights.library.scrobble": "Scrobbling su Last.fm e sincronizzazione bidirezionale con ListenBrainz per mi piace e valutazioni da 1 a 5 stelle",
   "highlights.library.instantPlay": "Riproduci senza importare: apri file o cartelle, oppure trascinali nella finestra, per ascoltarli o metterli in coda subito",
-  "highlights.library.portable": "ZIP portatile per Windows, Flatpak con aggiornamento automatico e pacchetti nativi per Linux, e sette lingue complete",
+  "highlights.library.portable": "ZIP portatile per Windows, Flatpak con aggiornamento automatico e pacchetti nativi per Linux, e undici lingue complete",
 
   "features.title": "Funzionalità",
   "features.artists.title": "Conosci meglio gli artisti che ami.",

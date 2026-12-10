@@ -11,11 +11,11 @@ export default {
   "hero.sub": "Gemacht für alle, die den Komfort einer modernen Streaming-App wollen, ohne ihre Musik aus der Hand zu geben.",
   "hero.getStarted": "Loslegen",
   "hero.moreOptions": "Weitere Download-Optionen",
-  "hero.caption": "Kostenlos und Open Source. Made in Canada 🍁 In sieben Sprachen verfügbar.",
+  "hero.caption": "Kostenlos und Open Source. Made in Canada 🍁 In elf Sprachen verfügbar.",
   "hero.imgAlt": "Startseite von Luminous",
 
 
-  "download.release": "Aktuelle Version: 2026.12.0",
+  "download.release": "Aktuelle Version: 2026.12.1",
   "download.store.desc": "Windows 10 und 11 – installiert und aktualisiert sich automatisch.",
   "download.portable.title": "Portables ZIP",
   "download.portable.desc": "Ohne Installation – Luminous und seine Daten bleiben zusammen, sogar auf einem USB-Stick.",
@@ -52,7 +52,7 @@ export default {
   "highlights.library.missingDrive": "Schutz bei fehlenden Laufwerken: Ist eine externe Festplatte getrennt, bleiben deine Titel in der Mediathek, bis du entscheidest",
   "highlights.library.scrobble": "Last.fm-Scrobbling und zweiseitige ListenBrainz-Synchronisierung für Favoriten und 1–5-Sterne-Bewertungen",
   "highlights.library.instantPlay": "Ohne Import abspielen: Dateien oder Ordner öffnen oder ins Fenster ziehen, um sie sofort abzuspielen oder einzureihen",
-  "highlights.library.portable": "Portables Windows-ZIP, sich selbst aktualisierendes Linux-Flatpak und native Pakete sowie sieben vollständige Sprachen",
+  "highlights.library.portable": "Portables Windows-ZIP, sich selbst aktualisierendes Linux-Flatpak und native Pakete sowie elf vollständige Sprachen",
 
   "features.title": "Funktionen",
   "features.artists.title": "Lern die Interpreten kennen, die du liebst.",
