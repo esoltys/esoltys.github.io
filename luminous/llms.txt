@@ -1,6 +1,6 @@
 # Luminous
 
-> Luminous is a free, open-source, native desktop music player for the audio library you already own — local-first, no streaming services, no subscriptions, no cloud. Latest release: 2026.12.0, available in English, French, German, Spanish, Italian, Russian, and Ukrainian.
+> Luminous is a free, open-source, native desktop music player for the audio library you already own — local-first, no streaming services, no subscriptions, no cloud. Latest release: 2026.12.1, available in eleven languages, including Arabic with a right-to-left layout.
 
 ## Sound & Playback
 - Gapless playback for MP3, FLAC, Opus, WAV, and other formats
@@ -36,14 +36,23 @@
 - Advanced `field:value` search syntax (e.g. `genre:rock`, key, BPM), savable as smart playlists
 - Custom genre hierarchies via drag-and-drop sub-genre cards and genre aliases
 - Built-in tag editor for single or bulk edits, original release years for reissues and remasters, tag change history with one-click restore, and MusicBrainz Picard handoff
-- Library curation tools: compare and merge duplicates, spot fake FLACs and damaged audio files, find missing art or tracks, and clean up tag clutter
+- Library curation tools: compare and merge duplicates, spot fake FLACs and damaged audio files and repair them with Fix File… (FFmpeg-assisted), find missing art or tracks, and clean up tag clutter
 - Auto-organize files into folders from your own naming template, plus missing drive protection when an external drive is unplugged
 - Love and 1–5 star ratings with two-way ListenBrainz sync, Last.fm scrobbling, Discord Rich Presence, and Listening Stats with streaks, time-of-day patterns, and Share Cards
 
 ## Distribution & Languages
 - Windows: Microsoft Store (auto-updating) and standalone portable ZIP
 - Linux: self-hosted auto-updating Flatpak repository, `.deb`, `.rpm`, and AppImage
-- Available in seven languages: English, French, German, Spanish, Italian, Russian, and Ukrainian
+- Available in eleven languages: English, French, German, Spanish, Italian, Russian, Ukrainian, Brazilian Portuguese, Hindi, Simplified Chinese, and Arabic (right-to-left)
+
+## What's New in 2026.12.1
+- Audio Health: one table for integrity and lossless provenance problems, right-click triage, and Fix File… to repair FLAC checksum mismatches in place (plus truncated, damaged and upsampled files when FFmpeg is installed; originals go to the Trash)
+- Four new languages (Brazilian Portuguese, Hindi, Simplified Chinese, Arabic) with a right-to-left layout
+- WCAG 2.2 AA accessibility pass: keyboard and screen reader support, better contrast and larger targets
+- Lyrics share cards, shuffleable covers, and a tidier Stats card
+- Curate Daily Mixes by removing or reordering songs; fuller header mosaics; HLS filter and offline-station indicators for radio
+- Full-bleed immersive visualizers and a bigger playbar cover
+- A What's new window after each update, hybrid post-quantum TLS, and four free holiday add-ons on the Microsoft Store
 
 ## Tech Stack & Architecture
 - Framework: Tauri v2 (native)

@@ -7,12 +7,21 @@ import fr from "./i18n/fr.js";
 import it from "./i18n/it.js";
 import ru from "./i18n/ru.js";
 import uk from "./i18n/uk.js";
+import pt from "./i18n/pt.js";
+import hi from "./i18n/hi.js";
+import zh from "./i18n/zh.js";
+import ar from "./i18n/ar.js";
 
 const STORAGE_KEY = "luminous-lang";
 const THEME_CYCLE_INTERVAL_MS = 2600;
 
 // English lives in the markup, so it is the fallback for any missing key.
-const TRANSLATIONS = { fr, de, es, it, ru, uk };
+const TRANSLATIONS = { fr, de, es, it, ru, uk, pt, hi, zh, ar };
+
+// The page uses two-letter codes (they name the screenshot files and match the first two
+// letters of navigator.languages); <html lang> gets the full tag where the script matters.
+const HTML_LANG = { pt: "pt-BR", zh: "zh-Hans" };
+const RTL_LANGS = new Set(["ar"]);
 const SUPPORTED_LANGS = ["en", ...Object.keys(TRANSLATIONS)];
 
 /**
@@ -56,7 +65,8 @@ function createTranslator(root) {
       if (htmlKey) el.innerHTML = lookup(htmlKey, html);
       if (src) el.setAttribute("src", src.replace("-EN.", `-${lang.toUpperCase()}.`));
     }
-    root.documentElement.lang = lang;
+    root.documentElement.lang = HTML_LANG[lang] ?? lang;
+    root.documentElement.dir = RTL_LANGS.has(lang) ? "rtl" : "ltr";
   };
 }
 
