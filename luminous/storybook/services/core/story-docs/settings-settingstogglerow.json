@@ -1,0 +1,30 @@
+{
+  "components": {
+    "settings-settingstogglerow": {
+      "id": "settings-settingstogglerow",
+      "name": "SettingsToggleRow",
+      "path": "./src/lib/components/SettingsToggleRow.stories.svelte",
+      "stories": {
+        "settings-settingstogglerow--on": {
+          "id": "settings-settingstogglerow--on",
+          "name": "On",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SettingsToggleRow from './SettingsToggleRow.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <div class=\"w-[28rem]\">\n      <SettingsToggleRow\n        {...props}\n        onchange={(checked) => {\n          set({ checked });\n          props.onchange(checked);\n        }}\n      />\n    </div>\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SettingsToggleRow from './SettingsToggleRow.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <div class=\"w-[28rem]\">\n      <SettingsToggleRow\n        {...props}\n        onchange={(checked) => {\n          set({ checked });\n          props.onchange(checked);\n        }}\n      />\n    </div>\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "settings-settingstogglerow--off": {
+          "id": "settings-settingstogglerow--off",
+          "name": "Off",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SettingsToggleRow from './SettingsToggleRow.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <div class=\"w-[28rem]\">\n      <SettingsToggleRow\n        {...props}\n        onchange={(checked) => {\n          set({ checked });\n          props.onchange(checked);\n        }}\n      />\n    </div>\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SettingsToggleRow from './SettingsToggleRow.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <div class=\"w-[28rem]\">\n      <SettingsToggleRow\n        {...props}\n        onchange={(checked) => {\n          set({ checked });\n          props.onchange(checked);\n        }}\n      />\n    </div>\n  {/snippet}\n</ControlledStory>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

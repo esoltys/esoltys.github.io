@@ -655,6 +655,17 @@
       "stories": {
         "$ref": "../services/core/story-docs/cards-settingsoverviewcard.json#/components/cards-settingsoverviewcard"
       }
+    },
+    "settings-settingstogglerow": {
+      "id": "settings-settingstogglerow",
+      "name": "SettingsToggleRow",
+      "description": "One on/off setting inside a `SettingsDetailSection`: a bold label with a one-line hint on the left and a `Toggle` on the right. The toggle's accessible name is the label. The parent owns `checked` and updates it from `onchange`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/settings-settingstogglerow.json#/components/settings-settingstogglerow"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/settings-settingstogglerow.json#/components/settings-settingstogglerow"
+      }
     }
   },
   "meta": {

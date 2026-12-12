@@ -1,0 +1,82 @@
+{
+  "components": {
+    "settings-settingstogglerow": {
+      "id": "settings-settingstogglerow",
+      "name": "SettingsToggleRow",
+      "path": "./src/lib/components/SettingsToggleRow.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "One on/off setting inside a `SettingsDetailSection`: a bold label with a one-line hint on the left and a `Toggle` on the right. The toggle's accessible name is the label. The parent owns `checked` and updates it from `onchange`.",
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "checked": {
+          "name": "checked",
+          "type": {
+            "name": "boolean",
+            "required": true
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onchange": {
+          "name": "onchange",
+          "type": {
+            "name": "function",
+            "raw": "(checked: boolean) => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(checked: boolean) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type SettingsToggleRowProps = {\n  label: string;\n  hint: string;\n  checked: boolean;\n  onchange: (checked: boolean) => void;\n}\n```"
+    }
+  }
+}
