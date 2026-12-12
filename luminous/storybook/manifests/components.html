@@ -8181,6 +8181,9 @@ export type SettingsToggleRowProps = {
   hint: string;
   checked: boolean;
   onchange: (checked: boolean) =&gt; void;
+  disabled?: boolean = false;
+  /** Optional control shown just left of the toggle, e.g. a Reset button. */
+  before?: Snippet&lt;[]&gt;;
 }
 ```</code></pre>
           </div>

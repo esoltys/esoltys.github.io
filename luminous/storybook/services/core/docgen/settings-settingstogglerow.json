@@ -74,9 +74,45 @@
             "defaultValue": {},
             "category": "events"
           }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "before": {
+          "name": "before",
+          "description": "Optional control shown just left of the toggle, e.g. a Reset button.",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type SettingsToggleRowProps = {\n  label: string;\n  hint: string;\n  checked: boolean;\n  onchange: (checked: boolean) => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type SettingsToggleRowProps = {\n  label: string;\n  hint: string;\n  checked: boolean;\n  onchange: (checked: boolean) => void;\n  disabled?: boolean = false;\n  /** Optional control shown just left of the toggle, e.g. a Reset button. */\n  before?: Snippet<[]>;\n}\n```"
     }
   }
 }
