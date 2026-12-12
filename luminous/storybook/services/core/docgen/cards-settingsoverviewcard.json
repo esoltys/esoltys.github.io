@@ -1,0 +1,118 @@
+{
+  "components": {
+    "cards-settingsoverviewcard": {
+      "id": "cards-settingsoverviewcard",
+      "name": "SettingsOverviewCard",
+      "path": "./src/lib/components/SettingsOverviewCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Overview card for one service or source type on a Settings tab: a logo tile, the title, a short\n  blurb and a one-line status. Clicking it opens that service's `SettingsDetailModal`. The status\n  is passed in (see `SettingsCardStatus`), so the same object can feed the modal subtitle.\n  The `icon` snippet renders only the logo or glyph; the card draws the 40px tile around it.\n  Lay cards out with the `settings-card-grid` utility.",
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "blurb": {
+          "name": "blurb",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "status": {
+          "name": "status",
+          "type": {
+            "name": "other",
+            "value": "SettingsCardStatus",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "SettingsCardStatus"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "onclick": {
+          "name": "onclick",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type SettingsOverviewCardProps = {\n  title: string;\n  blurb: string;\n  status: SettingsCardStatus;\n  icon: Snippet<[]>;\n  disabled?: boolean = false;\n  onclick?: (e: MouseEvent) => void;\n}\n```"
+    }
+  }
+}

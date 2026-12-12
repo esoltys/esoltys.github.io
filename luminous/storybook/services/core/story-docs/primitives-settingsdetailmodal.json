@@ -1,0 +1,166 @@
+{
+  "components": {
+    "primitives-settingsdetailmodal": {
+      "id": "primitives-settingsdetailmodal",
+      "name": "SettingsDetailModal",
+      "path": "./src/lib/components/SettingsDetailModal.stories.svelte",
+      "stories": {
+        "primitives-settingsdetailmodal--connected": {
+          "id": "primitives-settingsdetailmodal--connected",
+          "name": "Connected",
+          "snippet": "<script>\n  import SettingsDetailModal from './SettingsDetailModal.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n  import SettingsDetailSection from './SettingsDetailSection.svelte';\n  import SettingsStatusLine from './SettingsStatusLine.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SettingsDetailModal\n  title=\"ListenBrainz\"\n  status={{ kind: \"ok\", text: \"Connected as eric\" }}\n  onClose={fn()}\n>\n  {#snippet icon()}\n    <MusicNotesIcon class=\"w-4 h-4 text-brand-text-primary\" aria-hidden=\"true\" />\n  {/snippet}\n  <SettingsDetailSection title=\"Account\">\n    <SettingsStatusLine status={({ kind: \"ok\", text: \"Connected as eric\" })} />\n  </SettingsDetailSection>\n  <SettingsDetailSection title=\"Scrobbling\">\n    <p class=\"text-sm text-brand-text-secondary\">\n      Plays are sent once you have listened to half a song.\n    </p>\n  </SettingsDetailSection>\n</SettingsDetailModal>",
+          "template": [
+            "<script>\n  import SettingsDetailModal from './SettingsDetailModal.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n  import SettingsDetailSection from './SettingsDetailSection.svelte';\n  import SettingsStatusLine from './SettingsStatusLine.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SettingsDetailModal",
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"ListenBrainz\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "status",
+              "text": "\n  status={{ kind: \"ok\", text: \"Connected as eric\" }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "status",
+                "onClose",
+                "icon",
+                "children"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  {#snippet icon()}\n    <MusicNotesIcon class=\"w-4 h-4 text-brand-text-primary\" aria-hidden=\"true\" />\n  {/snippet}\n  <SettingsDetailSection title=\"Account\">\n    <SettingsStatusLine ",
+            {
+              "kind": "attrvalue",
+              "before": "status={",
+              "after": "}",
+              "arg": "status",
+              "text": "status={({ kind: \"ok\", text: \"Connected as eric\" })}"
+            },
+            " />\n  </SettingsDetailSection>\n  <SettingsDetailSection title=\"Scrobbling\">\n    <p class=\"text-sm text-brand-text-secondary\">\n      Plays are sent once you have listened to half a song.\n    </p>\n  </SettingsDetailSection>\n</SettingsDetailModal>"
+          ]
+        },
+        "primitives-settingsdetailmodal--not-connected": {
+          "id": "primitives-settingsdetailmodal--not-connected",
+          "name": "Not connected",
+          "snippet": "<script>\n  import SettingsDetailModal from './SettingsDetailModal.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n  import SettingsDetailSection from './SettingsDetailSection.svelte';\n  import SettingsStatusLine from './SettingsStatusLine.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SettingsDetailModal\n  title=\"ListenBrainz\"\n  status={{ kind: \"off\", text: \"Not connected\" }}\n  onClose={fn()}\n>\n  {#snippet icon()}\n    <MusicNotesIcon class=\"w-4 h-4 text-brand-text-primary\" aria-hidden=\"true\" />\n  {/snippet}\n  <SettingsDetailSection title=\"Account\">\n    <SettingsStatusLine status={({ kind: \"off\", text: \"Not connected\" })} />\n  </SettingsDetailSection>\n  <SettingsDetailSection title=\"Scrobbling\">\n    <p class=\"text-sm text-brand-text-secondary\">\n      Plays are sent once you have listened to half a song.\n    </p>\n  </SettingsDetailSection>\n</SettingsDetailModal>",
+          "template": [
+            "<script>\n  import SettingsDetailModal from './SettingsDetailModal.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n  import SettingsDetailSection from './SettingsDetailSection.svelte';\n  import SettingsStatusLine from './SettingsStatusLine.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SettingsDetailModal",
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"ListenBrainz\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "status",
+              "text": "\n  status={{ kind: \"off\", text: \"Not connected\" }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "status",
+                "onClose",
+                "icon",
+                "children"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  {#snippet icon()}\n    <MusicNotesIcon class=\"w-4 h-4 text-brand-text-primary\" aria-hidden=\"true\" />\n  {/snippet}\n  <SettingsDetailSection title=\"Account\">\n    <SettingsStatusLine ",
+            {
+              "kind": "attrvalue",
+              "before": "status={",
+              "after": "}",
+              "arg": "status",
+              "text": "status={({ kind: \"off\", text: \"Not connected\" })}"
+            },
+            " />\n  </SettingsDetailSection>\n  <SettingsDetailSection title=\"Scrobbling\">\n    <p class=\"text-sm text-brand-text-secondary\">\n      Plays are sent once you have listened to half a song.\n    </p>\n  </SettingsDetailSection>\n</SettingsDetailModal>"
+          ]
+        },
+        "primitives-settingsdetailmodal--wide": {
+          "id": "primitives-settingsdetailmodal--wide",
+          "name": "Wide",
+          "snippet": "<script>\n  import SettingsDetailModal from './SettingsDetailModal.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n  import SettingsDetailSection from './SettingsDetailSection.svelte';\n  import SettingsStatusLine from './SettingsStatusLine.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SettingsDetailModal\n  title=\"ListenBrainz\"\n  status={{ kind: \"ok\", text: \"Connected as eric\" }}\n  onClose={fn()}\n  size=\"xl\"\n>\n  {#snippet icon()}\n    <MusicNotesIcon class=\"w-4 h-4 text-brand-text-primary\" aria-hidden=\"true\" />\n  {/snippet}\n  <SettingsDetailSection title=\"Account\">\n    <SettingsStatusLine status={({ kind: \"ok\", text: \"Connected as eric\" })} />\n  </SettingsDetailSection>\n  <SettingsDetailSection title=\"Scrobbling\">\n    <p class=\"text-sm text-brand-text-secondary\">\n      Plays are sent once you have listened to half a song.\n    </p>\n  </SettingsDetailSection>\n</SettingsDetailModal>",
+          "template": [
+            "<script>\n  import SettingsDetailModal from './SettingsDetailModal.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n  import SettingsDetailSection from './SettingsDetailSection.svelte';\n  import SettingsStatusLine from './SettingsStatusLine.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<SettingsDetailModal",
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n  title=\"ListenBrainz\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "status",
+              "text": "\n  status={{ kind: \"ok\", text: \"Connected as eric\" }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"xl\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "status",
+                "onClose",
+                "size",
+                "icon",
+                "children"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  {#snippet icon()}\n    <MusicNotesIcon class=\"w-4 h-4 text-brand-text-primary\" aria-hidden=\"true\" />\n  {/snippet}\n  <SettingsDetailSection title=\"Account\">\n    <SettingsStatusLine ",
+            {
+              "kind": "attrvalue",
+              "before": "status={",
+              "after": "}",
+              "arg": "status",
+              "text": "status={({ kind: \"ok\", text: \"Connected as eric\" })}"
+            },
+            " />\n  </SettingsDetailSection>\n  <SettingsDetailSection title=\"Scrobbling\">\n    <p class=\"text-sm text-brand-text-secondary\">\n      Plays are sent once you have listened to half a song.\n    </p>\n  </SettingsDetailSection>\n</SettingsDetailModal>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -370,6 +370,17 @@
         "$ref": "../services/core/story-docs/primitives-select.json#/components/primitives-select"
       }
     },
+    "primitives-settingsdetailmodal": {
+      "id": "primitives-settingsdetailmodal",
+      "name": "SettingsDetailModal",
+      "description": "The detail dialog behind a `SettingsOverviewCard`: a `Modal` whose header shows the service's\n  logo tile (32px) and status text as the subtitle, so card and modal never drift apart. There is\n  no footer; settings apply at once, and the header close button or Escape is the only way out.\n  Group the body with `SettingsDetailSection`. Use `size=\"xl\"` for source lists.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-settingsdetailmodal.json#/components/primitives-settingsdetailmodal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-settingsdetailmodal.json#/components/primitives-settingsdetailmodal"
+      }
+    },
     "primitives-songrating": {
       "id": "primitives-songrating",
       "name": "SongRating",
@@ -632,6 +643,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/cards-radiostationrowcard.json#/components/cards-radiostationrowcard"
+      }
+    },
+    "cards-settingsoverviewcard": {
+      "id": "cards-settingsoverviewcard",
+      "name": "SettingsOverviewCard",
+      "description": "Overview card for one service or source type on a Settings tab: a logo tile, the title, a short\n  blurb and a one-line status. Clicking it opens that service's `SettingsDetailModal`. The status\n  is passed in (see `SettingsCardStatus`), so the same object can feed the modal subtitle.\n  The `icon` snippet renders only the logo or glyph; the card draws the 40px tile around it.\n  Lay cards out with the `settings-card-grid` utility.",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-settingsoverviewcard.json#/components/cards-settingsoverviewcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-settingsoverviewcard.json#/components/cards-settingsoverviewcard"
       }
     }
   },

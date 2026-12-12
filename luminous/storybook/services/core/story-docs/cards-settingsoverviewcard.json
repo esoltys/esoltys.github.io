@@ -1,0 +1,219 @@
+{
+  "components": {
+    "cards-settingsoverviewcard": {
+      "id": "cards-settingsoverviewcard",
+      "name": "SettingsOverviewCard",
+      "path": "./src/lib/components/SettingsOverviewCard.stories.svelte",
+      "stories": {
+        "cards-settingsoverviewcard--ok": {
+          "id": "cards-settingsoverviewcard--ok",
+          "name": "Ok",
+          "snippet": "<script>\n  import SettingsOverviewCard from './SettingsOverviewCard.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"w-72\">\n  <SettingsOverviewCard\n    title=\"ListenBrainz\"\n    blurb=\"Send your plays to ListenBrainz and get recommendations.\"\n    status={{ kind: \"ok\", text: \"Connected as eric\" }}\n  >\n{#snippet icon()}<MusicNotesIcon class=\"w-5 h-5 text-brand-text-primary\" aria-hidden=\"true\" />{/snippet}\n</SettingsOverviewCard>\n</div>",
+          "template": [
+            "<script>\n  import SettingsOverviewCard from './SettingsOverviewCard.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"w-72\">\n  <SettingsOverviewCard",
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n    title=\"ListenBrainz\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "blurb",
+              "text": "\n    blurb=\"Send your plays to ListenBrainz and get recommendations.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "status",
+              "text": "\n    status={{ kind: \"ok\", text: \"Connected as eric\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "blurb",
+                "status",
+                "icon"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n{#snippet icon()}<MusicNotesIcon class=\"w-5 h-5 text-brand-text-primary\" aria-hidden=\"true\" />{/snippet}\n</SettingsOverviewCard>\n</div>"
+          ]
+        },
+        "cards-settingsoverviewcard--off": {
+          "id": "cards-settingsoverviewcard--off",
+          "name": "Off",
+          "snippet": "<script>\n  import SettingsOverviewCard from './SettingsOverviewCard.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"w-72\">\n  <SettingsOverviewCard\n    title=\"ListenBrainz\"\n    blurb=\"Send your plays to ListenBrainz and get recommendations.\"\n    status={{ kind: \"off\", text: \"Not connected\" }}\n  >\n{#snippet icon()}<MusicNotesIcon class=\"w-5 h-5 text-brand-text-primary\" aria-hidden=\"true\" />{/snippet}\n</SettingsOverviewCard>\n</div>",
+          "template": [
+            "<script>\n  import SettingsOverviewCard from './SettingsOverviewCard.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"w-72\">\n  <SettingsOverviewCard",
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n    title=\"ListenBrainz\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "blurb",
+              "text": "\n    blurb=\"Send your plays to ListenBrainz and get recommendations.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "status",
+              "text": "\n    status={{ kind: \"off\", text: \"Not connected\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "blurb",
+                "status",
+                "icon"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n{#snippet icon()}<MusicNotesIcon class=\"w-5 h-5 text-brand-text-primary\" aria-hidden=\"true\" />{/snippet}\n</SettingsOverviewCard>\n</div>"
+          ]
+        },
+        "cards-settingsoverviewcard--attention": {
+          "id": "cards-settingsoverviewcard--attention",
+          "name": "Attention",
+          "snippet": "<script>\n  import SettingsOverviewCard from './SettingsOverviewCard.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"w-72\">\n  <SettingsOverviewCard\n    title=\"ListenBrainz\"\n    blurb=\"Send your plays to ListenBrainz and get recommendations.\"\n    status={{ kind: \"attention\", text: \"Sign in again\" }}\n  >\n{#snippet icon()}<MusicNotesIcon class=\"w-5 h-5 text-brand-text-primary\" aria-hidden=\"true\" />{/snippet}\n</SettingsOverviewCard>\n</div>",
+          "template": [
+            "<script>\n  import SettingsOverviewCard from './SettingsOverviewCard.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"w-72\">\n  <SettingsOverviewCard",
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n    title=\"ListenBrainz\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "blurb",
+              "text": "\n    blurb=\"Send your plays to ListenBrainz and get recommendations.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "status",
+              "text": "\n    status={{ kind: \"attention\", text: \"Sign in again\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "blurb",
+                "status",
+                "icon"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n{#snippet icon()}<MusicNotesIcon class=\"w-5 h-5 text-brand-text-primary\" aria-hidden=\"true\" />{/snippet}\n</SettingsOverviewCard>\n</div>"
+          ]
+        },
+        "cards-settingsoverviewcard--disabled": {
+          "id": "cards-settingsoverviewcard--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import SettingsOverviewCard from './SettingsOverviewCard.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"w-72\">\n  <SettingsOverviewCard\n    title=\"ListenBrainz\"\n    blurb=\"Send your plays to ListenBrainz and get recommendations.\"\n    status={{ kind: \"ok\", text: \"Connected as eric\" }}\n    disabled\n  >\n{#snippet icon()}<MusicNotesIcon class=\"w-5 h-5 text-brand-text-primary\" aria-hidden=\"true\" />{/snippet}\n</SettingsOverviewCard>\n</div>",
+          "template": [
+            "<script>\n  import SettingsOverviewCard from './SettingsOverviewCard.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"w-72\">\n  <SettingsOverviewCard",
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n    title=\"ListenBrainz\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "blurb",
+              "text": "\n    blurb=\"Send your plays to ListenBrainz and get recommendations.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "status",
+              "text": "\n    status={{ kind: \"ok\", text: \"Connected as eric\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "blurb",
+                "status",
+                "disabled",
+                "icon"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n{#snippet icon()}<MusicNotesIcon class=\"w-5 h-5 text-brand-text-primary\" aria-hidden=\"true\" />{/snippet}\n</SettingsOverviewCard>\n</div>"
+          ]
+        },
+        "cards-settingsoverviewcard--long-text-german": {
+          "id": "cards-settingsoverviewcard--long-text-german",
+          "name": "Long text (German)",
+          "snippet": "<script>\n  import SettingsOverviewCard from './SettingsOverviewCard.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"w-72\">\n  <SettingsOverviewCard\n    title=\"Musikbibliotheksverwaltungsdienst\"\n    blurb=\"Sende deine Wiedergaben an den Dienst und erhalte personalisierte Empfehlungen für neue Künstler.\"\n    status={{ kind: \"ok\", text: \"Verbunden als eric.mustermann@beispiel.de\" }}\n  >\n{#snippet icon()}<MusicNotesIcon class=\"w-5 h-5 text-brand-text-primary\" aria-hidden=\"true\" />{/snippet}\n</SettingsOverviewCard>\n</div>",
+          "template": [
+            "<script>\n  import SettingsOverviewCard from './SettingsOverviewCard.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"w-72\">\n  <SettingsOverviewCard",
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n    title=\"Musikbibliotheksverwaltungsdienst\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "blurb",
+              "text": "\n    blurb=\"Sende deine Wiedergaben an den Dienst und erhalte personalisierte Empfehlungen für neue Künstler.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "status",
+              "text": "\n    status={{ kind: \"ok\", text: \"Verbunden als eric.mustermann@beispiel.de\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "blurb",
+                "status",
+                "icon"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n{#snippet icon()}<MusicNotesIcon class=\"w-5 h-5 text-brand-text-primary\" aria-hidden=\"true\" />{/snippet}\n</SettingsOverviewCard>\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
