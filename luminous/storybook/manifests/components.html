@@ -4922,7 +4922,8 @@ export type LibraryBadgeProps = {
     
     <div class="hint">A button styled as an inline or standalone text link. `tone` selects its visual role:
   `plain` (default, inherits text colour and turns accent on hover), `accent` (always accent-text),
-  or `muted` (secondary text, always underlined). Optional `icon` renders alongside the label.</div>
+  or `muted` (secondary text, always underlined). Optional `icon` renders alongside the label.
+  `inline` drops the vertical padding for a link set inside running text, so it doesn&#39;t stretch its line.</div>
     
   </div>
 
@@ -4959,6 +4960,7 @@ export type LinkButtonProps = {
   tone?: LinkButtonTone = &quot;plain&quot;;
   icon?: Snippet&lt;[]&gt;;
   iconPosition?: &quot;start&quot; | &quot;end&quot; = &quot;start&quot;;
+  inline?: boolean = false;
   title?: string;
   class?: string = &quot;&quot;;
   children: Snippet&lt;[]&gt;;
