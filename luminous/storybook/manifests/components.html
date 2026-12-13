@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">61 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">61/61 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/61 without API description</a><span class="filter-pill ok" aria-disabled="true">226 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">45/226 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">61 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">61/61 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/61 without API description</a><span class="filter-pill ok" aria-disabled="true">227 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">45/227 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -7937,7 +7937,7 @@ export type SettingsDetailModalProps = {
       <div class="badges">
         <label for="c-44-cards-settingsoverviewcard-props" class="badge ok as-toggle">API description</label>
         <label for="c-44-cards-settingsoverviewcard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-44-cards-settingsoverviewcard-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-44-cards-settingsoverviewcard-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
@@ -7945,8 +7945,9 @@ export type SettingsDetailModalProps = {
     <div class="meta" title="./src/lib/components/SettingsOverviewCard.stories.svelte">cards-settingsoverviewcard · ./src/lib/components/SettingsOverviewCard.stories.svelte</div>
     
     <div class="hint">Overview card for one service or source type on a Settings tab: a logo tile, the title, a short
-  blurb and a one-line status. Clicking it opens that service&#39;s `SettingsDetailModal`. The status
-  is passed in (see `SettingsCardStatus`), so the same object can feed the modal subtitle.
+  blurb, a one-line status, and an optional footer badge. Clicking it opens that service&#39;s
+  `SettingsDetailModal`. The status is passed in (see `SettingsCardStatus`), so the same object
+  can feed the modal subtitle.
   The `icon` snippet renders only the logo or glyph; the card draws the 40px tile around it.
   Lay cards out with the `settings-card-grid` utility.</div>
     
@@ -7985,6 +7986,7 @@ export type SettingsOverviewCardProps = {
   blurb: string;
   status: SettingsCardStatus;
   icon: Snippet&lt;[]&gt;;
+  badge?: string;
   disabled?: boolean = false;
   onclick?: (e: MouseEvent) =&gt; void;
 }
@@ -8086,6 +8088,30 @@ export type SettingsOverviewCardProps = {
     blurb=&quot;Send your plays to ListenBrainz and get recommendations.&quot;
     status={{ kind: &quot;ok&quot;, text: &quot;Connected as eric&quot; }}
     disabled
+  &gt;
+{#snippet icon()}&lt;MusicNotesIcon class=&quot;w-5 h-5 text-brand-text-primary&quot; aria-hidden=&quot;true&quot; /&gt;{/snippet}
+&lt;/SettingsOverviewCard&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">With badge</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import SettingsOverviewCard from &#39;./SettingsOverviewCard.svelte&#39;;
+  import { MusicNotesIcon } from &#39;phosphor-svelte&#39;;
+&lt;/script&gt;
+
+&lt;div class=&quot;w-72&quot;&gt;
+  &lt;SettingsOverviewCard
+    title=&quot;ListenBrainz&quot;
+    blurb=&quot;Send your plays to ListenBrainz and get recommendations.&quot;
+    status={{ kind: &quot;ok&quot;, text: &quot;Connected as eric&quot; }}
+    badge=&quot;Read/write&quot;
   &gt;
 {#snippet icon()}&lt;MusicNotesIcon class=&quot;w-5 h-5 text-brand-text-primary&quot; aria-hidden=&quot;true&quot; /&gt;{/snippet}
 &lt;/SettingsOverviewCard&gt;

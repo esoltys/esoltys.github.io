@@ -172,6 +172,53 @@
             "\n  >\n{#snippet icon()}<MusicNotesIcon class=\"w-5 h-5 text-brand-text-primary\" aria-hidden=\"true\" />{/snippet}\n</SettingsOverviewCard>\n</div>"
           ]
         },
+        "cards-settingsoverviewcard--with-badge": {
+          "id": "cards-settingsoverviewcard--with-badge",
+          "name": "With badge",
+          "snippet": "<script>\n  import SettingsOverviewCard from './SettingsOverviewCard.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"w-72\">\n  <SettingsOverviewCard\n    title=\"ListenBrainz\"\n    blurb=\"Send your plays to ListenBrainz and get recommendations.\"\n    status={{ kind: \"ok\", text: \"Connected as eric\" }}\n    badge=\"Read/write\"\n  >\n{#snippet icon()}<MusicNotesIcon class=\"w-5 h-5 text-brand-text-primary\" aria-hidden=\"true\" />{/snippet}\n</SettingsOverviewCard>\n</div>",
+          "template": [
+            "<script>\n  import SettingsOverviewCard from './SettingsOverviewCard.svelte';\n  import { MusicNotesIcon } from 'phosphor-svelte';\n</script>\n\n<div class=\"w-72\">\n  <SettingsOverviewCard",
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n    title=\"ListenBrainz\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "blurb",
+              "text": "\n    blurb=\"Send your plays to ListenBrainz and get recommendations.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "status",
+              "text": "\n    status={{ kind: \"ok\", text: \"Connected as eric\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "badge",
+              "text": "\n    badge=\"Read/write\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "blurb",
+                "status",
+                "badge",
+                "icon"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n{#snippet icon()}<MusicNotesIcon class=\"w-5 h-5 text-brand-text-primary\" aria-hidden=\"true\" />{/snippet}\n</SettingsOverviewCard>\n</div>"
+          ]
+        },
         "cards-settingsoverviewcard--long-text-german": {
           "id": "cards-settingsoverviewcard--long-text-german",
           "name": "Long text (German)",

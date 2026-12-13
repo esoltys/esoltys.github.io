@@ -6,7 +6,7 @@
       "path": "./src/lib/components/SettingsOverviewCard.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
-      "description": "Overview card for one service or source type on a Settings tab: a logo tile, the title, a short\n  blurb and a one-line status. Clicking it opens that service's `SettingsDetailModal`. The status\n  is passed in (see `SettingsCardStatus`), so the same object can feed the modal subtitle.\n  The `icon` snippet renders only the logo or glyph; the card draws the 40px tile around it.\n  Lay cards out with the `settings-card-grid` utility.",
+      "description": "Overview card for one service or source type on a Settings tab: a logo tile, the title, a short\n  blurb, a one-line status, and an optional footer badge. Clicking it opens that service's\n  `SettingsDetailModal`. The status is passed in (see `SettingsCardStatus`), so the same object\n  can feed the modal subtitle.\n  The `icon` snippet renders only the logo or glyph; the card draws the 40px tile around it.\n  Lay cards out with the `settings-card-grid` utility.",
       "argTypes": {
         "title": {
           "name": "title",
@@ -76,6 +76,23 @@
             "category": "slots"
           }
         },
+        "badge": {
+          "name": "badge",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
         "disabled": {
           "name": "disabled",
           "type": {
@@ -112,7 +129,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type SettingsOverviewCardProps = {\n  title: string;\n  blurb: string;\n  status: SettingsCardStatus;\n  icon: Snippet<[]>;\n  disabled?: boolean = false;\n  onclick?: (e: MouseEvent) => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type SettingsOverviewCardProps = {\n  title: string;\n  blurb: string;\n  status: SettingsCardStatus;\n  icon: Snippet<[]>;\n  badge?: string;\n  disabled?: boolean = false;\n  onclick?: (e: MouseEvent) => void;\n}\n```"
     }
   }
 }
