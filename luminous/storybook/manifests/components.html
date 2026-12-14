@@ -8168,6 +8168,8 @@ export type SettingsOverviewCardProps = {
   status: SettingsCardStatus;
   icon: Snippet&lt;[]&gt;;
   badge?: string;
+  /** Accessible name of the card&#39;s button; defaults to &quot;{title} settings…&quot;. Pass one when the title already says &quot;settings&quot;. */
+  label?: string;
   disabled?: boolean = false;
   onclick?: (e: MouseEvent) =&gt; void;
 }

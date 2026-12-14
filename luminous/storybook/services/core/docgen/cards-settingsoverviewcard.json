@@ -93,6 +93,24 @@
             "category": "properties"
           }
         },
+        "label": {
+          "name": "label",
+          "description": "Accessible name of the card's button; defaults to \"{title} settings…\". Pass one when the title already says \"settings\".",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
         "disabled": {
           "name": "disabled",
           "type": {
@@ -129,7 +147,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type SettingsOverviewCardProps = {\n  title: string;\n  blurb: string;\n  status: SettingsCardStatus;\n  icon: Snippet<[]>;\n  badge?: string;\n  disabled?: boolean = false;\n  onclick?: (e: MouseEvent) => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type SettingsOverviewCardProps = {\n  title: string;\n  blurb: string;\n  status: SettingsCardStatus;\n  icon: Snippet<[]>;\n  badge?: string;\n  /** Accessible name of the card's button; defaults to \"{title} settings…\". Pass one when the title already says \"settings\". */\n  label?: string;\n  disabled?: boolean = false;\n  onclick?: (e: MouseEvent) => void;\n}\n```"
     }
   }
 }
