@@ -229,6 +229,62 @@ function initThemeToggle() {
   sync();
 }
 
+// Hydrates any `[data-github-stars="owner/repo"]` elements with the
+// repository's current GitHub star count. Silently leaves the count hidden
+// when offline, rate-limited, or when the count is unavailable/zero.
+async function initGitHubStars() {
+  const links = document.querySelectorAll("[data-github-stars]");
+  if (!links.length) return;
+
+  const formatCount = (n) => (n >= 1000
+    ? new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 }).format(n)
+    : String(n));
+
+  const fetchCount = async (repo) => {
+    const cacheKey = `github-stars:${repo}`;
+    try {
+      const cached = sessionStorage.getItem(cacheKey);
+      if (cached !== null) {
+        const parsed = Number(cached);
+        if (Number.isInteger(parsed) && parsed >= 0) return parsed;
+      }
+    } catch {
+      // Storage can be unavailable in private mode.
+    }
+
+    try {
+      const res = await fetch(`https://api.github.com/repos/${repo}`, {
+        headers: { Accept: "application/vnd.github+json" },
+      });
+      if (!res.ok) return null;
+      const data = await res.json();
+      const count = data?.stargazers_count;
+      if (!Number.isInteger(count) || count < 0) return null;
+      try {
+        sessionStorage.setItem(cacheKey, String(count));
+      } catch {
+        // Not caching is harmless.
+      }
+      return count;
+    } catch {
+      return null;
+    }
+  };
+
+  await Promise.all([...links].map(async (link) => {
+    const repo = link.dataset.githubStars;
+    const countEl = link.querySelector(".star-count");
+    if (!repo || !countEl) return;
+
+    const count = await fetchCount(repo);
+    if (!Number.isInteger(count) || count <= 0) return;
+
+    countEl.textContent = formatCount(count);
+    countEl.hidden = false;
+    link.setAttribute("aria-label", `Star ${repo} on GitHub (${count} stars)`);
+  }));
+}
+
 // A missing light screenshot just falls back to its dark twin.
 document.querySelectorAll(".shot-light").forEach((img) => {
   img.addEventListener("error", () => img.remove());
@@ -236,4 +292,5 @@ document.querySelectorAll(".shot-light").forEach((img) => {
 
 initLanguageSwitch();
 initThemeToggle();
+initGitHubStars();
 document.querySelectorAll("[data-theme-cycle]").forEach(initThemeCycle);
