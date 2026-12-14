@@ -1,0 +1,33 @@
+{
+  "components": {
+    "cards-backgroundtaskscard": {
+      "id": "cards-backgroundtaskscard",
+      "name": "BackgroundTasksCard",
+      "path": "./src/lib/components/BackgroundTasksCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Settings → Sources: single grouped card showing active background file-reading tasks\n  (loudness analysis, tempo/key detection, sync key audio hashing) with a shared explanation,\n  per-task progress bars, and deep links straight to each task's toggle.",
+      "argTypes": {
+        "tasks": {
+          "name": "tasks",
+          "type": {
+            "name": "other",
+            "value": "TaskRow[]",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "TaskRow[]"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type BackgroundTasksCardProps = {\n  tasks?: TaskRow[];\n}\n```"
+    }
+  }
+}

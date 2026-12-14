@@ -568,6 +568,17 @@
         "$ref": "../services/core/story-docs/cards-autoplaylistrowcard.json#/components/cards-autoplaylistrowcard"
       }
     },
+    "cards-backgroundtaskscard": {
+      "id": "cards-backgroundtaskscard",
+      "name": "BackgroundTasksCard",
+      "description": "Settings → Sources: single grouped card showing active background file-reading tasks\n  (loudness analysis, tempo/key detection, sync key audio hashing) with a shared explanation,\n  per-task progress bars, and deep links straight to each task's toggle.",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-backgroundtaskscard.json#/components/cards-backgroundtaskscard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-backgroundtaskscard.json#/components/cards-backgroundtaskscard"
+      }
+    },
     "cards-discoverartistcard": {
       "id": "cards-discoverartistcard",
       "name": "DiscoverArtistCard",

@@ -8,6 +8,23 @@
       "renderer": "svelte",
       "description": "One on/off setting inside a `SettingsDetailSection`: a bold label with a one-line hint on the left and a `Toggle` on the right. The toggle's accessible name is the label. The parent owns `checked` and updates it from `onchange`.",
       "argTypes": {
+        "id": {
+          "name": "id",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
         "label": {
           "name": "label",
           "type": {
@@ -112,7 +129,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type SettingsToggleRowProps = {\n  label: string;\n  hint: string;\n  checked: boolean;\n  onchange: (checked: boolean) => void;\n  disabled?: boolean = false;\n  /** Optional control shown just left of the toggle, e.g. a Reset button. */\n  before?: Snippet<[]>;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport type SettingsToggleRowProps = {\n  id?: string;\n  label: string;\n  hint: string;\n  checked: boolean;\n  onchange: (checked: boolean) => void;\n  disabled?: boolean = false;\n  /** Optional control shown just left of the toggle, e.g. a Reset button. */\n  before?: Snippet<[]>;\n}\n```"
     }
   }
 }
