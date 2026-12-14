@@ -236,11 +236,12 @@ async function initGitHubStars() {
   const links = document.querySelectorAll("[data-github-stars]");
   if (!links.length) return;
 
-  const formatCount = (n) => (n >= 1000
-    ? new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 }).format(n)
-    : String(n));
+  const compactNumber = new Intl.NumberFormat("en", {
+    notation: "compact",
+    maximumFractionDigits: 1,
+  });
 
-  const fetchCount = async (repo) => {
+  const fetchStarCount = async (repo) => {
     const cacheKey = `github-stars:${repo}`;
     try {
       const cached = sessionStorage.getItem(cacheKey);
@@ -253,12 +254,12 @@ async function initGitHubStars() {
     }
 
     try {
-      const res = await fetch(`https://api.github.com/repos/${repo}`, {
+      const response = await fetch(`https://api.github.com/repos/${repo}`, {
         headers: { Accept: "application/vnd.github+json" },
       });
-      if (!res.ok) return null;
-      const data = await res.json();
-      const count = data?.stargazers_count;
+      if (!response.ok) return null;
+      const repoPayload = await response.json();
+      const count = repoPayload?.stargazers_count;
       if (!Number.isInteger(count) || count < 0) return null;
       try {
         sessionStorage.setItem(cacheKey, String(count));
@@ -276,10 +277,10 @@ async function initGitHubStars() {
     const countEl = link.querySelector(".star-count");
     if (!repo || !countEl) return;
 
-    const count = await fetchCount(repo);
-    if (!Number.isInteger(count) || count <= 0) return;
+    const count = await fetchStarCount(repo);
+    if (!count) return;
 
-    countEl.textContent = formatCount(count);
+    countEl.textContent = count >= 1000 ? compactNumber.format(count) : String(count);
     countEl.hidden = false;
     link.setAttribute("aria-label", `Star ${repo} on GitHub (${count} stars)`);
   }));

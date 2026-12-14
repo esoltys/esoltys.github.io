@@ -1136,6 +1136,7 @@ ms-store-badge:defined > .store-badge-fallback {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .site-nav__link--star,
   .theme-cycle__frame {
     transition: none;
   }
