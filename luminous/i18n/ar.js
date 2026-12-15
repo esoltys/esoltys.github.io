@@ -13,7 +13,7 @@ export default {
   "hero.caption": "مجاني ومفتوح المصدر. صُنع في كندا 🍁 متاح بإحدى عشرة لغة.",
   "hero.imgAlt": "الشاشة الرئيسية في Luminous",
 
-  "download.release": "أحدث إصدار: 2026.12.1",
+  "download.release": "أحدث إصدار: 2026.12.2",
   "download.store.desc": "ويندوز 10 و11 — يُثبَّت ويُحدَّث تلقائيًا.",
   "download.portable.title": "ملف ZIP محمول",
   "download.portable.desc": "بلا برنامج تثبيت — أبقِ Luminous وبياناته معًا، حتى على وحدة USB.",
@@ -43,7 +43,7 @@ export default {
   "highlights.listening.lyrics": "كلمات أغانٍ متزامنة سطرًا بسطر وكلمةً بكلمة في النافذة الرئيسية والمشغل المصغر العائم",
   "highlights.listening.notifications": "إشعارات بشروطك: اكتم أي نوع، أو حدّد أولويته، أو اجمع التحديثات في ملخصات",
   "highlights.library.title": "المكتبة والخوادم والأجهزة",
-  "highlights.library.servers": "بُثّ من Navidrome وNextcloud Music وGonic وأي خادم OpenSubsonic أو WebDAV إلى جانب ملفاتك المحلية",
+  "highlights.library.servers": "بُثّ من Navidrome وNextcloud Music وGonic وأي خادم OpenSubsonic أو WebDAV أو Microsoft OneDrive إلى جانب ملفاتك المحلية",
   "highlights.library.sync": "زامن قوائم التشغيل والفنانين والألبومات مع مشغلات USB وبطاقات SD وأجهزة أندرويد، مع معاينة كاملة للتغييرات",
   "highlights.library.curation": "أدوات لتنظيم المكتبة: ادمج النسخ المكررة، واكتشف ملفات FLAC المزيفة والملفات التالفة، واستعد أي تغيير في الوسوم بنقرة واحدة",
   "highlights.library.tags": "تحرير الوسوم لأغنية واحدة أو لعدة أغانٍ، وسنوات الإصدار الأصلية لإعادة الإصدار والمعالجة الجديدة، والتسليم إلى MusicBrainz Picard",

@@ -13,7 +13,7 @@ export default {
   "hero.caption": "मुफ़्त और ओपन सोर्स। कनाडा में बना 🍁 ग्यारह भाषाओं में उपलब्ध।",
   "hero.imgAlt": "Luminous की होम स्क्रीन",
 
-  "download.release": "नवीनतम संस्करण: 2026.12.1",
+  "download.release": "नवीनतम संस्करण: 2026.12.2",
   "download.store.desc": "Windows 10 और 11 — अपने आप इंस्टॉल और अपडेट होता है।",
   "download.portable.title": "पोर्टेबल ZIP",
   "download.portable.desc": "इंस्टॉलर नहीं — Luminous और उसका डेटा एक साथ रखें, यहाँ तक कि USB ड्राइव पर भी।",
@@ -43,7 +43,7 @@ export default {
   "highlights.listening.lyrics": "मुख्य विंडो और तैरते मिनीप्लेयर में पंक्ति-दर-पंक्ति और शब्द-दर-शब्द सिंक होने वाले बोल",
   "highlights.listening.notifications": "सूचनाएँ आपकी शर्तों पर: किसी भी प्रकार को म्यूट करें, प्राथमिकता तय करें या अपडेट को सारांश में समूहित करें",
   "highlights.library.title": "लाइब्रेरी, सर्वर और डिवाइस",
-  "highlights.library.servers": "Navidrome, Nextcloud Music, Gonic, किसी भी OpenSubsonic सर्वर या WebDAV से स्थानीय फ़ाइलों के साथ ही स्ट्रीम करें",
+  "highlights.library.servers": "Navidrome, Nextcloud Music, Gonic, किसी भी OpenSubsonic सर्वर, WebDAV या Microsoft OneDrive से स्थानीय फ़ाइलों के साथ ही स्ट्रीम करें",
   "highlights.library.sync": "प्लेलिस्ट, कलाकार और एल्बम USB प्लेयर, SD कार्ड या Android डिवाइस पर सिंक करें, बदलावों के पूरे पूर्वावलोकन के साथ",
   "highlights.library.curation": "लाइब्रेरी सुधारने के टूल: डुप्लिकेट मिलाएँ, नकली FLAC और क्षतिग्रस्त फ़ाइलें पहचानें, और किसी भी टैग बदलाव को एक क्लिक में पहले जैसा करें",
   "highlights.library.tags": "एक या कई गीतों के टैग संपादित करें, री-इश्यू और रीमास्टर के मूल रिलीज़ वर्ष, और MusicBrainz Picard में हैंडऑफ़",
