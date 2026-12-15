@@ -5458,6 +5458,8 @@ export type ModalProps = {
   closeOnBackdropClick?: boolean = false;
   /** Renders the standard header and labels the dialog with it. */
   title?: string;
+  /** Short tag drawn beside the title, e.g. &quot;Preview&quot;. */
+  titleBadge?: string;
   subtitle?: string;
   /** Leading header icon, e.g. `&lt;Sliders class=&quot;w-4 h-4 text-brand-accent-text&quot; /&gt;`. */
   icon?: Snippet&lt;[]&gt;;
@@ -7974,6 +7976,8 @@ export type SelectProps = {
 ```
 export type SettingsDetailModalProps = {
   title: string;
+  /** Short tag beside the title, matching the overview card&#39;s badge. */
+  badge?: string;
   status: SettingsCardStatus;
   /** Renders only the logo or glyph; the modal draws the 32px tile. */
   icon: Snippet&lt;[]&gt;;
