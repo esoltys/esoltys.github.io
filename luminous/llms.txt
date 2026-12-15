@@ -17,9 +17,9 @@
 - Pin favourite playlists, albums, and artists to Home and the sidebar, and fold sidebar sections you don't need
 
 ## Live Internet Radio & Visualizers
-- Internet Radio: browse and search over 50,000 stations from the Radio Browser directory, add custom stream URLs, and stream HLS and HE-AAC with live now-playing metadata
+- Internet Radio: browse and search over 67,000 stations from the Radio Browser directory, add custom stream URLs, and stream HLS and HE-AAC with live now-playing metadata
 - Radio Playlists: collect stations by hand or build smart radio playlists by genre, country, language, codec, bitrate, or keyword
-- Six built-in visualizers in the playbar or immersive fullscreen view (`Ctrl+Shift+F` / `F11`, `Ctrl+4`): Voxel Spectrum, Waterfall, Voxel Logo, Stereo Vectorscope, Classic VU Meter, and Salmon Run
+- Five built-in visualizers in the playbar or immersive fullscreen view: Voxel spectrum, Voxel waterfall, Vectorscope, VU meter, and Salmon run
 
 ## Lyrics, Themes & Interface
 - Time-synced lyrics, line by line or word by word, with inline timing offset, editing, and `.lrc`/`.srt`/`.vtt` sidecar support

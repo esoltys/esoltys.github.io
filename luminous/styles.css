@@ -665,8 +665,19 @@ ms-store-badge:defined > .store-badge-fallback {
   text-transform: uppercase;
 }
 
-.card-grid--wide {
-  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+/* One long card beside two shorter ones stacked. */
+.card-grid--lead {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 721px) {
+  .card-grid--lead {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .card-grid--lead > :first-child {
+    grid-row: span 2;
+  }
 }
 
 /* Reviews: a compact row of short quotes, not boxed in cards. */
@@ -1021,8 +1032,15 @@ ms-store-badge:defined > .store-badge-fallback {
   font-family: var(--font-display);
   font-size: 30px;
   font-weight: 600;
+  line-height: 1.15;
   letter-spacing: -0.01em;
   text-wrap: pretty;
+}
+
+/* Devanagari and Arabic marks sit above and below the letters, so they need more room. */
+:root:lang(hi) .feature__title,
+:root:lang(ar) .feature__title {
+  line-height: 1.4;
 }
 
 .feature__body {
