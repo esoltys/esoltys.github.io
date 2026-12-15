@@ -13,7 +13,7 @@ export default {
   "hero.caption": "免费开源。加拿大制造 🍁 支持十一种语言。",
   "hero.imgAlt": "Luminous 主页",
 
-  "download.release": "最新版本：2026.12.1",
+  "download.release": "最新版本：2026.12.2",
   "download.store.desc": "Windows 10 和 11——自动安装并自动更新。",
   "download.portable.title": "便携版 ZIP",
   "download.portable.desc": "无需安装程序——让 Luminous 及其数据放在一起，放在 U 盘上也行。",
@@ -43,7 +43,7 @@ export default {
   "highlights.listening.lyrics": "在主窗口和悬浮迷你播放器中逐行、逐字同步显示歌词",
   "highlights.listening.notifications": "通知由你做主：可关闭任意类型、设置优先级，或将更新合并为摘要",
   "highlights.library.title": "媒体库、服务器与设备",
-  "highlights.library.servers": "可与本地文件并列，直接串流 Navidrome、Nextcloud Music、Gonic、任何 OpenSubsonic 服务器或 WebDAV",
+  "highlights.library.servers": "可与本地文件并列，直接串流 Navidrome、Nextcloud Music、Gonic、任何 OpenSubsonic 服务器、WebDAV 或 Microsoft OneDrive",
   "highlights.library.sync": "将播放列表、艺术家和专辑同步到 USB 播放器、SD 卡或 Android 设备，并完整预览所有更改",
   "highlights.library.curation": "媒体库整理工具：合并重复项，识别伪造 FLAC 和损坏的文件，一键还原任意标签更改",
   "highlights.library.tags": "单个与批量标签编辑、再版与重制专辑的原始发行年份，以及交由 MusicBrainz Picard 处理",

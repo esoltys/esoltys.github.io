@@ -15,7 +15,7 @@ export default {
   "hero.imgAlt": "Главный экран Luminous",
 
 
-  "download.release": "Последний выпуск: 2026.12.1",
+  "download.release": "Последний выпуск: 2026.12.2",
   "download.store.desc": "Windows 10 и 11 — устанавливается и обновляется автоматически.",
   "download.portable.title": "Переносной ZIP",
   "download.portable.desc": "Без установки — Luminous и его данные всегда вместе, даже на USB-накопителе.",
@@ -45,7 +45,7 @@ export default {
   "highlights.listening.lyrics": "Синхронный текст песен построчно и по словам в основном окне и плавающем мини-проигрывателе",
   "highlights.listening.notifications": "Уведомления по-вашему: отключайте любой тип, меняйте приоритет или объединяйте обновления в сводки",
   "highlights.library.title": "Библиотека, серверы и устройства",
-  "highlights.library.servers": "Слушайте музыку с Navidrome, Nextcloud Music, Gonic, любого сервера OpenSubsonic или WebDAV рядом с локальными файлами",
+  "highlights.library.servers": "Слушайте музыку с Navidrome, Nextcloud Music, Gonic, любого сервера OpenSubsonic, WebDAV или Microsoft OneDrive рядом с локальными файлами",
   "highlights.library.sync": "Синхронизируйте плейлисты, исполнителей и альбомы с USB-плеерами, SD-картами и устройствами Android с полным предпросмотром",
   "highlights.library.curation": "Инструменты курации: объединяйте дубликаты, находите поддельные FLAC и повреждённые файлы и откатывайте любые правки тегов в один клик",
   "highlights.library.tags": "Одиночное и пакетное редактирование тегов, исходные годы выхода для переизданий и ремастеров и передача в MusicBrainz Picard",

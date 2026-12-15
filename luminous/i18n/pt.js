@@ -13,7 +13,7 @@ export default {
   "hero.caption": "Gratuito e de código aberto. Feito no Canadá 🍁 Disponível em onze idiomas.",
   "hero.imgAlt": "Tela inicial do Luminous",
 
-  "download.release": "Última versão: 2026.12.1",
+  "download.release": "Última versão: 2026.12.2",
   "download.store.desc": "Windows 10 e 11 — instala e atualiza automaticamente.",
   "download.portable.title": "ZIP portátil",
   "download.portable.desc": "Sem instalador — mantenha o Luminous e seus dados juntos, até em um pen drive.",
@@ -43,7 +43,7 @@ export default {
   "highlights.listening.lyrics": "Letras sincronizadas linha a linha e palavra por palavra na janela principal e no miniplayer flutuante",
   "highlights.listening.notifications": "Notificações do seu jeito: silencie qualquer tipo, defina a prioridade ou agrupe em resumos",
   "highlights.library.title": "Biblioteca, servidores e dispositivos",
-  "highlights.library.servers": "Transmita do Navidrome, Nextcloud Music, Gonic, qualquer servidor OpenSubsonic ou WebDAV ao lado dos arquivos locais",
+  "highlights.library.servers": "Transmita do Navidrome, Nextcloud Music, Gonic, qualquer servidor OpenSubsonic, WebDAV ou Microsoft OneDrive ao lado dos arquivos locais",
   "highlights.library.sync": "Sincronize playlists, artistas e álbuns com players USB, cartões SD ou dispositivos Android, com prévia completa das mudanças",
   "highlights.library.curation": "Ferramentas de curadoria: una duplicatas, encontre FLACs falsos e arquivos danificados e desfaça qualquer alteração de tag com um clique",
   "highlights.library.tags": "Edição de tags individual ou em lote, anos originais de relançamentos e remasterizações e integração com o MusicBrainz Picard",
