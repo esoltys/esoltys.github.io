@@ -4,10 +4,11 @@
 // The page decides what is imported: every WebP that luminous/index.html shows from
 // landing-assets/, in all languages for data-localized-src images. Nothing is written
 // unless every capture exists, the English ones have the size their <img> declares, and the
-// checkout is at least as new as the page. Needs ImageMagick (`magick`) on PATH.
+// checkout is at least as new as the page. A capture made for the page that the page doesn't
+// show (such as a new visualizer) is a problem too. Needs ImageMagick (`magick`) on PATH.
 
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
-import { join, resolve } from "node:path";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { basename, join, resolve } from "node:path";
 
 // Language suffix on the site -> capture folder in the luminous repo.
 const LOCALES: Record<string, string> = {
@@ -91,16 +92,25 @@ for (const [tag] of page.matchAll(/<img\b[^>]*>/g)) {
     problems.push(`index.html shows ${file}.webp, but this script doesn't know its capture`);
   }
 }
-for (const [name, { captures: frames }] of Object.entries(SLIDESHOWS)) {
-  const shown = jobs.filter((job) => job.name === name).length;
-  if (shown !== frames.length) problems.push(`index.html shows ${shown} ${name} frames, expected ${frames.length}`);
+
+// The other way round: landing-* and dynamic captures exist only for this page.
+const shown = new Set(jobs.map((job) => basename(job.png)));
+for (const folder of ["dark", "dynamic"]) {
+  const dir = join(captures, LOCALES.EN, "screenshots", folder);
+  for (const file of existsSync(dir) ? readdirSync(dir) : []) {
+    if (/^(landing|theme-dynamic)-.+\.png$/.test(file) && !shown.has(file)) {
+      problems.push(`${file} was captured for the page, but index.html doesn't show it`);
+    }
+  }
 }
 
 // --- Are the captures usable? ---------------------------------------------------
 
 const captured: string = JSON.parse(readFileSync(join(checkout, "package.json"), "utf8")).version;
-const published = page.match(/"softwareVersion": "([^"]+)"/)?.[1] ?? "";
-if (Bun.semver.order(captured, published) < 0) {
+const published = page.match(/"softwareVersion": "([^"]+)"/)?.[1];
+if (!published) {
+  problems.push("index.html has no softwareVersion");
+} else if (Bun.semver.order(captured, published) < 0) {
   problems.push(`${checkout} is at ${captured}, older than the page (${published})`);
 }
 
