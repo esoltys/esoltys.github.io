@@ -15,7 +15,7 @@ export default {
   "hero.imgAlt": "Главный экран Luminous",
 
 
-  "download.release": "Последний выпуск: 2026.12.2",
+  "download.release": "Последний выпуск: 2026.12.3",
   "download.store.desc": "Windows 10 и 11 — устанавливается и обновляется автоматически.",
   "download.portable.title": "Переносной ZIP",
   "download.portable.desc": "Без установки — Luminous и его данные всегда вместе, даже на USB-накопителе.",

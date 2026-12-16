@@ -13,7 +13,7 @@ export default {
   "hero.caption": "免费开源。加拿大制造 🍁 支持十一种语言。",
   "hero.imgAlt": "Luminous 主页",
 
-  "download.release": "最新版本：2026.12.2",
+  "download.release": "最新版本：2026.12.3",
   "download.store.desc": "Windows 10 和 11——自动安装并自动更新。",
   "download.portable.title": "便携版 ZIP",
   "download.portable.desc": "无需安装程序——让 Luminous 及其数据放在一起，放在 U 盘上也行。",
