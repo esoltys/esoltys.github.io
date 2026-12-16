@@ -164,5 +164,8 @@ for (const [name, count] of changed) {
   const total = jobs.filter((job) => job.name === name).length;
   console.log(`${count ? "✔" : "·"} ${name}: ${count} of ${total} changed`);
 }
+if (changed.get("home")) {
+  console.log("\nThe social preview image shows Home: run `bun scripts/render-luminous-social.ts` too.");
+}
 const same = [...changed].filter(([, count]) => count === 0).map(([name]) => name);
 if (same.length) console.log(`\nUnchanged: ${same.join(", ")}. After a release, check these were captured again.`);
