@@ -1,6 +1,6 @@
 # Luminous
 
-> Luminous is a free, open-source, native desktop music player for the audio library you already own — local-first, no streaming services, no subscriptions, no cloud. Latest release: 2026.12.2, available in eleven languages, including Arabic with a right-to-left layout.
+> Luminous is a free, open-source, native desktop music player for the audio library you already own — local-first, no streaming services, no subscriptions, no cloud. Latest release: 2026.12.3, available in eleven languages, including Arabic with a right-to-left layout.
 
 ## Sound & Playback
 - Gapless playback for MP3, FLAC, Opus, WAV, and other formats
@@ -44,6 +44,9 @@
 - Windows: Microsoft Store (auto-updating) and standalone portable ZIP
 - Linux: self-hosted auto-updating Flatpak repository, `.deb`, `.rpm`, and AppImage
 - Available in eleven languages: English, French, German, Spanish, Italian, Russian, Ukrainian, Brazilian Portuguese, Hindi, Simplified Chinese, and Arabic (right-to-left)
+
+## What's New in 2026.12.3
+- Hotfix release: auto-playlists are no longer synced between PCs through OneDrive, the area beside the floating player can be clicked again on wide windows, and mouse-wheel scrolling stays smooth with the Snow Falling add-on
 
 ## What's New in 2026.12.2
 - Microsoft OneDrive integration: sign in on Windows and Linux to stream music from OneDrive folders, run automatic library backups and restores, and keep playlists, ratings, play counts, metadata changes, themes, and UI layout in sync across PCs with encrypted `luminous-sync`

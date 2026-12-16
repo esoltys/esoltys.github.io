@@ -13,7 +13,7 @@ export default {
   "hero.caption": "Gratuito e de código aberto. Feito no Canadá 🍁 Disponível em onze idiomas.",
   "hero.imgAlt": "Tela inicial do Luminous",
 
-  "download.release": "Última versão: 2026.12.2",
+  "download.release": "Última versão: 2026.12.3",
   "download.store.desc": "Windows 10 e 11 — instala e atualiza automaticamente.",
   "download.portable.title": "ZIP portátil",
   "download.portable.desc": "Sem instalador — mantenha o Luminous e seus dados juntos, até em um pen drive.",

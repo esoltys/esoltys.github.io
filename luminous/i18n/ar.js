@@ -13,7 +13,7 @@ export default {
   "hero.caption": "مجاني ومفتوح المصدر. صُنع في كندا 🍁 متاح بإحدى عشرة لغة.",
   "hero.imgAlt": "الشاشة الرئيسية في Luminous",
 
-  "download.release": "أحدث إصدار: 2026.12.2",
+  "download.release": "أحدث إصدار: 2026.12.3",
   "download.store.desc": "ويندوز 10 و11 — يُثبَّت ويُحدَّث تلقائيًا.",
   "download.portable.title": "ملف ZIP محمول",
   "download.portable.desc": "بلا برنامج تثبيت — أبقِ Luminous وبياناته معًا، حتى على وحدة USB.",

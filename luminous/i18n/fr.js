@@ -14,7 +14,7 @@ export default {
   "hero.imgAlt": "Écran d'accueil de Luminous",
 
 
-  "download.release": "Dernière version : 2026.12.2",
+  "download.release": "Dernière version : 2026.12.3",
   "download.store.desc": "Windows 10 et 11 — s'installe et se met à jour automatiquement.",
   "download.portable.title": "ZIP portable",
   "download.portable.desc": "Sans installation — gardez Luminous et ses données ensemble, même sur une clé USB.",

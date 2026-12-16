@@ -13,7 +13,7 @@ export default {
   "hero.caption": "मुफ़्त और ओपन सोर्स। कनाडा में बना 🍁 ग्यारह भाषाओं में उपलब्ध।",
   "hero.imgAlt": "Luminous की होम स्क्रीन",
 
-  "download.release": "नवीनतम संस्करण: 2026.12.2",
+  "download.release": "नवीनतम संस्करण: 2026.12.3",
   "download.store.desc": "Windows 10 और 11 — अपने आप इंस्टॉल और अपडेट होता है।",
   "download.portable.title": "पोर्टेबल ZIP",
   "download.portable.desc": "इंस्टॉलर नहीं — Luminous और उसका डेटा एक साथ रखें, यहाँ तक कि USB ड्राइव पर भी।",

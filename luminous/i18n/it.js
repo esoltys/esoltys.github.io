@@ -15,7 +15,7 @@ export default {
   "hero.imgAlt": "Schermata Home di Luminous",
 
 
-  "download.release": "Ultima versione: 2026.12.2",
+  "download.release": "Ultima versione: 2026.12.3",
   "download.store.desc": "Windows 10 e 11: si installa e si aggiorna da solo.",
   "download.portable.title": "ZIP portatile",
   "download.portable.desc": "Senza installazione: Luminous e i suoi dati restano insieme, anche su una chiavetta USB.",
