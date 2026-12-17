@@ -149,7 +149,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type ToggleProps = {\n  checked: boolean;\n  onchange: (checked: boolean) => void;\n  label: string;\n  id?: string;\n  disabled?: boolean = false;\n  showOnOffLabel?: boolean = true;\n  /** Replace the default \"On\"/\"Off\" state text (e.g. \"Online\"/\"Offline\"). */\n  onText?: string;\n  offText?: string;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface ToggleProps {\n  checked: boolean;\n  onchange: (checked: boolean) => void;\n  label: string;\n  id?: string;\n  disabled?: boolean = false;\n  showOnOffLabel?: boolean = true;\n  /** Replace the default \"On\"/\"Off\" state text (e.g. \"Online\"/\"Offline\"). */\n  onText?: string;\n  offText?: string;\n}\n```"
     }
   }
 }

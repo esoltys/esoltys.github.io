@@ -140,7 +140,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type StatusPillProps = {\n  label?: string;\n  size?: StatusPillSize = \"sm\";\n  muted?: boolean = false;\n  borderColor?: string | null = null;\n  title?: string;\n  icon?: Snippet<[string]>;\n  class?: string = \"\";\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface StatusPillProps {\n  label?: string;\n  size?: StatusPillSize = \"sm\";\n  muted?: boolean = false;\n  borderColor?: string | null = null;\n  title?: string;\n  icon?: Snippet<[string]>;\n  class?: string = \"\";\n}\n```"
     }
   }
 }

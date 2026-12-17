@@ -96,7 +96,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type RadioStationRowCardProps = {\n  station: RadioDirectoryStation;\n  playing?: boolean = false;\n  onPlay: (station: RadioDirectoryStation) => void;\n  /** Leads the row (e.g. a chart rank), like AlbumRowCard's `prefix`. */\n  prefix?: Snippet<[]>;\n  /** Follows the bitrate on the title line, like AlbumRowCard's `yearNote`. */\n  note?: Snippet<[]>;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface RadioStationRowCardProps {\n  station: RadioDirectoryStation;\n  playing?: boolean = false;\n  onPlay: (station: RadioDirectoryStation) => void;\n  /** Leads the row (e.g. a chart rank), like AlbumRowCard's `prefix`. */\n  prefix?: Snippet<[]>;\n  /** Follows the bitrate on the title line, like AlbumRowCard's `yearNote`. */\n  note?: Snippet<[]>;\n}\n```"
     }
   }
 }

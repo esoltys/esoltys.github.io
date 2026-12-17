@@ -240,7 +240,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type TickedRangeSliderProps = {\n  id?: string;\n  min: number;\n  max: number;\n  step: number | \"any\";\n  value: number;\n  /** Number of intervals between `min` and `max` (renders `tickCount + 1` tick marks). */\n  tickCount: number;\n  oninput?: (value: number) => void;\n  onchange?: (value: number) => void;\n  /** Formats each tick value into a display label. Defaults to `String(val)`. */\n  formatTick?: (val: number) => string = function;\n  tickRowClass?: string = \"h-4\";\n  tickBarClass?: string = \"mb-0.5\";\n  tickLabelClass?: string = \"\";\n  class?: string = \"\";\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface TickedRangeSliderProps {\n  id?: string;\n  min: number;\n  max: number;\n  step: number | \"any\";\n  value: number;\n  /** Number of intervals between `min` and `max` (renders `tickCount + 1` tick marks). */\n  tickCount: number;\n  oninput?: (value: number) => void;\n  onchange?: (value: number) => void;\n  /** Formats each tick value into a display label. Defaults to `String(val)`. */\n  formatTick?: (val: number) => string = function;\n  tickRowClass?: string = \"h-4\";\n  tickBarClass?: string = \"mb-0.5\";\n  tickLabelClass?: string = \"\";\n  class?: string = \"\";\n}\n```"
     }
   }
 }

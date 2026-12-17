@@ -51,7 +51,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type AppShellProps = {\n  /** Main route content rendered inside `<main>`. */\n  children: Snippet<[]>;\n  /** Controls the keyboard shortcuts modal. */\n  shortcutsModalOpen?: boolean = false; // bind:shortcutsModalOpen={...}\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface AppShellProps {\n  /** Main route content rendered inside `<main>`. */\n  children: Snippet<[]>;\n  /** Controls the keyboard shortcuts modal. */\n  shortcutsModalOpen?: boolean = false; // bind:shortcutsModalOpen={...}\n}\n```"
     }
   }
 }

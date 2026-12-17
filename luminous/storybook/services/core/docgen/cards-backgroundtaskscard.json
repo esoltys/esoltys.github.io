@@ -27,7 +27,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type BackgroundTasksCardProps = {\n  tasks?: TaskRow[];\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface BackgroundTasksCardProps {\n  tasks?: TaskRow[];\n}\n```"
     }
   }
 }

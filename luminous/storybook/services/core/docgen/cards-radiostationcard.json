@@ -62,7 +62,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type RadioStationCardProps = {\n  station: RadioDirectoryStation;\n  playing?: boolean = false;\n  onPlay: (station: RadioDirectoryStation) => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface RadioStationCardProps {\n  station: RadioDirectoryStation;\n  playing?: boolean = false;\n  onPlay: (station: RadioDirectoryStation) => void;\n}\n```"
     }
   }
 }

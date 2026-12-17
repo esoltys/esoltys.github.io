@@ -167,7 +167,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type PopoverProps = {\n  /** The control the popover is anchored to; clicks on it don't count as outside clicks. */\n  anchor: HTMLElement;\n  /** Preferred side of the anchor. Default: `bottom`. */\n  placement?: PopoverPlacement = \"bottom\";\n  /** Accessible name of the dialog. */\n  title: string;\n  onClose: () => void;\n  children: Snippet<[]>;\n  /** Width in px. Default: 340. */\n  widthPx?: number = 340;\n  /** Free room the preferred side needs before the popover flips to the other. Default: 240. */\n  minSpacePx?: number = 240;\n  /** Stacking layer, for a popover opened over a surface above the default `z-50`. */\n  zClass?: string = \"z-50\";\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface PopoverProps {\n  /** The control the popover is anchored to; clicks on it don't count as outside clicks. */\n  anchor: HTMLElement;\n  /** Preferred side of the anchor. Default: `bottom`. */\n  placement?: PopoverPlacement = \"bottom\";\n  /** Accessible name of the dialog. */\n  title: string;\n  onClose: () => void;\n  children: Snippet<[]>;\n  /** Width in px. Default: 340. */\n  widthPx?: number = 340;\n  /** Free room the preferred side needs before the popover flips to the other. Default: 240. */\n  minSpacePx?: number = 240;\n  /** Stacking layer, for a popover opened over a surface above the default `z-50`. */\n  zClass?: string = \"z-50\";\n}\n```"
     }
   }
 }

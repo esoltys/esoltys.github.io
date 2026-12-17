@@ -113,7 +113,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type ContextMenuProps = {\n  x: number;\n  y: number;\n  onClose: () => void;\n  children: Snippet<[]>;\n  /** Menu width in px, for rows that carry more than an icon and a label. Default: w-52. */\n  widthPx?: number;\n  /** Stacking layer, for a menu opened from a surface above the default `z-50` (e.g. a toast). */\n  zClass?: string = \"z-50\";\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface ContextMenuProps {\n  x: number;\n  y: number;\n  onClose: () => void;\n  children: Snippet<[]>;\n  /** Menu width in px, for rows that carry more than an icon and a label. Default: w-52. */\n  widthPx?: number;\n  /** Stacking layer, for a menu opened from a surface above the default `z-50` (e.g. a toast). */\n  zClass?: string = \"z-50\";\n}\n```"
     }
   }
 }

@@ -48,7 +48,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type QualityBadgeProps = {\n  class?: string = \"\";\n  /** When true (default), renders a button that opens `AudioPipelinePopover` on click; when false, renders a static `<span>` with a tier tooltip. */\n  interactive?: boolean = true;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface QualityBadgeProps {\n  class?: string = \"\";\n  /** When true (default), renders a button that opens `AudioPipelinePopover` on click; when false, renders a static `<span>` with a tier tooltip. */\n  interactive?: boolean = true;\n}\n```"
     }
   }
 }

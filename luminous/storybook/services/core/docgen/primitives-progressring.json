@@ -136,7 +136,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type ProgressRingProps = {\n  fraction: number;\n  class?: string = \"\";\n  backdropClass?: string;\n  trackClass?: string = \"stroke-brand-border\";\n  fillClass?: string = \"stroke-brand-accent-text transition-all duration-300 ease-out\";\n  strokeWidth?: number = 2.5;\n  \"data-testid\"?: string;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface ProgressRingProps {\n  fraction: number;\n  class?: string = \"\";\n  backdropClass?: string;\n  trackClass?: string = \"stroke-brand-border\";\n  fillClass?: string = \"stroke-brand-accent-text transition-all duration-300 ease-out\";\n  strokeWidth?: number = 2.5;\n  \"data-testid\"?: string;\n}\n```"
     }
   }
 }

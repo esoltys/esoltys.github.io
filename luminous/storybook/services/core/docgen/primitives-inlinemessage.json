@@ -105,7 +105,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type InlineMessageProps = {\n  children: Snippet<[]>;\n  /** `compact` is 11px (dense rows); the icon scales with the text. */\n  size?: \"default\" | \"compact\" = \"default\";\n  /** Pass \"alert\" for errors that appear in response to a user action. */\n  role?: \"alert\";\n  id?: string;\n  class?: string = \"\";\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface InlineMessageProps {\n  children: Snippet<[]>;\n  /** `compact` is 11px (dense rows); the icon scales with the text. */\n  size?: \"default\" | \"compact\" = \"default\";\n  /** Pass \"alert\" for errors that appear in response to a user action. */\n  role?: \"alert\";\n  id?: string;\n  class?: string = \"\";\n}\n```"
     }
   }
 }

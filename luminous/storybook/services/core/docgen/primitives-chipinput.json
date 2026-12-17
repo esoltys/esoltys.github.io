@@ -142,7 +142,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type ChipInputProps = {\n  /**\n   * `; `-delimited value list, matching the shared multi-value storage\n   * format used by `songs.genre`/`artist`/`album_artist`/`composer`.\n   */\n  value?: string = \"\"; // bind:value={...}\n  id?: string;\n  disabled?: boolean = false;\n  placeholder?: string;\n  class?: string = \"\";\n  /** Fires on every draft keystroke, before a chip is committed. */\n  oninput?: () => void;\n  /**\n   * Existing values to autocomplete the draft against (e.g. every known\n   * genre/tag name) — shown as a dropdown of case-insensitive prefix\n   * matches, excluding values already added as chips. Omit for plain\n   * free-text input with no suggestions.\n   */\n  suggestions?: string[];\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface ChipInputProps {\n  /**\n   * `; `-delimited value list, matching the shared multi-value storage\n   * format used by `songs.genre`/`artist`/`album_artist`/`composer`.\n   */\n  value?: string = \"\"; // bind:value={...}\n  id?: string;\n  disabled?: boolean = false;\n  placeholder?: string;\n  class?: string = \"\";\n  /** Fires on every draft keystroke, before a chip is committed. */\n  oninput?: () => void;\n  /**\n   * Existing values to autocomplete the draft against (e.g. every known\n   * genre/tag name) — shown as a dropdown of case-insensitive prefix\n   * matches, excluding values already added as chips. Omit for plain\n   * free-text input with no suggestions.\n   */\n  suggestions?: string[];\n}\n```"
     }
   }
 }

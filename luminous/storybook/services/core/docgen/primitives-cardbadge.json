@@ -79,7 +79,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type CardBadgeProps = {\n  icon: Component<{ class?: string | undefined; }, {}, string>;\n  label: string;\n  title?: string;\n  /** Background/text color classes — defaults to the generic accent pill when omitted. */\n  colorClass?: string = \"bg-brand-accent text-brand-accent-contrast\";\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface CardBadgeProps {\n  icon: Component<{ class?: string | undefined; }, {}, string>;\n  label: string;\n  title?: string;\n  /** Background/text color classes — defaults to the generic accent pill when omitted. */\n  colorClass?: string = \"bg-brand-accent text-brand-accent-contrast\";\n}\n```"
     }
   }
 }

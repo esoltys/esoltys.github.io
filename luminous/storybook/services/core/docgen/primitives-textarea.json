@@ -196,7 +196,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type TextareaProps = {\n  value?: string | null = \"\"; // bind:value={...}\n  size?: InputSize = \"md\";\n  surface?: InputSurface = \"main\";\n  rows?: number;\n  mono?: boolean = false;\n  resize?: TextareaResize = \"none\";\n  autofocus?: boolean = false;\n  class?: string = \"\";\n  style?: string;\n} & Omit<HTMLTextareaAttributes, \"value\" | \"class\" | \"style\" | \"rows\">\n```"
+      "apiDescription": "## Props\n\n```\nexport interface TextareaProps extends\n  DOMAttributes, HTMLAttributes, AriaAttributes, HTMLTextareaAttributes // node_modules/svelte/elements.d.ts (443 props)\n{\n  value?: string | null = \"\"; // bind:value={...}\n  size?: InputSize = \"md\";\n  surface?: InputSurface = \"main\";\n  rows?: number;\n  mono?: boolean = false;\n  resize?: TextareaResize = \"none\";\n  autofocus?: boolean = false;\n  class?: string = \"\";\n  style?: string;\n}\n```"
     }
   }
 }

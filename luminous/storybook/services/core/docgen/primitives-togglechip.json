@@ -171,7 +171,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type ToggleChipProps = {\n  pressed: boolean;\n  onclick?: (e: MouseEvent) => void;\n  size?: ToggleChipSize = \"md\";\n  disabled?: boolean = false;\n  title?: string;\n  \"aria-label\"?: string;\n  \"data-testid\"?: string;\n  class?: string = \"\";\n  children: Snippet<[]>;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface ToggleChipProps {\n  pressed: boolean;\n  onclick?: (e: MouseEvent) => void;\n  size?: ToggleChipSize = \"md\";\n  disabled?: boolean = false;\n  title?: string;\n  \"aria-label\"?: string;\n  \"data-testid\"?: string;\n  class?: string = \"\";\n  children: Snippet<[]>;\n}\n```"
     }
   }
 }

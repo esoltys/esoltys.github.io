@@ -151,7 +151,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type SelectProps = {\n  value: string;\n  onchange: (e: Event & { currentTarget: HTMLSelectElement; }) => void;\n  id?: string;\n  ariaLabel?: string;\n  disabled?: boolean = false;\n  /** Color/spacing classes — the caller owns these; appearance reset and the chevron are always applied here. */\n  class?: string = \"\";\n  /** Inline-end inset of the chevron icon, matched to the select's own inline-end padding. Defaults to the standard 0.625rem/pe-8 pairing. */\n  chevronPosition?: string = \"0.625rem\";\n  children: Snippet<[]>;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface SelectProps {\n  value: string;\n  onchange: (e: Event & { currentTarget: HTMLSelectElement; }) => void;\n  id?: string;\n  ariaLabel?: string;\n  disabled?: boolean = false;\n  /** Color/spacing classes — the caller owns these; appearance reset and the chevron are always applied here. */\n  class?: string = \"\";\n  /** Inline-end inset of the chevron icon, matched to the select's own inline-end padding. Defaults to the standard 0.625rem/pe-8 pairing. */\n  chevronPosition?: string = \"0.625rem\";\n  children: Snippet<[]>;\n}\n```"
     }
   }
 }

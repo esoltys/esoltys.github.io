@@ -688,7 +688,7 @@
             <pre><code>## Props
 
 ```
-export type ActionPillProps = {
+export interface ActionPillProps {
   label: string;
   badge?: string;
   meta?: string;
@@ -824,7 +824,7 @@ export type ActionPillProps = {
             <pre><code>## Props
 
 ```
-export type AddonThemeCardProps = {
+export interface AddonThemeCardProps {
   entry: AddonCatalogEntry;
 }
 ```</code></pre>
@@ -950,7 +950,7 @@ export type AddonThemeCardProps = {
             <pre><code>## Props
 
 ```
-export type AlbumCardProps = {
+export interface AlbumCardProps {
   album: AlbumItem;
   covers?: CoverStackItem[];
   widthClass?: string = &quot;w-full&quot;;
@@ -1145,7 +1145,7 @@ export type AlbumCardProps = {
             <pre><code>## Props
 
 ```
-export type AlbumRowCardProps = {
+export interface AlbumRowCardProps {
   album: AlbumItem;
   onclick?: (e: MouseEvent) =&gt; void;
   ondblclick?: (e: MouseEvent) =&gt; void;
@@ -1300,7 +1300,7 @@ export type AlbumRowCardProps = {
             <pre><code>## Props
 
 ```
-export type AppShellProps = {
+export interface AppShellProps {
   /** Main route content rendered inside `&lt;main&gt;`. */
   children: Snippet&lt;[]&gt;;
   /** Controls the keyboard shortcuts modal. */
@@ -1497,7 +1497,7 @@ export type AppShellProps = {
             <pre><code>## Props
 
 ```
-export type ArtistCardProps = {
+export interface ArtistCardProps {
   artist: ArtistItem;
   artistAlbums: AlbumItem[];
   artistSongs?: Song[] = [];
@@ -1624,7 +1624,7 @@ export type ArtistCardProps = {
             <pre><code>## Props
 
 ```
-export type ArtistRowCardProps = {
+export interface ArtistRowCardProps {
   artist: ArtistItem;
   artistAlbums: AlbumItem[];
   artistSongs?: Song[] = [];
@@ -1778,7 +1778,7 @@ export type ArtistRowCardProps = {
             <pre><code>## Props
 
 ```
-export type AutoPlaylistCardProps = {
+export interface AutoPlaylistCardProps {
   label: string;
   kind: &quot;country&quot; | &quot;language&quot; | &quot;favourites&quot; | &quot;recently_added&quot; | &quot;most_played&quot; | &quot;history&quot; | &quot;genre&quot; | &quot;decade&quot; | &quot;bpm&quot; | &quot;artist_tag&quot; | &quot;missing_metadata&quot; | &quot;missing_musicbrainz&quot; | &quot;daypart&quot;;
   selector?: string;
@@ -1950,7 +1950,7 @@ export type AutoPlaylistCardProps = {
             <pre><code>## Props
 
 ```
-export type AutoPlaylistRowCardProps = {
+export interface AutoPlaylistRowCardProps {
   label: string;
   kind: &quot;country&quot; | &quot;language&quot; | &quot;favourites&quot; | &quot;recently_added&quot; | &quot;most_played&quot; | &quot;history&quot; | &quot;genre&quot; | &quot;decade&quot; | &quot;bpm&quot; | &quot;artist_tag&quot; | &quot;missing_metadata&quot; | &quot;missing_musicbrainz&quot; | &quot;daypart&quot;;
   selector?: string;
@@ -2104,7 +2104,7 @@ export type AutoPlaylistRowCardProps = {
             <pre><code>## Props
 
 ```
-export type BackgroundTasksCardProps = {
+export interface BackgroundTasksCardProps {
   tasks?: TaskRow[];
 }
 ```</code></pre>
@@ -2283,7 +2283,9 @@ export type BackgroundTasksCardProps = {
             <pre><code>## Props
 
 ```
-export type ButtonProps = {
+export interface ButtonProps extends
+  DOMAttributes, HTMLAttributes, AriaAttributes, HTMLButtonAttributes // node_modules/svelte/elements.d.ts (439 props)
+{
   onclick?: (e: MouseEvent) =&gt; void;
   type?: &quot;button&quot; | &quot;submit&quot; = &quot;button&quot;;
   disabled?: boolean = false;
@@ -2300,7 +2302,7 @@ export type ButtonProps = {
   &quot;aria-label&quot;?: string;
   class?: string = &quot;&quot;;
   children: Snippet&lt;[]&gt;;
-} &amp; Omit&lt;HTMLButtonAttributes, &quot;class&quot; | &quot;children&quot; | &quot;type&quot;&gt;
+}
 ```</code></pre>
           </div>
         </div>
@@ -2515,7 +2517,7 @@ export type ButtonProps = {
             <pre><code>## Props
 
 ```
-export type CardBadgeProps = {
+export interface CardBadgeProps {
   icon: Component&lt;{ class?: string | undefined; }, {}, string&gt;;
   label: string;
   title?: string;
@@ -2633,7 +2635,7 @@ export type CardBadgeProps = {
             <pre><code>## Props
 
 ```
-export type CheckboxProps = {
+export interface CheckboxProps {
   /** Checked state; supports `bind:checked` or controlled `checked` + `onchange`. */
   checked?: boolean = false; // bind:checked={...}
   onchange?: (checked: boolean) =&gt; void;
@@ -2867,7 +2869,7 @@ export type CheckboxProps = {
             <pre><code>## Props
 
 ```
-export type ChipInputProps = {
+export interface ChipInputProps {
   /**
    * `; `-delimited value list, matching the shared multi-value storage
    * format used by `songs.genre`/`artist`/`album_artist`/`composer`.
@@ -3053,7 +3055,7 @@ export type ChipInputProps = {
             <pre><code>## Props
 
 ```
-export type ConfirmDialogProps = {
+export interface ConfirmDialogProps {
   title: string;
   /** Explanatory message. Newlines (`\n`) are preserved via `whitespace-pre-line` to format lists and bullet points. */
   message: string;
@@ -3208,7 +3210,7 @@ export type ConfirmDialogProps = {
             <pre><code>## Props
 
 ```
-export type ContextMenuProps = {
+export interface ContextMenuProps {
   x: number;
   y: number;
   onClose: () =&gt; void;
@@ -3390,7 +3392,7 @@ export type ContextMenuProps = {
             <pre><code>## Props
 
 ```
-export type CornerFlagProps = {
+export interface CornerFlagProps {
   title: string;
   size?: CornerFlagSize = &quot;md&quot;;
   icon: Snippet&lt;[string]&gt;;
@@ -3508,7 +3510,7 @@ export type CornerFlagProps = {
             <pre><code>## Props
 
 ```
-export type DiscoverArtistCardProps = {
+export interface DiscoverArtistCardProps {
   item: DiscoverRecommendation;
   /** `&quot;rows&quot;` renders the compact row variant instead of a grid card. */
   mode?: CollectionViewMode = &quot;cards&quot;;
@@ -3687,7 +3689,7 @@ export type DiscoverArtistCardProps = {
             <pre><code>## Props
 
 ```
-export type EmptyStateProps = {
+export interface EmptyStateProps {
   icon: Component&lt;{ class?: string | undefined; }, {}, string&gt;;
   title: string;
   subtitle?: string;
@@ -3879,7 +3881,7 @@ export type EmptyStateProps = {
             <pre><code>## Props
 
 ```
-export type FormFieldProps = {
+export interface FormFieldProps {
   label: string;
   for: string;
   /** Spans both columns of the enclosing 2-column form grid. */
@@ -4023,7 +4025,9 @@ export type FormFieldProps = {
             <pre><code>## Props
 
 ```
-export type IconActionButtonProps = {
+export interface IconActionButtonProps extends
+  DOMAttributes, HTMLAttributes, AriaAttributes, HTMLButtonAttributes // node_modules/svelte/elements.d.ts (436 props)
+{
   onclick: (e: MouseEvent) =&gt; void;
   type?: &quot;button&quot; | &quot;submit&quot; = &quot;button&quot;;
   disabled?: boolean = false;
@@ -4039,7 +4043,7 @@ export type IconActionButtonProps = {
   icon: Snippet&lt;[]&gt;;
   class?: string = &quot;&quot;;
   buttonEl?: HTMLButtonElement | null; // bind:buttonEl={...}
-} &amp; Omit&lt;HTMLButtonAttributes, &quot;class&quot; | &quot;children&quot; | &quot;type&quot; | &quot;title&quot; | &quot;aria-expanded&quot; | &quot;aria-haspopup&quot; | &quot;aria-label&quot; | &quot;aria-pressed&quot; | &quot;onclick&quot;&gt;
+}
 ```</code></pre>
           </div>
         </div>
@@ -4344,7 +4348,7 @@ export type IconActionButtonProps = {
             <pre><code>## Props
 
 ```
-export type InlineMessageProps = {
+export interface InlineMessageProps {
   children: Snippet&lt;[]&gt;;
   /** `compact` is 11px (dense rows); the icon scales with the text. */
   size?: &quot;default&quot; | &quot;compact&quot; = &quot;default&quot;;
@@ -4457,7 +4461,9 @@ export type InlineMessageProps = {
             <pre><code>## Props
 
 ```
-export type InputProps = {
+export interface InputProps extends
+  DOMAttributes, HTMLAttributes, AriaAttributes, HTMLInputAttributes // node_modules/svelte/elements.d.ts (468 props)
+{
   value?: string | number | null = &quot;&quot;; // bind:value={...}
   type?: string = &quot;text&quot;;
   size?: InputSize = &quot;md&quot;;
@@ -4469,10 +4475,7 @@ export type InputProps = {
   trailing?: Snippet&lt;[]&gt;;
   class?: string = &quot;&quot;;
   style?: string;
-} &amp; Omit&lt;
-    HTMLInputAttributes,
-    &quot;value&quot; | &quot;type&quot; | &quot;size&quot; | &quot;class&quot; | &quot;style&quot; | &quot;files&quot;
-  &gt;
+}
 ```</code></pre>
           </div>
         </div>
@@ -4644,7 +4647,7 @@ export type InputProps = {
             <pre><code>## Props
 
 ```
-export type KnobProps = {
+export interface KnobProps {
   min?: number = 0;
   max?: number = 100;
   step?: number = 1;
@@ -4940,7 +4943,7 @@ export type KnobProps = {
             <pre><code>## Props
 
 ```
-export type LibraryBadgeProps = {
+export interface LibraryBadgeProps {
   directory: BadgeSource;
   size?: StatusPillSize = &quot;sm&quot;;
   /** Renders icon-only when `false`. */
@@ -5136,7 +5139,9 @@ export type LibraryBadgeProps = {
             <pre><code>## Props
 
 ```
-export type LinkButtonProps = {
+export interface LinkButtonProps extends
+  DOMAttributes, HTMLAttributes, AriaAttributes, HTMLButtonAttributes // node_modules/svelte/elements.d.ts (441 props)
+{
   onclick: (e: MouseEvent) =&gt; void;
   tone?: LinkButtonTone = &quot;plain&quot;;
   icon?: Snippet&lt;[]&gt;;
@@ -5145,7 +5150,7 @@ export type LinkButtonProps = {
   title?: string;
   class?: string = &quot;&quot;;
   children: Snippet&lt;[]&gt;;
-} &amp; Omit&lt;HTMLButtonAttributes, &quot;class&quot; | &quot;children&quot; | &quot;type&quot; | &quot;onclick&quot;&gt;
+}
 ```</code></pre>
           </div>
         </div>
@@ -5341,7 +5346,7 @@ export type LinkButtonProps = {
             <pre><code>## Props
 
 ```
-export type LoadingSpinnerProps = {
+export interface LoadingSpinnerProps {
   label: string;
   size?: &quot;md&quot; | &quot;sm&quot; = &quot;md&quot;;
 }
@@ -5447,7 +5452,7 @@ export type LoadingSpinnerProps = {
             <pre><code>## Props
 
 ```
-export type ModalProps = {
+export interface ModalProps {
   onClose: () =&gt; void;
   onKeydown?: (e: KeyboardEvent) =&gt; void;
   /** Width preset (`sm`..`xl`, defaults to `md`). */
@@ -5722,7 +5727,7 @@ export type ModalProps = {
             <pre><code>## Props
 
 ```
-export type PinnedSongCardProps = {
+export interface PinnedSongCardProps {
   song: Song;
   widthClass?: string = &quot;w-full&quot;;
   onclick?: (e: MouseEvent) =&gt; void;
@@ -5866,7 +5871,7 @@ export type PinnedSongCardProps = {
             <pre><code>## Props
 
 ```
-export type PinnedSongRowCardProps = {
+export interface PinnedSongRowCardProps {
   song: Song;
   onclick?: (e: MouseEvent) =&gt; void;
   oncontextmenu?: (e: MouseEvent) =&gt; void;
@@ -6167,7 +6172,7 @@ export type PinnedSongRowCardProps = {
             <pre><code>## Props
 
 ```
-export type PlaylistCardProps = {
+export interface PlaylistCardProps {
   playlist: Playlist;
   onclick: () =&gt; void;
   widthClass?: string = &quot;w-full&quot;;
@@ -6404,7 +6409,7 @@ export type PlaylistCardProps = {
             <pre><code>## Props
 
 ```
-export type PlaylistRowCardProps = {
+export interface PlaylistRowCardProps {
   playlist: Playlist;
   onclick: () =&gt; void;
   oncontextmenu?: (e: MouseEvent) =&gt; void;
@@ -6561,7 +6566,7 @@ export type PlaylistRowCardProps = {
             <pre><code>## Props
 
 ```
-export type PopoverProps = {
+export interface PopoverProps {
   /** The control the popover is anchored to; clicks on it don&#39;t count as outside clicks. */
   anchor: HTMLElement;
   /** Preferred side of the anchor. Default: `bottom`. */
@@ -6762,7 +6767,7 @@ export type PopoverProps = {
             <pre><code>## Props
 
 ```
-export type ProgressRingProps = {
+export interface ProgressRingProps {
   fraction: number;
   class?: string = &quot;&quot;;
   backdropClass?: string;
@@ -6915,7 +6920,7 @@ export type ProgressRingProps = {
             <pre><code>## Props
 
 ```
-export type QualityBadgeProps = {
+export interface QualityBadgeProps {
   class?: string = &quot;&quot;;
   /** When true (default), renders a button that opens `AudioPipelinePopover` on click; when false, renders a static `&lt;span&gt;` with a tier tooltip. */
   interactive?: boolean = true;
@@ -7066,7 +7071,7 @@ export type QualityBadgeProps = {
             <pre><code>## Props
 
 ```
-export type RadioGroupProps&lt;T extends string | number | boolean&gt; = {
+export interface RadioGroupProps&lt;T extends string | number | boolean&gt; {
   options: readonly RadioOption&lt;T&gt;[];
   value?: T; // bind:value={...}
   onchange?: (value: T) =&gt; void;
@@ -7241,7 +7246,7 @@ export type RadioGroupProps&lt;T extends string | number | boolean&gt; = {
             <pre><code>## Props
 
 ```
-export type RadioStationCardProps = {
+export interface RadioStationCardProps {
   station: RadioDirectoryStation;
   playing?: boolean = false;
   onPlay: (station: RadioDirectoryStation) =&gt; void;
@@ -7436,7 +7441,7 @@ export type RadioStationCardProps = {
             <pre><code>## Props
 
 ```
-export type RadioStationRowCardProps = {
+export interface RadioStationRowCardProps {
   station: RadioDirectoryStation;
   playing?: boolean = false;
   onPlay: (station: RadioDirectoryStation) =&gt; void;
@@ -7599,7 +7604,7 @@ export type RadioStationRowCardProps = {
             <pre><code>## Props
 
 ```
-export type SegmentedToggleProps&lt;T extends string&gt; = {
+export interface SegmentedToggleProps&lt;T extends string&gt; {
   options: readonly Option&lt;T&gt;[];
   value: T;
   onchange: (value: T) =&gt; void;
@@ -7835,7 +7840,7 @@ export type SegmentedToggleProps&lt;T extends string&gt; = {
             <pre><code>## Props
 
 ```
-export type SelectProps = {
+export interface SelectProps {
   value: string;
   onchange: (e: Event &amp; { currentTarget: HTMLSelectElement; }) =&gt; void;
   id?: string;
@@ -7974,7 +7979,7 @@ export type SelectProps = {
             <pre><code>## Props
 
 ```
-export type SettingsDetailModalProps = {
+export interface SettingsDetailModalProps {
   title: string;
   /** Short tag beside the title, matching the overview card&#39;s badge. */
   badge?: string;
@@ -8166,7 +8171,7 @@ export type SettingsDetailModalProps = {
             <pre><code>## Props
 
 ```
-export type SettingsOverviewCardProps = {
+export interface SettingsOverviewCardProps {
   title: string;
   blurb: string;
   status: SettingsCardStatus;
@@ -8389,7 +8394,7 @@ export type SettingsOverviewCardProps = {
             <pre><code>## Props
 
 ```
-export type SettingsToggleRowProps = {
+export interface SettingsToggleRowProps {
   id?: string;
   label: string;
   hint: string;
@@ -8525,7 +8530,7 @@ export type SettingsToggleRowProps = {
             <pre><code>## Props
 
 ```
-export type SidebarProps = {
+export interface SidebarProps {
   width?: number = 256;
   resizing?: boolean = false;
   reserveDockSpace?: boolean = false;
@@ -8635,7 +8640,7 @@ export type SidebarProps = {
             <pre><code>## Props
 
 ```
-export type SongRatingProps = {
+export interface SongRatingProps {
   /** Current rating: -1 (unrated) or 0.5–5.0 in half-star steps. */
   rating: number;
   onRate?: (rating: number) =&gt; void = function;
@@ -8930,7 +8935,7 @@ export type SongRatingProps = {
             <pre><code>## Props
 
 ```
-export type StarRatingProps = {
+export interface StarRatingProps {
   /** Current rating: -1 (unrated) or 0.5–5.0 in half-star steps. */
   rating: number;
   /** When provided, the stars are interactive; omitted = read-only display. */
@@ -9106,7 +9111,7 @@ export type StarRatingProps = {
             <pre><code>## Props
 
 ```
-export type StatusPillProps = {
+export interface StatusPillProps {
   label?: string;
   size?: StatusPillSize = &quot;sm&quot;;
   muted?: boolean = false;
@@ -9255,7 +9260,7 @@ export type StatusPillProps = {
             <pre><code>## Props
 
 ```
-export type TabsProps&lt;T extends string&gt; = {
+export interface TabsProps&lt;T extends string&gt; {
   options: TabOption[];
   value: T;
   onchange: (value: T) =&gt; void;
@@ -9434,7 +9439,9 @@ export type TabsProps&lt;T extends string&gt; = {
             <pre><code>## Props
 
 ```
-export type TextareaProps = {
+export interface TextareaProps extends
+  DOMAttributes, HTMLAttributes, AriaAttributes, HTMLTextareaAttributes // node_modules/svelte/elements.d.ts (443 props)
+{
   value?: string | null = &quot;&quot;; // bind:value={...}
   size?: InputSize = &quot;md&quot;;
   surface?: InputSurface = &quot;main&quot;;
@@ -9444,7 +9451,7 @@ export type TextareaProps = {
   autofocus?: boolean = false;
   class?: string = &quot;&quot;;
   style?: string;
-} &amp; Omit&lt;HTMLTextareaAttributes, &quot;value&quot; | &quot;class&quot; | &quot;style&quot; | &quot;rows&quot;&gt;
+}
 ```</code></pre>
           </div>
         </div>
@@ -9712,7 +9719,7 @@ export type TextareaProps = {
             <pre><code>## Props
 
 ```
-export type TickedRangeSliderProps = {
+export interface TickedRangeSliderProps {
   id?: string;
   min: number;
   max: number;
@@ -10065,7 +10072,7 @@ export type TickedRangeSliderProps = {
             <pre><code>## Props
 
 ```
-export type ToggleProps = {
+export interface ToggleProps {
   checked: boolean;
   onchange: (checked: boolean) =&gt; void;
   label: string;
@@ -10274,7 +10281,7 @@ export type ToggleProps = {
             <pre><code>## Props
 
 ```
-export type ToggleChipProps = {
+export interface ToggleChipProps {
   pressed: boolean;
   onclick?: (e: MouseEvent) =&gt; void;
   size?: ToggleChipSize = &quot;md&quot;;
@@ -10691,7 +10698,7 @@ export type ToggleChipProps = {
             <pre><code>## Props
 
 ```
-export type ViewModeToggleProps = {
+export interface ViewModeToggleProps {
   mode: CollectionViewMode;
   onchange: (mode: CollectionViewMode) =&gt; void;
   /** Marks the pill as a guided-tour anchor (`data-walkthrough-target`). */

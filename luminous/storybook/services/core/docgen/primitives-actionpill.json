@@ -182,7 +182,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type ActionPillProps = {\n  label: string;\n  badge?: string;\n  meta?: string;\n  icon?: Snippet<[]>;\n  onclick?: () => void;\n  actionTitle?: string;\n  external?: boolean = false;\n  onDismiss?: () => void;\n  dismissTitle?: string = \"Dismiss\";\n  class?: string = \"\";\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface ActionPillProps {\n  label: string;\n  badge?: string;\n  meta?: string;\n  icon?: Snippet<[]>;\n  onclick?: () => void;\n  actionTitle?: string;\n  external?: boolean = false;\n  onDismiss?: () => void;\n  dismissTitle?: string = \"Dismiss\";\n  class?: string = \"\";\n}\n```"
     }
   }
 }

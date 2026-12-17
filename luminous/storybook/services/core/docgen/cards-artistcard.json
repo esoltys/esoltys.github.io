@@ -114,7 +114,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type ArtistCardProps = {\n  artist: ArtistItem;\n  artistAlbums: AlbumItem[];\n  artistSongs?: Song[] = [];\n  fullAlbumCount?: number;\n  onclick?: (e: MouseEvent) => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface ArtistCardProps {\n  artist: ArtistItem;\n  artistAlbums: AlbumItem[];\n  artistSongs?: Song[] = [];\n  fullAlbumCount?: number;\n  onclick?: (e: MouseEvent) => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n}\n```"
     }
   }
 }

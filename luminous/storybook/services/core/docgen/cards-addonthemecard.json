@@ -27,7 +27,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type AddonThemeCardProps = {\n  entry: AddonCatalogEntry;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface AddonThemeCardProps {\n  entry: AddonCatalogEntry;\n}\n```"
     }
   }
 }

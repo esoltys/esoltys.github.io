@@ -106,7 +106,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type CornerFlagProps = {\n  title: string;\n  size?: CornerFlagSize = \"md\";\n  icon: Snippet<[string]>;\n  class?: string = \"\";\n  \"data-testid\"?: string;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface CornerFlagProps {\n  title: string;\n  size?: CornerFlagSize = \"md\";\n  icon: Snippet<[string]>;\n  class?: string = \"\";\n  \"data-testid\"?: string;\n}\n```"
     }
   }
 }

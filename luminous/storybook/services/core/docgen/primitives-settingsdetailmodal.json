@@ -151,7 +151,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type SettingsDetailModalProps = {\n  title: string;\n  /** Short tag beside the title, matching the overview card's badge. */\n  badge?: string;\n  status: SettingsCardStatus;\n  /** Renders only the logo or glyph; the modal draws the 32px tile. */\n  icon: Snippet<[]>;\n  size?: \"lg\" | \"xl\" = \"lg\";\n  headerActions?: Snippet<[]>;\n  onClose: () => void;\n  children: Snippet<[]>;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface SettingsDetailModalProps {\n  title: string;\n  /** Short tag beside the title, matching the overview card's badge. */\n  badge?: string;\n  status: SettingsCardStatus;\n  /** Renders only the logo or glyph; the modal draws the 32px tile. */\n  icon: Snippet<[]>;\n  size?: \"lg\" | \"xl\" = \"lg\";\n  headerActions?: Snippet<[]>;\n  onClose: () => void;\n  children: Snippet<[]>;\n}\n```"
     }
   }
 }

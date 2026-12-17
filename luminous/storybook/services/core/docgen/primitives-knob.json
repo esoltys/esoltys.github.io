@@ -254,7 +254,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type KnobProps = {\n  min?: number = 0;\n  max?: number = 100;\n  step?: number = 1;\n  value?: number = 0; // bind:value={...}\n  label?: string = \"\";\n  format?: (v: number) => string = function;\n  suffix?: string = \"\";\n  size?: number = 60;\n  showValue?: boolean = true;\n  disabled?: boolean = false;\n  class?: string = \"\";\n  onchange?: (value: number) => void;\n  oninput?: (value: number) => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface KnobProps {\n  min?: number = 0;\n  max?: number = 100;\n  step?: number = 1;\n  value?: number = 0; // bind:value={...}\n  label?: string = \"\";\n  format?: (v: number) => string = function;\n  suffix?: string = \"\";\n  size?: number = 60;\n  showValue?: boolean = true;\n  disabled?: boolean = false;\n  class?: string = \"\";\n  onchange?: (value: number) => void;\n  oninput?: (value: number) => void;\n}\n```"
     }
   }
 }

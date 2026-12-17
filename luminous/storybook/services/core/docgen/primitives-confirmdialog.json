@@ -130,7 +130,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type ConfirmDialogProps = {\n  title: string;\n  /** Explanatory message. Newlines (`\\n`) are preserved via `whitespace-pre-line` to format lists and bullet points. */\n  message: string;\n  confirmLabel: string;\n  cancelLabel: string;\n  /**\n   * Marks a destructive or risky choice with a warning icon. False for a\n   * plain yes/no, such as offering an import.\n   */\n  danger?: boolean = true;\n  onConfirm: () => void;\n  onCancel: () => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface ConfirmDialogProps {\n  title: string;\n  /** Explanatory message. Newlines (`\\n`) are preserved via `whitespace-pre-line` to format lists and bullet points. */\n  message: string;\n  confirmLabel: string;\n  cancelLabel: string;\n  /**\n   * Marks a destructive or risky choice with a warning icon. False for a\n   * plain yes/no, such as offering an import.\n   */\n  danger?: boolean = true;\n  onConfirm: () => void;\n  onCancel: () => void;\n}\n```"
     }
   }
 }

@@ -66,7 +66,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type SidebarProps = {\n  width?: number = 256;\n  resizing?: boolean = false;\n  reserveDockSpace?: boolean = false;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface SidebarProps {\n  width?: number = 256;\n  resizing?: boolean = false;\n  reserveDockSpace?: boolean = false;\n}\n```"
     }
   }
 }

@@ -97,7 +97,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type FormFieldProps = {\n  label: string;\n  for: string;\n  /** Spans both columns of the enclosing 2-column form grid. */\n  span2?: boolean = false;\n  /** Brief explanation shown via an info icon next to the label (hover or keyboard focus), and read as the field's description. */\n  tooltip?: string;\n  children: Snippet<[]>;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface FormFieldProps {\n  label: string;\n  for: string;\n  /** Spans both columns of the enclosing 2-column form grid. */\n  span2?: boolean = false;\n  /** Brief explanation shown via an info icon next to the label (hover or keyboard focus), and read as the field's description. */\n  tooltip?: string;\n  children: Snippet<[]>;\n}\n```"
     }
   }
 }

@@ -68,7 +68,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport type DiscoverArtistCardProps = {\n  item: DiscoverRecommendation;\n  /** `\"rows\"` renders the compact row variant instead of a grid card. */\n  mode?: CollectionViewMode = \"cards\";\n  onFeedback: (item: DiscoverRecommendation, kind: DiscoverFeedbackKind | null) => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface DiscoverArtistCardProps {\n  item: DiscoverRecommendation;\n  /** `\"rows\"` renders the compact row variant instead of a grid card. */\n  mode?: CollectionViewMode = \"cards\";\n  onFeedback: (item: DiscoverRecommendation, kind: DiscoverFeedbackKind | null) => void;\n}\n```"
     }
   }
 }
