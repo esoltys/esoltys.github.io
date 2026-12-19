@@ -10,7 +10,7 @@ export default {
   "hero.sub": "Conçu pour celles et ceux qui veulent le confort d'une application de streaming moderne sans renoncer à posséder leur musique.",
   "hero.getStarted": "Pour commencer",
   "hero.moreOptions": "Plus d'options de téléchargement",
-  "hero.caption": "Gratuit et à code source ouvert. Fait au Canada 🍁 Offert en onze langues.",
+  "hero.caption": "Gratuit et à code source ouvert. Fait au Canada 🍁 Offert en onze langues. Luminous est utilisé par des mélomanes dans plus de 100 pays.",
   "hero.imgAlt": "Écran d'accueil de Luminous",
 
 
