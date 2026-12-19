@@ -6,7 +6,7 @@
       "path": "./src/lib/components/PlaylistCard.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
-      "description": "A playlist in a grid, with a stack of its album covers in a frame tinted for its kind (custom, smart, queue and so on). A badge shows when it is linked to a playlist file, and a warning when that file is in conflict.",
+      "description": "A playlist in a grid, with a stack of its album covers in a frame tinted for its kind (custom, smart, queue and so on). The top-left glyph shows a file when it is linked to a playlist file, and a warning when that file is in conflict.",
       "argTypes": {
         "playlist": {
           "name": "playlist",
@@ -76,9 +76,29 @@
             "defaultValue": {},
             "category": "events"
           }
+        },
+        "showMakeActive": {
+          "name": "showMakeActive",
+          "description": "Hosts that are not a browsing surface for playlists (the Home pins) turn the footer off.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            },
+            "category": "properties"
+          }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport interface PlaylistCardProps {\n  playlist: Playlist;\n  onclick: () => void;\n  widthClass?: string = \"w-full\";\n  oncontextmenu?: (e: MouseEvent) => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface PlaylistCardProps {\n  playlist: Playlist;\n  onclick: () => void;\n  widthClass?: string = \"w-full\";\n  oncontextmenu?: (e: MouseEvent) => void;\n  /** Hosts that are not a browsing surface for playlists (the Home pins) turn the footer off. */\n  showMakeActive?: boolean = true;\n}\n```"
     }
   }
 }

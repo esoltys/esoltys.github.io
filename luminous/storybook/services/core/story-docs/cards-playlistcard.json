@@ -200,6 +200,84 @@
             "\n/>"
           ]
         },
+        "cards-playlistcard--radio-playlist": {
+          "id": "cards-playlistcard--radio-playlist",
+          "name": "Radio playlist",
+          "snippet": "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard\n  playlist={{\n  id: 7,\n  name: \"Kootenay Radio\",\n  dynamic_enabled: false,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: false,\n  kind: \"station_list\",\n}}\n  widthClass=\"w-48\"\n  onclick={fn()}\n/>",
+          "template": [
+            "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard",
+            {
+              "kind": "prop",
+              "arg": "playlist",
+              "text": "\n  playlist={{\n  id: 7,\n  name: \"Kootenay Radio\",\n  dynamic_enabled: false,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: false,\n  kind: \"station_list\",\n}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": "\n  widthClass=\"w-48\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "playlist",
+                "widthClass",
+                "onclick"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "cards-playlistcard--smart-radio-playlist": {
+          "id": "cards-playlistcard--smart-radio-playlist",
+          "name": "Smart radio playlist",
+          "snippet": "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard\n  playlist={{\n  id: 7,\n  name: \"Country Music Canada\",\n  dynamic_enabled: true,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: false,\n  kind: \"station_list\",\n}}\n  widthClass=\"w-48\"\n  onclick={fn()}\n/>",
+          "template": [
+            "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard",
+            {
+              "kind": "prop",
+              "arg": "playlist",
+              "text": "\n  playlist={{\n  id: 7,\n  name: \"Country Music Canada\",\n  dynamic_enabled: true,\n  created: 1_767_225_600,\n  updated: 1_767_225_600,\n  track_count: 42,\n  is_queue: false,\n  kind: \"station_list\",\n}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": "\n  widthClass=\"w-48\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "playlist",
+                "widthClass",
+                "onclick"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
         "cards-playlistcard--empty": {
           "id": "cards-playlistcard--empty",
           "name": "Empty",
