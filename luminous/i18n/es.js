@@ -9,9 +9,9 @@ export default {
 
   "hero.title": "Tu hogar personal para la música que ya tienes.",
   "hero.sub": "Pensado para quienes quieren la comodidad de una app de streaming moderna sin renunciar a ser dueños de su música.",
-  "hero.getStarted": "Empieza",
   "hero.moreOptions": "Más opciones de descarga",
   "hero.caption": "Gratis y de código abierto. Hecho en Canadá 🍁 Disponible en once idiomas.",
+  "hero.usage": "Luminous lo usan amantes de la música en más de 100 países.",
   "hero.imgAlt": "Pantalla de inicio de Luminous",
 
 

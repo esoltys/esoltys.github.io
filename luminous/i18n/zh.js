@@ -8,9 +8,9 @@ export default {
 
   "hero.title": "属于你已拥有音乐的个人家园。",
   "hero.sub": "为那些想要现代流媒体应用的便利，又不愿放弃音乐所有权的人而设计。",
-  "hero.getStarted": "开始使用",
   "hero.moreOptions": "更多下载选项",
   "hero.caption": "免费开源。加拿大制造 🍁 支持十一种语言。",
+  "hero.usage": "超过 100 个国家的音乐爱好者都在使用 Luminous。",
   "hero.imgAlt": "Luminous 主页",
 
   "download.release": "最新版本：2026.12.3",
