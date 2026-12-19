@@ -79,6 +79,31 @@
             },
             "\n  />\n</div>"
           ]
+        },
+        "cards-backgroundtaskscard--songs-could-not-be-read": {
+          "id": "cards-backgroundtaskscard--songs-could-not-be-read",
+          "name": "Songs could not be read",
+          "snippet": "<script lang=\"ts\">\n  import BackgroundTasksCard from './BackgroundTasksCard.svelte';\n\n  const noop = () => {};\n</script>\n\n<div class=\"max-w-3xl\">\n  <BackgroundTasksCard\n    tasks={[\n      {\n        id: \"sync-key\",\n        label: \"Background sync key hashing\",\n        remaining: 0,\n        total: 4156,\n        unreadable: 11,\n        linkLabel: \"Scanning settings\",\n        onNavigate: noop,\n      },\n    ]}\n  />\n</div>",
+          "template": [
+            "<script lang=\"ts\">\n  import BackgroundTasksCard from './BackgroundTasksCard.svelte';\n\n  const noop = () => {};\n</script>\n\n<div class=\"max-w-3xl\">\n  <BackgroundTasksCard",
+            {
+              "kind": "prop",
+              "arg": "tasks",
+              "text": "\n    tasks={[\n      {\n        id: \"sync-key\",\n        label: \"Background sync key hashing\",\n        remaining: 0,\n        total: 4156,\n        unreadable: 11,\n        linkLabel: \"Scanning settings\",\n        onNavigate: noop,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "tasks"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
         }
       }
     }

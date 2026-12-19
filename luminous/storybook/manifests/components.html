@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">61 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">61/61 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/61 without API description</a><span class="filter-pill ok" aria-disabled="true">230 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">45/230 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">61 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">61/61 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/61 without API description</a><span class="filter-pill ok" aria-disabled="true">231 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">45/231 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -2063,7 +2063,7 @@ export interface AutoPlaylistRowCardProps {
       <div class="badges">
         <label for="c-9-cards-backgroundtaskscard-props" class="badge ok as-toggle">API description</label>
         <label for="c-9-cards-backgroundtaskscard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-9-cards-backgroundtaskscard-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-9-cards-backgroundtaskscard-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -2214,6 +2214,36 @@ export interface BackgroundTasksCardProps {
         label: &quot;Background sync key hashing&quot;,
         remaining: 1,
         total: 4382,
+        linkLabel: &quot;Scanning settings&quot;,
+        onNavigate: noop,
+      },
+    ]}
+  /&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Songs could not be read</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import BackgroundTasksCard from &#39;./BackgroundTasksCard.svelte&#39;;
+
+  const noop = () =&gt; {};
+&lt;/script&gt;
+
+&lt;div class=&quot;max-w-3xl&quot;&gt;
+  &lt;BackgroundTasksCard
+    tasks={[
+      {
+        id: &quot;sync-key&quot;,
+        label: &quot;Background sync key hashing&quot;,
+        remaining: 0,
+        total: 4156,
+        unreadable: 11,
         linkLabel: &quot;Scanning settings&quot;,
         onNavigate: noop,
       },
