@@ -11,7 +11,8 @@ export default {
   "hero.sub": "Gemacht für alle, die den Komfort einer modernen Streaming-App wollen, ohne ihre Musik aus der Hand zu geben.",
   "hero.getStarted": "Loslegen",
   "hero.moreOptions": "Weitere Download-Optionen",
-  "hero.caption": "Kostenlos und Open Source. Made in Canada 🍁 In elf Sprachen verfügbar. Luminous wird von Musikliebhabern in mehr als 100 Ländern genutzt.",
+  "hero.caption": "Kostenlos und Open Source. Made in Canada 🍁 In elf Sprachen verfügbar.",
+  "hero.usage": "Luminous wird von Musikliebhabern in mehr als 100 Ländern genutzt.",
   "hero.imgAlt": "Startseite von Luminous",
 
 
