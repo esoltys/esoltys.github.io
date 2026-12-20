@@ -656,6 +656,17 @@
         "$ref": "../services/core/story-docs/cards-settingsoverviewcard.json#/components/cards-settingsoverviewcard"
       }
     },
+    "modals-onedrivesyncwalkthroughmodal": {
+      "id": "modals-onedrivesyncwalkthroughmodal",
+      "name": "OneDriveSyncWalkthroughModal",
+      "description": "Three-step setup walkthrough shown after enabling OneDrive library sync on a PC\n  when the app folder already holds another PC's data (#2971):\n  1. What was found and applied straight away (playlists, stations, pins, settings).\n  2. Local folder suggestions and remote servers needing passwords.\n  3. Explanation of background matching, live hashing progress, and waiting song count.",
+      "docgen": {
+        "$ref": "../services/core/docgen/modals-onedrivesyncwalkthroughmodal.json#/components/modals-onedrivesyncwalkthroughmodal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/modals-onedrivesyncwalkthroughmodal.json#/components/modals-onedrivesyncwalkthroughmodal"
+      }
+    },
     "settings-settingstogglerow": {
       "id": "settings-settingstogglerow",
       "name": "SettingsToggleRow",
