@@ -8,46 +8,46 @@
         "primitives-checkbox--unchecked": {
           "id": "primitives-checkbox--unchecked",
           "name": "Unchecked",
-          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      {...props}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange?.(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
           "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      {...props}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange?.(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-checkbox--checked": {
           "id": "primitives-checkbox--checked",
           "name": "Checked",
-          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      {...props}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange?.(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
           "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      {...props}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange?.(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-checkbox--indeterminate": {
           "id": "primitives-checkbox--indeterminate",
           "name": "Indeterminate",
-          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      {...props}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange?.(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
           "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      {...props}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange?.(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-checkbox--with-description": {
           "id": "primitives-checkbox--with-description",
           "name": "With description",
-          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      {...props}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange?.(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
           "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      {...props}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange?.(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         },
         "primitives-checkbox--disabled": {
           "id": "primitives-checkbox--disabled",
           "name": "Disabled",
-          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      {...props}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange?.(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
           "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
           "template": [
-            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      checked={props.checked}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange(v);\n      }}\n      label={props.label}\n      description={props.description}\n      disabled={props.disabled}\n      indeterminate={props.indeterminate}\n    />\n  {/snippet}\n</ControlledStory>"
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Checkbox from './Checkbox.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Checkbox\n      {...props}\n      onchange={(v) => {\n        set({ checked: v });\n        props.onchange?.(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
           ]
         }
       }

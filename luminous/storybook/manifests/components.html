@@ -2657,15 +2657,11 @@ export interface CheckboxProps {
 &lt;ControlledStory {args} {context}&gt;
   {#snippet children(props, set)}
     &lt;Checkbox
-      checked={props.checked}
+      {...props}
       onchange={(v) =&gt; {
         set({ checked: v });
-        props.onchange(v);
+        props.onchange?.(v);
       }}
-      label={props.label}
-      description={props.description}
-      disabled={props.disabled}
-      indeterminate={props.indeterminate}
     /&gt;
   {/snippet}
 &lt;/ControlledStory&gt;</code></pre>
@@ -2686,15 +2682,11 @@ export interface CheckboxProps {
 &lt;ControlledStory {args} {context}&gt;
   {#snippet children(props, set)}
     &lt;Checkbox
-      checked={props.checked}
+      {...props}
       onchange={(v) =&gt; {
         set({ checked: v });
-        props.onchange(v);
+        props.onchange?.(v);
       }}
-      label={props.label}
-      description={props.description}
-      disabled={props.disabled}
-      indeterminate={props.indeterminate}
     /&gt;
   {/snippet}
 &lt;/ControlledStory&gt;</code></pre>
@@ -2715,15 +2707,11 @@ export interface CheckboxProps {
 &lt;ControlledStory {args} {context}&gt;
   {#snippet children(props, set)}
     &lt;Checkbox
-      checked={props.checked}
+      {...props}
       onchange={(v) =&gt; {
         set({ checked: v });
-        props.onchange(v);
+        props.onchange?.(v);
       }}
-      label={props.label}
-      description={props.description}
-      disabled={props.disabled}
-      indeterminate={props.indeterminate}
     /&gt;
   {/snippet}
 &lt;/ControlledStory&gt;</code></pre>
@@ -2744,15 +2732,11 @@ export interface CheckboxProps {
 &lt;ControlledStory {args} {context}&gt;
   {#snippet children(props, set)}
     &lt;Checkbox
-      checked={props.checked}
+      {...props}
       onchange={(v) =&gt; {
         set({ checked: v });
-        props.onchange(v);
+        props.onchange?.(v);
       }}
-      label={props.label}
-      description={props.description}
-      disabled={props.disabled}
-      indeterminate={props.indeterminate}
     /&gt;
   {/snippet}
 &lt;/ControlledStory&gt;</code></pre>
@@ -2773,15 +2757,11 @@ export interface CheckboxProps {
 &lt;ControlledStory {args} {context}&gt;
   {#snippet children(props, set)}
     &lt;Checkbox
-      checked={props.checked}
+      {...props}
       onchange={(v) =&gt; {
         set({ checked: v });
-        props.onchange(v);
+        props.onchange?.(v);
       }}
-      label={props.label}
-      description={props.description}
-      disabled={props.disabled}
-      indeterminate={props.indeterminate}
     /&gt;
   {/snippet}
 &lt;/ControlledStory&gt;</code></pre>
@@ -7432,15 +7412,11 @@ export interface RadioGroupProps&lt;T extends string | number | boolean&gt; {
 &lt;ControlledStory {args} {context}&gt;
   {#snippet children(props, set)}
     &lt;RadioGroup
-      options={props.options}
-      value={props.value}
+      {...props}
       onchange={(v) =&gt; {
         set({ value: v });
-        props.onchange(v);
+        props.onchange?.(v);
       }}
-      ariaLabel={props.ariaLabel}
-      variant={props.variant}
-      disabled={props.disabled}
     /&gt;
   {/snippet}
 &lt;/ControlledStory&gt;</code></pre>
@@ -7461,15 +7437,11 @@ export interface RadioGroupProps&lt;T extends string | number | boolean&gt; {
 &lt;ControlledStory {args} {context}&gt;
   {#snippet children(props, set)}
     &lt;RadioGroup
-      options={props.options}
-      value={props.value}
+      {...props}
       onchange={(v) =&gt; {
         set({ value: v });
-        props.onchange(v);
+        props.onchange?.(v);
       }}
-      ariaLabel={props.ariaLabel}
-      variant={props.variant}
-      disabled={props.disabled}
     /&gt;
   {/snippet}
 &lt;/ControlledStory&gt;</code></pre>
@@ -7490,15 +7462,11 @@ export interface RadioGroupProps&lt;T extends string | number | boolean&gt; {
 &lt;ControlledStory {args} {context}&gt;
   {#snippet children(props, set)}
     &lt;RadioGroup
-      options={props.options}
-      value={props.value}
+      {...props}
       onchange={(v) =&gt; {
         set({ value: v });
-        props.onchange(v);
+        props.onchange?.(v);
       }}
-      ariaLabel={props.ariaLabel}
-      variant={props.variant}
-      disabled={props.disabled}
     /&gt;
   {/snippet}
 &lt;/ControlledStory&gt;</code></pre>
@@ -10649,7 +10617,7 @@ export interface ToggleChipProps {
               </div>
               
               
-              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script&gt;
   import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import ToggleChip from &#39;./ToggleChip.svelte&#39;;
 &lt;/script&gt;
@@ -10657,12 +10625,12 @@ export interface ToggleChipProps {
 &lt;ControlledStory {args} {context}&gt;
   {#snippet children(props, set)}
     &lt;ToggleChip
-      pressed={Boolean(props.pressed)}
-      size={(props.size as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
-      disabled={Boolean(props.disabled)}
+      pressed={props.pressed}
+      size={props.size}
+      disabled={props.disabled}
       onclick={(e) =&gt; {
         set({ pressed: !props.pressed });
-        (props.onclick as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
+        props.onclick?.(e);
       }}
     &gt;
       Ignored (4)
@@ -10678,7 +10646,7 @@ export interface ToggleChipProps {
               </div>
               
               
-              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script&gt;
   import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import ToggleChip from &#39;./ToggleChip.svelte&#39;;
 &lt;/script&gt;
@@ -10686,12 +10654,12 @@ export interface ToggleChipProps {
 &lt;ControlledStory {args} {context}&gt;
   {#snippet children(props, set)}
     &lt;ToggleChip
-      pressed={Boolean(props.pressed)}
-      size={(props.size as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
-      disabled={Boolean(props.disabled)}
+      pressed={props.pressed}
+      size={props.size}
+      disabled={props.disabled}
       onclick={(e) =&gt; {
         set({ pressed: !props.pressed });
-        (props.onclick as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
+        props.onclick?.(e);
       }}
     &gt;
       Ignored (4)
@@ -10707,7 +10675,7 @@ export interface ToggleChipProps {
               </div>
               
               
-              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script&gt;
   import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import ToggleChip from &#39;./ToggleChip.svelte&#39;;
 &lt;/script&gt;
@@ -10715,12 +10683,12 @@ export interface ToggleChipProps {
 &lt;ControlledStory {args} {context}&gt;
   {#snippet children(props, set)}
     &lt;ToggleChip
-      pressed={Boolean(props.pressed)}
-      size={(props.size as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
-      disabled={Boolean(props.disabled)}
+      pressed={props.pressed}
+      size={props.size}
+      disabled={props.disabled}
       onclick={(e) =&gt; {
         set({ pressed: !props.pressed });
-        (props.onclick as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
+        props.onclick?.(e);
       }}
     &gt;
       Ignored (4)
@@ -10736,7 +10704,7 @@ export interface ToggleChipProps {
               </div>
               
               
-              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script&gt;
   import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import ToggleChip from &#39;./ToggleChip.svelte&#39;;
 &lt;/script&gt;
@@ -10744,12 +10712,12 @@ export interface ToggleChipProps {
 &lt;ControlledStory {args} {context}&gt;
   {#snippet children(props, set)}
     &lt;ToggleChip
-      pressed={Boolean(props.pressed)}
-      size={(props.size as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
-      disabled={Boolean(props.disabled)}
+      pressed={props.pressed}
+      size={props.size}
+      disabled={props.disabled}
       onclick={(e) =&gt; {
         set({ pressed: !props.pressed });
-        (props.onclick as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
+        props.onclick?.(e);
       }}
     &gt;
       Ignored (4)
@@ -10765,7 +10733,7 @@ export interface ToggleChipProps {
               </div>
               
               
-              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script&gt;
   import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
   import ToggleChip from &#39;./ToggleChip.svelte&#39;;
 &lt;/script&gt;
@@ -10773,12 +10741,12 @@ export interface ToggleChipProps {
 &lt;ControlledStory {args} {context}&gt;
   {#snippet children(props, set)}
     &lt;ToggleChip
-      pressed={Boolean(props.pressed)}
-      size={(props.size as &quot;sm&quot; | &quot;md&quot;) ?? &quot;md&quot;}
-      disabled={Boolean(props.disabled)}
+      pressed={props.pressed}
+      size={props.size}
+      disabled={props.disabled}
       onclick={(e) =&gt; {
         set({ pressed: !props.pressed });
-        (props.onclick as ((e: MouseEvent) =&gt; void) | undefined)?.(e);
+        props.onclick?.(e);
       }}
     &gt;
       Ignored (4)
@@ -10794,7 +10762,7 @@ export interface ToggleChipProps {
               </div>
               
               
-              <pre><code>&lt;script module lang=&quot;ts&quot;&gt;
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
   import ToggleChipGroup from &#39;./ToggleChipGroup.svelte&#39;;
 
   const groupOptions = [
@@ -10804,9 +10772,6 @@ export interface ToggleChipProps {
     { value: &quot;low&quot;, label: &quot;Low (3)&quot; },
   ] as const;
   type Severity = (typeof groupOptions)[number][&quot;value&quot;];
-&lt;/script&gt;
-
-&lt;script lang=&quot;ts&quot;&gt;
   let groupValue = $state&lt;Severity&gt;(&quot;all&quot;);
 &lt;/script&gt;
 
