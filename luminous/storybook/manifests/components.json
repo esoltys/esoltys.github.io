@@ -472,7 +472,7 @@
     "primitives-viewmodetoggle": {
       "id": "primitives-viewmodetoggle",
       "name": "ViewModeToggle",
-      "description": "Cards / rows view-mode toggle shared by every collection view that offers both layouts.\n  Thin domain wrapper around `SegmentedToggle` for `CollectionViewMode` and localized labels.",
+      "description": "Cards / compact cards / rows view-mode toggle shared by every collection view that offers all\n  three layouts. Thin domain wrapper around `SegmentedToggle` for `CollectionViewMode` and\n  localized labels.",
       "docgen": {
         "$ref": "../services/core/docgen/primitives-viewmodetoggle.json#/components/primitives-viewmodetoggle"
       },

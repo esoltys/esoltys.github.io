@@ -96,9 +96,29 @@
             },
             "category": "properties"
           }
+        },
+        "compact": {
+          "name": "compact",
+          "description": "Renders a denser tile with no corner glyph overlay and only the playlist title.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport interface PlaylistCardProps {\n  playlist: Playlist;\n  onclick: () => void;\n  widthClass?: string = \"w-full\";\n  oncontextmenu?: (e: MouseEvent) => void;\n  /** Hosts that are not a browsing surface for playlists (the Home pins) turn the footer off. */\n  showMakeActive?: boolean = true;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface PlaylistCardProps {\n  playlist: Playlist;\n  onclick: () => void;\n  widthClass?: string = \"w-full\";\n  oncontextmenu?: (e: MouseEvent) => void;\n  /** Hosts that are not a browsing surface for playlists (the Home pins) turn the footer off. */\n  showMakeActive?: boolean = true;\n  /** Renders a denser tile with no corner glyph overlay and only the playlist title. */\n  compact?: boolean = false;\n}\n```"
     }
   }
 }

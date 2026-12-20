@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">61 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">61/61 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/61 without API description</a><span class="filter-pill ok" aria-disabled="true">231 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">45/231 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">61 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">61/61 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/61 without API description</a><span class="filter-pill ok" aria-disabled="true">232 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">46/232 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -955,6 +955,8 @@ export interface AlbumCardProps {
   covers?: CoverStackItem[];
   widthClass?: string = &quot;w-full&quot;;
   showArtist?: boolean = true;
+  /** Renders a denser tile with no artwork overlays and only the album title. */
+  compact?: boolean = false;
   onclick?: (e: MouseEvent) =&gt; void;
   ondblclick?: (e: MouseEvent) =&gt; void;
   oncontextmenu?: (e: MouseEvent) =&gt; void;
@@ -1502,6 +1504,8 @@ export interface ArtistCardProps {
   artistAlbums: AlbumItem[];
   artistSongs?: Song[] = [];
   fullAlbumCount?: number;
+  /** Renders a denser tile showing only the artist name below the portrait. */
+  compact?: boolean = false;
   onclick?: (e: MouseEvent) =&gt; void;
   oncontextmenu?: (e: MouseEvent) =&gt; void;
 }
@@ -1790,6 +1794,8 @@ export interface AutoPlaylistCardProps {
   onclick: () =&gt; void;
   oncontextmenu?: (e: MouseEvent) =&gt; void;
   widthClass?: string = &quot;w-full&quot;;
+  /** Renders a denser tile with no corner glyph overlay and only the playlist title. */
+  compact?: boolean = false;
 }
 ```</code></pre>
           </div>
@@ -5642,6 +5648,8 @@ export interface ModalProps {
 export interface PinnedSongCardProps {
   song: Song;
   widthClass?: string = &quot;w-full&quot;;
+  /** Renders a denser tile showing only the song title below the cover. */
+  compact?: boolean = false;
   onclick?: (e: MouseEvent) =&gt; void;
   oncontextmenu?: (e: MouseEvent) =&gt; void;
 }
@@ -6091,6 +6099,8 @@ export interface PlaylistCardProps {
   oncontextmenu?: (e: MouseEvent) =&gt; void;
   /** Hosts that are not a browsing surface for playlists (the Home pins) turn the footer off. */
   showMakeActive?: boolean = true;
+  /** Renders a denser tile with no corner glyph overlay and only the playlist title. */
+  compact?: boolean = false;
 }
 ```</code></pre>
           </div>
@@ -7219,6 +7229,8 @@ export interface RadioGroupProps&lt;T extends string | number | boolean&gt; {
 export interface RadioStationCardProps {
   station: RadioDirectoryStation;
   playing?: boolean = false;
+  /** Renders a denser tile showing only the station name below the cover. */
+  compact?: boolean = false;
   onPlay: (station: RadioDirectoryStation) =&gt; void;
 }
 ```</code></pre>
@@ -10628,15 +10640,16 @@ export interface ToggleChipProps {
       <div class="badges">
         <label for="c-59-primitives-viewmodetoggle-props" class="badge ok as-toggle">API description</label>
         <label for="c-59-primitives-viewmodetoggle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-59-primitives-viewmodetoggle-stories" class="badge ok as-toggle">2 stories · 2 incomplete</label>
+        <label for="c-59-primitives-viewmodetoggle-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
         
         
       </div>
     </div>
     <div class="meta" title="./src/lib/components/ViewModeToggle.stories.svelte">primitives-viewmodetoggle · ./src/lib/components/ViewModeToggle.stories.svelte</div>
     
-    <div class="hint">Cards / rows view-mode toggle shared by every collection view that offers both layouts.
-  Thin domain wrapper around `SegmentedToggle` for `CollectionViewMode` and localized labels.</div>
+    <div class="hint">Cards / compact cards / rows view-mode toggle shared by every collection view that offers all
+  three layouts. Thin domain wrapper around `SegmentedToggle` for `CollectionViewMode` and
+  localized labels.</div>
     
   </div>
 
@@ -10688,6 +10701,31 @@ export interface ViewModeToggleProps {
             <div class="note ok">
               <div class="row">
                 <span class="ex-name">Cards</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
+  import ViewModeToggle from &#39;./ViewModeToggle.svelte&#39;;
+&lt;/script&gt;
+
+&lt;ControlledStory {args} {context}&gt;
+  {#snippet children(props, set)}
+    &lt;ViewModeToggle
+      {...props}
+      onchange={(mode) =&gt; {
+        set({ mode });
+        props.onchange(mode);
+      }}
+    /&gt;
+  {/snippet}
+&lt;/ControlledStory&gt;</code></pre>
+              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Compact</span>
                 <span class="badge info">incomplete example</span>
               </div>
               

@@ -6,25 +6,27 @@
       "path": "./src/lib/components/ViewModeToggle.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
-      "description": "Cards / rows view-mode toggle shared by every collection view that offers both layouts.\n  Thin domain wrapper around `SegmentedToggle` for `CollectionViewMode` and localized labels.",
+      "description": "Cards / compact cards / rows view-mode toggle shared by every collection view that offers all\n  three layouts. Thin domain wrapper around `SegmentedToggle` for `CollectionViewMode` and\n  localized labels.",
       "argTypes": {
         "mode": {
           "name": "mode",
           "type": {
             "name": "enum",
             "value": [
+              "compact",
               "rows",
               "cards"
             ],
             "required": true
           },
           "options": [
+            "compact",
             "rows",
             "cards"
           ],
           "table": {
             "type": {
-              "summary": "\"rows\" | \"cards\""
+              "summary": "\"compact\" | \"rows\" | \"cards\""
             },
             "defaultValue": {},
             "category": "properties"

@@ -45,6 +45,26 @@
             "category": "properties"
           }
         },
+        "compact": {
+          "name": "compact",
+          "description": "Renders a denser tile showing only the station name below the cover.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
         "onPlay": {
           "name": "onPlay",
           "type": {
@@ -62,7 +82,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport interface RadioStationCardProps {\n  station: RadioDirectoryStation;\n  playing?: boolean = false;\n  onPlay: (station: RadioDirectoryStation) => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface RadioStationCardProps {\n  station: RadioDirectoryStation;\n  playing?: boolean = false;\n  /** Renders a denser tile showing only the station name below the cover. */\n  compact?: boolean = false;\n  onPlay: (station: RadioDirectoryStation) => void;\n}\n```"
     }
   }
 }
