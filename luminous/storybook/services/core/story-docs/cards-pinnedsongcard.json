@@ -44,6 +44,52 @@
             " />"
           ]
         },
+        "cards-pinnedsongcard--compact": {
+          "id": "cards-pinnedsongcard--compact",
+          "name": "Compact",
+          "snippet": "<script>\n  import PinnedSongCard from './PinnedSongCard.svelte';\n  import { sampleSong as song } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<PinnedSongCard song={song} widthClass=\"w-32\" onclick={fn()} compact />",
+          "template": [
+            "<script>\n  import PinnedSongCard from './PinnedSongCard.svelte';\n  import { sampleSong as song } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<PinnedSongCard",
+            {
+              "kind": "prop",
+              "arg": "song",
+              "text": " song={song}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": " widthClass=\"w-32\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "compact",
+              "text": " compact",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "song",
+                "widthClass",
+                "onclick",
+                "compact"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
         "cards-pinnedsongcard--long-title": {
           "id": "cards-pinnedsongcard--long-title",
           "name": "Long title",

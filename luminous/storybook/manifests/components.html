@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">61 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">61/61 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/61 without API description</a><span class="filter-pill ok" aria-disabled="true">232 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">46/232 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">61 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">61/61 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/61 without API description</a><span class="filter-pill ok" aria-disabled="true">239 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">46/239 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -911,7 +911,7 @@ export interface AddonThemeCardProps {
       <div class="badges">
         <label for="c-2-cards-albumcard-props" class="badge ok as-toggle">API description</label>
         <label for="c-2-cards-albumcard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-2-cards-albumcard-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-2-cards-albumcard-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
@@ -986,6 +986,22 @@ export interface AlbumCardProps {
 &lt;/script&gt;
 
 &lt;AlbumCard album={album} showArtist widthClass=&quot;w-48&quot; onclick={fn()} /&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Compact</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import AlbumCard from &#39;./AlbumCard.svelte&#39;;
+  import { sampleAlbum as album } from &#39;../testing/storyData&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;AlbumCard album={album} showArtist widthClass=&quot;w-32&quot; onclick={fn()} compact /&gt;</code></pre>
               
             </div>
             <div class="note ok">
@@ -1460,7 +1476,7 @@ export interface AppShellProps {
       <div class="badges">
         <label for="c-5-cards-artistcard-props" class="badge ok as-toggle">API description</label>
         <label for="c-5-cards-artistcard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-5-cards-artistcard-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-5-cards-artistcard-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -1533,8 +1549,31 @@ export interface ArtistCardProps {
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;div class=&quot;w-48&quot;&gt;
+&lt;div class={undefined ? &quot;w-32&quot; : &quot;w-48&quot;}&gt;
   &lt;ArtistCard artist={artist} artistAlbums={artistAlbums} onclick={fn()} /&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Compact</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import ArtistCard from &#39;./ArtistCard.svelte&#39;;
+  import { sampleArtist as artist, sampleArtistAlbums as artistAlbums } from &#39;../testing/storyData&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;div class={true ? &quot;w-32&quot; : &quot;w-48&quot;}&gt;
+  &lt;ArtistCard
+    artist={artist}
+    artistAlbums={artistAlbums}
+    onclick={fn()}
+    compact
+  /&gt;
 &lt;/div&gt;</code></pre>
               
             </div>
@@ -1550,7 +1589,7 @@ export interface ArtistCardProps {
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;div class=&quot;w-48&quot;&gt;
+&lt;div class={undefined ? &quot;w-32&quot; : &quot;w-48&quot;}&gt;
   &lt;ArtistCard
     artist={{
   name: &quot;Godspeed You! Black Emperor&quot;,
@@ -1742,7 +1781,7 @@ export interface ArtistRowCardProps {
       <div class="badges">
         <label for="c-7-cards-autoplaylistcard-props" class="badge ok as-toggle">API description</label>
         <label for="c-7-cards-autoplaylistcard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-7-cards-autoplaylistcard-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-7-cards-autoplaylistcard-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -1826,6 +1865,28 @@ export interface AutoPlaylistCardProps {
   trackCount={128}
   widthClass=&quot;w-48&quot;
   onclick={fn()}
+/&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Compact</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import AutoPlaylistCard from &#39;./AutoPlaylistCard.svelte&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;AutoPlaylistCard
+  label=&quot;Favourites&quot;
+  kind=&quot;favourites&quot;
+  trackCount={128}
+  widthClass=&quot;w-32&quot;
+  onclick={fn()}
+  compact
 /&gt;</code></pre>
               
             </div>
@@ -3388,7 +3449,7 @@ export interface CornerFlagProps {
       <div class="badges">
         <label for="c-16-cards-discoverartistcard-props" class="badge ok as-toggle">API description</label>
         <label for="c-16-cards-discoverartistcard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-16-cards-discoverartistcard-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-16-cards-discoverartistcard-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -3457,7 +3518,7 @@ export interface DiscoverArtistCardProps {
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;div class={&quot;cards&quot; === &quot;rows&quot; ? &quot;w-[32rem]&quot; : &quot;w-56&quot;}&gt;
+&lt;div class={&quot;cards&quot; === &quot;rows&quot; ? &quot;w-[32rem]&quot; : &quot;cards&quot; === &quot;compact&quot; ? &quot;w-48&quot; : &quot;w-56&quot;}&gt;
   &lt;DiscoverArtistCard
     item={{
     artist_key: &quot;tycho&quot;,
@@ -3480,6 +3541,39 @@ export interface DiscoverArtistCardProps {
             </div>
             <div class="note ok">
               <div class="row">
+                <span class="ex-name">Compact</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import DiscoverArtistCard from &#39;./DiscoverArtistCard.svelte&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;div class={&quot;compact&quot; === &quot;rows&quot; ? &quot;w-[32rem]&quot; : &quot;compact&quot; === &quot;compact&quot; ? &quot;w-48&quot; : &quot;w-56&quot;}&gt;
+  &lt;DiscoverArtistCard
+    item={{
+    artist_key: &quot;tycho&quot;,
+    artist_name: &quot;Tycho&quot;,
+    musicbrainz_artist_id: &quot;00000000-0000-4000-8000-0000000000a1&quot;,
+    score: 0.82,
+    reasons: [
+      { artist_name: &quot;Boards of Canada&quot;, weight: 0.6 },
+      { artist_name: &quot;Bonobo&quot;, weight: 0.3 },
+    ],
+    matched_tags: [&quot;ambient&quot;, &quot;downtempo&quot;, &quot;electronic&quot;],
+    feedback: null,
+    first_seen_at: 1_767_225_600,
+  }}
+    mode=&quot;compact&quot;
+    onFeedback={fn()}
+  /&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
                 <span class="ex-name">Liked</span>
                 <span class="badge ok">story ok</span>
               </div>
@@ -3490,7 +3584,7 @@ export interface DiscoverArtistCardProps {
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;div class={&quot;cards&quot; === &quot;rows&quot; ? &quot;w-[32rem]&quot; : &quot;w-56&quot;}&gt;
+&lt;div class={&quot;cards&quot; === &quot;rows&quot; ? &quot;w-[32rem]&quot; : &quot;cards&quot; === &quot;compact&quot; ? &quot;w-48&quot; : &quot;w-56&quot;}&gt;
   &lt;DiscoverArtistCard
     item={{
   artist_key: &quot;tycho&quot;,
@@ -3523,7 +3617,7 @@ export interface DiscoverArtistCardProps {
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;div class={&quot;rows&quot; === &quot;rows&quot; ? &quot;w-[32rem]&quot; : &quot;w-56&quot;}&gt;
+&lt;div class={&quot;rows&quot; === &quot;rows&quot; ? &quot;w-[32rem]&quot; : &quot;rows&quot; === &quot;compact&quot; ? &quot;w-48&quot; : &quot;w-56&quot;}&gt;
   &lt;DiscoverArtistCard
     item={{
     artist_key: &quot;tycho&quot;,
@@ -5605,7 +5699,7 @@ export interface ModalProps {
       <div class="badges">
         <label for="c-30-cards-pinnedsongcard-props" class="badge ok as-toggle">API description</label>
         <label for="c-30-cards-pinnedsongcard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-30-cards-pinnedsongcard-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-30-cards-pinnedsongcard-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -5678,6 +5772,22 @@ export interface PinnedSongCardProps {
 &lt;/script&gt;
 
 &lt;PinnedSongCard song={song} widthClass=&quot;w-48&quot; onclick={fn()} /&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Compact</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import PinnedSongCard from &#39;./PinnedSongCard.svelte&#39;;
+  import { sampleSong as song } from &#39;../testing/storyData&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;PinnedSongCard song={song} widthClass=&quot;w-32&quot; onclick={fn()} compact /&gt;</code></pre>
               
             </div>
             <div class="note ok">
@@ -6053,7 +6163,7 @@ export interface PinnedSongRowCardProps {
       <div class="badges">
         <label for="c-33-cards-playlistcard-props" class="badge ok as-toggle">API description</label>
         <label for="c-33-cards-playlistcard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-33-cards-playlistcard-stories" class="badge ok as-toggle">8 stories</label>
+        <label for="c-33-cards-playlistcard-stories" class="badge ok as-toggle">9 stories</label>
         
         
       </div>
@@ -6127,6 +6237,22 @@ export interface PlaylistCardProps {
 &lt;/script&gt;
 
 &lt;PlaylistCard playlist={playlist} widthClass=&quot;w-48&quot; onclick={fn()} /&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Compact</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import PlaylistCard from &#39;./PlaylistCard.svelte&#39;;
+  import { samplePlaylist as playlist } from &#39;../testing/storyData&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;PlaylistCard playlist={playlist} widthClass=&quot;w-32&quot; onclick={fn()} compact /&gt;</code></pre>
               
             </div>
             <div class="note ok">
@@ -7187,7 +7313,7 @@ export interface RadioGroupProps&lt;T extends string | number | boolean&gt; {
       <div class="badges">
         <label for="c-39-cards-radiostationcard-props" class="badge ok as-toggle">API description</label>
         <label for="c-39-cards-radiostationcard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-39-cards-radiostationcard-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-39-cards-radiostationcard-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -7257,8 +7383,26 @@ export interface RadioStationCardProps {
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;div class=&quot;w-48&quot;&gt;
+&lt;div class={undefined ? &quot;w-32&quot; : &quot;w-48&quot;}&gt;
   &lt;RadioStationCard station={station} playing={false} onPlay={fn()} /&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Compact</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import RadioStationCard from &#39;./RadioStationCard.svelte&#39;;
+  import { sampleStation as station } from &#39;../../testing/storyData&#39;;
+  import { fn } from &#39;storybook/test&#39;;
+&lt;/script&gt;
+
+&lt;div class={true ? &quot;w-32&quot; : &quot;w-48&quot;}&gt;
+  &lt;RadioStationCard station={station} playing={false} onPlay={fn()} compact /&gt;
 &lt;/div&gt;</code></pre>
               
             </div>
@@ -7275,7 +7419,7 @@ export interface RadioStationCardProps {
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;div class=&quot;w-48&quot;&gt;
+&lt;div class={undefined ? &quot;w-32&quot; : &quot;w-48&quot;}&gt;
   &lt;RadioStationCard station={station} playing onPlay={fn()} /&gt;
 &lt;/div&gt;</code></pre>
               
@@ -7292,7 +7436,7 @@ export interface RadioStationCardProps {
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;div class=&quot;w-48&quot;&gt;
+&lt;div class={undefined ? &quot;w-32&quot; : &quot;w-48&quot;}&gt;
   &lt;RadioStationCard
     station={{
   stationuuid: &quot;9617a958-0601-11e8-ae97-52543be04c81&quot;,
@@ -7333,7 +7477,7 @@ export interface RadioStationCardProps {
   import { fn } from &#39;storybook/test&#39;;
 &lt;/script&gt;
 
-&lt;div class=&quot;w-48&quot;&gt;
+&lt;div class={undefined ? &quot;w-32&quot; : &quot;w-48&quot;}&gt;
   &lt;RadioStationCard
     station={{
   stationuuid: &quot;9617a958-0601-11e8-ae97-52543be04c81&quot;,

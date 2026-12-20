@@ -44,6 +44,52 @@
             " />"
           ]
         },
+        "cards-playlistcard--compact": {
+          "id": "cards-playlistcard--compact",
+          "name": "Compact",
+          "snippet": "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { samplePlaylist as playlist } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard playlist={playlist} widthClass=\"w-32\" onclick={fn()} compact />",
+          "template": [
+            "<script>\n  import PlaylistCard from './PlaylistCard.svelte';\n  import { samplePlaylist as playlist } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistCard",
+            {
+              "kind": "prop",
+              "arg": "playlist",
+              "text": " playlist={playlist}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": " widthClass=\"w-32\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "compact",
+              "text": " compact",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "playlist",
+                "widthClass",
+                "onclick",
+                "compact"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
         "cards-playlistcard--smart": {
           "id": "cards-playlistcard--smart",
           "name": "Smart",

@@ -51,6 +51,59 @@
             " />"
           ]
         },
+        "cards-albumcard--compact": {
+          "id": "cards-albumcard--compact",
+          "name": "Compact",
+          "snippet": "<script>\n  import AlbumCard from './AlbumCard.svelte';\n  import { sampleAlbum as album } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<AlbumCard album={album} showArtist widthClass=\"w-32\" onclick={fn()} compact />",
+          "template": [
+            "<script>\n  import AlbumCard from './AlbumCard.svelte';\n  import { sampleAlbum as album } from '../testing/storyData';\n  import { fn } from 'storybook/test';\n</script>\n\n<AlbumCard",
+            {
+              "kind": "prop",
+              "arg": "album",
+              "text": " album={album}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "showArtist",
+              "text": " showArtist",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": " widthClass=\"w-32\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": " onclick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "compact",
+              "text": " compact",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "album",
+                "showArtist",
+                "widthClass",
+                "onclick",
+                "compact"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
         "cards-albumcard--without-artist": {
           "id": "cards-albumcard--without-artist",
           "name": "Without artist",

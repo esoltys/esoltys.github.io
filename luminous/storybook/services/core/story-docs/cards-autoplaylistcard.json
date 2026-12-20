@@ -58,6 +58,66 @@
             "\n/>"
           ]
         },
+        "cards-autoplaylistcard--compact": {
+          "id": "cards-autoplaylistcard--compact",
+          "name": "Compact",
+          "snippet": "<script>\n  import AutoPlaylistCard from './AutoPlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<AutoPlaylistCard\n  label=\"Favourites\"\n  kind=\"favourites\"\n  trackCount={128}\n  widthClass=\"w-32\"\n  onclick={fn()}\n  compact\n/>",
+          "template": [
+            "<script>\n  import AutoPlaylistCard from './AutoPlaylistCard.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<AutoPlaylistCard",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "\n  label=\"Favourites\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "kind",
+              "text": "\n  kind=\"favourites\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "trackCount",
+              "text": "\n  trackCount={128}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "widthClass",
+              "text": "\n  widthClass=\"w-32\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onclick",
+              "text": "\n  onclick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "compact",
+              "text": "\n  compact",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "kind",
+                "trackCount",
+                "widthClass",
+                "onclick",
+                "compact"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
         "cards-autoplaylistcard--genre": {
           "id": "cards-autoplaylistcard--genre",
           "name": "Genre",
