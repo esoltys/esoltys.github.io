@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">62 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">62/62 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/62 without API description</a><span class="filter-pill ok" aria-disabled="true">242 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">46/242 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">63 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">63/63 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">9/63 without API description</a><span class="filter-pill ok" aria-disabled="true">245 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">46/245 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -11101,6 +11101,184 @@ export interface ViewModeToggleProps {
   </div>
 </article>
 <article
+  id="visualizers-spectrogram"
+  class="card 
+  no-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="VisualizerCanvas">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> VisualizerCanvas</h2>
+      <div class="badges">
+        <label for="c-61-visualizers-spectrogram-props" class="badge ok as-toggle">API description</label>
+        <label for="c-61-visualizers-spectrogram-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-61-visualizers-spectrogram-stories" class="badge ok as-toggle">3 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/lib/components/VisualizerCanvas.stories.svelte">visualizers-spectrogram · ./src/lib/components/VisualizerCanvas.stories.svelte</div>
+    
+    
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  <input id="c-61-visualizers-spectrogram-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-61-visualizers-spectrogram-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-61-visualizers-spectrogram-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
+    </div>
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { VisualizerCanvas } from &#39;my-design-system&#39;;</div>
+    </div>
+        </div>
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">API description</span>
+              <span class="badge ok">svelte</span>
+            </div>
+            <pre><code>## Props
+
+```
+export interface VisualizerCanvasProps {
+  preset: VisualizerPreset;
+  size: VisualizerSize;
+  /** Show the preset&#39;s still preview instead of live data. */
+  preview?: boolean = false;
+  /** While false, feeds are released and nothing is drawn. */
+  active?: boolean = true;
+  class?: string = &quot;&quot;;
+  testId?: string;
+}
+```</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Immersive</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import VisualizerCanvas from &#39;./VisualizerCanvas.svelte&#39;;
+  import { emit } from &#39;@tauri-apps/api/event&#39;;
+  import { SPECTROGRAM_PRESET } from &#39;../visualizers/spectrogram&#39;;
+
+  function playDetail() {
+    let t = 0;
+    const timer = setInterval(() =&gt; {
+      t++;
+      const tone = 70 + 30 * Math.sin(t / 25);
+      const rows = Array.from({ length: 128 }, (_, row) =&gt;
+        Math.max(0.9 - Math.abs(row - 24) / 12, 0.8 - Math.abs(row - tone) / 8, 0),
+      );
+      void emit(&quot;detail-data&quot;, { rows });
+    }, 33);
+    return () =&gt; clearInterval(timer);
+  }
+&lt;/script&gt;
+
+&lt;div {@attach playDetail} class=&quot;h-[30rem] w-full bg-brand-main&quot;&gt;
+  &lt;VisualizerCanvas
+    preset={SPECTROGRAM_PRESET}
+    size=&quot;full&quot;
+    class=&quot;block h-full w-full&quot;
+  /&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Player bar</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import VisualizerCanvas from &#39;./VisualizerCanvas.svelte&#39;;
+  import { emit } from &#39;@tauri-apps/api/event&#39;;
+  import { SPECTROGRAM_PRESET } from &#39;../visualizers/spectrogram&#39;;
+
+  function playDetail() {
+    let t = 0;
+    const timer = setInterval(() =&gt; {
+      t++;
+      const tone = 70 + 30 * Math.sin(t / 25);
+      const rows = Array.from({ length: 128 }, (_, row) =&gt;
+        Math.max(0.9 - Math.abs(row - 24) / 12, 0.8 - Math.abs(row - tone) / 8, 0),
+      );
+      void emit(&quot;detail-data&quot;, { rows });
+    }, 33);
+    return () =&gt; clearInterval(timer);
+  }
+&lt;/script&gt;
+
+&lt;div {@attach playDetail} class=&quot;h-7 w-24 bg-brand-playerbar&quot;&gt;
+  &lt;VisualizerCanvas
+    preset={SPECTROGRAM_PRESET}
+    size=&quot;mini&quot;
+    class=&quot;block h-full w-full&quot;
+  /&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Preview</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import VisualizerCanvas from &#39;./VisualizerCanvas.svelte&#39;;
+  import { SPECTROGRAM_PRESET } from &#39;../visualizers/spectrogram&#39;;
+&lt;/script&gt;
+
+&lt;div class=&quot;h-7 w-24 bg-brand-playerbar&quot;&gt;
+  &lt;VisualizerCanvas
+    preset={SPECTROGRAM_PRESET}
+    size=&quot;mini&quot;
+    preview
+    class=&quot;block h-full w-full&quot;
+  /&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
   id="navigation-waveformseekbar"
   class="card 
   no-error
@@ -11116,8 +11294,8 @@ export interface ViewModeToggleProps {
       <h2><span class="status-dot dot-ok"></span> WaveformSeekBar</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-61-navigation-waveformseekbar-info" class="badge info as-toggle">1 info</label>
-        <label for="c-61-navigation-waveformseekbar-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-62-navigation-waveformseekbar-info" class="badge info as-toggle">1 info</label>
+        <label for="c-62-navigation-waveformseekbar-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -11133,8 +11311,8 @@ export interface ViewModeToggleProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-61-navigation-waveformseekbar-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-61-navigation-waveformseekbar-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-62-navigation-waveformseekbar-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-62-navigation-waveformseekbar-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   

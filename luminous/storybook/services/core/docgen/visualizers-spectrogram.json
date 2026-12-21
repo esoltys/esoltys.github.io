@@ -1,0 +1,130 @@
+{
+  "components": {
+    "visualizers-spectrogram": {
+      "id": "visualizers-spectrogram",
+      "name": "VisualizerCanvas",
+      "path": "./src/lib/components/VisualizerCanvas.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "preset": {
+          "name": "preset",
+          "type": {
+            "name": "other",
+            "value": "VisualizerPreset",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "VisualizerPreset"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "size": {
+          "name": "size",
+          "type": {
+            "name": "enum",
+            "value": [
+              "mini",
+              "full"
+            ],
+            "required": true
+          },
+          "options": [
+            "mini",
+            "full"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"mini\" | \"full\""
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "preview": {
+          "name": "preview",
+          "description": "Show the preset's still preview instead of live data.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "active": {
+          "name": "active",
+          "description": "While false, feeds are released and nothing is drawn.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            },
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "testId": {
+          "name": "testId",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface VisualizerCanvasProps {\n  preset: VisualizerPreset;\n  size: VisualizerSize;\n  /** Show the preset's still preview instead of live data. */\n  preview?: boolean = false;\n  /** While false, feeds are released and nothing is drawn. */\n  active?: boolean = true;\n  class?: string = \"\";\n  testId?: string;\n}\n```"
+    }
+  }
+}

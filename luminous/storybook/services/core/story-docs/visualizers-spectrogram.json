@@ -1,0 +1,118 @@
+{
+  "components": {
+    "visualizers-spectrogram": {
+      "id": "visualizers-spectrogram",
+      "name": "VisualizerCanvas",
+      "path": "./src/lib/components/VisualizerCanvas.stories.svelte",
+      "stories": {
+        "visualizers-spectrogram--immersive": {
+          "id": "visualizers-spectrogram--immersive",
+          "name": "Immersive",
+          "snippet": "<script lang=\"ts\">\n  import VisualizerCanvas from './VisualizerCanvas.svelte';\n  import { emit } from '@tauri-apps/api/event';\n  import { SPECTROGRAM_PRESET } from '../visualizers/spectrogram';\n\n  function playDetail() {\n    let t = 0;\n    const timer = setInterval(() => {\n      t++;\n      const tone = 70 + 30 * Math.sin(t / 25);\n      const rows = Array.from({ length: 128 }, (_, row) =>\n        Math.max(0.9 - Math.abs(row - 24) / 12, 0.8 - Math.abs(row - tone) / 8, 0),\n      );\n      void emit(\"detail-data\", { rows });\n    }, 33);\n    return () => clearInterval(timer);\n  }\n</script>\n\n<div {@attach playDetail} class=\"h-[30rem] w-full bg-brand-main\">\n  <VisualizerCanvas\n    preset={SPECTROGRAM_PRESET}\n    size=\"full\"\n    class=\"block h-full w-full\"\n  />\n</div>",
+          "template": [
+            "<script lang=\"ts\">\n  import VisualizerCanvas from './VisualizerCanvas.svelte';\n  import { emit } from '@tauri-apps/api/event';\n  import { SPECTROGRAM_PRESET } from '../visualizers/spectrogram';\n\n  function playDetail() {\n    let t = 0;\n    const timer = setInterval(() => {\n      t++;\n      const tone = 70 + 30 * Math.sin(t / 25);\n      const rows = Array.from({ length: 128 }, (_, row) =>\n        Math.max(0.9 - Math.abs(row - 24) / 12, 0.8 - Math.abs(row - tone) / 8, 0),\n      );\n      void emit(\"detail-data\", { rows });\n    }, 33);\n    return () => clearInterval(timer);\n  }\n</script>\n\n<div {@attach playDetail} class=\"h-[30rem] w-full bg-brand-main\">\n  <VisualizerCanvas",
+            {
+              "kind": "prop",
+              "arg": "preset",
+              "text": "\n    preset={SPECTROGRAM_PRESET}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n    size=\"full\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "preset",
+                "size",
+                "class"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    class=\"block h-full w-full\"\n  />\n</div>"
+          ]
+        },
+        "visualizers-spectrogram--player-bar": {
+          "id": "visualizers-spectrogram--player-bar",
+          "name": "Player bar",
+          "snippet": "<script lang=\"ts\">\n  import VisualizerCanvas from './VisualizerCanvas.svelte';\n  import { emit } from '@tauri-apps/api/event';\n  import { SPECTROGRAM_PRESET } from '../visualizers/spectrogram';\n\n  function playDetail() {\n    let t = 0;\n    const timer = setInterval(() => {\n      t++;\n      const tone = 70 + 30 * Math.sin(t / 25);\n      const rows = Array.from({ length: 128 }, (_, row) =>\n        Math.max(0.9 - Math.abs(row - 24) / 12, 0.8 - Math.abs(row - tone) / 8, 0),\n      );\n      void emit(\"detail-data\", { rows });\n    }, 33);\n    return () => clearInterval(timer);\n  }\n</script>\n\n<div {@attach playDetail} class=\"h-7 w-24 bg-brand-playerbar\">\n  <VisualizerCanvas\n    preset={SPECTROGRAM_PRESET}\n    size=\"mini\"\n    class=\"block h-full w-full\"\n  />\n</div>",
+          "template": [
+            "<script lang=\"ts\">\n  import VisualizerCanvas from './VisualizerCanvas.svelte';\n  import { emit } from '@tauri-apps/api/event';\n  import { SPECTROGRAM_PRESET } from '../visualizers/spectrogram';\n\n  function playDetail() {\n    let t = 0;\n    const timer = setInterval(() => {\n      t++;\n      const tone = 70 + 30 * Math.sin(t / 25);\n      const rows = Array.from({ length: 128 }, (_, row) =>\n        Math.max(0.9 - Math.abs(row - 24) / 12, 0.8 - Math.abs(row - tone) / 8, 0),\n      );\n      void emit(\"detail-data\", { rows });\n    }, 33);\n    return () => clearInterval(timer);\n  }\n</script>\n\n<div {@attach playDetail} class=\"h-7 w-24 bg-brand-playerbar\">\n  <VisualizerCanvas",
+            {
+              "kind": "prop",
+              "arg": "preset",
+              "text": "\n    preset={SPECTROGRAM_PRESET}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n    size=\"mini\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "preset",
+                "size",
+                "class"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    class=\"block h-full w-full\"\n  />\n</div>"
+          ]
+        },
+        "visualizers-spectrogram--preview": {
+          "id": "visualizers-spectrogram--preview",
+          "name": "Preview",
+          "snippet": "<script>\n  import VisualizerCanvas from './VisualizerCanvas.svelte';\n  import { SPECTROGRAM_PRESET } from '../visualizers/spectrogram';\n</script>\n\n<div class=\"h-7 w-24 bg-brand-playerbar\">\n  <VisualizerCanvas\n    preset={SPECTROGRAM_PRESET}\n    size=\"mini\"\n    preview\n    class=\"block h-full w-full\"\n  />\n</div>",
+          "template": [
+            "<script>\n  import VisualizerCanvas from './VisualizerCanvas.svelte';\n  import { SPECTROGRAM_PRESET } from '../visualizers/spectrogram';\n</script>\n\n<div class=\"h-7 w-24 bg-brand-playerbar\">\n  <VisualizerCanvas",
+            {
+              "kind": "prop",
+              "arg": "preset",
+              "text": "\n    preset={SPECTROGRAM_PRESET}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n    size=\"mini\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "preview",
+              "text": "\n    preview",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "preset",
+                "size",
+                "preview",
+                "class"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    class=\"block h-full w-full\"\n  />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

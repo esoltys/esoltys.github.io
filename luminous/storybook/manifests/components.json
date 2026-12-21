@@ -677,6 +677,16 @@
       "stories": {
         "$ref": "../services/core/story-docs/settings-settingstogglerow.json#/components/settings-settingstogglerow"
       }
+    },
+    "visualizers-spectrogram": {
+      "id": "visualizers-spectrogram",
+      "name": "VisualizerCanvas",
+      "docgen": {
+        "$ref": "../services/core/docgen/visualizers-spectrogram.json#/components/visualizers-spectrogram"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/visualizers-spectrogram.json#/components/visualizers-spectrogram"
+      }
     }
   },
   "meta": {
