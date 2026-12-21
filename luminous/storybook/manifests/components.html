@@ -2842,9 +2842,9 @@ export interface ChipInputProps {
   oninput?: () =&gt; void;
   /**
    * Existing values to autocomplete the draft against (e.g. every known
-   * genre/tag name) — shown as a dropdown of case-insensitive prefix
-   * matches, excluding values already added as chips. Omit for plain
-   * free-text input with no suggestions.
+   * genre, artist, or composer name) — shown as a dropdown of
+   * case-insensitive substring matches, excluding values already added
+   * as chips. Omit for plain free-text input with no suggestions.
    */
   suggestions?: string[];
 }
