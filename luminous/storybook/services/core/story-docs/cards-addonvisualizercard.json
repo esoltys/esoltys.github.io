@@ -1,0 +1,87 @@
+{
+  "components": {
+    "cards-addonvisualizercard": {
+      "id": "cards-addonvisualizercard",
+      "name": "AddonVisualizerCard",
+      "path": "./src/lib/components/AddonVisualizerCard.stories.svelte",
+      "stories": {
+        "cards-addonvisualizercard--not-owned": {
+          "id": "cards-addonvisualizercard--not-owned",
+          "name": "Not owned",
+          "snippet": "<script>\n  import AddonVisualizerCard from './AddonVisualizerCard.svelte';\n  import { ADDON_VISUALIZERS } from '../addons/catalog';\n</script>\n\n<div class=\"w-80\">\n  <AddonVisualizerCard entry={ADDON_VISUALIZERS[0]} />\n</div>",
+          "template": [
+            "<script>\n  import AddonVisualizerCard from './AddonVisualizerCard.svelte';\n  import { ADDON_VISUALIZERS } from '../addons/catalog';\n</script>\n\n<div class=\"w-80\">\n  <AddonVisualizerCard",
+            {
+              "kind": "prop",
+              "arg": "entry",
+              "text": " entry={ADDON_VISUALIZERS[0]}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "entry"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>"
+          ]
+        },
+        "cards-addonvisualizercard--downloading": {
+          "id": "cards-addonvisualizercard--downloading",
+          "name": "Downloading",
+          "snippet": "<script>\n  import AddonVisualizerCard from './AddonVisualizerCard.svelte';\n  import { ADDON_VISUALIZERS } from '../addons/catalog';\n</script>\n\n<div class=\"w-80\">\n  <AddonVisualizerCard entry={ADDON_VISUALIZERS[0]} />\n</div>",
+          "template": [
+            "<script>\n  import AddonVisualizerCard from './AddonVisualizerCard.svelte';\n  import { ADDON_VISUALIZERS } from '../addons/catalog';\n</script>\n\n<div class=\"w-80\">\n  <AddonVisualizerCard",
+            {
+              "kind": "prop",
+              "arg": "entry",
+              "text": " entry={ADDON_VISUALIZERS[0]}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "entry"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>"
+          ]
+        },
+        "cards-addonvisualizercard--owned": {
+          "id": "cards-addonvisualizercard--owned",
+          "name": "Owned",
+          "snippet": "<script>\n  import AddonVisualizerCard from './AddonVisualizerCard.svelte';\n  import { ADDON_VISUALIZERS } from '../addons/catalog';\n</script>\n\n<div class=\"w-80\">\n  <AddonVisualizerCard entry={ADDON_VISUALIZERS[0]} />\n</div>",
+          "template": [
+            "<script>\n  import AddonVisualizerCard from './AddonVisualizerCard.svelte';\n  import { ADDON_VISUALIZERS } from '../addons/catalog';\n</script>\n\n<div class=\"w-80\">\n  <AddonVisualizerCard",
+            {
+              "kind": "prop",
+              "arg": "entry",
+              "text": " entry={ADDON_VISUALIZERS[0]}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "entry"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

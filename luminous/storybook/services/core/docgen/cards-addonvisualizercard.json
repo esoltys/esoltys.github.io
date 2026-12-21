@@ -1,0 +1,33 @@
+{
+  "components": {
+    "cards-addonvisualizercard": {
+      "id": "cards-addonvisualizercard",
+      "name": "AddonVisualizerCard",
+      "path": "./src/lib/components/AddonVisualizerCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Storefront card for a downloadable visualizer pack. Once owned it opens the preset\n  folder; the visualizer itself is picked from the visualizer menu.",
+      "argTypes": {
+        "entry": {
+          "name": "entry",
+          "type": {
+            "name": "other",
+            "value": "AddonVisualizerEntry",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "AddonVisualizerEntry"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface AddonVisualizerCardProps {\n  entry: AddonVisualizerEntry;\n}\n```"
+    }
+  }
+}

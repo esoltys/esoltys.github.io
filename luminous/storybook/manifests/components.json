@@ -491,6 +491,17 @@
         "$ref": "../services/core/story-docs/cards-addonthemecard.json#/components/cards-addonthemecard"
       }
     },
+    "cards-addonvisualizercard": {
+      "id": "cards-addonvisualizercard",
+      "name": "AddonVisualizerCard",
+      "description": "Storefront card for a downloadable visualizer pack. Once owned it opens the preset\n  folder; the visualizer itself is picked from the visualizer menu.",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-addonvisualizercard.json#/components/cards-addonvisualizercard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-addonvisualizercard.json#/components/cards-addonvisualizercard"
+      }
+    },
     "cards-albumcard": {
       "id": "cards-albumcard",
       "name": "AlbumCard",
