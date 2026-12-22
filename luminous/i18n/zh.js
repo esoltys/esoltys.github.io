@@ -99,7 +99,9 @@ export default {
   "switching.playlists.title": "带上你的播放列表",
   "switching.playlists.body": "在旧播放器中将它们保存为 M3U、M3U8、PLS 或 XSPF 文件，然后导入。如果歌曲后来换了位置，Luminous 会按标题和艺术家查找。",
   "switching.tags.title": "标签早已就位",
-  "switching.tags.body": "Luminous 会读取文件中保存的标题、艺术家、流派、封面和歌词。你更正标签时，改动也会保存到文件中，其他播放器同样可以读取。",
+  "switching.tags.body": "Luminous 会读取文件中保存的标题、艺术家、流派和歌词。你更正标签时，改动也会保存到文件中，其他播放器同样可以读取。",
+  "switching.artwork.title": "你的图片也会显示",
+  "switching.artwork.body": "在专辑和艺术家文件夹里存有专辑封面、艺术家照片、横幅或乐队标志？只要用 cover.jpg、artist.jpg、banner.jpg 和 logo.png 这样的文件名，它们就会显示在专辑和艺术家页面上。保存在歌曲文件里的封面同样可用。",
   "switching.controls.title": "基本操作似曾相识",
   "switching.controls.body": "空格键播放和暂停，Ctrl+F 打开搜索，键盘上的媒体键也能用。点击列标题即可排序歌曲，还可以选择显示哪些列。",
 

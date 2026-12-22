@@ -100,7 +100,9 @@ export default {
   "switching.playlists.title": "Apportez vos listes de lecture",
   "switching.playlists.body": "Enregistrez-les depuis votre ancien lecteur en M3U, M3U8, PLS ou XSPF, puis importez-les. Si une chanson a changé de place entre-temps, Luminous la cherche par titre et artiste.",
   "switching.tags.title": "Vos étiquettes sont déjà là",
-  "switching.tags.body": "Luminous lit les titres, artistes, genres, pochettes et paroles enregistrés dans vos fichiers. Quand vous corrigez une étiquette, la correction est aussi enregistrée dans le fichier, et les autres lecteurs peuvent la lire.",
+  "switching.tags.body": "Luminous lit les titres, artistes, genres et paroles enregistrés dans vos fichiers. Quand vous corrigez une étiquette, la correction est aussi enregistrée dans le fichier, et les autres lecteurs peuvent la lire.",
+  "switching.artwork.title": "Vos images suivent aussi",
+  "switching.artwork.body": "Vous gardez des pochettes, des photos d'artistes, des bannières ou des logos de groupes dans vos dossiers d'albums et d'artistes ? Ils s'affichent sur vos albums et vos pages d'artistes, sous des noms comme cover.jpg, artist.jpg, banner.jpg et logo.png. Les pochettes intégrées à vos chansons fonctionnent aussi.",
   "switching.controls.title": "Vous retrouverez vos repères",
   "switching.controls.body": "Espace lance et met en pause, Ctrl+F ouvre la recherche, et les touches multimédias de votre clavier fonctionnent. Cliquez sur une colonne pour trier vos chansons, et choisissez les colonnes à afficher.",
 

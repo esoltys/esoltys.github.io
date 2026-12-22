@@ -101,7 +101,9 @@ export default {
   "switching.playlists.title": "Bring deine Playlists mit",
   "switching.playlists.body": "Speichere sie in deinem alten Player als M3U, M3U8, PLS oder XSPF und importiere sie dann. Liegt ein Song inzwischen woanders, sucht Luminous ihn nach Titel und Interpret.",
   "switching.tags.title": "Deine Tags sind schon da",
-  "switching.tags.body": "Luminous liest Titel, Interpreten, Genres, Cover und Songtexte, die in deinen Dateien gespeichert sind. Korrigierst du einen Tag, landet die Änderung auch in der Datei, sodass andere Player sie lesen können.",
+  "switching.tags.body": "Luminous liest Titel, Interpreten, Genres und Songtexte, die in deinen Dateien gespeichert sind. Korrigierst du einen Tag, landet die Änderung auch in der Datei, sodass andere Player sie lesen können.",
+  "switching.artwork.title": "Deine Bilder sind auch dabei",
+  "switching.artwork.body": "Hast du Cover, Künstlerfotos, Banner oder Bandlogos in deinen Album- und Interpretenordnern? Sie erscheinen bei deinen Alben und auf den Interpretenseiten, mit Namen wie cover.jpg, artist.jpg, banner.jpg und logo.png. Cover, die in deinen Songs gespeichert sind, funktionieren auch.",
   "switching.controls.title": "Das Wichtigste kennst du schon",
   "switching.controls.body": "Die Leertaste startet und pausiert, Strg+F öffnet die Suche, und die Medientasten deiner Tastatur funktionieren. Klick auf eine Spalte, um deine Songs zu sortieren, und wähl aus, welche Spalten du siehst.",
 

@@ -99,7 +99,9 @@ export default {
   "switching.playlists.title": "Traga suas playlists",
   "switching.playlists.body": "Salve-as no seu player antigo como M3U, M3U8, PLS ou XSPF e depois importe. Se uma música mudou de lugar, o Luminous procura por ela pelo título e pelo artista.",
   "switching.tags.title": "Suas tags já estão lá",
-  "switching.tags.body": "O Luminous lê os títulos, artistas, gêneros, capas e letras salvos nos seus arquivos. Quando você corrige uma tag, a mudança também é salva no arquivo, e outros players podem ler.",
+  "switching.tags.body": "O Luminous lê os títulos, artistas, gêneros e letras salvos nos seus arquivos. Quando você corrige uma tag, a mudança também é salva no arquivo, e outros players podem ler.",
+  "switching.artwork.title": "Suas imagens também aparecem",
+  "switching.artwork.body": "Você guarda capas, fotos de artistas, banners ou logos de bandas nas pastas de álbuns e artistas? Eles aparecem nos seus álbuns e nas páginas de artistas, com nomes como cover.jpg, artist.jpg, banner.jpg e logo.png. As capas salvas dentro das músicas também funcionam.",
   "switching.controls.title": "O básico já é familiar",
   "switching.controls.body": "A barra de espaço toca e pausa, Ctrl+F abre a busca e as teclas de mídia do seu teclado funcionam. Clique em uma coluna para ordenar suas músicas e escolha quais colunas quer ver.",
 
