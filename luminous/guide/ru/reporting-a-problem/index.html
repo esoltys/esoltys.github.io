@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru" dir="ltr" data-web>
+<html lang="ru" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,9 +30,9 @@
   const saved = localStorage.getItem("luminous-theme");
   if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
 } catch {}</script>
-  <link rel="stylesheet" href="../../static/guide.css?v=a118ca33">
+  <link rel="stylesheet" href="../../static/guide.css?v=d2e3deca">
   <link rel="stylesheet" href="../../static/site.css?v=cf15a821">
-  <script src="../../static/guide.js?v=1f8e0f4b"></script>
+  <script src="../../static/guide.js?v=7068963a"></script>
   <script defer src="../../static/site.js?v=2a57a5d5"></script>
 </head>
 <body>
@@ -62,7 +62,7 @@
         </ul>
     </details>
     <button type="button" class="theme-toggle" aria-label="Сменить цветовую тему" hidden><svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg><svg class="sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
-    <search class="guide-search" data-module="../../static/search.js?v=bde4f393" data-index="../search.json?v=61f98939" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{n} результат&quot;,&quot;few&quot;:&quot;{n} результата&quot;,&quot;many&quot;:&quot;{n} результатов&quot;,&quot;other&quot;:&quot;{n} результата&quot;},&quot;noResults&quot;:&quot;Ничего не найдено&quot;,&quot;unavailable&quot;:&quot;Не удалось загрузить поиск. Проверьте подключение и попробуйте ещё раз.&quot;}" hidden>
+    <search class="guide-search" data-module="../../static/search.js?v=bde4f393" data-index="../search.json?v=bf919ca1" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{n} результат&quot;,&quot;few&quot;:&quot;{n} результата&quot;,&quot;many&quot;:&quot;{n} результатов&quot;,&quot;other&quot;:&quot;{n} результата&quot;},&quot;noResults&quot;:&quot;Ничего не найдено&quot;,&quot;unavailable&quot;:&quot;Не удалось загрузить поиск. Проверьте подключение и попробуйте ещё раз.&quot;}" hidden>
       <label class="visually-hidden" for="guide-search-input">Поиск по руководству</label>
       <input type="search" id="guide-search-input" placeholder="Поиск по руководству" autocomplete="off" spellcheck="false">
       <div class="guide-search__panel">
@@ -149,7 +149,7 @@
       </div>
       <p>Файлы называются <code dir="ltr">crash.log</code> и, когда он заполнится, <code dir="ltr">crash.log.old</code>. Они появляются только после сбоя, а записи старше семи дней удаляются. В них могут быть имена файлов и папок, поэтому просмотрите их перед отправкой.</p>
       <h2 id="send-your-report">Отправьте отчёт</h2>
-      <p>Форма отчёта об ошибке находится на GitHub, для неё нужна бесплатная учётная запись. Кнопка <b>Сообщить об ошибке</b> в разделе <b>Справка</b> открывает ту же форму.</p>
+      <p>Форма отчёта об ошибке находится на GitHub, для неё нужна бесплатная учётная запись. Кнопка <b>Сообщить о проблеме</b> в разделе <b>Справка</b> или <b>Параметры → О программе и благодарности</b> открывает ту же форму, где уже указаны версия, операционная система и видеокарта. Она также сохраняет файл диагностики и показывает его, чтобы вы могли перетащить файл в форму.</p>
       <p><a href="https://github.com/esoltys/luminous/issues/new?template=bug_report.yml" target="_blank" rel="noopener">Открыть форму отчёта об ошибке</a></p>
   <nav class="pager" aria-label="Другие разделы">
     <a href="../tips/" rel="prev"><span class="pager__label">Назад</span><span class="pager__title">А вы знали?</span></a>

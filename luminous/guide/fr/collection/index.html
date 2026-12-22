@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" dir="ltr" data-web>
+<html lang="fr" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,9 +30,9 @@
   const saved = localStorage.getItem("luminous-theme");
   if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
 } catch {}</script>
-  <link rel="stylesheet" href="../../static/guide.css?v=a118ca33">
+  <link rel="stylesheet" href="../../static/guide.css?v=d2e3deca">
   <link rel="stylesheet" href="../../static/site.css?v=cf15a821">
-  <script src="../../static/guide.js?v=1f8e0f4b"></script>
+  <script src="../../static/guide.js?v=7068963a"></script>
   <script defer src="../../static/site.js?v=2a57a5d5"></script>
 </head>
 <body>
@@ -62,7 +62,7 @@
         </ul>
     </details>
     <button type="button" class="theme-toggle" aria-label="Changer de thème de couleurs" hidden><svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg><svg class="sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
-    <search class="guide-search" data-module="../../static/search.js?v=bde4f393" data-index="../search.json?v=21338dc1" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{n} résultat&quot;,&quot;other&quot;:&quot;{n} résultats&quot;},&quot;noResults&quot;:&quot;Aucun résultat&quot;,&quot;unavailable&quot;:&quot;La recherche n’a pas pu se charger. Vérifiez votre connexion et réessayez.&quot;}" hidden>
+    <search class="guide-search" data-module="../../static/search.js?v=bde4f393" data-index="../search.json?v=6f854867" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{n} résultat&quot;,&quot;other&quot;:&quot;{n} résultats&quot;},&quot;noResults&quot;:&quot;Aucun résultat&quot;,&quot;unavailable&quot;:&quot;La recherche n’a pas pu se charger. Vérifiez votre connexion et réessayez.&quot;}" hidden>
       <label class="visually-hidden" for="guide-search-input">Rechercher dans le guide</label>
       <input type="search" id="guide-search-input" placeholder="Rechercher dans le guide" autocomplete="off" spellcheck="false">
       <div class="guide-search__panel">
@@ -133,7 +133,7 @@
       <p>Votre musique se trouve sous <b>Bibliothèque</b>, dans la barre latérale, en quatre vues : Artistes, Albums, Chansons et Genres. Chacune s’ouvre sur son nom, avec le compte en dessous (« 315 albums », ou « 42 sur 315 albums » pendant une recherche), et les commandes de tri et d’affichage en haut à droite. Paramètres, <b>Connecter</b> / <b>Connecté</b> (quand les Services en ligne sont activés) et Aide restent au bas de la barre latérale. Cliquez sur un titre de la barre latérale, comme <b>Bibliothèque</b> ou <b>Listes de lecture</b>, pour replier ses éléments ou les faire réapparaître; Luminous retient votre choix.</p>
       </div>
       <aside class="tech-info" aria-labelledby="collection-tech-info">
-        <h3 id="collection-tech-info" aria-level="2">Infos techniques</h3>
+        <h2 id="collection-tech-info">Infos techniques</h2>
         <ul>
           <li>Lit les formats MP3, AAC, ALAC, FLAC, Ogg Vorbis, Opus, WAV et AIFF.</li>
           <li>Une feuille .cue placée à côté d’un fichier audio unique le découpe en morceaux.</li>
