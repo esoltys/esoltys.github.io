@@ -73,6 +73,16 @@
         "$ref": "../services/core/story-docs/navigation-appshell.json#/components/navigation-appshell"
       }
     },
+    "navigation-helpview": {
+      "id": "navigation-helpview",
+      "name": "HelpView",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-helpview.json#/components/navigation-helpview"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-helpview.json#/components/navigation-helpview"
+      }
+    },
     "navigation-playerbar": {
       "id": "navigation-playerbar",
       "name": "PlayerBar",

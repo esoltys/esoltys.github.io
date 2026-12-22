@@ -1,0 +1,12 @@
+{
+  "components": {
+    "navigation-helpview": {
+      "id": "navigation-helpview",
+      "name": "HelpView",
+      "path": "./src/lib/components/HelpView.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {}
+    }
+  }
+}
