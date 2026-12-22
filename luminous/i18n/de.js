@@ -104,6 +104,8 @@ export default {
   "switching.tags.body": "Luminous liest Titel, Interpreten, Genres und Songtexte, die in deinen Dateien gespeichert sind. Korrigierst du einen Tag, landet die Änderung auch in der Datei, sodass andere Player sie lesen können.",
   "switching.artwork.title": "Deine Bilder sind auch dabei",
   "switching.artwork.body": "Hast du Cover, Künstlerfotos, Banner oder Bandlogos in deinen Album- und Interpretenordnern? Sie erscheinen bei deinen Alben und auf den Interpretenseiten, mit Namen wie cover.jpg, artist.jpg, banner.jpg und logo.png. Cover, die in deinen Songs gespeichert sind, funktionieren auch.",
+  "switching.scrobbling.title": "Scrobble einfach weiter",
+  "switching.scrobbling.body": "Verbinde ListenBrainz oder Last.fm, und was du hörst, kommt weiter zu deinem Verlauf dort dazu. Songs, die du dort als Lieblingssongs markiert hast, kannst du auch übernehmen. Für Last.fm brauchst du einen eigenen API-Schlüssel, und den gibt es nur mit einem Last.fm-Pro-Abo.",
   "switching.controls.title": "Das Wichtigste kennst du schon",
   "switching.controls.body": "Die Leertaste startet und pausiert, Strg+F öffnet die Suche, und die Medientasten deiner Tastatur funktionieren. Klick auf eine Spalte, um deine Songs zu sortieren, und wähl aus, welche Spalten du siehst.",
 
