@@ -1,0 +1,33 @@
+{
+  "components": {
+    "visualizers-visualizervariantpicker": {
+      "id": "visualizers-visualizervariantpicker",
+      "name": "VisualizerVariantPicker",
+      "path": "./src/lib/components/VisualizerVariantPicker.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Picks one of a visualizer's variants: a button naming the current one, opening a\n  filterable list. A label's `/` separates folders: the name after the last one is shown\n  whole (up to two lines), the folders under it, and the filter matches both. Only the rows\n  in view are rendered, since a preset folder can hold thousands of files.",
+      "argTypes": {
+        "variants": {
+          "name": "variants",
+          "type": {
+            "name": "other",
+            "value": "VisualizerVariants",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "VisualizerVariants"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface VisualizerVariantPickerProps {\n  variants: VisualizerVariants;\n}\n```"
+    }
+  }
+}

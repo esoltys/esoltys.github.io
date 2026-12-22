@@ -1,0 +1,62 @@
+{
+  "components": {
+    "visualizers-visualizervariantpicker": {
+      "id": "visualizers-visualizervariantpicker",
+      "name": "VisualizerVariantPicker",
+      "path": "./src/lib/components/VisualizerVariantPicker.stories.svelte",
+      "stories": {
+        "visualizers-visualizervariantpicker--closed": {
+          "id": "visualizers-visualizervariantpicker--closed",
+          "name": "Closed",
+          "snippet": "<script lang=\"ts\">\n  import VisualizerVariantPicker from './VisualizerVariantPicker.svelte';\n\n  const FILES = [\n    \"Luminous - Lantern.milk\",\n    \"pack/Drawing/Explosions Mirror/A preset with a name long enough to need a second line in the list.milk\",\n    \"pack/Waveform/Wire Tangle/One that could not be played.milk\",\n  ];\n</script>\n\n<VisualizerVariantPicker\n  variants={{\n    list: async () => FILES,\n    selected: () => FILES[0],\n    select: () => {},\n    label: (name) => name.replace(/\\.milk$/, \"\"),\n    failed: (name) => name === FILES[2],\n  }}\n/>",
+          "template": [
+            "<script lang=\"ts\">\n  import VisualizerVariantPicker from './VisualizerVariantPicker.svelte';\n\n  const FILES = [\n    \"Luminous - Lantern.milk\",\n    \"pack/Drawing/Explosions Mirror/A preset with a name long enough to need a second line in the list.milk\",\n    \"pack/Waveform/Wire Tangle/One that could not be played.milk\",\n  ];\n</script>\n\n<VisualizerVariantPicker",
+            {
+              "kind": "prop",
+              "arg": "variants",
+              "text": "\n  variants={{\n    list: async () => FILES,\n    selected: () => FILES[0],\n    select: () => {},\n    label: (name) => name.replace(/\\.milk$/, \"\"),\n    failed: (name) => name === FILES[2],\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "variants"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "visualizers-visualizervariantpicker--open-with-a-folder-and-a-failed-preset": {
+          "id": "visualizers-visualizervariantpicker--open-with-a-folder-and-a-failed-preset",
+          "name": "Open, with a folder and a failed preset",
+          "snippet": "<script lang=\"ts\">\n  import VisualizerVariantPicker from './VisualizerVariantPicker.svelte';\n\n  const FILES = [\n    \"Luminous - Lantern.milk\",\n    \"pack/Drawing/Explosions Mirror/A preset with a name long enough to need a second line in the list.milk\",\n    \"pack/Waveform/Wire Tangle/One that could not be played.milk\",\n  ];\n</script>\n\n<VisualizerVariantPicker\n  variants={{\n    list: async () => FILES,\n    selected: () => FILES[0],\n    select: () => {},\n    label: (name) => name.replace(/\\.milk$/, \"\"),\n    failed: (name) => name === FILES[2],\n  }}\n/>",
+          "template": [
+            "<script lang=\"ts\">\n  import VisualizerVariantPicker from './VisualizerVariantPicker.svelte';\n\n  const FILES = [\n    \"Luminous - Lantern.milk\",\n    \"pack/Drawing/Explosions Mirror/A preset with a name long enough to need a second line in the list.milk\",\n    \"pack/Waveform/Wire Tangle/One that could not be played.milk\",\n  ];\n</script>\n\n<VisualizerVariantPicker",
+            {
+              "kind": "prop",
+              "arg": "variants",
+              "text": "\n  variants={{\n    list: async () => FILES,\n    selected: () => FILES[0],\n    select: () => {},\n    label: (name) => name.replace(/\\.milk$/, \"\"),\n    failed: (name) => name === FILES[2],\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "variants"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

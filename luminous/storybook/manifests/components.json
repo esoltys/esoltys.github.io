@@ -718,6 +718,17 @@
       "stories": {
         "$ref": "../services/core/story-docs/visualizers-spectrogram.json#/components/visualizers-spectrogram"
       }
+    },
+    "visualizers-visualizervariantpicker": {
+      "id": "visualizers-visualizervariantpicker",
+      "name": "VisualizerVariantPicker",
+      "description": "Picks one of a visualizer's variants: a button naming the current one, opening a\n  filterable list. A label's `/` separates folders: the name after the last one is shown\n  whole (up to two lines), the folders under it, and the filter matches both. Only the rows\n  in view are rendered, since a preset folder can hold thousands of files.",
+      "docgen": {
+        "$ref": "../services/core/docgen/visualizers-visualizervariantpicker.json#/components/visualizers-visualizervariantpicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/visualizers-visualizervariantpicker.json#/components/visualizers-visualizervariantpicker"
+      }
     }
   },
   "meta": {

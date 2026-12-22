@@ -1,1 +1,0 @@
-import{t as e}from"./iframe-Bainb8X4.js";e();

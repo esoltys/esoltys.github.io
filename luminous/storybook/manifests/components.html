@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">66 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">66/66 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">11/66 without API description</a><span class="filter-pill ok" aria-disabled="true">252 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">46/252 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">67 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">67/67 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">11/67 without API description</a><span class="filter-pill ok" aria-disabled="true">254 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">46/254 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -11590,6 +11590,140 @@ export interface VisualizerCanvasProps {
   </div>
 </article>
 <article
+  id="visualizers-visualizervariantpicker"
+  class="card 
+  no-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="VisualizerVariantPicker">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> VisualizerVariantPicker</h2>
+      <div class="badges">
+        <label for="c-65-visualizers-visualizervariantpicker-props" class="badge ok as-toggle">API description</label>
+        <label for="c-65-visualizers-visualizervariantpicker-info" class="badge info as-toggle">1 info</label>
+        <label for="c-65-visualizers-visualizervariantpicker-stories" class="badge ok as-toggle">2 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/lib/components/VisualizerVariantPicker.stories.svelte">visualizers-visualizervariantpicker · ./src/lib/components/VisualizerVariantPicker.stories.svelte</div>
+    
+    <div class="hint">Picks one of a visualizer&#39;s variants: a button naming the current one, opening a
+  filterable list. A label&#39;s `/` separates folders: the name after the last one is shown
+  whole (up to two lines), the folders under it, and the filter matches both. Only the rows
+  in view are rendered, since a preset folder can hold thousands of files.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  <input id="c-65-visualizers-visualizervariantpicker-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-65-visualizers-visualizervariantpicker-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-65-visualizers-visualizervariantpicker-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { VisualizerVariantPicker } from &#39;my-design-system&#39;;</div>
+    </div>
+        </div>
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">API description</span>
+              <span class="badge ok">svelte</span>
+            </div>
+            <pre><code>## Props
+
+```
+export interface VisualizerVariantPickerProps {
+  variants: VisualizerVariants;
+}
+```</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Closed</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import VisualizerVariantPicker from &#39;./VisualizerVariantPicker.svelte&#39;;
+
+  const FILES = [
+    &quot;Luminous - Lantern.milk&quot;,
+    &quot;pack/Drawing/Explosions Mirror/A preset with a name long enough to need a second line in the list.milk&quot;,
+    &quot;pack/Waveform/Wire Tangle/One that could not be played.milk&quot;,
+  ];
+&lt;/script&gt;
+
+&lt;VisualizerVariantPicker
+  variants={{
+    list: async () =&gt; FILES,
+    selected: () =&gt; FILES[0],
+    select: () =&gt; {},
+    label: (name) =&gt; name.replace(/\.milk$/, &quot;&quot;),
+    failed: (name) =&gt; name === FILES[2],
+  }}
+/&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Open, with a folder and a failed preset</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import VisualizerVariantPicker from &#39;./VisualizerVariantPicker.svelte&#39;;
+
+  const FILES = [
+    &quot;Luminous - Lantern.milk&quot;,
+    &quot;pack/Drawing/Explosions Mirror/A preset with a name long enough to need a second line in the list.milk&quot;,
+    &quot;pack/Waveform/Wire Tangle/One that could not be played.milk&quot;,
+  ];
+&lt;/script&gt;
+
+&lt;VisualizerVariantPicker
+  variants={{
+    list: async () =&gt; FILES,
+    selected: () =&gt; FILES[0],
+    select: () =&gt; {},
+    label: (name) =&gt; name.replace(/\.milk$/, &quot;&quot;),
+    failed: (name) =&gt; name === FILES[2],
+  }}
+/&gt;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
   id="navigation-waveformseekbar"
   class="card 
   no-error
@@ -11605,8 +11739,8 @@ export interface VisualizerCanvasProps {
       <h2><span class="status-dot dot-ok"></span> WaveformSeekBar</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-65-navigation-waveformseekbar-info" class="badge info as-toggle">1 info</label>
-        <label for="c-65-navigation-waveformseekbar-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-66-navigation-waveformseekbar-info" class="badge info as-toggle">1 info</label>
+        <label for="c-66-navigation-waveformseekbar-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -11622,8 +11756,8 @@ export interface VisualizerCanvasProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-65-navigation-waveformseekbar-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-65-navigation-waveformseekbar-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-66-navigation-waveformseekbar-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-66-navigation-waveformseekbar-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
