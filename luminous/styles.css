@@ -626,9 +626,10 @@ main {
   font-size: 16px;
 }
 
+/* One column on phones; each modifier below sets its wider layouts. */
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: 1fr;
   gap: 16px;
 }
 
@@ -683,10 +684,6 @@ main {
 }
 
 /* One long card beside two shorter ones stacked. */
-.card-grid--lead {
-  grid-template-columns: 1fr;
-}
-
 @media (min-width: 721px) {
   .card-grid--lead {
     grid-template-columns: 1fr 1fr;
@@ -698,10 +695,6 @@ main {
 }
 
 /* Four equal cards: one, two or four to a row, never three and a leftover. */
-.card-grid--four {
-  grid-template-columns: 1fr;
-}
-
 @media (min-width: 600px) {
   .card-grid--four {
     grid-template-columns: repeat(2, 1fr);
