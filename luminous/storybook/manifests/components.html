@@ -11614,9 +11614,10 @@ export interface VisualizerCanvasProps {
     <div class="meta" title="./src/lib/components/VisualizerVariantPicker.stories.svelte">visualizers-visualizervariantpicker · ./src/lib/components/VisualizerVariantPicker.stories.svelte</div>
     
     <div class="hint">Picks one of a visualizer&#39;s variants: a button naming the current one, opening a
-  filterable list. A label&#39;s `/` separates folders: the name after the last one is shown
-  whole (up to two lines), the folders under it, and the filter matches both. Only the rows
-  in view are rendered, since a preset folder can hold thousands of files.</div>
+  filterable list, with pinned variants first. A label&#39;s `/` separates folders: the name
+  after the last one is shown whole (up to two lines), the folders under it, and the filter
+  matches both. Only the rows in view are rendered, since a preset folder can hold thousands
+  of files. The list is a grid rather than a listbox so each row can hold its pin button.</div>
     
   </div>
 
@@ -11684,6 +11685,8 @@ export interface VisualizerVariantPickerProps {
     list: async () =&gt; FILES,
     selected: () =&gt; FILES[0],
     select: () =&gt; {},
+    pinned: () =&gt; new Set([FILES[1]]),
+    setPinned: () =&gt; {},
     label: (name) =&gt; name.replace(/\.milk$/, &quot;&quot;),
     failed: (name) =&gt; name === FILES[2],
   }}
@@ -11692,7 +11695,7 @@ export interface VisualizerVariantPickerProps {
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Open, with a folder and a failed preset</span>
+                <span class="ex-name">Open, with a pinned, a foldered and a failed preset</span>
                 <span class="badge ok">story ok</span>
               </div>
               
@@ -11712,6 +11715,8 @@ export interface VisualizerVariantPickerProps {
     list: async () =&gt; FILES,
     selected: () =&gt; FILES[0],
     select: () =&gt; {},
+    pinned: () =&gt; new Set([FILES[1]]),
+    setPinned: () =&gt; {},
     label: (name) =&gt; name.replace(/\.milk$/, &quot;&quot;),
     failed: (name) =&gt; name === FILES[2],
   }}

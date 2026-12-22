@@ -6,7 +6,7 @@
       "path": "./src/lib/components/VisualizerVariantPicker.stories.svelte",
       "jsDocTags": {},
       "renderer": "svelte",
-      "description": "Picks one of a visualizer's variants: a button naming the current one, opening a\n  filterable list. A label's `/` separates folders: the name after the last one is shown\n  whole (up to two lines), the folders under it, and the filter matches both. Only the rows\n  in view are rendered, since a preset folder can hold thousands of files.",
+      "description": "Picks one of a visualizer's variants: a button naming the current one, opening a\n  filterable list, with pinned variants first. A label's `/` separates folders: the name\n  after the last one is shown whole (up to two lines), the folders under it, and the filter\n  matches both. Only the rows in view are rendered, since a preset folder can hold thousands\n  of files. The list is a grid rather than a listbox so each row can hold its pin button.",
       "argTypes": {
         "variants": {
           "name": "variants",
