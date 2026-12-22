@@ -626,6 +626,31 @@ main {
   font-size: 16px;
 }
 
+/* A card's link to its part of the user guide. Cards in a row are equally tall, so the link
+   sits at the bottom of each. */
+.card,
+.feature-grid .feature {
+  display: flex;
+  flex-direction: column;
+}
+
+.guide-more {
+  align-self: flex-start;
+  margin-top: auto;
+  padding-block: 2px;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.card > .guide-more {
+  padding-top: 12px;
+}
+
+.guide-more:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* One column on phones; each modifier below sets its wider layouts. */
 .card-grid {
   display: grid;
@@ -990,6 +1015,8 @@ main {
   --border: rgb(255 255 255 / 0.28);
   --surface-code: rgb(255 255 255 / 0.16);
   --shadow-color: rgb(10 14 70 / 0.45);
+  --link: #fff;
+  --link-hover: #eef0ff;
   border-top-color: transparent;
   background: var(--brand);
 }
@@ -1167,12 +1194,9 @@ main {
 }
 
 /* Responsive */
-@media (max-width: 768px) {
-  :root {
-    --gutter: 20px;
-    --header-height: 128px;  /* the header wraps onto two rows */
-  }
 
+/* Tighten the header before its links run out of room beside the name. */
+@media (max-width: 1023px) {
   .site-header__actions,
   .site-nav {
     gap: 14px;
@@ -1181,6 +1205,13 @@ main {
   .site-nav__link .icon {
     display: none;
   }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --gutter: 20px;
+    --header-height: 128px;  /* the header wraps onto two rows */
+  }
 
   .feature-grid {
     grid-template-columns: 1fr;
@@ -1188,8 +1219,8 @@ main {
 }
 
 /* Phones: the links' words don't fit beside the language menu and theme toggle, so show their
-   icons instead. Sized to fit one row at 320px. */
-@media (max-width: 520px) {
+   icons instead. */
+@media (max-width: 600px) {
   .site-header__actions {
     width: 100%;
     gap: 8px;
@@ -1229,6 +1260,25 @@ main {
 
   .site-nav__link--star .star-count {
     display: none;
+  }
+}
+
+/* The narrowest phones: close up so the icons still fit one row at 320px. */
+@media (max-width: 359px) {
+  .site-header__actions {
+    gap: 6px;
+  }
+
+  .site-nav {
+    gap: 0;
+  }
+
+  .site-nav__link:not(.site-nav__link--star) {
+    width: 24px;
+  }
+
+  .lang-menu__button {
+    padding-inline: 6px;
   }
 }
 

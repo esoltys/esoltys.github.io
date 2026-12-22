@@ -5,6 +5,8 @@
 //   luminous/i18n/<lang>.js, and no dictionary carries keys the markup dropped.
 // - Every data-localized-src screenshot exists for all languages, with the
 //   filename's exact case (GitHub Pages is case-sensitive; Windows is not).
+// - Every user guide link in luminous/index.html is marked data-localized-href,
+//   and its page and anchor exist for all languages, again with exact case.
 // - The SoftwareApplication JSON-LD shared by both pages (same @id) agrees on
 //   every field both declare, and the release version matches the subtle
 //   download release note and llms.txt.
@@ -13,7 +15,7 @@
 
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { basename, dirname, join } from "node:path";
 
 const root = join(import.meta.dir, "..");
 const luminous = join(root, "luminous");
@@ -48,10 +50,11 @@ for (const lang of LANGS) {
 
 // readdirSync returns names as stored, so a Set lookup is case-exact everywhere.
 const listings = new Map<string, Set<string>>();
-const existsExactly = (path: string) => {
+const existsExactly = (path: string): boolean => {
   const dir = dirname(path);
+  if (dir !== "." && !existsExactly(dir)) return false;
   if (!listings.has(dir)) listings.set(dir, new Set(readdirSync(join(luminous, dir))));
-  return listings.get(dir)!.has(path.slice(dir.length + 1));
+  return listings.get(dir)!.has(basename(path));
 };
 
 for (const [tag] of page.matchAll(/<img\b[^>]*\bdata-localized-src\b[^>]*>/g)) {
@@ -63,6 +66,26 @@ for (const [tag] of page.matchAll(/<img\b[^>]*\bdata-localized-src\b[^>]*>/g)) {
   for (const lang of ["en", ...LANGS]) {
     const file = src.replace("-EN.", `-${lang.toUpperCase()}.`);
     if (!existsExactly(file)) problems.push(`missing screenshot (exact case): luminous/${file}`);
+  }
+}
+
+// --- User guide links ---------------------------------------------------------
+
+// The guide is generated and published separately, so a renamed page or heading
+// there would otherwise leave these links dead.
+for (const [tag, href] of page.matchAll(/<a\b[^>]*?\shref="(\.\/guide\/[^"]*)"[^>]*>/g)) {
+  const [, section, anchor] = href.match(/^\.\/guide\/en\/((?:[^/#]+\/)*)(?:#(.+))?$/) ?? [];
+  if (section === undefined || !/\sdata-localized-href\b/.test(tag)) {
+    problems.push(`index.html: guide link "${href}" must be "./guide/en/<section>/" and have data-localized-href`);
+    continue;
+  }
+  for (const lang of ["en", ...LANGS]) {
+    const file = `guide/${lang}/${section}index.html`;
+    if (!existsExactly(file)) {
+      problems.push(`missing guide page (exact case): luminous/${file}`);
+    } else if (anchor && !read(`luminous/${file}`).includes(` id="${anchor}"`)) {
+      problems.push(`missing guide anchor: luminous/${file}#${anchor}`);
+    }
   }
 }
 
@@ -128,4 +151,4 @@ if (problems.length) {
   console.error(`\n${problems.length} problem(s)`);
   process.exit(1);
 }
-console.log(`✔ ${markupKeys.size} translation keys × ${LANGS.length} languages, screenshots, and app metadata are consistent`);
+console.log(`✔ ${markupKeys.size} translation keys × ${LANGS.length} languages, screenshots, guide links, and app metadata are consistent`);

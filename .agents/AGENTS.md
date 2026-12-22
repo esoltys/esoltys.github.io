@@ -28,7 +28,7 @@ Useful local commands:
   - `rg "search text" index.html styles.css script.js`
 - HTML validation:
   - `bunx html-validate index.html luminous/index.html`
-- Luminous consistency checks (translation keys in every language, exact-case localized screenshots, shared `SoftwareApplication` JSON-LD and release version):
+- Luminous consistency checks (translation keys in every language, exact-case localized screenshots and user guide links, shared `SoftwareApplication` JSON-LD and release version):
   - `bun scripts/check-site.ts`
 - Local links and assets (external URLs skipped; install with `winget install lycheeverse.lychee`):
   - `lychee --offline --no-progress --root-dir "$PWD" index.html luminous/index.html luminous/llms.txt`
@@ -95,6 +95,7 @@ When updating music releases, update all relevant places together:
 - `luminous/main.js` — ES module: the header language menu (EN, FR, DE, ES, IT, RU, UK, PT, HI, ZH, AR; Arabic sets `dir="rtl"`), the light/dark toggle, and the dynamic-theme slideshow. Because it is a module, preview over HTTP (`python3 -m http.server 8000` → `http://localhost:8000/luminous/`); opening the file directly won't run it.
 - `luminous/i18n/<lang>.js` — one dictionary per language (`fr`, `de`, `es`, `it`, `ru`, `uk`, `pt`, `hi`, `zh`, `ar`; `pt` is Brazilian Portuguese and `zh` Simplified Chinese, set as `pt-BR` / `zh-Hans` on `<html lang>`), keyed by the markup's `data-i18n` / `data-i18n-html` attributes and imported into `TRANSLATIONS` in `main.js`. English is read from the DOM, so there is no English dictionary. Feature copy follows the Microsoft Store listing translations (`luminous-store/listing.csv`); keep each file's register (DE/ES/IT informal, RU formal, UK formal capitalized "Ви").
 - `luminous/landing-assets/` — WebP screenshots named `<name>-<LANG>.webp` (dark) and `<name>-light-<LANG>.webp` for each of EN, FR, DE, ES, IT, RU, UK (`UK` is Ukrainian, not the United Kingdom), PT, HI, ZH, AR (guide folders `pt-BR`, `hi`, `zh-Hans`, `ar`), the dynamic-theme frames `theme-dynamic-01..07.webp` (also used by the home page), brand SVGs, and icons in `icons/` (colour baked into each file). Screenshots come from the luminous repo's `docs/user-guide/assets/<locale>/screenshots/{dark,light,dynamic}`, with EN from `en-CA` and FR from `fr-CA`; import them with `bun scripts/import-luminous-screenshots.ts <luminous checkout>` rather than by hand, since some have another name there (`home` is the `landing-home` capture, and the slideshow frames are numbered). The script's tables are the one place that mapping is kept.
+- Links into the user guide are written as `./guide/en/<section>/`, optionally with `#anchor`, and take `data-localized-href`; the script swaps `/en/` for the chosen language. A card's link reads "Learn more" and is named for screen readers by `aria-labelledby` (itself, then the card's heading). `scripts/check-site.ts` checks each page and anchor in every language.
 - `luminous/llms.txt` — Markdown summary of the page, linked as `rel="alternate"` from both pages.
 
 When changing Luminous copy:

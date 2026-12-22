@@ -73,6 +73,7 @@
 
 ## Key Links
 - Microsoft Store: https://get.microsoft.com/installer/download/9PNQ2NFSQ7XW?cid=website_cta_psi
+- User guide (preview, in eleven languages): https://esoltys.dev/luminous/guide/
 - GitHub Repository: https://github.com/esoltys/luminous
 - Flatpak repo (Linux, auto-updating): https://esoltys.dev/flatpak/esoltys.flatpakrepo
 - Releases (Windows portable ZIP, Linux .deb / .rpm / AppImage, and more): https://github.com/esoltys/luminous/releases/latest

@@ -44,7 +44,7 @@
     </script>
     <!-- Browsers keep styles.css for hours but this page for minutes. The version makes them fetch
          the matching one; scripts/check-site.ts says what to set it to. -->
-    <link rel="stylesheet" href="./styles.css?v=03c3a526">
+    <link rel="stylesheet" href="./styles.css?v=6e3ab159">
     <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
     <script type="module" src="./main.js"></script>
 
@@ -63,6 +63,7 @@
       "inLanguage": ["en", "fr", "de", "es", "it", "ru", "uk", "pt-BR", "hi", "zh-Hans", "ar"],
       "sameAs": "https://github.com/esoltys/luminous",
       "downloadUrl": "https://github.com/esoltys/luminous/releases/latest",
+      "softwareHelp": { "@type": "CreativeWork", "url": "https://esoltys.dev/luminous/guide/" },
       "license": "https://opensource.org/licenses/MIT",
       "author": { "@id": "https://esoltys.dev/#person" },
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
@@ -88,6 +89,12 @@
                   <svg class="star-icon" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>
                   <span>Star</span>
                   <span class="star-count" hidden></span>
+                </a>
+              </li>
+              <li>
+                <a class="site-nav__link" href="./guide/en/" data-localized-href>
+                  <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>
+                  <span class="site-nav__label" data-i18n="nav.guide">Guide</span>
                 </a>
               </li>
               <li>
@@ -179,7 +186,7 @@
         <ul class="card-grid card-grid--lead">
           <li class="card">
             <div class="card__heading">
-              <h3 class="card__title" data-i18n="highlights.listening.title">Enjoying your music</h3>
+              <h3 id="listening-title" class="card__title" data-i18n="highlights.listening.title">Enjoying your music</h3>
             </div>
             <ul class="release-list">
               <li data-i18n="highlights.listening.mixes">Can't decide what to play? There are mixes made from what you've been listening to, and one to suit the time of day</li>
@@ -191,10 +198,11 @@
               <li data-i18n="highlights.listening.visualizers">Go fullscreen and watch a visualizer move with your music</li>
               <li data-i18n="highlights.listening.lyrics">Sing along with synced lyrics, in the main window or the little floating miniplayer</li>
             </ul>
+            <a id="listening-more" class="guide-more" href="./guide/en/now-playing/" data-localized-href data-i18n="guide.more" aria-labelledby="listening-more listening-title">Learn more</a>
           </li>
           <li class="card">
             <div class="card__heading">
-              <h3 class="card__title" data-i18n="highlights.library.title">Looking after your library</h3>
+              <h3 id="library-title" class="card__title" data-i18n="highlights.library.title">Looking after your library</h3>
             </div>
             <ul class="release-list">
               <li data-i18n="highlights.library.curation">Merge duplicates, find damaged files and fake FLACs, and undo any tag change you regret</li>
@@ -202,10 +210,11 @@
               <li data-i18n="highlights.library.missingDrive">Unplugged an external drive? Your songs stay in your library until you decide what to do with them</li>
               <li data-i18n="highlights.library.scrobble">Keep your loves and star ratings matched up with ListenBrainz, and a record of what you play on Last.fm</li>
             </ul>
+            <a id="library-more" class="guide-more" href="./guide/en/organize/#review-and-tidy-your-library" data-localized-href data-i18n="guide.more" aria-labelledby="library-more library-title">Learn more</a>
           </li>
           <li class="card">
             <div class="card__heading">
-              <h3 class="card__title" data-i18n="highlights.anywhere.title">Wherever you are</h3>
+              <h3 id="anywhere-title" class="card__title" data-i18n="highlights.anywhere.title">Wherever you are</h3>
             </div>
             <ul class="release-list">
               <li data-i18n="highlights.anywhere.servers">Keep music on a home server or in the cloud? It plays right beside the files on your computer (Navidrome, Nextcloud Music, OneDrive, WebDAV, and any OpenSubsonic server)</li>
@@ -213,6 +222,7 @@
               <li data-i18n="highlights.anywhere.portable">Carry it on a USB stick with the portable Windows ZIP, or install the Flatpak on Linux and it stays up to date</li>
               <li data-i18n="highlights.anywhere.languages">Use it in English, Français, Deutsch, Español, Italiano, Русский, Українська, Português (Brasil), हिन्दी, 简体中文 or العربية</li>
             </ul>
+            <a id="anywhere-more" class="guide-more" href="./guide/en/sources/#remote-music" data-localized-href data-i18n="guide.more" aria-labelledby="anywhere-more anywhere-title">Learn more</a>
           </li>
         </ul>
       </section>
@@ -271,8 +281,9 @@
           <article class="feature band band--flip">
             <div class="container feature__inner">
               <div class="feature__text">
-                <h3 class="feature__title" data-i18n="features.eq.title">Help your headphones sound their best.</h3>
+                <h3 id="eq-title" class="feature__title" data-i18n="features.eq.title">Help your headphones sound their best.</h3>
                 <p class="feature__body" data-i18n="features.eq.body">Drag the bands right on the graph, type in exact numbers, or load a ready-made AutoEq profile for your headphones. There are up to 20 bands if you like to tinker.</p>
+                <a id="eq-more" class="guide-more" href="./guide/en/equalizer/#parametric" data-localized-href data-i18n="guide.more" aria-labelledby="eq-more eq-title">Learn more</a>
               </div>
               <div class="feature__media">
                 <img class="frame shot-dark" src="./landing-assets/landing-equalizer-EN.webp" alt="Parametric equalizer with its response graph" width="792" height="978" loading="lazy" decoding="async" data-localized-src data-i18n="features.eq.alt" data-i18n-attr="alt">
@@ -284,8 +295,9 @@
           <article class="feature band band--base">
             <div class="container feature__inner">
               <div class="feature__text">
-                <h3 class="feature__title" data-i18n="features.lyrics.title">Sing along, line by line.</h3>
+                <h3 id="lyrics-title" class="feature__title" data-i18n="features.lyrics.title">Sing along, line by line.</h3>
                 <p class="feature__body" data-i18n="features.lyrics.body">Lyrics follow the song as it plays. If the timing is a little off, nudge it right there. And if a song has no lyrics yet, you can add and sync your own.</p>
+                <a id="lyrics-more" class="guide-more" href="./guide/en/lyrics/" data-localized-href data-i18n="guide.more" aria-labelledby="lyrics-more lyrics-title">Learn more</a>
               </div>
               <div class="feature__media">
                 <img class="frame shot-dark" src="./landing-assets/lyrics-EN.webp" alt="Synced lyrics view" width="1440" height="900" loading="lazy" decoding="async" data-localized-src data-i18n="features.lyrics.alt" data-i18n-attr="alt">
@@ -297,8 +309,9 @@
           <article class="feature band band--flip">
             <div class="container feature__inner">
               <div class="feature__text">
-                <h3 class="feature__title" data-i18n="features.playlists.title">Let your playlists take care of themselves.</h3>
+                <h3 id="smart-playlists-title" class="feature__title" data-i18n="features.playlists.title">Let your playlists take care of themselves.</h3>
                 <p class="feature__body" data-i18n="features.playlists.body">Make a smart playlist from rules you choose, or start with the ready-made ones for decades, genres, and tempo. They stay up to date as your collection grows.</p>
+                <a id="smart-playlists-more" class="guide-more" href="./guide/en/playlists/#smart-playlists" data-localized-href data-i18n="guide.more" aria-labelledby="smart-playlists-more smart-playlists-title">Learn more</a>
               </div>
               <div class="feature__media">
                 <img class="frame shot-dark" src="./landing-assets/landing-playlists-EN.webp" alt="Auto and smart playlists" width="1330" height="694" loading="lazy" decoding="async" data-localized-src data-i18n="features.playlists.alt" data-i18n-attr="alt">
@@ -310,8 +323,9 @@
           <article class="feature band band--base">
             <div class="container feature__inner">
               <div class="feature__text">
-                <h3 class="feature__title" data-i18n="features.artists.title">Get to know the artists you love.</h3>
+                <h3 id="artists-title" class="feature__title" data-i18n="features.artists.title">Get to know the artists you love.</h3>
                 <p class="feature__body" data-i18n="features.artists.body">Open an artist and their story is already there: a bio, logos and artwork, and any shows coming up. Luminous gathers it all from MusicBrainz and fanart.tv, and the info sidebar is always one click away.</p>
+                <a id="artists-more" class="guide-more" href="./guide/en/integrations/#metadata-enrichment" data-localized-href data-i18n="guide.more" aria-labelledby="artists-more artists-title">Learn more</a>
               </div>
               <div class="feature__media">
                 <img class="frame shot-dark" src="./landing-assets/artist-detail-EN.webp" alt="Artist page with logo, bio, and upcoming concerts" width="1440" height="900" loading="lazy" decoding="async" data-localized-src data-i18n="features.artists.alt" data-i18n-attr="alt">
@@ -323,8 +337,9 @@
           <article class="feature band band--flip">
             <div class="container feature__inner">
               <div class="feature__text">
-                <h3 class="feature__title" data-i18n="features.miniplayer.title">Keep the music going while you get on with your day.</h3>
+                <h3 id="miniplayer-title" class="feature__title" data-i18n="features.miniplayer.title">Keep the music going while you get on with your day.</h3>
                 <p class="feature__body" data-i18n="features.miniplayer.body">Tuck Luminous into a small miniplayer that floats above your other windows. Skip a song, glance at the lyrics, or pause, without opening the whole app.</p>
+                <a id="miniplayer-more" class="guide-more" href="./guide/en/now-playing/#mini-player" data-localized-href data-i18n="guide.more" aria-labelledby="miniplayer-more miniplayer-title">Learn more</a>
               </div>
               <div class="feature__media feature__media--pair">
                 <img class="frame shot-dark" src="./landing-assets/miniplayer-EN.webp" alt="Miniplayer" width="340" height="420" loading="lazy" decoding="async" data-localized-src data-i18n="features.miniplayer.alt" data-i18n-attr="alt">
@@ -338,8 +353,9 @@
           <article class="feature band band--base">
             <div class="container feature__inner">
               <div class="feature__text">
-                <h3 class="feature__title" data-i18n="features.radio.title">Tune in to live radio, right beside your library.</h3>
+                <h3 id="radio-title" class="feature__title" data-i18n="features.radio.title">Tune in to live radio, right beside your library.</h3>
                 <p class="feature__body" data-i18n="features.radio.body">There are more than 67,000 stations to explore, and maybe one from your hometown. Save the ones you like, gather them into playlists, and see what's playing as you listen. If your station isn't listed, you can add its stream address yourself.</p>
+                <a id="radio-more" class="guide-more" href="./guide/en/internet-radio/" data-localized-href data-i18n="guide.more" aria-labelledby="radio-more radio-title">Learn more</a>
               </div>
               <div class="feature__media">
                 <img class="frame shot-dark" src="./landing-assets/radio-my-stations-EN.webp" alt="Internet Radio saved stations" width="1440" height="900" loading="lazy" decoding="async" data-localized-src data-i18n="features.radio.alt" data-i18n-attr="alt">
@@ -351,8 +367,9 @@
           <article class="feature band band--accent">
             <div class="container feature__inner">
               <div class="feature__text">
-                <h3 class="feature__title" data-i18n="features.themes.title">Dress it up to match your mood.</h3>
+                <h3 id="themes-title" class="feature__title" data-i18n="features.themes.title">Dress it up to match your mood.</h3>
                 <p class="feature__body" data-i18n="features.themes.body">Pick a theme you like, or switch on the dynamic theme and Luminous borrows its colours from each album's cover art, so the whole player feels like part of the music.</p>
+                <a id="themes-more" class="guide-more" href="./guide/en/ui-themes/#dress-it-up-to-match-your-mood" data-localized-href data-i18n="guide.more" aria-labelledby="themes-more themes-title">Learn more</a>
               </div>
               <!-- Frames cross-fade via main.js; only the first carries alt text so screen readers announce one image. -->
               <div class="feature__media frame theme-cycle" data-theme-cycle>
@@ -370,8 +387,9 @@
           <article class="feature band band--flip">
             <div class="container feature__inner">
               <div class="feature__text">
-                <h3 class="feature__title" data-i18n="features.visualizers.title">Watch your music come alive.</h3>
+                <h3 id="visualizers-title" class="feature__title" data-i18n="features.visualizers.title">Watch your music come alive.</h3>
                 <p class="feature__body" data-i18n="features.visualizers.body">There are five to choose from, in the playbar or filling the whole screen: Voxel spectrum, Voxel waterfall, Vectorscope, VU meter, and Salmon run, where salmon leap up a river past hungry bears.</p>
+                <a id="visualizers-more" class="guide-more" href="./guide/en/now-playing/#visualizers" data-localized-href data-i18n="guide.more" aria-labelledby="visualizers-more visualizers-title">Learn more</a>
               </div>
               <!-- Frames cross-fade via main.js; only the first carries alt text so screen readers announce one image. -->
               <div class="feature__media frame theme-cycle" data-theme-cycle>
@@ -387,8 +405,9 @@
           <article class="feature band band--base">
             <div class="container feature__inner">
               <div class="feature__text">
-                <h3 class="feature__title" data-i18n="features.sync.title">Take your music with you.</h3>
+                <h3 id="sync-title" class="feature__title" data-i18n="features.sync.title">Take your music with you.</h3>
                 <p class="feature__body" data-i18n="features.sync.body">Plug in a USB player, SD card, or Android device, pick the playlists, artists, albums, or folders you want, and preview every copy, conversion, and removal before anything is written.</p>
+                <a id="sync-more" class="guide-more" href="./guide/en/portable-players/#sync-music-to-the-player" data-localized-href data-i18n="guide.more" aria-labelledby="sync-more sync-title">Learn more</a>
               </div>
               <div class="feature__media">
                 <img class="frame shot-dark" src="./landing-assets/device-sync-EN.webp" alt="Portable player sync view" width="1440" height="900" loading="lazy" decoding="async" data-localized-src data-i18n="features.sync.alt" data-i18n-attr="alt">
@@ -400,8 +419,9 @@
           <article class="feature band band--flip">
             <div class="container feature__inner">
               <div class="feature__text">
-                <h3 class="feature__title" data-i18n="features.stats.title">Curious what you've been listening to?</h3>
+                <h3 id="stats-title" class="feature__title" data-i18n="features.stats.title">Curious what you've been listening to?</h3>
                 <p class="feature__body" data-i18n="features.stats.body">See your listening streak, find out what time of day you reach for music, and look back at your favourite artists and albums from the past week, month, or year.</p>
+                <a id="stats-more" class="guide-more" href="./guide/en/stats/" data-localized-href data-i18n="guide.more" aria-labelledby="stats-more stats-title">Learn more</a>
               </div>
               <div class="feature__media">
                 <img class="frame shot-dark" src="./landing-assets/stats-EN.webp" alt="Listening stats" width="1330" height="1316" loading="lazy" decoding="async" data-localized-src data-i18n="features.stats.alt" data-i18n-attr="alt">
@@ -413,8 +433,9 @@
           <article class="feature band band--base">
             <div class="container feature__inner">
               <div class="feature__text">
-                <h3 class="feature__title" data-i18n="features.search.title">Find that one song, however you remember it.</h3>
+                <h3 id="search-title" class="feature__title" data-i18n="features.search.title">Find that one song, however you remember it.</h3>
                 <p class="feature__body" data-i18n-html="features.search.body">Type something like <code>genre:rock</code> to narrow your whole library in one line. It works with details like key and BPM too, and any search can become a smart playlist.</p>
+                <a id="search-more" class="guide-more" href="./guide/en/advanced-search/" data-localized-href data-i18n="guide.more" aria-labelledby="search-more search-title">Learn more</a>
               </div>
               <div class="feature__media">
                 <img class="frame shot-dark" src="./landing-assets/advanced-search-EN.webp" alt="Advanced search" width="814" height="458" loading="lazy" decoding="async" data-localized-src data-i18n="features.search.alt" data-i18n-attr="alt">
@@ -426,8 +447,9 @@
           <article class="feature band band--flip">
             <div class="container feature__inner">
               <div class="feature__text">
-                <h3 class="feature__title" data-i18n="features.genres.title">Sort your genres the way you think about them.</h3>
+                <h3 id="genres-title" class="feature__title" data-i18n="features.genres.title">Sort your genres the way you think about them.</h3>
                 <p class="feature__body" data-i18n="features.genres.body">Drag tags between genre cards to build your own sub-genres, like Shoegaze under Alternative or Synthwave under Electronic.</p>
+                <a id="genres-more" class="guide-more" href="./guide/en/collection/#genres" data-localized-href data-i18n="guide.more" aria-labelledby="genres-more genres-title">Learn more</a>
               </div>
               <div class="feature__media">
                 <img class="frame shot-dark" src="./landing-assets/genres-EN.webp" alt="Genre browser" width="1440" height="900" loading="lazy" decoding="async" data-localized-src data-i18n="features.genres.alt" data-i18n-attr="alt">
@@ -445,12 +467,14 @@
             <p class="feature__body" data-i18n="features.loveRate.body">Tap the heart on songs you love (right-click it for the ones you don't), and give them 1 to 5 stars separately. Sign in with MusicBrainz and your loves and ratings sync with ListenBrainz both ways.</p>
           </article>
           <article class="feature">
-            <h3 class="feature__title" data-i18n="features.tags.title">Fix the little details.</h3>
+            <h3 id="tags-title" class="feature__title" data-i18n="features.tags.title">Fix the little details.</h3>
             <p class="feature__body" data-i18n="features.tags.body">Correct a title, artist, or album right from the song, with no extra tools. Edit one song at a time or many at once, or hand it to MusicBrainz Picard to look things up for you.</p>
+            <a id="tags-more" class="guide-more" href="./guide/en/collection/#fix-up-your-tags" data-localized-href data-i18n="guide.more" aria-labelledby="tags-more tags-title">Learn more</a>
           </article>
           <article class="feature">
-            <h3 class="feature__title" data-i18n="features.organize.title">A tidy library, without the housework.</h3>
+            <h3 id="organize-title" class="feature__title" data-i18n="features.organize.title">A tidy library, without the housework.</h3>
             <p class="feature__body" data-i18n="features.organize.body">Pick a folder naming template and Luminous files your music to match. Turn on auto-organize and new songs and tag changes find their place as they arrive.</p>
+            <a id="organize-more" class="guide-more" href="./guide/en/organize/" data-localized-href data-i18n="guide.more" aria-labelledby="organize-more organize-title">Learn more</a>
           </article>
           </div>
           </div>
@@ -467,28 +491,34 @@
         </div>
         <ul class="card-grid card-grid--six">
           <li class="card">
-            <h3 class="card__title" data-i18n="switching.folders.title">Your folders stay where they are</h3>
+            <h3 id="folders-title" class="card__title" data-i18n="switching.folders.title">Your folders stay where they are</h3>
             <p class="card__body" data-i18n="switching.folders.body">Show Luminous the folders you already have, and it plays your songs right from there. It won't move anything unless you ask, and new songs show up on their own.</p>
+            <a id="folders-more" class="guide-more" href="./guide/en/sources/#folders-and-scanning" data-localized-href data-i18n="guide.more" aria-labelledby="folders-more folders-title">Learn more</a>
           </li>
           <li class="card">
-            <h3 class="card__title" data-i18n="switching.playlists.title">Bring your playlists</h3>
+            <h3 id="import-title" class="card__title" data-i18n="switching.playlists.title">Bring your playlists</h3>
             <p class="card__body" data-i18n="switching.playlists.body">Save them from your old player as M3U, M3U8, PLS, or XSPF files, then import them. If a song has moved since, Luminous looks for it by title and artist.</p>
+            <a id="import-more" class="guide-more" href="./guide/en/playlists/#import-and-export" data-localized-href data-i18n="guide.more" aria-labelledby="import-more import-title">Learn more</a>
           </li>
           <li class="card">
-            <h3 class="card__title" data-i18n="switching.tags.title">Your tags are already there</h3>
+            <h3 id="your-tags-title" class="card__title" data-i18n="switching.tags.title">Your tags are already there</h3>
             <p class="card__body" data-i18n="switching.tags.body">Luminous reads the titles, artists, genres, and lyrics saved in your files. When you fix a tag, the change is saved in the file too, so other players can read it.</p>
+            <a id="your-tags-more" class="guide-more" href="./guide/en/collection/#fix-up-your-tags" data-localized-href data-i18n="guide.more" aria-labelledby="your-tags-more your-tags-title">Learn more</a>
           </li>
           <li class="card">
-            <h3 class="card__title" data-i18n="switching.artwork.title">Your artwork shows up too</h3>
+            <h3 id="artwork-title" class="card__title" data-i18n="switching.artwork.title">Your artwork shows up too</h3>
             <p class="card__body" data-i18n="switching.artwork.body">Keep album covers, artist photos, banners, or band logos in your album and artist folders? They show up on your albums and artist pages, with names like cover.jpg, artist.jpg, banner.jpg, and logo.png. Covers saved inside your songs work too.</p>
+            <a id="artwork-more" class="guide-more" href="./guide/en/sources/#own-artwork" data-localized-href data-i18n="guide.more" aria-labelledby="artwork-more artwork-title">Learn more</a>
           </li>
           <li class="card">
-            <h3 class="card__title" data-i18n="switching.scrobbling.title">Keep scrobbling</h3>
+            <h3 id="scrobbling-title" class="card__title" data-i18n="switching.scrobbling.title">Keep scrobbling</h3>
             <p class="card__body" data-i18n="switching.scrobbling.body">Connect ListenBrainz or Last.fm, and what you play keeps adding to the history you have there. You can bring in the songs you've loved there too. Last.fm needs your own API key, which takes a Last.fm Pro subscription.</p>
+            <a id="scrobbling-more" class="guide-more" href="./guide/en/integrations/" data-localized-href data-i18n="guide.more" aria-labelledby="scrobbling-more scrobbling-title">Learn more</a>
           </li>
           <li class="card">
-            <h3 class="card__title" data-i18n="switching.controls.title">The basics feel familiar</h3>
+            <h3 id="controls-title" class="card__title" data-i18n="switching.controls.title">The basics feel familiar</h3>
             <p class="card__body" data-i18n="switching.controls.body">Space plays and pauses, Ctrl+F searches, and the media keys on your keyboard work. Click a column to sort your songs, and pick which columns you see.</p>
+            <a id="controls-more" class="guide-more" href="./guide/en/shortcuts/" data-localized-href data-i18n="guide.more" aria-labelledby="controls-more controls-title">Learn more</a>
           </li>
         </ul>
       </section>
@@ -572,7 +602,7 @@
       <div class="container site-footer__inner">
         <p class="site-footer__copyright">
           <img src="./landing-assets/luminous-mark.svg" alt="" width="20" height="20" loading="lazy">
-          <span>© 2026 <a href="https://esoltys.dev">Eric James Soltys</a>. <span data-i18n="footer.license">Licensed under the MIT License.</span> <span data-i18n="footer.trademark">Luminous Music Player™ is a trademark of Eric James Soltys.</span> · <a href="https://raw.githubusercontent.com/esoltys/luminous-mcp/main/skills/luminous/SKILL.md">skill.md</a></span>
+          <span>© 2026 <a href="https://esoltys.dev">Eric James Soltys</a>. <span data-i18n="footer.license">Licensed under the MIT License.</span> <span data-i18n="footer.trademark">Luminous Music Player™ is a trademark of Eric James Soltys.</span> · <a href="./guide/en/" data-localized-href data-i18n="nav.guide">Guide</a> · <a href="https://raw.githubusercontent.com/esoltys/luminous-mcp/main/skills/luminous/SKILL.md">skill.md</a></span>
         </p>
         <ul class="social-links">
           <li><a href="https://instagram.com/luminousmusicapp" aria-label="Instagram"><img src="./landing-assets/icons/instagram.svg" alt="" width="16" height="16" loading="lazy"></a></li>
