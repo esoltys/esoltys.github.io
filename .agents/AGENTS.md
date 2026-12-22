@@ -105,6 +105,14 @@ When changing Luminous copy:
 - When adding a screenshot, add the `<img>` first, then run the import script; it imports whatever the page shows.
 - Run `bunx html-validate luminous/index.html` and `bun scripts/check-site.ts`.
 
+## Luminous user guide (`luminous/guide/`)
+
+`luminous/guide/` is generated. Never edit it here: every publish replaces the whole folder. Its source is the `esoltys/luminous` repository (`docs/user-guide/`), and its generator and checks are `bun run guide:web` there.
+
+The `Publish user guide` workflow in `esoltys/luminous` (`.github/workflows/guide-publish.yml`) builds, checks and pushes it straight to `main` when a Luminous release is published, or when started by hand. Those pushes skip this repository's pull request checks, so the HTML, link, anchor and image checks run over there before anything is pushed.
+
+The guide has its own sitemap (`luminous/guide/sitemap.xml`), listed in `robots.txt`, so publishing never edits files this repository owns. It reads the landing page's `luminous-lang` and `luminous-theme` localStorage keys; keep their names and values.
+
 ## External dependencies and services
 
 - Tabler Icons webfont via jsDelivr CDN.
