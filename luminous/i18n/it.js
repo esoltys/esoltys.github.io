@@ -94,6 +94,17 @@ export default {
   "features.organize.title": "Una libreria in ordine, senza fatica.",
   "features.organize.body": "Scegli un modello per i nomi delle cartelle e Luminous archivia la tua musica di conseguenza. Attiva l'organizzazione automatica e i nuovi brani e le modifiche ai tag trovano il loro posto appena arrivano.",
 
+  "switching.title": "Arrivi da un altro lettore?",
+  "switching.sub": "Ecco cosa porti con te quando cambi.",
+  "switching.folders.title": "Le tue cartelle restano dove sono",
+  "switching.folders.body": "Mostra a Luminous le cartelle che hai già e riprodurrà i tuoi brani direttamente da lì. Non sposta nulla se non glielo chiedi, e i brani nuovi compaiono da soli.",
+  "switching.playlists.title": "Porta le tue playlist",
+  "switching.playlists.body": "Salvale dal tuo vecchio lettore come M3U, M3U8, PLS o XSPF, poi importale. Se nel frattempo un brano è stato spostato, Luminous lo cerca per titolo e artista.",
+  "switching.tags.title": "I tuoi tag ci sono già",
+  "switching.tags.body": "Luminous legge titoli, artisti, generi, copertine e testi salvati nei tuoi file. Quando correggi un tag, la modifica viene salvata anche nel file, così gli altri lettori possono leggerla.",
+  "switching.controls.title": "Le basi ti saranno familiari",
+  "switching.controls.body": "La barra spaziatrice avvia e mette in pausa, Ctrl+F apre la ricerca e i tasti multimediali della tastiera funzionano. Fai clic su una colonna per ordinare i brani e scegli quali colonne vedere.",
+
   "cta.title": "Scarica Luminous",
   "cta.sub": "Scarica Luminous e trasforma la tua cartella di file in una vera libreria musicale.",
   "cta.support": "Luminous è gratuito e open source. Se è diventato parte del tuo ascolto quotidiano, valuta di sostenerne lo sviluppo.",

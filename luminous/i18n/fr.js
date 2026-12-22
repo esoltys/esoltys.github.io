@@ -93,6 +93,17 @@ export default {
   "features.organize.title": "Une bibliothèque bien rangée, sans corvée.",
   "features.organize.body": "Choisissez un modèle de nom de dossier et Luminous range votre musique en conséquence. Activez l'organisation automatique et les nouveaux morceaux et modifications de tags trouvent leur place dès leur arrivée.",
 
+  "switching.title": "Vous venez d'un autre lecteur ?",
+  "switching.sub": "Voici ce qui vous suit quand vous changez.",
+  "switching.folders.title": "Vos dossiers restent où ils sont",
+  "switching.folders.body": "Indiquez à Luminous les dossiers que vous avez déjà, et il joue vos chansons directement à partir de là. Il ne déplace rien sans que vous le demandiez, et les nouvelles chansons apparaissent d'elles-mêmes.",
+  "switching.playlists.title": "Apportez vos listes de lecture",
+  "switching.playlists.body": "Enregistrez-les depuis votre ancien lecteur en M3U, M3U8, PLS ou XSPF, puis importez-les. Si une chanson a changé de place entre-temps, Luminous la cherche par titre et artiste.",
+  "switching.tags.title": "Vos étiquettes sont déjà là",
+  "switching.tags.body": "Luminous lit les titres, artistes, genres, pochettes et paroles enregistrés dans vos fichiers. Quand vous corrigez une étiquette, la correction est aussi enregistrée dans le fichier, et les autres lecteurs peuvent la lire.",
+  "switching.controls.title": "Vous retrouverez vos repères",
+  "switching.controls.body": "Espace lance et met en pause, Ctrl+F ouvre la recherche, et les touches multimédias de votre clavier fonctionnent. Cliquez sur une colonne pour trier vos chansons, et choisissez les colonnes à afficher.",
+
   "cta.title": "Obtenir Luminous",
   "cta.sub": "Téléchargez Luminous et transformez votre dossier de fichiers en une vraie bibliothèque musicale.",
   "cta.support": "Luminous est gratuit et open source. S'il fait désormais partie de votre écoute quotidienne, pensez à soutenir son développement.",

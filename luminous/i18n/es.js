@@ -94,6 +94,17 @@ export default {
   "features.organize.title": "Una biblioteca ordenada, sin tareas del hogar.",
   "features.organize.body": "Elige una plantilla de nombres de carpeta y Luminous archiva tu música a juego. Activa la organización automática y las canciones nuevas y los cambios de etiquetas encuentran su sitio al llegar.",
 
+  "switching.title": "¿Vienes de otro reproductor?",
+  "switching.sub": "Esto es lo que te llevas al cambiar.",
+  "switching.folders.title": "Tus carpetas se quedan donde están",
+  "switching.folders.body": "Muéstrale a Luminous las carpetas que ya tienes y reproducirá tus canciones desde ahí. No mueve nada si no se lo pides, y las canciones nuevas aparecen solas.",
+  "switching.playlists.title": "Trae tus listas",
+  "switching.playlists.body": "Guárdalas desde tu reproductor anterior como M3U, M3U8, PLS o XSPF y luego impórtalas. Si una canción ha cambiado de sitio, Luminous la busca por título y artista.",
+  "switching.tags.title": "Tus etiquetas ya están ahí",
+  "switching.tags.body": "Luminous lee los títulos, artistas, géneros, portadas y letras guardados en tus archivos. Cuando corriges una etiqueta, el cambio también se guarda en el archivo, así que otros reproductores pueden leerlo.",
+  "switching.controls.title": "Lo básico te resultará familiar",
+  "switching.controls.body": "La barra espaciadora reproduce y pausa, Ctrl+F abre la búsqueda y las teclas multimedia de tu teclado funcionan. Haz clic en una columna para ordenar tus canciones y elige qué columnas ver.",
+
   "cta.title": "Consigue Luminous",
   "cta.sub": "Descarga Luminous y convierte tu carpeta de archivos en una verdadera biblioteca musical.",
   "cta.support": "Luminous es gratuito y de código abierto. Si ya forma parte de tu escucha diaria, considera apoyar su desarrollo.",

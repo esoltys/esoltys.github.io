@@ -92,6 +92,17 @@ export default {
   "features.organize.title": "媒体库井井有条，无需操心整理。",
   "features.organize.body": "选择文件夹命名模板，Luminous 就会据此归档你的音乐。开启自动整理后，新歌曲和标签更改一到就各归其位。",
 
+  "switching.title": "从其他播放器转过来？",
+  "switching.sub": "换用 Luminous 时，这些会随你一起过来。",
+  "switching.folders.title": "文件夹留在原处",
+  "switching.folders.body": "告诉 Luminous 你已有的文件夹，它就直接从那里播放歌曲。没有你的要求，它不会移动任何文件，新歌曲也会自动出现。",
+  "switching.playlists.title": "带上你的播放列表",
+  "switching.playlists.body": "在旧播放器中将它们保存为 M3U、M3U8、PLS 或 XSPF 文件，然后导入。如果歌曲后来换了位置，Luminous 会按标题和艺术家查找。",
+  "switching.tags.title": "标签早已就位",
+  "switching.tags.body": "Luminous 会读取文件中保存的标题、艺术家、流派、封面和歌词。你更正标签时，改动也会保存到文件中，其他播放器同样可以读取。",
+  "switching.controls.title": "基本操作似曾相识",
+  "switching.controls.body": "空格键播放和暂停，Ctrl+F 打开搜索，键盘上的媒体键也能用。点击列标题即可排序歌曲，还可以选择显示哪些列。",
+
   "cta.title": "获取 Luminous",
   "cta.sub": "下载 Luminous，把你的文件夹变成真正的音乐库。",
   "cta.support": "Luminous 免费开源。如果它已成为你日常聆听的一部分，欢迎考虑支持开发。",

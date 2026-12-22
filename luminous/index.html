@@ -217,9 +217,9 @@
 
       <!-- Reviews: verbatim Microsoft Store reviews, shown in the language they were written in. -->
       <section class="section reviews-section container" aria-labelledby="reviews-title">
-        <div class="reviews__head">
+        <div class="section__head reviews__head">
           <h2 id="reviews-title" class="section__title" data-i18n="reviews.title">Microsoft Store Reviews</h2>
-          <p class="reviews__subtitle" data-i18n="reviews.subtitle">Enjoyed by music lovers in more than 90 countries</p>
+          <p class="section__sub" data-i18n="reviews.subtitle">Enjoyed by music lovers in more than 90 countries</p>
         </div>
         <ul class="reviews">
           <li>
@@ -453,6 +453,32 @@
           </div>
           </div>
         </div>
+      </section>
+
+      <!-- Switching from another player. Every claim here is something the app does today. -->
+      <section id="switching" class="section container" aria-labelledby="switching-title">
+        <div class="section__head">
+          <h2 id="switching-title" class="section__title" data-i18n="switching.title">Coming from another player?</h2>
+          <p class="section__sub" data-i18n="switching.sub">Here's what comes with you when you switch.</p>
+        </div>
+        <ul class="card-grid card-grid--four">
+          <li class="card">
+            <h3 class="card__title" data-i18n="switching.folders.title">Your folders stay where they are</h3>
+            <p class="card__body" data-i18n="switching.folders.body">Show Luminous the folders you already have, and it plays your songs right from there. It won't move anything unless you ask, and new songs show up on their own.</p>
+          </li>
+          <li class="card">
+            <h3 class="card__title" data-i18n="switching.playlists.title">Bring your playlists</h3>
+            <p class="card__body" data-i18n="switching.playlists.body">Save them from your old player as M3U, M3U8, PLS, or XSPF files, then import them. If a song has moved since, Luminous looks for it by title and artist.</p>
+          </li>
+          <li class="card">
+            <h3 class="card__title" data-i18n="switching.tags.title">Your tags are already there</h3>
+            <p class="card__body" data-i18n="switching.tags.body">Luminous reads the titles, artists, genres, covers, and lyrics saved in your files. When you fix a tag, the change is saved in the file too, so other players can read it.</p>
+          </li>
+          <li class="card">
+            <h3 class="card__title" data-i18n="switching.controls.title">The basics feel familiar</h3>
+            <p class="card__body" data-i18n="switching.controls.body">Space plays and pauses, Ctrl+F searches, and the media keys on your keyboard work. Click a column to sort your songs, and pick which columns you see.</p>
+          </li>
+        </ul>
       </section>
 
       <!-- Download options -->

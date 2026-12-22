@@ -611,6 +611,21 @@ main {
   text-align: center;
 }
 
+/* A section title with a one-line subhead under it. */
+.section__head {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.section__head .section__title {
+  margin-bottom: 8px;
+}
+
+.section__sub {
+  color: var(--text-muted);
+  font-size: 16px;
+}
+
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -682,6 +697,23 @@ main {
   }
 }
 
+/* Four equal cards: one, two or four to a row, never three and a leftover. */
+.card-grid--four {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 600px) {
+  .card-grid--four {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1000px) {
+  .card-grid--four {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
 /* Reviews: a compact row of short quotes, not boxed in cards. */
 .reviews-section {
   padding-block: 40px;
@@ -690,16 +722,6 @@ main {
 .reviews__head {
   max-width: 960px;
   margin: 0 auto 36px;
-  text-align: center;
-}
-
-.reviews__head .section__title {
-  margin-bottom: 8px;
-}
-
-.reviews__subtitle {
-  color: var(--text-muted);
-  font-size: 16px;
 }
 
 .reviews__head::after {

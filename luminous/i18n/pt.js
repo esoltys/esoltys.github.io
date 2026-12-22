@@ -92,6 +92,17 @@ export default {
   "features.organize.title": "Uma biblioteca em ordem, sem o trabalho doméstico.",
   "features.organize.body": "Escolha um modelo de nome de pasta e o Luminous organiza sua música de acordo. Ative a organização automática e as músicas novas e as mudanças de tags encontram seu lugar assim que chegam.",
 
+  "switching.title": "Vindo de outro player?",
+  "switching.sub": "Veja o que vem com você na mudança.",
+  "switching.folders.title": "Suas pastas ficam onde estão",
+  "switching.folders.body": "Mostre ao Luminous as pastas que você já tem e ele toca suas músicas direto de lá. Ele não move nada sem você pedir, e as músicas novas aparecem sozinhas.",
+  "switching.playlists.title": "Traga suas playlists",
+  "switching.playlists.body": "Salve-as no seu player antigo como M3U, M3U8, PLS ou XSPF e depois importe. Se uma música mudou de lugar, o Luminous procura por ela pelo título e pelo artista.",
+  "switching.tags.title": "Suas tags já estão lá",
+  "switching.tags.body": "O Luminous lê os títulos, artistas, gêneros, capas e letras salvos nos seus arquivos. Quando você corrige uma tag, a mudança também é salva no arquivo, e outros players podem ler.",
+  "switching.controls.title": "O básico já é familiar",
+  "switching.controls.body": "A barra de espaço toca e pausa, Ctrl+F abre a busca e as teclas de mídia do seu teclado funcionam. Clique em uma coluna para ordenar suas músicas e escolha quais colunas quer ver.",
+
   "cta.title": "Baixe o Luminous",
   "cta.sub": "Baixe o Luminous e transforme sua pasta de arquivos em uma biblioteca musical de verdade.",
   "cta.support": "O Luminous é gratuito e de código aberto. Se ele já faz parte da sua audição diária, considere apoiar o desenvolvimento.",
