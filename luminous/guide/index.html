@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luminous User Guide</title>
+  <meta name="description" content="Luminous plays the music you already have on your computer, and you don't need to set anything up first.">
+  <link rel="canonical" href="https://esoltys.dev/luminous/guide/">
+  <link rel="alternate" hreflang="en" href="https://esoltys.dev/luminous/guide/en/">
+  <link rel="alternate" hreflang="es" href="https://esoltys.dev/luminous/guide/es/">
+  <link rel="alternate" hreflang="pt-BR" href="https://esoltys.dev/luminous/guide/pt/">
+  <link rel="alternate" hreflang="hi" href="https://esoltys.dev/luminous/guide/hi/">
+  <link rel="alternate" hreflang="de" href="https://esoltys.dev/luminous/guide/de/">
+  <link rel="alternate" hreflang="fr" href="https://esoltys.dev/luminous/guide/fr/">
+  <link rel="alternate" hreflang="it" href="https://esoltys.dev/luminous/guide/it/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://esoltys.dev/luminous/guide/zh/">
+  <link rel="alternate" hreflang="ar" href="https://esoltys.dev/luminous/guide/ar/">
+  <link rel="alternate" hreflang="ru" href="https://esoltys.dev/luminous/guide/ru/">
+  <link rel="alternate" hreflang="uk" href="https://esoltys.dev/luminous/guide/uk/">
+  <link rel="alternate" hreflang="x-default" href="https://esoltys.dev/luminous/guide/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Eric James Soltys">
+  <meta property="og:url" content="https://esoltys.dev/luminous/guide/">
+  <meta property="og:title" content="Luminous User Guide">
+  <meta property="og:description" content="Luminous plays the music you already have on your computer, and you don't need to set anything up first.">
+  <meta property="og:image" content="https://esoltys.dev/luminous/luminous-social.png">
+  <script>(function () {
+  const codes = ["en","es","pt","hi","de","fr","it","zh","ar","ru","uk"];
+  let saved = null;
+  try {
+    saved = localStorage.getItem("luminous-lang");
+  } catch {}
+  const browser = (navigator.languages || [navigator.language])
+    .map((tag) => tag.slice(0, 2).toLowerCase())
+    .find((code) => codes.includes(code));
+  const lang = codes.includes(saved) ? saved : browser || "en";
+  location.replace(lang + "/" + location.search + location.hash);
+})();</script>
+</head>
+<body>
+  <h1>Luminous User Guide</h1>
+  <ul>
+    <li><a href="en/" hreflang="en" lang="en">English</a></li>
+    <li><a href="es/" hreflang="es" lang="es">Español</a></li>
+    <li><a href="pt/" hreflang="pt-BR" lang="pt-BR">Português</a></li>
+    <li><a href="hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+    <li><a href="de/" hreflang="de" lang="de">Deutsch</a></li>
+    <li><a href="fr/" hreflang="fr" lang="fr">Français</a></li>
+    <li><a href="it/" hreflang="it" lang="it">Italiano</a></li>
+    <li><a href="zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+    <li><a href="ar/" hreflang="ar" lang="ar">العربية</a></li>
+    <li><a href="ru/" hreflang="ru" lang="ru">Русский</a></li>
+    <li><a href="uk/" hreflang="uk" lang="uk">Українська</a></li>
+  </ul>
+</body>
+</html>
