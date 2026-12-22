@@ -40,6 +40,19 @@
 - Auto-organize files into folders from your own naming template, plus missing drive protection when an external drive is unplugged
 - Love and 1–5 star ratings with two-way ListenBrainz sync, Last.fm scrobbling, Discord Rich Presence, and Listening Stats with streaks, time-of-day patterns, and Share Cards
 
+## How It Compares
+Checked on each player's own website and help pages in December 2026. All five play music from folders you choose and can watch them for new songs.
+
+| | Luminous | foobar2000 | MusicBee | MediaMonkey | Strawberry |
+| --- | --- | --- | --- | --- | --- |
+| Price | Free and open source | Free | Free | Free, with a paid Gold version | Free and open source; Mac and Windows downloads are for paying sponsors |
+| Works on | Windows and Linux | Windows and Mac, plus Android and iOS | Windows | Windows, plus an Android app | Linux, Mac, and Windows |
+| Your own genres and tags | Sub-genres you arrange by dragging, and your own artist tags | Library views you set up from your tags | Genre categories and custom tags | Custom tags, and several genres per song | Genre and grouping tags |
+| Looking up tags online | Not built in; opens your songs in MusicBrainz Picard | Built in for albums; MusicBrainz with an add-on | Built in | Built in | Built in, from MusicBrainz |
+| Copying music from CDs | No | Yes | Yes | Yes | No |
+
+For fixing the tags of a whole library, a dedicated tagger such as MusicBrainz Picard is the better tool, whichever player you use.
+
 ## Distribution & Languages
 - Windows: Microsoft Store (auto-updating) and standalone portable ZIP
 - Linux: self-hosted auto-updating Flatpak repository, `.deb`, `.rpm`, and AppImage

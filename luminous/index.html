@@ -523,6 +523,96 @@
         </ul>
       </section>
 
+      <!-- How it compares. Each cell was checked on that player's own site or docs; check again, and
+           update the date in compare.checked, before changing one. -->
+      <section id="compare" class="section container" aria-labelledby="compare-title">
+        <div class="section__head">
+          <h2 id="compare-title" class="section__title" data-i18n="compare.title">How it compares</h2>
+          <p class="section__sub" data-i18n-html="compare.sub">All five of these play music from folders you choose, and can watch them for new songs. Here's where they differ, and <a href="#compare-more">which one might suit you</a>.</p>
+        </div>
+        <section class="compare-scroll" aria-labelledby="compare-caption" tabindex="0">
+          <table class="compare-table">
+            <caption id="compare-caption" data-i18n="compare.caption">Luminous and four other desktop music players</caption>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="compare.feature">What to compare</th>
+                <th scope="col">Luminous <span class="compare-table__tag" data-i18n="compare.thisApp">This app</span></th>
+                <th scope="col">foobar2000</th>
+                <th scope="col">MusicBee</th>
+                <th scope="col">MediaMonkey</th>
+                <th scope="col">Strawberry</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" data-i18n="compare.price">Price</th>
+                <td data-i18n="compare.price.luminous">Free and open source</td>
+                <td data-i18n="compare.price.free">Free</td>
+                <td data-i18n="compare.price.free">Free</td>
+                <td data-i18n="compare.price.mediamonkey">Free, with a paid Gold version</td>
+                <td data-i18n="compare.price.strawberry">Free and open source; Mac and Windows downloads are for paying sponsors</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.platforms">Works on</th>
+                <td data-i18n="compare.platforms.luminous">Windows and Linux</td>
+                <td data-i18n="compare.platforms.foobar2000">Windows and Mac, plus Android and iOS</td>
+                <td>Windows</td>
+                <td data-i18n="compare.platforms.mediamonkey">Windows, plus an Android app</td>
+                <td data-i18n="compare.platforms.strawberry">Linux, Mac, and Windows</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.genres">Your own genres and tags</th>
+                <td data-i18n="compare.genres.luminous">Sub-genres you arrange by dragging, and your own artist tags</td>
+                <td data-i18n="compare.genres.foobar2000">Library views you set up from your tags</td>
+                <td data-i18n="compare.genres.musicbee">Genre categories and custom tags</td>
+                <td data-i18n="compare.genres.mediamonkey">Custom tags, and several genres per song</td>
+                <td data-i18n="compare.genres.strawberry">Genre and grouping tags</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.lookup">Looking up tags online</th>
+                <td data-i18n="compare.lookup.luminous">Not built in; opens your songs in MusicBrainz Picard</td>
+                <td data-i18n="compare.lookup.foobar2000">Built in for albums; MusicBrainz with an add-on</td>
+                <td data-i18n="compare.lookup.builtIn">Built in</td>
+                <td data-i18n="compare.lookup.builtIn">Built in</td>
+                <td data-i18n="compare.lookup.strawberry">Built in, from MusicBrainz</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.cds">Copying music from CDs</th>
+                <td data-i18n="compare.no">No</td>
+                <td data-i18n="compare.yes">Yes</td>
+                <td data-i18n="compare.yes">Yes</td>
+                <td data-i18n="compare.yes">Yes</td>
+                <td data-i18n="compare.no">No</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <div id="compare-more" class="compare-more">
+          <h3 class="compare-more__title" data-i18n="compare.more.title">Which one might suit you?</h3>
+          <ul class="card-grid card-grid--four">
+            <li class="card">
+              <h4 class="card__title"><a href="https://www.foobar2000.org/">foobar2000</a></h4>
+              <p class="card__body" data-i18n="compare.more.foobar2000">A good choice if you like to build your own layout and add components, or want the same player on your phone. The Windows version also runs on Linux through Wine.</p>
+            </li>
+            <li class="card">
+              <h4 class="card__title"><a href="https://www.getmusicbee.com/">MusicBee</a></h4>
+              <p class="card__body" data-i18n="compare.more.musicbee">A good choice if you use Windows and want tag lookup, CD copying, podcasts, and skins together in one free player.</p>
+            </li>
+            <li class="card">
+              <h4 class="card__title"><a href="https://www.mediamonkey.com/">MediaMonkey</a></h4>
+              <p class="card__body" data-i18n="compare.more.mediamonkey">A good choice if you keep videos, audiobooks, and podcasts beside your music, or want to sync with an iPhone, iPad, or Android phone.</p>
+            </li>
+            <li class="card">
+              <h4 class="card__title"><a href="https://www.strawberrymusicplayer.org/">Strawberry</a></h4>
+              <p class="card__body" data-i18n="compare.more.strawberry">A good choice if you use Linux and want tag lookup built in. Like Luminous, it can also play music from a Subsonic server.</p>
+            </li>
+          </ul>
+          <p class="compare-more__note" data-i18n-html="compare.more.tagger">Got a whole library of tags to fix? Whichever player you pick, a dedicated tagger like <a href="https://picard.musicbrainz.org/">MusicBrainz Picard</a> is the better tool for that job.</p>
+          <p class="compare-more__note" data-i18n-html="compare.checked">Checked on each player's own website and help pages in December 2026. <a href="https://github.com/esoltys/luminous/issues">Tell us</a> if something has changed.</p>
+        </div>
+      </section>
+
       <!-- Download options -->
       <section id="download" class="section container" aria-labelledby="download-title">
         <div class="download-intro">

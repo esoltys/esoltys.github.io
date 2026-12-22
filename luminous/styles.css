@@ -125,6 +125,7 @@ body {
 h1,
 h2,
 h3,
+h4,
 p,
 ul {
   margin: 0;
@@ -730,6 +731,104 @@ main {
   .card-grid--six {
     grid-template-columns: repeat(3, 1fr);
   }
+}
+
+/* How it compares: scrolls sideways when it doesn't fit, with the row names kept in view. */
+.compare-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+}
+
+.compare-table {
+  width: 100%;
+  min-width: 940px;
+  border-collapse: separate;  /* collapsed borders don't move with the sticky column */
+  border-spacing: 0;
+  table-layout: fixed;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.compare-table caption {
+  padding: 14px 16px;
+  color: var(--text-muted);
+  text-align: start;
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 14px 16px;
+  border-top: 1px solid var(--border);
+  text-align: start;
+  vertical-align: top;
+  overflow-wrap: break-word;
+}
+
+.compare-table th {
+  font-weight: 600;
+}
+
+.compare-table td {
+  color: var(--text-muted);
+}
+
+.compare-table tr > :first-child {
+  position: sticky;
+  inset-inline-start: 0;
+  border-inline-end: 1px solid var(--border);
+  background: var(--surface);
+}
+
+/* Narrower row names on phones, so a whole player's column fits beside them. */
+@media (max-width: 600px) {
+  .compare-table tr > :first-child {
+    width: 128px;
+    padding-inline: 12px;
+  }
+}
+
+/* The Luminous column. Its header also says so in words. */
+.compare-table tr > :nth-child(2) {
+  background: var(--surface-tint);
+  color: var(--text);
+}
+
+.compare-table__tag {
+  display: block;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.compare-more {
+  margin-top: 40px;
+}
+
+.compare-more__title {
+  margin-bottom: 20px;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.compare-more__note {
+  margin-top: 20px;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.compare-more__note + .compare-more__note {
+  margin-top: 8px;
+}
+
+.section__sub a,
+.compare-more__note a {
+  text-decoration: underline;
 }
 
 /* Reviews: a compact row of short quotes, not boxed in cards. */
