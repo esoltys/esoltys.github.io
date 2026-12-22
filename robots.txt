@@ -14,3 +14,4 @@ User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://esoltys.dev/sitemap.xml
+Sitemap: https://esoltys.dev/luminous/guide/sitemap.xml
