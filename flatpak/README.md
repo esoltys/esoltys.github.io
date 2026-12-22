@@ -9,8 +9,8 @@ standing up a separate repo/signing key per project.
   `flatpak remote-add --if-not-exists esoltys https://esoltys.dev/flatpak/esoltys.flatpakrepo`.
 - `repo/` — the OSTree repo itself (created automatically by the first publishing CI run via
   `flatpak-builder --repo=flatpak/repo ...` / `flatpak build-update-repo`; not created by hand).
-  This directory is git-tracked like the rest of the site, but grows over time as releases are
-  published — unlike the rest of this repo's static content, watch its size.
+  This directory is git-tracked like the rest of the site. It keeps each app's current and previous
+  builds; publishing prunes older ones, because GitHub Pages serves at most 1 GB.
 
 Currently publishes [Luminous Music Player](https://github.com/esoltys/luminous)
 (`org.luminous.music`) from `esoltys/luminous`'s `flatpak-build` release job. Full setup/runbook
