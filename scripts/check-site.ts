@@ -8,7 +8,10 @@
 // - The SoftwareApplication JSON-LD shared by both pages (same @id) agrees on
 //   every field both declare, and the release version matches the subtle
 //   download release note and llms.txt.
+// - The stylesheet link in luminous/index.html carries the current styles.css
+//   version, so a cached stylesheet is never paired with a newer page.
 
+import { createHash } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
@@ -107,6 +110,15 @@ if (version) {
   }
 } else if (app) {
   problems.push("luminous/index.html: SoftwareApplication has no softwareVersion");
+}
+
+// --- Stylesheet version -------------------------------------------------------
+
+// Line endings are normalized so Windows checkouts and CI agree.
+const styles = read("luminous/styles.css").replaceAll("\r\n", "\n");
+const stylesHref = `./styles.css?v=${createHash("sha256").update(styles).digest("hex").slice(0, 8)}`;
+if (!page.includes(`<link rel="stylesheet" href="${stylesHref}">`)) {
+  problems.push(`luminous/index.html: styles.css changed, set its link to href="${stylesHref}"`);
 }
 
 // --- Report -------------------------------------------------------------------
