@@ -94,6 +94,17 @@ export default {
   "features.organize.title": "Eine aufgeräumte Mediathek, ohne Hausarbeit.",
   "features.organize.body": "Wähl eine Vorlage für Ordnernamen, und Luminous sortiert deine Musik entsprechend ein. Schalte die automatische Organisation ein, und neue Songs und Tag-Änderungen finden von selbst ihren Platz.",
 
+  "switching.title": "Kommst du von einem anderen Player?",
+  "switching.sub": "Das kommt mit, wenn du wechselst.",
+  "switching.folders.title": "Deine Ordner bleiben, wo sie sind",
+  "switching.folders.body": "Zeig Luminous die Ordner, die du schon hast, und es spielt deine Songs direkt von dort. Verschoben wird nur etwas, wenn du es möchtest, und neue Songs tauchen von selbst auf.",
+  "switching.playlists.title": "Bring deine Playlists mit",
+  "switching.playlists.body": "Speichere sie in deinem alten Player als M3U, M3U8, PLS oder XSPF und importiere sie dann. Liegt ein Song inzwischen woanders, sucht Luminous ihn nach Titel und Interpret.",
+  "switching.tags.title": "Deine Tags sind schon da",
+  "switching.tags.body": "Luminous liest Titel, Interpreten, Genres, Cover und Songtexte, die in deinen Dateien gespeichert sind. Korrigierst du einen Tag, landet die Änderung auch in der Datei, sodass andere Player sie lesen können.",
+  "switching.controls.title": "Das Wichtigste kennst du schon",
+  "switching.controls.body": "Die Leertaste startet und pausiert, Strg+F öffnet die Suche, und die Medientasten deiner Tastatur funktionieren. Klick auf eine Spalte, um deine Songs zu sortieren, und wähl aus, welche Spalten du siehst.",
+
   "cta.title": "Luminous holen",
   "cta.sub": "Lade Luminous herunter und mach aus deinem Ordner voller Dateien eine echte Musikbibliothek.",
   "cta.support": "Luminous ist kostenlos und Open Source. Wenn es Teil deines täglichen Musikhörens geworden ist, unterstütze gern die Entwicklung.",
