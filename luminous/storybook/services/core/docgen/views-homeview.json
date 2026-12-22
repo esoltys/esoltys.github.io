@@ -1,0 +1,12 @@
+{
+  "components": {
+    "views-homeview": {
+      "id": "views-homeview",
+      "name": "HomeView",
+      "path": "./src/lib/components/HomeView.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {}
+    }
+  }
+}

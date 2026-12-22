@@ -1,0 +1,47 @@
+{
+  "components": {
+    "views-homeview": {
+      "id": "views-homeview",
+      "name": "HomeView",
+      "path": "./src/lib/components/HomeView.stories.svelte",
+      "stories": {
+        "views-homeview--empty-library": {
+          "id": "views-homeview--empty-library",
+          "name": "Empty library",
+          "snippet": "<script>\n  import HomeView from './HomeView.svelte';\n</script>\n\n<HomeView />",
+          "template": [
+            "<script>\n  import HomeView from './HomeView.svelte';\n</script>\n\n<HomeView",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "views-homeview--empty-library-with-mixes": {
+          "id": "views-homeview--empty-library-with-mixes",
+          "name": "Empty library with mixes",
+          "description": "A first scan can fill a mix before any album is listed (#2939).",
+          "snippet": "<script>\n  import HomeView from './HomeView.svelte';\n</script>\n\n<HomeView />",
+          "template": [
+            "<script>\n  import HomeView from './HomeView.svelte';\n</script>\n\n<HomeView",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

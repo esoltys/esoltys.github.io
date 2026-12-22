@@ -689,6 +689,16 @@
         "$ref": "../services/core/story-docs/settings-settingstogglerow.json#/components/settings-settingstogglerow"
       }
     },
+    "views-homeview": {
+      "id": "views-homeview",
+      "name": "HomeView",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-homeview.json#/components/views-homeview"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-homeview.json#/components/views-homeview"
+      }
+    },
     "visualizers-spectrogram": {
       "id": "visualizers-spectrogram",
       "name": "VisualizerCanvas",
