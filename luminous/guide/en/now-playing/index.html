@@ -31,9 +31,9 @@
   if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
 } catch {}</script>
   <link rel="stylesheet" href="../../static/guide.css?v=a118ca33">
-  <link rel="stylesheet" href="../../static/site.css?v=3ecd9234">
+  <link rel="stylesheet" href="../../static/site.css?v=cf15a821">
   <script src="../../static/guide.js?v=1f8e0f4b"></script>
-  <script defer src="../../static/site.js?v=e9dae493"></script>
+  <script defer src="../../static/site.js?v=2a57a5d5"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
         </ul>
     </details>
     <button type="button" class="theme-toggle" aria-label="Switch color theme" hidden><svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg><svg class="sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
-    <search class="guide-search" data-module="../../static/search.js?v=bde4f393" data-index="../search.json?v=353cd765" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{n} result&quot;,&quot;other&quot;:&quot;{n} results&quot;},&quot;noResults&quot;:&quot;No results&quot;,&quot;unavailable&quot;:&quot;Search could not load. Check your connection and try again.&quot;}" hidden>
+    <search class="guide-search" data-module="../../static/search.js?v=bde4f393" data-index="../search.json?v=78b142f3" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{n} result&quot;,&quot;other&quot;:&quot;{n} results&quot;},&quot;noResults&quot;:&quot;No results&quot;,&quot;unavailable&quot;:&quot;Search could not load. Check your connection and try again.&quot;}" hidden>
       <label class="visually-hidden" for="guide-search-input">Search the guide</label>
       <input type="search" id="guide-search-input" placeholder="Search the guide" autocomplete="off" spellcheck="false">
       <div class="guide-search__panel">
@@ -140,7 +140,7 @@
         <li>Click the waveform to jump within the song. The <b>⋯</b> menu switches it to frequency bands: blue for bass, amber for mids, white for highs.</li>
         <li><svg class="ui-icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M237.66,178.34a8,8,0,0,1,0,11.32l-24,24a8,8,0,0,1-11.32-11.32L212.69,192H200.94a72.12,72.12,0,0,1-58.59-30.15l-41.72-58.4A56.1,56.1,0,0,0,55.06,80H32a8,8,0,0,1,0-16H55.06a72.12,72.12,0,0,1,58.59,30.15l41.72,58.4A56.1,56.1,0,0,0,200.94,176h11.75l-10.35-10.34a8,8,0,0,1,11.32-11.32ZM143,107a8,8,0,0,0,11.16-1.86l1.2-1.67A56.1,56.1,0,0,1,200.94,80h11.75L202.34,90.34a8,8,0,0,0,11.32,11.32l24-24a8,8,0,0,0,0-11.32l-24-24a8,8,0,0,0-11.32,11.32L212.69,64H200.94a72.12,72.12,0,0,0-58.59,30.15l-1.2,1.67A8,8,0,0,0,143,107Zm-30,42a8,8,0,0,0-11.16,1.86l-1.2,1.67A56.1,56.1,0,0,1,55.06,176H32a8,8,0,0,0,0,16H55.06a72.12,72.12,0,0,0,58.59-30.15l1.2-1.67A8,8,0,0,0,113,149Z"></path></svg> <b>Shuffle</b> cycles through Off, All and:
           <ul>
-            <li><b>Inside Album</b>: albums in order, songs shuffled within each.</li>
+            <li><b>Inside album</b>: albums in order, songs shuffled within each.</li>
             <li><b>Albums</b>: albums shuffled, songs in order.</li>
             <li><b>Artists</b>: one artist at a time, artists picked at random.</li>
           </ul></li>
@@ -151,7 +151,7 @@
             <li><svg class="ui-icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M144,128a16,16,0,1,1-16-16A16,16,0,0,1,144,128ZM60,112a16,16,0,1,0,16,16A16,16,0,0,0,60,112Zm136,0a16,16,0,1,0,16,16A16,16,0,0,0,196,112Z"></path></svg> the menu: <b>Lyrics</b>, <b>Song info</b> (<kbd>Ctrl</kbd><kbd>I</kbd>), <b>Playback speed</b>, <b>Mini-player</b> (<kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>M</kbd>), <b>Fullscreen</b> (<kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>F</kbd> or <kbd>F11</kbd>) and the seek bar mode</li>
           </ul></li>
         <li>Open <b>Playback speed</b> from the <b>⋯</b> menu (or click the speed label on the player bar while adjusted) to set speed between 0.25× and 3× or reset to normal.</li>
-        <li>Click the quality badge to open the <b>Audio Pipeline</b> panel and trace the signal from source format and sample rate through loudness normalization and EQ to your output device.</li>
+        <li>Click the quality badge to open the <b>Audio pipeline</b> panel and trace the signal from source format and sample rate through loudness normalization and EQ to your output device.</li>
         <li>Media keys and your system's media controls work even when Luminous isn't in front.</li>
       </ul>
       </div>
@@ -171,7 +171,7 @@
       <h3 id="vectorscope">Vectorscope</h3>
       <p>For a mastering-desk view of your music, pick <b>Vectorscope</b>. Mono shows as a vertical line, wide stereo spreads into a cloud, and anything leaning sideways is out of phase. Below it you’ll find the phase correlation (red below zero), momentary and short-term loudness in LUFS, the highest true peak since the track started, the left/right balance, and a strip tracing the last two minutes of loudness. The readings ignore the volume slider, so they always describe the music itself.</p>
       <h3 id="vu-meter">VU meter</h3>
-      <p>For the look of a vintage cassette deck, pick <b>VU meter</b>: a pair of backlit needle meters, one for each channel, with two peak lamps between them. The needles swing with the music and settle back when you pause. The red zone marks louder than usual: with <b>Loudness Normalization</b> on, it follows your target level; with it off, it starts at a fixed level that suits typical modern recordings. The <b>+3 dB</b> lamp lights when the level reaches +3 on the scale, and the <b>+8 dB</b> lamp when the needle is pinned at the end. Like the Vectorscope, the meters ignore the volume slider, so they always show the music itself.</p>
+      <p>For the look of a vintage cassette deck, pick <b>VU meter</b>: a pair of backlit needle meters, one for each channel, with two peak lamps between them. The needles swing with the music and settle back when you pause. The red zone marks louder than usual: with <b>Loudness normalization</b> on, it follows your target level; with it off, it starts at a fixed level that suits typical modern recordings. The <b>+3 dB</b> lamp lights when the level reaches +3 on the scale, and the <b>+8 dB</b> lamp when the needle is pinned at the end. Like the Vectorscope, the meters ignore the volume slider, so they always show the music itself.</p>
       <h3 id="salmon-run">Salmon run</h3>
       <p>For something calm to leave running, pick <b>Salmon run</b>: a fish ladder of stepped pools, built from blocks in your theme's colours, with salmon working their way up it. To climb, a salmon has to leap from one pool to the next: a sharp high note sends one up a step (a weak one falls short and drops back), and a salmon that has waited long enough jumps on its own. Beats send ripples across the pools and brighten the falls, and a leaf floats down the ladder when the track changes. When you pause, the river settles. In the player bar, a lone salmon holds its place against the current.</p>
       <h3 id="visualizer-engine">Visualizer engine</h3>
@@ -180,12 +180,12 @@
       <ul>
         <li>The info panel follows whatever you're looking at: select a song in any list, or open an album or artist, and its details appear there. With nothing selected, it shows the song that's playing. An artist's or album's bio, links and concerts appear there too.</li>
         <li>Click the pin icon at the top of the panel to unpin it: the panel then tucks into a slim rail at the right edge, slides over the page when you rest the pointer on the rail, and closes when the pointer leaves. Click the info icon on the rail, or the pin icon on the panel, to pin it back. While a selected song is shown, use the Artist Info or Album Info link at the top of the panel to return to the artist or album you are viewing.</li>
-        <li>To check a lossless song for a lossy transcode or upsampling, right-click it and choose <b>Verify Audio Authenticity</b>. The result appears in the panel's <b>Format</b> row with a short explanation, and a song not yet checked has a <b>Verify</b> button there. In song lists, a shield beside the format marks checked songs, and a warning shield marks suspect ones.</li>
+        <li>To check a lossless song for a lossy transcode or upsampling, right-click it and choose <b>Verify audio authenticity</b>. The result appears in the panel's <b>Format</b> row with a short explanation, and a song not yet checked has a <b>Verify</b> button there. In song lists, a shield beside the format marks checked songs, and a warning shield marks suspect ones.</li>
       </ul>
       <h2 id="discover-artists-and-new-releases">Discover artists &amp; new releases</h2>
       <ul>
-        <li><b>Discover Artists</b>: When online services are enabled, Home surfaces artists outside your library based on what you play and love, along with why each was picked. The info panel also shows similar artists outside your library for the artist you're viewing or playing. Mark any recommendation with <b>More like this</b>, <b>Less like this</b>, or <b>Not interested</b>, or open it on MusicBrainz or ListenBrainz.</li>
-        <li><b>New Releases</b>: On an artist's detail page, any recent release you don't own yet appears as a <b>New Release</b> label on the tags row. Click it to open the release on MusicBrainz, or dismiss it with the <b>×</b> button.</li>
+        <li><b>Discover artists</b>: When online services are enabled, Home surfaces artists outside your library based on what you play and love, along with why each was picked. The info panel also shows similar artists outside your library for the artist you're viewing or playing. Mark any recommendation with <b>More like this</b>, <b>Less like this</b>, or <b>Not interested</b>, or open it on MusicBrainz or ListenBrainz.</li>
+        <li><b>New Releases</b>: On an artist's detail page, any recent release you don't own yet appears as a <b>New release</b> label on the tags row. Click it to open the release on MusicBrainz, or dismiss it with the <b>×</b> button.</li>
       </ul>
       <figure class="shot mw-640 mb-20">
         <img src="../../assets/en-CA/screenshots/dark/now-playing.webp" alt="Now Playing" width="1440" height="900" loading="lazy">
@@ -204,7 +204,7 @@
         <li>Hover over the mini-player to show its controls and rate the song.</li>
         <li>Drag along its top edge to move it.</li>
         <li>Use the lyrics button to switch between the cover and live lyrics.</li>
-        <li>Click <b>Restore Full Window</b> (<kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>M</kbd>) at the bottom right to go back.</li>
+        <li>Click <b>Restore full window</b> (<kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>M</kbd>) at the bottom right to go back.</li>
       </ul>
       <div class="pair-native mb-28">
         <div><figure class="shot"><img src="../../assets/en-CA/screenshots/dark/miniplayer.webp" alt="Mini-player" width="340" height="420" loading="lazy"></figure><div class="caption">Resting</div></div>

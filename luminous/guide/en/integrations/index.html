@@ -31,9 +31,9 @@
   if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
 } catch {}</script>
   <link rel="stylesheet" href="../../static/guide.css?v=a118ca33">
-  <link rel="stylesheet" href="../../static/site.css?v=3ecd9234">
+  <link rel="stylesheet" href="../../static/site.css?v=cf15a821">
   <script src="../../static/guide.js?v=1f8e0f4b"></script>
-  <script defer src="../../static/site.js?v=e9dae493"></script>
+  <script defer src="../../static/site.js?v=2a57a5d5"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
         </ul>
     </details>
     <button type="button" class="theme-toggle" aria-label="Switch color theme" hidden><svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg><svg class="sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
-    <search class="guide-search" data-module="../../static/search.js?v=bde4f393" data-index="../search.json?v=353cd765" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{n} result&quot;,&quot;other&quot;:&quot;{n} results&quot;},&quot;noResults&quot;:&quot;No results&quot;,&quot;unavailable&quot;:&quot;Search could not load. Check your connection and try again.&quot;}" hidden>
+    <search class="guide-search" data-module="../../static/search.js?v=bde4f393" data-index="../search.json?v=78b142f3" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{n} result&quot;,&quot;other&quot;:&quot;{n} results&quot;},&quot;noResults&quot;:&quot;No results&quot;,&quot;unavailable&quot;:&quot;Search could not load. Check your connection and try again.&quot;}" hidden>
       <label class="visually-hidden" for="guide-search-input">Search the guide</label>
       <input type="search" id="guide-search-input" placeholder="Search the guide" autocomplete="off" spellcheck="false">
       <div class="guide-search__panel">
@@ -127,19 +127,19 @@
   </nav>
       <p>Every integration is optional, so you can keep any part of Luminous offline.</p>
       <ul>
-        <li><b>Online Services</b>: the master switch at the top right. Turn it to <b>Offline</b> and Luminous makes no requests to external services (cover art, lyrics, bios, ListenBrainz, MusicBrainz sign-in, Discord presence and update checks); saved lyrics and art still show, and your Subsonic and WebDAV libraries keep working.</li>
-        <li><b>ListenBrainz Scrobbler</b>: paste your <b>User Token</b>, click <b>Validate &amp; Save</b>, then turn on scrobbling. Choose whether to also send ratings. Toggle now-playing broadcasts and pause scrobbling from the <b>Connected</b> button in the sidebar.</li>
-        <li><b>Pause all scrobbling</b> (from the <b>Connected</b> button in the sidebar or the system tray) stops sending without disconnecting. Listens made offline wait until you click <b>Sync Now</b>.</li>
+        <li><b>Online services</b>: the master switch at the top right. Turn it to <b>Offline</b> and Luminous makes no requests to external services (cover art, lyrics, bios, ListenBrainz, MusicBrainz sign-in, Discord presence and update checks); saved lyrics and art still show, and your Subsonic and WebDAV libraries keep working.</li>
+        <li><b>ListenBrainz Scrobbler</b>: paste your <b>User token</b>, click <b>Validate &amp; save</b>, then turn on scrobbling. Choose whether to also send ratings. Toggle now-playing broadcasts and pause scrobbling from the <b>Connected</b> button in the sidebar.</li>
+        <li><b>Pause all scrobbling</b> (from the <b>Connected</b> button in the sidebar or the system tray) stops sending without disconnecting. Listens made offline wait until you click <b>Sync now</b>.</li>
         <li><b>MusicBrainz Picard</b>: Luminous finds Picard or lets you browse to it, so you can open files in Picard.</li>
         <li><b>Discord Rich Presence</b>: show what you're playing on Discord. The Discord desktop app must be running.</li>
-        <li><b>fanart.tv</b>: fetches high-resolution artist logos, backdrop banners and portraits Luminous can't find locally. Luminous includes a default key; paste your own and click <b>Validate &amp; Save</b> to use it, or <b>Revert to Default</b> to switch back. Without a key, artist photos come from Deezer or Wikidata.</li>
+        <li><b>fanart.tv</b>: fetches high-resolution artist logos, backdrop banners and portraits Luminous can't find locally. Luminous includes a default key; paste your own and click <b>Validate &amp; save</b> to use it, or <b>Revert to default</b> to switch back. Without a key, artist photos come from Deezer or Wikidata.</li>
         <li><b>FFmpeg</b>: a free tool Luminous uses to repair damaged, cut-off, padded or upsampled files from <a href="../organize/">Organize</a>, keeping their tags and cover art. Luminous finds it if it's installed; if not, install it from ffmpeg.org or browse to it under <b>Custom path (optional)</b>.</li>
       </ul>
       <h2 id="last-fm">Last.fm</h2>
       <p>Last.fm needs your own API key, and a key needs a Last.fm Pro subscription on the account that owns it.</p>
       <ol>
         <li>Click <b>Create an API key</b>, enter the key and shared secret in <b>Last.fm API key</b> and <b>Last.fm shared secret</b>, and click <b>Save key</b>.</li>
-        <li>Click <b>Connect Last.fm</b>, approve Luminous in your browser, then click <b>Finish Login</b>.</li>
+        <li>Click <b>Connect Last.fm</b>, approve Luminous in your browser, then click <b>Finish login</b>.</li>
         <li>Turn on <b>Enable Last.fm scrobbling</b> to send completed listens, and <b>Synchronize loved songs</b> to keep your favourites in step with your loved tracks. Listens made offline are queued and sent when you reconnect.</li>
       </ol>
       <h2 id="microsoft-onedrive-preview">Microsoft OneDrive (preview)</h2>

@@ -31,9 +31,9 @@
   if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
 } catch {}</script>
   <link rel="stylesheet" href="../../static/guide.css?v=a118ca33">
-  <link rel="stylesheet" href="../../static/site.css?v=3ecd9234">
+  <link rel="stylesheet" href="../../static/site.css?v=cf15a821">
   <script src="../../static/guide.js?v=1f8e0f4b"></script>
-  <script defer src="../../static/site.js?v=e9dae493"></script>
+  <script defer src="../../static/site.js?v=2a57a5d5"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
         </ul>
     </details>
     <button type="button" class="theme-toggle" aria-label="Switch color theme" hidden><svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg><svg class="sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
-    <search class="guide-search" data-module="../../static/search.js?v=bde4f393" data-index="../search.json?v=353cd765" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{n} result&quot;,&quot;other&quot;:&quot;{n} results&quot;},&quot;noResults&quot;:&quot;No results&quot;,&quot;unavailable&quot;:&quot;Search could not load. Check your connection and try again.&quot;}" hidden>
+    <search class="guide-search" data-module="../../static/search.js?v=bde4f393" data-index="../search.json?v=78b142f3" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{n} result&quot;,&quot;other&quot;:&quot;{n} results&quot;},&quot;noResults&quot;:&quot;No results&quot;,&quot;unavailable&quot;:&quot;Search could not load. Check your connection and try again.&quot;}" hidden>
       <label class="visually-hidden" for="guide-search-input">Search the guide</label>
       <input type="search" id="guide-search-input" placeholder="Search the guide" autocomplete="off" spellcheck="false">
       <div class="guide-search__panel">
@@ -126,10 +126,10 @@
   </nav>
       <h2 id="folders-and-scanning">Folders &amp; scanning</h2>
       <ul>
-        <li>Click <b>Add Folder</b> to add a music folder. New and changed files appear on their own.</li>
-        <li>Turn off <b>Real-Time Folder Watching</b> to check for changes only when you rescan.</li>
-        <li><b>Rescan Library on Startup</b> checks your folders each time Luminous opens.</li>
-        <li><b>Rescan Library</b> looks for changes; <b>Force Full Re-Scan</b> rereads everything. When a scan finishes, a notification reports any songs whose tags changed outside Luminous.</li>
+        <li>Click <b>Add folder</b> to add a music folder. New and changed files appear on their own.</li>
+        <li>Turn off <b>Real-time folder watching</b> to check for changes only when you rescan.</li>
+        <li><b>Rescan library on startup</b> checks your folders each time Luminous opens.</li>
+        <li><b>Rescan library</b> looks for changes; <b>Force full re-scan</b> rereads everything. When a scan finishes, a notification reports any songs whose tags changed outside Luminous.</li>
         <li><b>Save artwork next to your music</b> saves covers as <code>cover.jpg</code> in album folders and artist photos as <code>artist.jpg</code>. Existing folder art is never overwritten.</li>
         <li><b>Suggest folders to add to the library</b> controls the Home card that offers folders of files you've opened. Use <b>Reset</b> next to it to make ignored folders eligible again.</li>
       </ul>
@@ -147,13 +147,13 @@
         <li>The album folder is the one that holds the songs, and the artist folder is the one above it, as in <code>Artist/Album/song.flac</code>. Artist photos, logos and banners are found only when your folders are laid out this way.</li>
         <li>A cover file in a watched folder is skipped when that folder holds songs from more than one album.</li>
         <li>Art you chose in Luminous comes first, then the files in your folders, then covers saved inside your songs, then anything downloaded. Songs with no album tag use their own saved cover before the one in the folder.</li>
-        <li>Added an image to music that's already in your library? Right-click the album or artist and choose <b>Refresh album</b> or <b>Refresh artist</b>. <b>Force Full Re-Scan</b> picks up new covers for every album at once.</li>
+        <li>Added an image to music that's already in your library? Right-click the album or artist and choose <b>Refresh album</b> or <b>Refresh artist</b>. <b>Force full re-scan</b> picks up new covers for every album at once.</li>
         <li>For music on WebDAV or OneDrive, a cover saved inside the song comes before one in the folder, and artist photos, logos and banners aren't read.</li>
       </ul>
       <h3 id="move-or-relink-a-folder">Move or relink a folder</h3>
       <ul>
         <li>If a folder shows as unavailable because its drive letter changed or you moved the music, click <b>Locate…</b> and choose its new location. Songs keep their play counts, ratings and playlists.</li>
-        <li>To move a folder that's still available, click <b>Edit folder details</b>, then <b>Change Location…</b>.</li>
+        <li>To move a folder that's still available, click <b>Edit folder details</b>, then <b>Change location…</b>.</li>
       </ul>
       <h3 id="background-tasks-and-verification">Background tasks &amp; verification</h3>
       <ul>
@@ -164,7 +164,7 @@
       <h2 id="remote-music">Remote music</h2>
       <ul>
         <li><b>Remote WebDAV</b>: stream from Nextcloud, ownCloud, Synology and other WebDAV servers.</li>
-        <li><b>Media Servers</b>: connect an OpenSubsonic server such as Navidrome, Gonic or LMS. Luminous syncs its library and can report your plays back.</li>
+        <li><b>Media servers</b>: connect an OpenSubsonic server such as Navidrome, Gonic or LMS. Luminous syncs its library and can report your plays back.</li>
         <li><b>OneDrive</b>: stream music from folders in your own OneDrive without downloading it to this computer. Sign in with Microsoft in <b>Integrations</b> first, then click <b>Add OneDrive folder</b>; Luminous asks to read your OneDrive files the first time. Later scans only look at what changed.</li>
         <li>Remote music is read-only: tag edits and artwork changes stay in Luminous.</li>
       </ul>
