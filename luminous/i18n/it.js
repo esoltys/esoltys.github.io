@@ -101,7 +101,9 @@ export default {
   "switching.playlists.title": "Porta le tue playlist",
   "switching.playlists.body": "Salvale dal tuo vecchio lettore come M3U, M3U8, PLS o XSPF, poi importale. Se nel frattempo un brano è stato spostato, Luminous lo cerca per titolo e artista.",
   "switching.tags.title": "I tuoi tag ci sono già",
-  "switching.tags.body": "Luminous legge titoli, artisti, generi, copertine e testi salvati nei tuoi file. Quando correggi un tag, la modifica viene salvata anche nel file, così gli altri lettori possono leggerla.",
+  "switching.tags.body": "Luminous legge titoli, artisti, generi e testi salvati nei tuoi file. Quando correggi un tag, la modifica viene salvata anche nel file, così gli altri lettori possono leggerla.",
+  "switching.artwork.title": "Ci sono anche le tue immagini",
+  "switching.artwork.body": "Tieni copertine, foto degli artisti, banner o loghi delle band nelle cartelle di album e artisti? Compaiono nei tuoi album e nelle pagine degli artisti, con nomi come cover.jpg, artist.jpg, banner.jpg e logo.png. Funzionano anche le copertine salvate dentro i brani.",
   "switching.controls.title": "Le basi ti saranno familiari",
   "switching.controls.body": "La barra spaziatrice avvia e mette in pausa, Ctrl+F apre la ricerca e i tasti multimediali della tastiera funzionano. Fai clic su una colonna per ordinare i brani e scegli quali colonne vedere.",
 
