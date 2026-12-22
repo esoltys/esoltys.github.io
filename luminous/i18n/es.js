@@ -6,6 +6,8 @@ export default {
   "meta.title": "Luminous — Tu hogar personal para la música que ya tienes",
   "meta.description": "Tu hogar personal para la música que ya tienes.",
   "langSwitch.label": "Idioma",
+  "nav.guide": "Guía",
+  "guide.more": "Más información",
 
   "hero.title": "Tu hogar personal para la música que ya tienes.",
   "hero.sub": "Pensado para quienes quieren la comodidad de una app de streaming moderna sin renunciar a ser dueños de su música.",

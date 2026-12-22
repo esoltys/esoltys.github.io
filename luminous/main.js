@@ -31,12 +31,14 @@ const SUPPORTED_LANGS = ["en", ...Object.keys(TRANSLATIONS)];
  *   data-i18n-html="key"                  replaces innerHTML (trusted, author-written strings only)
  *   data-localized-src                    swaps the "-EN." suffix in src for the active language
  *                                         (e.g. home-EN.webp -> home-DE.webp)
+ *   data-localized-href                   swaps the "/en/" folder in href for the active language
+ *                                         (e.g. ./guide/en/lyrics/ -> ./guide/de/lyrics/)
  *
  * The English originals are read from the DOM once so switching back needs no
  * separate English dictionary.
  */
 function createTranslator(root) {
-  const entries = [...root.querySelectorAll("[data-i18n], [data-i18n-html], [data-localized-src]")].map((el) => {
+  const entries = [...root.querySelectorAll("[data-i18n], [data-i18n-html], [data-localized-src], [data-localized-href]")].map((el) => {
     const attr = el.dataset.i18nAttr;
     return {
       el,
@@ -46,6 +48,7 @@ function createTranslator(root) {
       text: attr ? el.getAttribute(attr) : el.textContent,
       html: el.innerHTML,
       src: el.hasAttribute("data-localized-src") ? el.getAttribute("src") : null,
+      href: el.hasAttribute("data-localized-href") ? el.getAttribute("href") : null,
     };
   });
 
@@ -56,7 +59,7 @@ function createTranslator(root) {
       return strings[key] ?? fallback;
     };
 
-    for (const { el, attr, key, htmlKey, text, html, src } of entries) {
+    for (const { el, attr, key, htmlKey, text, html, src, href } of entries) {
       if (key) {
         const value = lookup(key, text);
         if (attr) el.setAttribute(attr, value);
@@ -64,6 +67,7 @@ function createTranslator(root) {
       }
       if (htmlKey) el.innerHTML = lookup(htmlKey, html);
       if (src) el.setAttribute("src", src.replace("-EN.", `-${lang.toUpperCase()}.`));
+      if (href) el.setAttribute("href", href.replace("/en/", `/${lang}/`));
     }
     root.documentElement.lang = HTML_LANG[lang] ?? lang;
     root.documentElement.dir = RTL_LANGS.has(lang) ? "rtl" : "ltr";

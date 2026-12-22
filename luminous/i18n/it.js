@@ -6,6 +6,8 @@ export default {
   "meta.title": "Luminous — Tutta la musica che possiedi, finalmente in un unico posto",
   "meta.description": "Tutta la musica che possiedi, finalmente in un unico posto.",
   "langSwitch.label": "Lingua",
+  "nav.guide": "Guida",
+  "guide.more": "Scopri di più",
 
   "hero.title": "Tutta la musica che possiedi, finalmente in un unico posto.",
   "hero.sub": "Pensato per chi vuole la comodità di un'app di streaming moderna senza rinunciare a possedere la propria musica.",

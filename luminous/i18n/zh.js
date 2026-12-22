@@ -5,6 +5,8 @@ export default {
   "meta.title": "Luminous — 属于你已拥有音乐的个人家园",
   "meta.description": "属于你已拥有音乐的个人家园。",
   "langSwitch.label": "语言",
+  "nav.guide": "指南",
+  "guide.more": "了解更多",
 
   "hero.title": "属于你已拥有音乐的个人家园。",
   "hero.sub": "为那些想要现代流媒体应用的便利，又不愿放弃音乐所有权的人而设计。",
