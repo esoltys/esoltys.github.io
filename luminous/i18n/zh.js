@@ -102,6 +102,8 @@ export default {
   "switching.tags.body": "Luminous 会读取文件中保存的标题、艺术家、流派和歌词。你更正标签时，改动也会保存到文件中，其他播放器同样可以读取。",
   "switching.artwork.title": "你的图片也会显示",
   "switching.artwork.body": "在专辑和艺术家文件夹里存有专辑封面、艺术家照片、横幅或乐队标志？只要用 cover.jpg、artist.jpg、banner.jpg 和 logo.png 这样的文件名，它们就会显示在专辑和艺术家页面上。保存在歌曲文件里的封面同样可用。",
+  "switching.scrobbling.title": "继续记录你的收听",
+  "switching.scrobbling.body": "连接 ListenBrainz 或 Last.fm，你听的歌会继续添加到你在那里的收听记录中。你也可以把在那里标记为喜爱的歌曲同步过来。Last.fm 需要你自己的 API 密钥，而获取密钥需要订阅 Last.fm Pro。",
   "switching.controls.title": "基本操作似曾相识",
   "switching.controls.body": "空格键播放和暂停，Ctrl+F 打开搜索，键盘上的媒体键也能用。点击列标题即可排序歌曲，还可以选择显示哪些列。",
 

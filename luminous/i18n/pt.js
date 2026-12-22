@@ -102,6 +102,8 @@ export default {
   "switching.tags.body": "O Luminous lê os títulos, artistas, gêneros e letras salvos nos seus arquivos. Quando você corrige uma tag, a mudança também é salva no arquivo, e outros players podem ler.",
   "switching.artwork.title": "Suas imagens também aparecem",
   "switching.artwork.body": "Você guarda capas, fotos de artistas, banners ou logos de bandas nas pastas de álbuns e artistas? Eles aparecem nos seus álbuns e nas páginas de artistas, com nomes como cover.jpg, artist.jpg, banner.jpg e logo.png. As capas salvas dentro das músicas também funcionam.",
+  "switching.scrobbling.title": "Continue fazendo scrobble",
+  "switching.scrobbling.body": "Conecte o ListenBrainz ou o Last.fm e o que você ouve continua entrando no histórico que você tem lá. Você também pode trazer as músicas que curtiu lá. O Last.fm precisa da sua própria chave de API, que exige uma assinatura do Last.fm Pro.",
   "switching.controls.title": "O básico já é familiar",
   "switching.controls.body": "A barra de espaço toca e pausa, Ctrl+F abre a busca e as teclas de mídia do seu teclado funcionam. Clique em uma coluna para ordenar suas músicas e escolha quais colunas quer ver.",
 

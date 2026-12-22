@@ -456,13 +456,14 @@
       </section>
 
       <!-- Switching from another player. Ratings and play counts are left out on purpose: the app
-           doesn't read them from files or import them from other players. -->
+           doesn't read them from files or import them from other players. Scrobbling sends new plays
+           and can bring in loved songs, but past listens aren't imported either. -->
       <section id="switching" class="section container" aria-labelledby="switching-title">
         <div class="section__head">
           <h2 id="switching-title" class="section__title" data-i18n="switching.title">Coming from another player?</h2>
           <p class="section__sub" data-i18n="switching.sub">Here's what comes with you when you switch.</p>
         </div>
-        <ul class="card-grid card-grid--five">
+        <ul class="card-grid card-grid--six">
           <li class="card">
             <h3 class="card__title" data-i18n="switching.folders.title">Your folders stay where they are</h3>
             <p class="card__body" data-i18n="switching.folders.body">Show Luminous the folders you already have, and it plays your songs right from there. It won't move anything unless you ask, and new songs show up on their own.</p>
@@ -478,6 +479,10 @@
           <li class="card">
             <h3 class="card__title" data-i18n="switching.artwork.title">Your artwork shows up too</h3>
             <p class="card__body" data-i18n="switching.artwork.body">Keep album covers, artist photos, banners, or band logos in your album and artist folders? They show up on your albums and artist pages, with names like cover.jpg, artist.jpg, banner.jpg, and logo.png. Covers saved inside your songs work too.</p>
+          </li>
+          <li class="card">
+            <h3 class="card__title" data-i18n="switching.scrobbling.title">Keep scrobbling</h3>
+            <p class="card__body" data-i18n="switching.scrobbling.body">Connect ListenBrainz or Last.fm, and what you play keeps adding to the history you have there. You can bring in the songs you've loved there too. Last.fm needs your own API key, which takes a Last.fm Pro subscription.</p>
           </li>
           <li class="card">
             <h3 class="card__title" data-i18n="switching.controls.title">The basics feel familiar</h3>

@@ -694,27 +694,16 @@ main {
   }
 }
 
-/* Five cards with every row filled: two, two and one, then three and two on wide screens.
-   Six tracks divide evenly into both halves and thirds. */
+/* Six equal cards: one, two or three to a row, so every row is full. */
 @media (min-width: 600px) {
-  .card-grid--five {
-    grid-template-columns: repeat(6, 1fr);
-  }
-
-  .card-grid--five > * {
-    grid-column: span 3;
-  }
-}
-
-@media (min-width: 600px) and (max-width: 999.98px) {
-  .card-grid--five > :last-child {
-    grid-column: 1 / -1;
+  .card-grid--six {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (min-width: 1000px) {
-  .card-grid--five > :nth-child(-n + 3) {
-    grid-column: span 2;
+  .card-grid--six {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 

@@ -103,6 +103,8 @@ export default {
   "switching.tags.body": "Luminous lit les titres, artistes, genres et paroles enregistrés dans vos fichiers. Quand vous corrigez une étiquette, la correction est aussi enregistrée dans le fichier, et les autres lecteurs peuvent la lire.",
   "switching.artwork.title": "Vos images suivent aussi",
   "switching.artwork.body": "Vous gardez des pochettes, des photos d'artistes, des bannières ou des logos de groupes dans vos dossiers d'albums et d'artistes ? Ils s'affichent sur vos albums et vos pages d'artistes, sous des noms comme cover.jpg, artist.jpg, banner.jpg et logo.png. Les pochettes intégrées à vos chansons fonctionnent aussi.",
+  "switching.scrobbling.title": "Continuez à scrobbler",
+  "switching.scrobbling.body": "Connectez ListenBrainz ou Last.fm, et ce que vous écoutez continue de s'ajouter à votre historique là-bas. Vous pouvez aussi importer les chansons que vous y avez aimées. Last.fm demande votre propre clé API, qui nécessite un abonnement Last.fm Pro.",
   "switching.controls.title": "Vous retrouverez vos repères",
   "switching.controls.body": "Espace lance et met en pause, Ctrl+F ouvre la recherche, et les touches multimédias de votre clavier fonctionnent. Cliquez sur une colonne pour trier vos chansons, et choisissez les colonnes à afficher.",
 

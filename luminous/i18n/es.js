@@ -104,6 +104,8 @@ export default {
   "switching.tags.body": "Luminous lee los títulos, artistas, géneros y letras guardados en tus archivos. Cuando corriges una etiqueta, el cambio también se guarda en el archivo, así que otros reproductores pueden leerlo.",
   "switching.artwork.title": "Tus imágenes también aparecen",
   "switching.artwork.body": "¿Guardas portadas, fotos de artistas, banners o logos de grupos en tus carpetas de álbumes y artistas? Se ven en tus álbumes y en las páginas de artista, con nombres como cover.jpg, artist.jpg, banner.jpg y logo.png. Las portadas guardadas dentro de tus canciones también funcionan.",
+  "switching.scrobbling.title": "Sigue haciendo scrobbling",
+  "switching.scrobbling.body": "Conecta ListenBrainz o Last.fm y lo que escuches se seguirá sumando al historial que tienes allí. También puedes traer las canciones que marcaste allí como favoritas. Last.fm necesita tu propia clave de API, que requiere una suscripción a Last.fm Pro.",
   "switching.controls.title": "Lo básico te resultará familiar",
   "switching.controls.body": "La barra espaciadora reproduce y pausa, Ctrl+F abre la búsqueda y las teclas multimedia de tu teclado funcionan. Haz clic en una columna para ordenar tus canciones y elige qué columnas ver.",
 
