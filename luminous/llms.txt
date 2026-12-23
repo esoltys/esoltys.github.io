@@ -40,6 +40,30 @@
 - Auto-organize files into folders from your own naming template, plus missing drive protection when an external drive is unplugged
 - Love and 1–5 star ratings with two-way ListenBrainz sync, Last.fm scrobbling, Discord Rich Presence, and Listening Stats with streaks, time-of-day patterns, and Share Cards
 
+## How It Compares
+
+Full comparison page: https://esoltys.dev/luminous/compare/
+Checked on each player's own website and help pages in December 2026. All five play music from folders you choose and can watch them for new songs.
+
+| | Luminous | foobar2000 | MusicBee | MediaMonkey | Strawberry |
+| --- | --- | --- | --- | --- | --- |
+| Price | Free and open source | Free | Free | Free, with a paid Gold version | Free and open source; Mac and Windows downloads are for paying sponsors |
+| Works on | Windows and Linux | Windows and Mac, plus Android and iOS | Windows | Windows, plus an Android app | Linux, Mac, and Windows |
+| Interface languages | 11 languages | English only | More than a dozen, from volunteers | Translations from volunteers | More than 20, from volunteers |
+| Your own genres and tags | Sub-genres you group by dragging, your own artist tags, and automatic playlists by tag, country, language, and BPM | Library views you set up from your tags | Genre categories and custom tags | Custom tags, and several genres per song | Genre and grouping tags |
+| Themes and visualizers | Themes, including ones dynamically coloured by the album art, and fullscreen visualizers | Layouts you build yourself, plus spectrum, scope, and meter displays | Skins and a spectrum visualizer | Skins and visualizations | A spectrum analyzer and a mood seek bar |
+| Output to your DAC | WASAPI exclusive and ASIO on Windows, direct ALSA on Linux | WASAPI exclusive; ASIO with an add-on | WASAPI and ASIO | WASAPI | WASAPI exclusive and ASIO on Windows, bit-perfect on Linux |
+| Equalizer | 10-band graphic or 20-band parametric, with AutoEq headphone profiles | Built in, with other sound effects | 10 or 15 bands | 10 bands | Built in |
+| Lyrics | Timed line by line or word by word, editable, and shown in the miniplayer | Timed lyrics with an add-on | Looked up online | Looked up online | Looked up online |
+| Internet radio | Over 67,000 stations, and smart radio playlists | Built in, with Radio Browser | Web radio stations | Online radio | Radio Browser, SomaFM, and Radio Paradise |
+| Mixes and listening stats | Daily mixes, Rewind, a time-of-day mix, artist discovery, and stats with streaks | Play statistics with an add-on | Auto playlists, playlist mixers, and play counts | Auto-DJ, play history, and reports | Smart and dynamic playlists, and play counts |
+| Servers and cloud | Subsonic-compatible servers, WebDAV, and OneDrive | Network locations, including WebDAV | Subsonic with a plugin | DLNA servers and cloud storage | Subsonic, plus unofficial Tidal, Spotify, and Qobuz |
+| Library health | Finds fake FLACs and damaged files, helps repair them, and merges duplicates | Checks files for errors | Manages duplicate songs | Finds duplicates and missing tracks | Removes duplicates from playlists |
+| Looking up tags online | Not built in; opens your songs in MusicBrainz Picard | Built in for albums; MusicBrainz with an add-on | Built in | Built in | Built in, from MusicBrainz |
+| Copying music from CDs | No | Yes | Yes | Yes | No |
+
+For fixing the tags of a whole library, a dedicated tagger such as MusicBrainz Picard is the better tool, whichever player you use.
+
 ## Distribution & Languages
 - Windows: Microsoft Store (auto-updating) and standalone portable ZIP
 - Linux: self-hosted auto-updating Flatpak repository, `.deb`, `.rpm`, and AppImage

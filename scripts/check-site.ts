@@ -1,16 +1,16 @@
 // Consistency checks for the static site that html-validate and a link checker
 // can't see. Run with `bun scripts/check-site.ts`; exits non-zero on any problem.
 //
-// - Every data-i18n / data-i18n-html key in luminous/index.html exists in each
+// - Every data-i18n / data-i18n-html key on the Luminous pages exists in each
 //   luminous/i18n/<lang>.js, and no dictionary carries keys the markup dropped.
 // - Every data-localized-src screenshot exists for all languages, with the
 //   filename's exact case (GitHub Pages is case-sensitive; Windows is not).
-// - Every user guide link in luminous/index.html is marked data-localized-href,
+// - Every user guide link on those pages is marked data-localized-href,
 //   and its page and anchor exist for all languages, again with exact case.
 // - The SoftwareApplication JSON-LD shared by both pages (same @id) agrees on
 //   every field both declare, and the release version matches the subtle
 //   download release note and llms.txt.
-// - The stylesheet link in luminous/index.html carries the current styles.css
+// - Each page's stylesheet link carries the current styles.css
 //   version, so a cached stylesheet is never paired with a newer page.
 
 import { createHash } from "node:crypto";
@@ -24,6 +24,13 @@ const problems: string[] = [];
 const read = (path: string) => readFileSync(join(root, path), "utf8");
 const page = read("luminous/index.html");
 const homePage = read("index.html");
+// Every page that shares main.js, the dictionaries and styles.css.
+const pages = ["luminous/index.html", "luminous/compare/index.html"].map((path) => ({
+  path,
+  html: read(path),
+  // The way from the page's folder back to luminous/.
+  up: path === "luminous/index.html" ? "./" : "../",
+}));
 
 // Same order as SUPPORTED_LANGS in luminous/main.js; English lives in the markup.
 const LANGS = ["fr", "de", "es", "it", "ru", "uk", "pt", "hi", "zh", "ar"];
@@ -31,7 +38,7 @@ const LANGS = ["fr", "de", "es", "it", "ru", "uk", "pt", "hi", "zh", "ar"];
 // --- Translation keys ---------------------------------------------------------
 
 const markupKeys = new Set(
-  [...page.matchAll(/\sdata-i18n(?:-html)?="([^"]+)"/g)].map((m) => m[1]),
+  pages.flatMap(({ html }) => [...html.matchAll(/\sdata-i18n(?:-html)?="([^"]+)"/g)].map((m) => m[1])),
 );
 
 const dictionaries: Record<string, Record<string, string>> = {};
@@ -42,7 +49,7 @@ for (const lang of LANGS) {
     if (!(key in dict)) problems.push(`i18n/${lang}.js: missing key "${key}"`);
   }
   for (const key of Object.keys(dict)) {
-    if (!markupKeys.has(key)) problems.push(`i18n/${lang}.js: key "${key}" is not used in index.html`);
+    if (!markupKeys.has(key)) problems.push(`i18n/${lang}.js: key "${key}" is not used on any page`);
   }
 }
 
@@ -73,18 +80,22 @@ for (const [tag] of page.matchAll(/<img\b[^>]*\bdata-localized-src\b[^>]*>/g)) {
 
 // The guide is generated and published separately, so a renamed page or heading
 // there would otherwise leave these links dead.
-for (const [tag, href] of page.matchAll(/<a\b[^>]*?\shref="(\.\/guide\/[^"]*)"[^>]*>/g)) {
-  const [, section, anchor] = href.match(/^\.\/guide\/en\/((?:[^/#]+\/)*)(?:#(.+))?$/) ?? [];
-  if (section === undefined || !/\sdata-localized-href\b/.test(tag)) {
-    problems.push(`index.html: guide link "${href}" must be "./guide/en/<section>/" and have data-localized-href`);
-    continue;
-  }
-  for (const lang of ["en", ...LANGS]) {
-    const file = `guide/${lang}/${section}index.html`;
-    if (!existsExactly(file)) {
-      problems.push(`missing guide page (exact case): luminous/${file}`);
-    } else if (anchor && !read(`luminous/${file}`).includes(` id="${anchor}"`)) {
-      problems.push(`missing guide anchor: luminous/${file}#${anchor}`);
+for (const { path, html, up } of pages) {
+  for (const [tag, href] of html.matchAll(/<a\b[^>]*?\shref="(\.\.?\/guide\/[^"]*)"[^>]*>/g)) {
+    const [, section, anchor] = href.startsWith(`${up}guide/en/`)
+      ? (href.slice(`${up}guide/en/`.length).match(/^((?:[^/#]+\/)*)(?:#(.+))?$/) ?? [])
+      : [];
+    if (section === undefined || !/\sdata-localized-href\b/.test(tag)) {
+      problems.push(`${path}: guide link "${href}" must be "${up}guide/en/<section>/" and have data-localized-href`);
+      continue;
+    }
+    for (const lang of ["en", ...LANGS]) {
+      const file = `guide/${lang}/${section}index.html`;
+      if (!existsExactly(file)) {
+        problems.push(`missing guide page (exact case): luminous/${file}`);
+      } else if (anchor && !read(`luminous/${file}`).includes(` id="${anchor}"`)) {
+        problems.push(`missing guide anchor: luminous/${file}#${anchor}`);
+      }
     }
   }
 }
@@ -139,9 +150,12 @@ if (version) {
 
 // Line endings are normalized so Windows checkouts and CI agree.
 const styles = read("luminous/styles.css").replaceAll("\r\n", "\n");
-const stylesHref = `./styles.css?v=${createHash("sha256").update(styles).digest("hex").slice(0, 8)}`;
-if (!page.includes(`<link rel="stylesheet" href="${stylesHref}">`)) {
-  problems.push(`luminous/index.html: styles.css changed, set its link to href="${stylesHref}"`);
+const stylesVersion = createHash("sha256").update(styles).digest("hex").slice(0, 8);
+for (const { path, html, up } of pages) {
+  const stylesHref = `${up}styles.css?v=${stylesVersion}`;
+  if (!html.includes(`<link rel="stylesheet" href="${stylesHref}">`)) {
+    problems.push(`${path}: styles.css changed, set its link to href="${stylesHref}"`);
+  }
 }
 
 // --- Report -------------------------------------------------------------------

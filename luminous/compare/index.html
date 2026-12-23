@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" content="#0e0f1e" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f5f6fb" media="(prefers-color-scheme: light)">
+    <title data-i18n="compare.meta.title">How Luminous compares with other music players</title>
+    <meta name="description" content="Luminous next to foobar2000, MusicBee, MediaMonkey, and Strawberry: price, platforms, themes, audio output, lyrics, streaming, library health, and more." data-i18n="compare.meta.description" data-i18n-attr="content">
+    <link rel="canonical" href="https://esoltys.dev/luminous/compare/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Eric James Soltys">
+    <meta property="og:url" content="https://esoltys.dev/luminous/compare/">
+    <meta property="og:title" content="How Luminous compares with other music players">
+    <meta property="og:description" content="Luminous next to foobar2000, MusicBee, MediaMonkey, and Strawberry: price, platforms, themes, audio output, lyrics, streaming, library health, and more.">
+    <meta property="og:image" content="https://esoltys.dev/luminous/luminous-social.png">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="640">
+    <meta property="og:image:alt" content="Luminous Music Player">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How Luminous compares with other music players">
+    <meta name="twitter:description" content="Luminous next to foobar2000, MusicBee, MediaMonkey, and Strawberry: price, platforms, themes, audio output, lyrics, streaming, library health, and more.">
+    <meta name="twitter:image" content="https://esoltys.dev/luminous/luminous-social.png">
+
+    <link rel="icon" href="../favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/svg+xml" href="../landing-assets/luminous-mark.svg" sizes="any">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="alternate" type="text/markdown" href="../llms.txt" title="Luminous Music Player (Markdown summary)">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=expose@500,700&display=swap">
+    <script>
+      // Apply a saved theme choice before first paint to avoid a flash.
+      try {
+        const saved = localStorage.getItem("luminous-theme");
+        if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+      } catch {}
+    </script>
+    <!-- Browsers keep styles.css for hours but this page for minutes. The version makes them fetch
+         the matching one; scripts/check-site.ts says what to set it to. -->
+    <link rel="stylesheet" href="../styles.css?v=87f9bbb9">
+    <script type="module" src="../main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="../">
+          <img class="brand__mark" src="../landing-assets/luminous-mark.svg" alt="" width="30" height="30">
+          <span class="brand__name">Luminous Music Player<sup class="tm">™</sup></span>
+        </a>
+        <div class="site-header__actions">
+          <nav aria-label="Project">
+            <ul class="site-nav">
+              <li>
+                <a class="site-nav__link site-nav__link--star" href="https://github.com/esoltys/luminous" aria-label="Star esoltys/luminous on GitHub" data-github-stars="esoltys/luminous">
+                  <svg class="icon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+                  <svg class="star-icon" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>
+                  <span>Star</span>
+                  <span class="star-count" hidden></span>
+                </a>
+              </li>
+              <li>
+                <a class="site-nav__link" href="../guide/en/" data-localized-href>
+                  <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>
+                  <span class="site-nav__label" data-i18n="nav.guide">Guide</span>
+                </a>
+              </li>
+              <li>
+                <a class="site-nav__link" href="https://github.com/esoltys/luminous/issues">
+                  <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 2 1.88 1.88M14.12 3.88 16 2M9 7.13v-1a3.003 3.003 0 1 1 6 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6M12 20v-9M6.53 9C4.6 8.8 3 7.1 3 5M6 13H2M3 21c0-2.1 1.7-3.9 3.8-4M20.97 5c0 2.1-1.6 3.8-3.5 4M22 13h-4M17.2 17c2.1.1 3.8 1.9 3.8 4"/></svg>
+                  <span class="site-nav__label">Report a bug</span>
+                </a>
+              </li>
+              <li>
+                <a class="site-nav__link" href="https://www.reddit.com/r/LuminousMusicPlayer/">
+                  <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z"/></svg>
+                  <span class="site-nav__label">Discussions</span>
+                </a>
+              </li>
+              <li>
+                <a class="site-nav__link" href="https://ko-fi.com/K3K711LEE">
+                  <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.881 8.948c-.773-4.085-4.859-4.593-4.859-4.593H.723c-.604 0-.679.798-.679.798s-.082 7.324-.022 11.822c.164 2.424 2.586 2.672 2.586 2.672s8.267-.023 11.966-.049c2.438-.426 2.683-2.566 2.658-3.734 4.352.24 7.422-2.831 6.649-6.916zm-11.062 3.511c-1.246 1.453-4.011 3.976-4.011 3.976s-.121.119-.31.023c-.076-.057-.108-.09-.108-.09-.443-.441-3.368-3.049-4.034-3.954-.709-.965-1.041-2.7-.091-3.71.951-1.01 3.005-1.086 4.363.407 0 0 1.565-1.782 3.468-.963 1.904.82 1.832 3.011.723 4.311zm6.173.478c-.928.116-1.682.028-1.682.028V7.284h1.77s1.971.551 1.971 2.638c0 1.913-.985 2.667-2.059 3.015z"/></svg>
+                  <span class="site-nav__label">Ko-fi</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+          <!-- Revealed by main.js; switching languages needs JavaScript. -->
+          <div class="lang-menu" hidden>
+            <button type="button" class="lang-menu__button" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu-list">
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>
+              <span class="visually-hidden" data-i18n="langSwitch.label">Language</span>
+              <span class="lang-menu__current">EN</span>
+              <svg class="lang-menu__chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <ul id="lang-menu-list" class="lang-menu__list" role="menu" hidden>
+              <li role="none"><button type="button" class="lang-menu__item" role="menuitemradio" aria-checked="true" data-lang="en" lang="en">English</button></li>
+              <li role="none"><button type="button" class="lang-menu__item" role="menuitemradio" aria-checked="false" data-lang="fr" lang="fr">Français</button></li>
+              <li role="none"><button type="button" class="lang-menu__item" role="menuitemradio" aria-checked="false" data-lang="de" lang="de">Deutsch</button></li>
+              <li role="none"><button type="button" class="lang-menu__item" role="menuitemradio" aria-checked="false" data-lang="es" lang="es">Español</button></li>
+              <li role="none"><button type="button" class="lang-menu__item" role="menuitemradio" aria-checked="false" data-lang="it" lang="it">Italiano</button></li>
+              <li role="none"><button type="button" class="lang-menu__item" role="menuitemradio" aria-checked="false" data-lang="ru" lang="ru">Русский</button></li>
+              <li role="none"><button type="button" class="lang-menu__item" role="menuitemradio" aria-checked="false" data-lang="uk" lang="uk">Українська</button></li>
+              <li role="none"><button type="button" class="lang-menu__item" role="menuitemradio" aria-checked="false" data-lang="pt" lang="pt-BR">Português</button></li>
+              <li role="none"><button type="button" class="lang-menu__item" role="menuitemradio" aria-checked="false" data-lang="hi" lang="hi">हिन्दी</button></li>
+              <li role="none"><button type="button" class="lang-menu__item" role="menuitemradio" aria-checked="false" data-lang="zh" lang="zh-Hans">简体中文</button></li>
+              <li role="none"><button type="button" class="lang-menu__item" role="menuitemradio" aria-checked="false" data-lang="ar" lang="ar">العربية</button></li>
+            </ul>
+          </div>
+          <button type="button" class="theme-toggle" aria-label="Switch color theme" hidden>
+            <svg class="theme-toggle__moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+            <svg class="theme-toggle__sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- How it compares. Each cell was checked on that player's own site or docs; check again, and
+           update the date in compare.checked, before changing one. -->
+      <section id="compare" class="section container" aria-labelledby="compare-title">
+        <div class="section__head">
+          <h1 id="compare-title" class="section__title" data-i18n="compare.title">How it compares</h1>
+          <p class="section__sub" data-i18n-html="compare.sub">All five of these play music from folders you choose, and can watch them for new songs. Here's where they differ, and <a href="#compare-more">which one might suit you</a>.</p>
+        </div>
+        <section class="compare-scroll" aria-labelledby="compare-caption" tabindex="0">
+          <table class="compare-table">
+            <caption id="compare-caption" data-i18n="compare.caption">Luminous and four other open source or indie desktop music players</caption>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="compare.feature">What to compare</th>
+                <th scope="col">Luminous <span class="compare-table__tag" data-i18n="compare.thisApp">This app</span></th>
+                <th scope="col">foobar2000</th>
+                <th scope="col">MusicBee</th>
+                <th scope="col">MediaMonkey</th>
+                <th scope="col">Strawberry</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" data-i18n="compare.price">Price</th>
+                <td data-i18n="compare.price.luminous">Free and open source</td>
+                <td data-i18n="compare.price.free">Free</td>
+                <td data-i18n="compare.price.free">Free</td>
+                <td data-i18n="compare.price.mediamonkey">Free, with a paid Gold version</td>
+                <td data-i18n="compare.price.strawberry">Free and open source; Mac and Windows downloads are for paying sponsors</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.platforms">Works on</th>
+                <td data-i18n="compare.platforms.luminous">Windows and Linux</td>
+                <td data-i18n="compare.platforms.foobar2000">Windows and Mac, plus Android and iOS</td>
+                <td>Windows</td>
+                <td data-i18n="compare.platforms.mediamonkey">Windows, plus an Android app</td>
+                <td data-i18n="compare.platforms.strawberry">Linux, Mac, and Windows</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.langs">Interface languages</th>
+                <td data-i18n="compare.langs.luminous">11 languages</td>
+                <td data-i18n="compare.langs.foobar2000">English only</td>
+                <td data-i18n="compare.langs.musicbee">More than a dozen, from volunteers</td>
+                <td data-i18n="compare.langs.mediamonkey">Translations from volunteers</td>
+                <td data-i18n="compare.langs.strawberry">More than 20, from volunteers</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.genres">Your own genres and tags</th>
+                <td data-i18n="compare.genres.luminous">Sub-genres you group by dragging, your own artist tags, and automatic playlists by tag, country, language, and BPM</td>
+                <td data-i18n="compare.genres.foobar2000">Library views you set up from your tags</td>
+                <td data-i18n="compare.genres.musicbee">Genre categories and custom tags</td>
+                <td data-i18n="compare.genres.mediamonkey">Custom tags, and several genres per song</td>
+                <td data-i18n="compare.genres.strawberry">Genre and grouping tags</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.look">Themes and visualizers</th>
+                <td data-i18n="compare.look.luminous">Themes, including ones dynamically coloured by the album art, and fullscreen visualizers</td>
+                <td data-i18n="compare.look.foobar2000">Layouts you build yourself, plus spectrum, scope, and meter displays</td>
+                <td data-i18n="compare.look.musicbee">Skins and a spectrum visualizer</td>
+                <td data-i18n="compare.look.mediamonkey">Skins and visualizations</td>
+                <td data-i18n="compare.look.strawberry">A spectrum analyzer and a mood seek bar</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.output">Output to your DAC</th>
+                <td data-i18n="compare.output.luminous">WASAPI exclusive and ASIO on Windows, direct ALSA on Linux</td>
+                <td data-i18n="compare.output.foobar2000">WASAPI exclusive; ASIO with an add-on</td>
+                <td data-i18n="compare.output.musicbee">WASAPI and ASIO</td>
+                <td data-i18n="compare.output.mediamonkey">WASAPI</td>
+                <td data-i18n="compare.output.strawberry">WASAPI exclusive and ASIO on Windows, bit-perfect on Linux</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.eq">Equalizer</th>
+                <td data-i18n="compare.eq.luminous">10-band graphic or 20-band parametric, with AutoEq headphone profiles</td>
+                <td data-i18n="compare.eq.foobar2000">Built in, with other sound effects</td>
+                <td data-i18n="compare.eq.musicbee">10 or 15 bands</td>
+                <td data-i18n="compare.eq.mediamonkey">10 bands</td>
+                <td data-i18n="compare.eq.strawberry">Built in</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.lyrics">Lyrics</th>
+                <td data-i18n="compare.lyrics.luminous">Timed line by line or word by word, editable, and shown in the miniplayer</td>
+                <td data-i18n="compare.lyrics.foobar2000">Timed lyrics with an add-on</td>
+                <td data-i18n="compare.lyrics.musicbee">Looked up online</td>
+                <td data-i18n="compare.lyrics.mediamonkey">Looked up online</td>
+                <td data-i18n="compare.lyrics.strawberry">Looked up online</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.radio">Internet radio</th>
+                <td data-i18n="compare.radio.luminous">Over 67,000 stations, and smart radio playlists</td>
+                <td data-i18n="compare.radio.foobar2000">Built in, with Radio Browser</td>
+                <td data-i18n="compare.radio.musicbee">Web radio stations</td>
+                <td data-i18n="compare.radio.mediamonkey">Online radio</td>
+                <td data-i18n="compare.radio.strawberry">Radio Browser, SomaFM, and Radio Paradise</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.mixes">Mixes and listening stats</th>
+                <td data-i18n="compare.mixes.luminous">Daily mixes, Rewind, a time-of-day mix, artist discovery, and stats with streaks</td>
+                <td data-i18n="compare.mixes.foobar2000">Play statistics with an add-on</td>
+                <td data-i18n="compare.mixes.musicbee">Auto playlists, playlist mixers, and play counts</td>
+                <td data-i18n="compare.mixes.mediamonkey">Auto-DJ, play history, and reports</td>
+                <td data-i18n="compare.mixes.strawberry">Smart and dynamic playlists, and play counts</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.servers">Servers and cloud</th>
+                <td data-i18n="compare.servers.luminous">Subsonic-compatible servers, WebDAV, and OneDrive</td>
+                <td data-i18n="compare.servers.foobar2000">Network locations, including WebDAV</td>
+                <td data-i18n="compare.servers.musicbee">Subsonic with a plugin</td>
+                <td data-i18n="compare.servers.mediamonkey">DLNA servers and cloud storage</td>
+                <td data-i18n="compare.servers.strawberry">Subsonic, plus unofficial Tidal, Spotify, and Qobuz</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.health">Library health</th>
+                <td data-i18n="compare.health.luminous">Finds fake FLACs and damaged files, helps repair them, and merges duplicates</td>
+                <td data-i18n="compare.health.foobar2000">Checks files for errors</td>
+                <td data-i18n="compare.health.musicbee">Manages duplicate songs</td>
+                <td data-i18n="compare.health.mediamonkey">Finds duplicates and missing tracks</td>
+                <td data-i18n="compare.health.strawberry">Removes duplicates from playlists</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.lookup">Looking up tags online</th>
+                <td data-i18n="compare.lookup.luminous">Not built in; opens your songs in MusicBrainz Picard</td>
+                <td data-i18n="compare.lookup.foobar2000">Built in for albums; MusicBrainz with an add-on</td>
+                <td data-i18n="compare.lookup.builtIn">Built in</td>
+                <td data-i18n="compare.lookup.builtIn">Built in</td>
+                <td data-i18n="compare.lookup.strawberry">Built in, from MusicBrainz</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compare.cds">Copying music from CDs</th>
+                <td data-i18n="compare.no">No</td>
+                <td data-i18n="compare.yes">Yes</td>
+                <td data-i18n="compare.yes">Yes</td>
+                <td data-i18n="compare.yes">Yes</td>
+                <td data-i18n="compare.no">No</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <div id="compare-more" class="compare-more">
+          <h2 class="compare-more__title" data-i18n="compare.more.title">Which one might suit you?</h2>
+          <ul class="card-grid card-grid--four">
+            <li class="card">
+              <h3 class="card__title"><a href="https://www.foobar2000.org/">foobar2000</a></h3>
+              <p class="card__body" data-i18n="compare.more.foobar2000">A good choice if you like to build your own layout and add components, or want the same player on your phone. The Windows version also runs on Linux through Wine.</p>
+            </li>
+            <li class="card">
+              <h3 class="card__title"><a href="https://www.getmusicbee.com/">MusicBee</a></h3>
+              <p class="card__body" data-i18n="compare.more.musicbee">A good choice if you use Windows and want tag lookup, CD copying, podcasts, and skins together in one free player.</p>
+            </li>
+            <li class="card">
+              <h3 class="card__title"><a href="https://www.mediamonkey.com/">MediaMonkey</a></h3>
+              <p class="card__body" data-i18n="compare.more.mediamonkey">A good choice if you keep videos, audiobooks, and podcasts beside your music, or want to sync with an iPhone, iPad, or Android phone.</p>
+            </li>
+            <li class="card">
+              <h3 class="card__title"><a href="https://www.strawberrymusicplayer.org/">Strawberry</a></h3>
+              <p class="card__body" data-i18n="compare.more.strawberry">A good choice if you use Linux and want tag lookup built in. Like Luminous, it can also play music from a Subsonic server.</p>
+            </li>
+          </ul>
+          <p class="compare-more__note" data-i18n-html="compare.more.tagger">Got a whole library of tags to fix? Whichever player you pick, a dedicated tagger like <a href="https://picard.musicbrainz.org/">MusicBrainz Picard</a> is the better tool for that job.</p>
+          <p class="compare-more__note" data-i18n-html="compare.checked">Checked on each player's own website and help pages in December 2026. <a href="https://github.com/esoltys/luminous/issues">Tell me</a> if something has changed.</p>
+          <p class="compare-more__note"><a href="../#download" data-i18n="cta.title">Get Luminous</a></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p class="site-footer__copyright">
+          <img src="../landing-assets/luminous-mark.svg" alt="" width="20" height="20" loading="lazy">
+          <span>© 2026 <a href="https://esoltys.dev">Eric James Soltys</a>. <span data-i18n="footer.license">Licensed under the MIT License.</span> <span data-i18n="footer.trademark">Luminous Music Player™ is a trademark of Eric James Soltys.</span> · <a href="../guide/en/" data-localized-href data-i18n="nav.guide">Guide</a> · <a href="https://raw.githubusercontent.com/esoltys/luminous-mcp/main/skills/luminous/SKILL.md">skill.md</a></span>
+        </p>
+        <ul class="social-links">
+          <li><a href="https://instagram.com/luminousmusicapp" aria-label="Instagram"><img src="../landing-assets/icons/instagram.svg" alt="" width="16" height="16" loading="lazy"></a></li>
+          <li><a href="https://threads.net/@luminousmusicapp" rel="me" aria-label="Threads"><img src="../landing-assets/icons/threads.svg" alt="" width="16" height="16" loading="lazy"></a></li>
+          <li><a href="https://bsky.app/profile/luminousmusicapp.bsky.social" aria-label="Bluesky"><img src="../landing-assets/icons/bluesky.svg" alt="" width="16" height="16" loading="lazy"></a></li>
+          <li><a href="https://www.reddit.com/r/LuminousMusicPlayer/" aria-label="Reddit"><img src="../landing-assets/icons/reddit.svg" alt="" width="16" height="16" loading="lazy"></a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
