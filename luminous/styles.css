@@ -797,6 +797,53 @@ main {
   color: var(--text);
 }
 
+/* The player names stay in view down a long table. */
+.compare-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--surface);
+  box-shadow: 0 1px 0 var(--border);
+}
+
+.compare-table thead th:first-child {
+  z-index: 3;
+}
+
+/* The tint is see-through, so rows would show behind the header without the surface under it. */
+.compare-table thead th:nth-child(2) {
+  background: linear-gradient(var(--surface-tint), var(--surface-tint)), var(--surface);
+}
+
+/* Wide enough for the whole table: the page scrolls, and the names stop under the site header.
+   The wrapper mustn't scroll then, or the names would stick to it instead of to the page. */
+@media (min-width: 1000px) {
+  .compare-scroll {
+    overflow: visible;
+  }
+
+  .compare-table caption {
+    border-radius: var(--radius-card) var(--radius-card) 0 0;
+  }
+
+  .compare-table thead th {
+    top: calc(var(--header-height) - 8px);  /* tucks under the header, leaving no gap */
+  }
+
+  .compare-table tbody tr:last-child > :first-child {
+    border-end-start-radius: var(--radius-card);
+  }
+}
+
+/* Narrower: the table scrolls sideways, which only its own box can do, so it scrolls down there too. */
+@media (max-width: 999px) {
+  .compare-scroll {
+    max-height: calc(100vh - var(--header-height) - 16px);
+    max-height: calc(100dvh - var(--header-height) - 16px);
+    overflow: auto;
+  }
+}
+
 .compare-table__tag {
   display: block;
   color: var(--text-muted);
