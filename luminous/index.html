@@ -44,7 +44,7 @@
     </script>
     <!-- Browsers keep styles.css for hours but this page for minutes. The version makes them fetch
          the matching one; scripts/check-site.ts says what to set it to. -->
-    <link rel="stylesheet" href="./styles.css?v=87f9bbb9">
+    <link rel="stylesheet" href="./styles.css?v=6a3c5a97">
     <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
     <script type="module" src="./main.js"></script>
 
@@ -178,6 +178,34 @@
           <img class="frame shot-dark" src="./landing-assets/home-EN.webp" alt="Luminous home screen" width="1920" height="1200" fetchpriority="high" data-localized-src data-i18n="hero.imgAlt" data-i18n-attr="alt">
           <img class="frame shot-light" src="./landing-assets/home-light-EN.webp" alt="Luminous home screen" width="1920" height="1200" loading="lazy" data-localized-src data-i18n="hero.imgAlt" data-i18n-attr="alt">
         </div>
+      </section>
+
+      <!-- Why Luminous: what it stands for. What it does is in the highlights below. -->
+      <section id="why" class="section container" aria-labelledby="why-title">
+        <h2 id="why-title" class="section__title" data-i18n="why.title">Why Luminous</h2>
+        <ul class="card-grid card-grid--four">
+          <li class="card">
+            <p class="card__label" data-i18n="why.files.label">Files</p>
+            <h3 class="card__title" data-i18n="why.files.title">Your music stays yours</h3>
+            <p class="card__body" data-i18n="why.files.body">Luminous plays the folders you already have. Nothing goes into a locked library, and your files stay where they are unless you ask it to move them.</p>
+          </li>
+          <li class="card">
+            <p class="card__label" data-i18n="why.privacy.label">Privacy</p>
+            <h3 class="card__title" data-i18n="why.privacy.title">No account, no tracking</h3>
+            <p class="card__body" data-i18n="why.privacy.body">There's nothing to sign up for, and I don't collect what you play. Scrobbling and music servers are there only if you connect them.</p>
+          </li>
+          <li class="card">
+            <p class="card__label" data-i18n="why.curation.label">Curation</p>
+            <h3 class="card__title" data-i18n="why.curation.title">Organized your way</h3>
+            <p class="card__body" data-i18n="why.curation.body">Group genres into your own sub-genres and tag artists however you like, on top of the tags already in your files.</p>
+          </li>
+          <li class="card">
+            <p class="card__label" data-i18n="why.price.label">Price</p>
+            <h3 class="card__title" data-i18n="why.price.title">Free and open source</h3>
+            <p class="card__body" data-i18n="why.price.body">The player is free, and its code is open under the MIT License. The Microsoft Store version also offers optional paid add-on themes.</p>
+          </li>
+        </ul>
+        <p class="section__more"><a class="guide-more" href="./compare/" data-i18n="why.link">See how it compares</a></p>
       </section>
 
       <!-- Highlights -->
