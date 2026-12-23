@@ -87,7 +87,7 @@ For fixing the tags of a whole library, a dedicated tagger such as MusicBrainz P
 
 ## Price and Support
 
-Luminous is free and open source, and the player always will be. Tips are never expected, but they help me keep improving it. The Microsoft Store version of Luminous offers cosmetic add-ons like additional themes and visualizers. Tips go through Ko-fi (https://ko-fi.com/K3K711LEE) or PayPal (https://paypal.me/ericjamessoltys).
+Luminous is free and open source, and the player always will be. In the old days it was called Shareware, but today you pay-what-you-want with a tip to support the development of Luminous. The Microsoft Store version of Luminous also offers cosmetic add-ons like additional themes and visualizers. Tips go through Ko-fi (https://ko-fi.com/K3K711LEE) or PayPal (https://paypal.me/ericjamessoltys).
 
 ## Distribution & Languages
 - Windows: Microsoft Store (auto-updating) and standalone portable ZIP

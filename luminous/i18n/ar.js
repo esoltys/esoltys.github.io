@@ -46,7 +46,7 @@ export default {
   "why.curation.body": "اجمع الأنواع الموسيقية في أنواع فرعية خاصة بك، وأضف وسومًا للفنانين كما تشاء، فوق الوسوم الموجودة في ملفاتك.",
   "why.price.label": "السعر",
   "why.price.title": "مجاني ومفتوح المصدر",
-  "why.price.body": "المشغّل مجاني، وشيفرته مفتوحة بموجب رخصة MIT. وتقدّم نسخة Microsoft Store من Luminous إضافات تجميلية مثل سمات ومؤثرات بصرية إضافية.",
+  "why.price.body": "المشغّل مجاني، وشيفرته مفتوحة بموجب رخصة MIT. وتقدّم نسخة Microsoft Store من Luminous أيضًا إضافات تجميلية مثل سمات ومؤثرات بصرية إضافية.",
   "why.link": "اطّلع على المقارنة",
   "highlights.title": "مصمَّم لمجموعتك",
   "highlights.listening.title": "استمتع بموسيقاك",
@@ -223,7 +223,8 @@ export default {
   "download.privacy.link": "سياسة الخصوصية",
   "download.firstrun.label": "أول تشغيل:",
   "download.firstrun.body": "اختر مجلدات الموسيقى وسيبني Luminous مكتبتك منها. ملف ZIP المحمول غير موقّع رقميًا، لذا قد يطلب منك Windows التأكيد قبل تشغيله.",
-  "cta.support": "Luminous مجاني ومفتوح المصدر، وسيبقى المشغّل كذلك دائمًا. لا أنتظر أي إكرامية، لكنها تساعدني على مواصلة تحسينه. وتقدّم نسخة Microsoft Store من Luminous إضافات تجميلية مثل سمات ومؤثرات بصرية إضافية.",
+  "cta.support.title": "هل تتذكر \"Shareware\"؟",
+  "cta.support": "Luminous مجاني ومفتوح المصدر، وسيبقى المشغّل كذلك دائمًا. في الماضي كان هذا يُسمّى Shareware، أما اليوم فتدفع ما تشاء على شكل إكرامية لدعم تطوير Luminous. وتقدّم نسخة Microsoft Store من Luminous أيضًا إضافات تجميلية مثل سمات ومؤثرات بصرية إضافية.",
   "cta.support.button": "ادعمني على Ko-fi",
   "cta.support.paypal": "ادعمني على PayPal",
 

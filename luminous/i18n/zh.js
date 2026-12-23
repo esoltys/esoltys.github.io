@@ -46,7 +46,7 @@ export default {
   "why.curation.body": "把流派归入你自己的子流派，随意给艺术家打标签，叠加在文件原有标签之上。",
   "why.price.label": "价格",
   "why.price.title": "免费且开源",
-  "why.price.body": "播放器免费，代码以 MIT 许可证开源。Microsoft Store 版 Luminous 提供额外主题和可视化效果等外观附加内容。",
+  "why.price.body": "播放器免费，代码以 MIT 许可证开源。Microsoft Store 版 Luminous 还提供额外主题和可视化效果等外观附加内容。",
   "why.link": "查看对比",
   "highlights.title": "为你的收藏而生",
   "highlights.listening.title": "享受你的音乐",
@@ -223,7 +223,8 @@ export default {
   "download.privacy.link": "隐私政策",
   "download.firstrun.label": "首次启动：",
   "download.firstrun.body": "选择你的音乐文件夹，Luminous 会据此建立媒体库。便携版 ZIP 未做代码签名，Windows 运行前可能会要求你确认。",
-  "cta.support": "Luminous 免费开源，播放器将永远如此。打赏完全自愿，但能帮助我继续改进它。Microsoft Store 版 Luminous 提供额外主题和可视化效果等外观附加内容。",
+  "cta.support.title": "还记得“共享软件”吗？",
+  "cta.support": "Luminous 免费开源，播放器将永远如此。过去这叫共享软件（Shareware），如今你可以随意付费，用打赏支持 Luminous 的开发。Microsoft Store 版 Luminous 还提供额外主题和可视化效果等外观附加内容。",
   "cta.support.button": "在 Ko-fi 上打赏",
   "cta.support.paypal": "在 PayPal 上打赏",
 

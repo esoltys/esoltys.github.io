@@ -48,7 +48,7 @@ export default {
   "why.curation.body": "Raggruppa i generi in tuoi sottogeneri e aggiungi tag agli artisti come preferisci, oltre ai tag già presenti nei file.",
   "why.price.label": "Prezzo",
   "why.price.title": "Gratuito e open source",
-  "why.price.body": "Il player è gratuito e il codice è aperto con licenza MIT. La versione Microsoft Store di Luminous offre componenti aggiuntivi estetici, come temi e visualizzatori extra.",
+  "why.price.body": "Il player è gratuito e il codice è aperto con licenza MIT. La versione Microsoft Store di Luminous offre anche componenti aggiuntivi estetici, come temi e visualizzatori extra.",
   "why.link": "Guarda il confronto",
   "highlights.title": "Pensato per la tua raccolta",
   "highlights.listening.title": "Goderti la tua musica",
@@ -225,7 +225,8 @@ export default {
   "download.privacy.link": "Informativa sulla privacy",
   "download.firstrun.label": "Primo avvio:",
   "download.firstrun.body": "Scegli le cartelle della tua musica e Luminous costruisce la libreria a partire da quelle. Lo ZIP portatile non è firmato, quindi Windows potrebbe chiederti conferma prima di avviarlo.",
-  "cta.support": "Luminous è gratuito e open source, e il player lo sarà sempre. Le mance non sono mai dovute, ma mi aiutano a continuare a migliorarlo. La versione Microsoft Store di Luminous offre componenti aggiuntivi estetici, come temi e visualizzatori extra.",
+  "cta.support.title": "Ti ricordi lo “shareware”?",
+  "cta.support": "Luminous è gratuito e open source, e il player lo sarà sempre. Una volta si chiamava shareware; oggi paghi quanto vuoi con una mancia per sostenere lo sviluppo di Luminous. La versione Microsoft Store di Luminous offre anche componenti aggiuntivi estetici, come temi e visualizzatori extra.",
   "cta.support.button": "Lasciami una mancia su Ko-fi",
   "cta.support.paypal": "Lasciami una mancia su PayPal",
 

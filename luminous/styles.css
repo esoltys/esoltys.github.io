@@ -1117,8 +1117,16 @@ main {
   gap: 12px;
 }
 
-.support-callout__text {
+.support-callout__body {
   flex: 1 1 280px;
+}
+
+.support-callout__title {
+  margin-bottom: 6px;
+  font-size: 18px;
+}
+
+.support-callout__text {
   color: var(--text-muted);
   font-size: 14px;
   line-height: 1.6;
