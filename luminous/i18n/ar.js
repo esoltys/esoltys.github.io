@@ -16,7 +16,7 @@ export default {
   "hero.imgAlt": "الشاشة الرئيسية في Luminous",
 
   "download.release": "أحدث إصدار: 2026.12.3",
-  "download.store.desc": "ويندوز 10 و11 — يُثبَّت ويُحدَّث تلقائيًا.",
+  "download.store.desc": "ويندوز 10 و11 — يُثبَّت ويُحدَّث تلقائيًا. يمكن للداعمين شراء إضافات اختيارية.",
   "download.portable.title": "ملف ZIP محمول",
   "download.portable.desc": "بلا برنامج تثبيت — أبقِ Luminous وبياناته معًا، حتى على وحدة USB.",
   "download.flatpak.desc": "لينكس — أضف مستودع esoltys.dev مرة واحدة، وستصلك التحديثات تلقائيًا.",
@@ -46,7 +46,7 @@ export default {
   "why.curation.body": "اجمع الأنواع الموسيقية في أنواع فرعية خاصة بك، وأضف وسومًا للفنانين كما تشاء، فوق الوسوم الموجودة في ملفاتك.",
   "why.price.label": "السعر",
   "why.price.title": "مجاني ومفتوح المصدر",
-  "why.price.body": "المشغّل مجاني، وشيفرته مفتوحة بموجب رخصة MIT. وتقدّم نسخة Microsoft Store أيضًا سمات إضافية اختيارية مدفوعة.",
+  "why.price.body": "المشغّل مجاني، وشيفرته مفتوحة بموجب رخصة MIT. وتقدّم نسخة Microsoft Store من Luminous إضافات تجميلية مثل سمات ومؤثرات بصرية إضافية.",
   "why.link": "اطّلع على المقارنة",
   "highlights.title": "مصمَّم لمجموعتك",
   "highlights.listening.title": "استمتع بموسيقاك",
@@ -218,7 +218,8 @@ export default {
 
   "cta.title": "احصل على Luminous",
   "cta.sub": "نزّل Luminous وحوّل مجلد ملفاتك إلى مكتبة موسيقى حقيقية.",
-  "cta.support": "Luminous مجاني ومفتوح المصدر. إن أصبح جزءًا من استماعك اليومي، ففكّر في دعم تطويره.",
+  "cta.support": "Luminous مجاني ومفتوح المصدر، وسيبقى المشغّل كذلك دائمًا. لا أنتظر أي إكرامية، لكنها تساعدني على مواصلة تحسينه. وتقدّم نسخة Microsoft Store من Luminous إضافات تجميلية مثل سمات ومؤثرات بصرية إضافية.",
+  "cta.support.button": "ادعمني على Ko-fi",
 
   "footer.license": "مرخّص بموجب رخصة MIT.",
   "footer.trademark": "Luminous Music Player™ علامة تجارية لإريك جيمس سولتيس (Eric James Soltys).",

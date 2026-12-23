@@ -16,7 +16,7 @@ export default {
   "hero.imgAlt": "Luminous की होम स्क्रीन",
 
   "download.release": "नवीनतम संस्करण: 2026.12.3",
-  "download.store.desc": "Windows 10 और 11 — अपने आप इंस्टॉल और अपडेट होता है।",
+  "download.store.desc": "Windows 10 और 11 — अपने आप इंस्टॉल और अपडेट होता है। सहयोग करना चाहने वाले वैकल्पिक ऐड-ऑन खरीद सकते हैं।",
   "download.portable.title": "पोर्टेबल ZIP",
   "download.portable.desc": "इंस्टॉलर नहीं — Luminous और उसका डेटा एक साथ रखें, यहाँ तक कि USB ड्राइव पर भी।",
   "download.flatpak.desc": "Linux — esoltys.dev रिपॉज़िटरी एक बार जोड़ें, फिर अपडेट अपने आप होते रहेंगे।",
@@ -46,7 +46,7 @@ export default {
   "why.curation.body": "जॉनर को अपने सब-जॉनर में समूहित करें और कलाकारों को मनचाहे टैग दें, आपकी फ़ाइलों के मौजूदा टैग के ऊपर।",
   "why.price.label": "कीमत",
   "why.price.title": "मुफ़्त और ओपन सोर्स",
-  "why.price.body": "प्लेयर मुफ़्त है और इसका कोड MIT लाइसेंस के तहत खुला है। Microsoft Store वाले संस्करण में वैकल्पिक सशुल्क ऐड-ऑन थीम भी मिलती हैं।",
+  "why.price.body": "प्लेयर मुफ़्त है और इसका कोड MIT लाइसेंस के तहत खुला है। Luminous का Microsoft Store संस्करण अतिरिक्त थीम और विज़ुअलाइज़र जैसे सजावटी ऐड-ऑन देता है।",
   "why.link": "तुलना देखें",
   "highlights.title": "आपके संग्रह के लिए बनाया गया",
   "highlights.listening.title": "अपने संगीत का आनंद लें",
@@ -218,7 +218,8 @@ export default {
 
   "cta.title": "Luminous पाएँ",
   "cta.sub": "Luminous डाउनलोड करें और अपनी फ़ाइलों के फ़ोल्डर को एक सच्ची म्यूज़िक लाइब्रेरी बनाएँ।",
-  "cta.support": "Luminous मुफ़्त और ओपन सोर्स है। अगर यह आपके रोज़ के सुनने का हिस्सा बन गया है, तो इसके विकास में सहयोग करने पर विचार करें।",
+  "cta.support": "Luminous मुफ़्त और ओपन सोर्स है, और प्लेयर हमेशा ऐसा ही रहेगा। टिप की कोई अपेक्षा नहीं है, पर इससे मुझे इसे बेहतर बनाते रहने में मदद मिलती है। Luminous का Microsoft Store संस्करण अतिरिक्त थीम और विज़ुअलाइज़र जैसे सजावटी ऐड-ऑन देता है।",
+  "cta.support.button": "Ko-fi पर टिप दें",
 
   "footer.license": "MIT लाइसेंस के अंतर्गत लाइसेंस प्राप्त।",
   "footer.trademark": "Luminous Music Player™ Eric James Soltys का ट्रेडमार्क है।",

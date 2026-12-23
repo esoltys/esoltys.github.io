@@ -18,7 +18,7 @@ export default {
 
 
   "download.release": "Ultima versione: 2026.12.3",
-  "download.store.desc": "Windows 10 e 11: si installa e si aggiorna da solo.",
+  "download.store.desc": "Windows 10 e 11: si installa e si aggiorna da solo. Chi vuole sostenere il progetto può acquistare componenti aggiuntivi facoltativi.",
   "download.portable.title": "ZIP portatile",
   "download.portable.desc": "Senza installazione: Luminous e i suoi dati restano insieme, anche su una chiavetta USB.",
   "download.flatpak.desc": "Linux: aggiungi una volta il repository esoltys.dev e gli aggiornamenti arriveranno da soli.",
@@ -48,7 +48,7 @@ export default {
   "why.curation.body": "Raggruppa i generi in tuoi sottogeneri e aggiungi tag agli artisti come preferisci, oltre ai tag già presenti nei file.",
   "why.price.label": "Prezzo",
   "why.price.title": "Gratuito e open source",
-  "why.price.body": "Il player è gratuito e il codice è aperto con licenza MIT. La versione del Microsoft Store offre anche temi aggiuntivi a pagamento, facoltativi.",
+  "why.price.body": "Il player è gratuito e il codice è aperto con licenza MIT. La versione Microsoft Store di Luminous offre componenti aggiuntivi estetici, come temi e visualizzatori extra.",
   "why.link": "Guarda il confronto",
   "highlights.title": "Pensato per la tua raccolta",
   "highlights.listening.title": "Goderti la tua musica",
@@ -220,7 +220,8 @@ export default {
 
   "cta.title": "Scarica Luminous",
   "cta.sub": "Scarica Luminous e trasforma la tua cartella di file in una vera libreria musicale.",
-  "cta.support": "Luminous è gratuito e open source. Se è diventato parte del tuo ascolto quotidiano, valuta di sostenerne lo sviluppo.",
+  "cta.support": "Luminous è gratuito e open source, e il player lo sarà sempre. Le mance non sono mai dovute, ma mi aiutano a continuare a migliorarlo. La versione Microsoft Store di Luminous offre componenti aggiuntivi estetici, come temi e visualizzatori extra.",
+  "cta.support.button": "Lasciami una mancia su Ko-fi",
 
   "footer.license": "Distribuito con licenza MIT.",
   "footer.trademark": "Luminous Music Player™ è un marchio di Eric James Soltys.",
