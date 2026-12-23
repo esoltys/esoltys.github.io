@@ -127,7 +127,7 @@ export default {
   "compare.platforms.mediamonkey": "Windows، إضافةً إلى تطبيق Android",
   "compare.platforms.strawberry": "Linux وMac وWindows",
   "compare.genres": "أنواعك ووسومك الخاصة",
-  "compare.genres.luminous": "أنواع فرعية ترتّبها بالسحب، ووسومك الخاصة للفنانين",
+  "compare.genres.luminous": "أنواع فرعية تجمّعها بالسحب، ووسومك الخاصة للفنانين، وقوائم تشغيل تلقائية حسب الوسم والبلد واللغة وBPM",
   "compare.genres.foobar2000": "طرق عرض للمكتبة تُعدّها من وسومك",
   "compare.genres.musicbee": "فئات للأنواع ووسوم مخصّصة",
   "compare.genres.mediamonkey": "وسوم مخصّصة، وعدة أنواع للأغنية الواحدة",

@@ -128,7 +128,7 @@ export default {
   "compare.platforms.mediamonkey": "Windows, avec une application Android",
   "compare.platforms.strawberry": "Linux, Mac et Windows",
   "compare.genres": "Vos propres genres et étiquettes",
-  "compare.genres.luminous": "Des sous-genres à organiser par glisser-déposer, et vos propres étiquettes d'artistes",
+  "compare.genres.luminous": "Des sous-genres à regrouper par glisser-déposer, vos propres étiquettes d'artistes et des listes de lecture automatiques par étiquette, pays, langue et BPM",
   "compare.genres.foobar2000": "Des vues de la bibliothèque à composer à partir de vos étiquettes",
   "compare.genres.musicbee": "Des catégories de genres et des étiquettes personnalisées",
   "compare.genres.mediamonkey": "Des étiquettes personnalisées, et plusieurs genres par chanson",

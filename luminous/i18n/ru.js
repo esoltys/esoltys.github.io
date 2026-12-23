@@ -129,7 +129,7 @@ export default {
   "compare.platforms.mediamonkey": "Windows, а также приложение для Android",
   "compare.platforms.strawberry": "Linux, Mac и Windows",
   "compare.genres": "Свои жанры и теги",
-  "compare.genres.luminous": "Поджанры, которые можно раскладывать перетаскиванием, и свои теги исполнителей",
+  "compare.genres.luminous": "Поджанры, которые можно группировать перетаскиванием, свои теги исполнителей и автоматические плейлисты по тегам, странам, языкам и BPM",
   "compare.genres.foobar2000": "Виды библиотеки, которые вы настраиваете по своим тегам",
   "compare.genres.musicbee": "Категории жанров и свои теги",
   "compare.genres.mediamonkey": "Свои теги и несколько жанров у одной песни",

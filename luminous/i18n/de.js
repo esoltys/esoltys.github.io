@@ -129,7 +129,7 @@ export default {
   "compare.platforms.mediamonkey": "Windows, dazu eine Android-App",
   "compare.platforms.strawberry": "Linux, Mac und Windows",
   "compare.genres": "Eigene Genres und Tags",
-  "compare.genres.luminous": "Untergenres, die du per Ziehen anordnest, und eigene Interpreten-Tags",
+  "compare.genres.luminous": "Untergenres, die du per Ziehen gruppierst, eigene Interpreten-Tags und automatische Playlists nach Tag, Land, Sprache und BPM",
   "compare.genres.foobar2000": "Bibliotheksansichten, die du aus deinen Tags zusammenstellst",
   "compare.genres.musicbee": "Genre-Kategorien und eigene Tags",
   "compare.genres.mediamonkey": "Eigene Tags und mehrere Genres pro Song",

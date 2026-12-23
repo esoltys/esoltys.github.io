@@ -129,7 +129,7 @@ export default {
   "compare.platforms.mediamonkey": "Windows, además de una aplicación para Android",
   "compare.platforms.strawberry": "Linux, Mac y Windows",
   "compare.genres": "Tus propios géneros y etiquetas",
-  "compare.genres.luminous": "Subgéneros que ordenas arrastrando y tus propias etiquetas de artista",
+  "compare.genres.luminous": "Subgéneros que agrupas arrastrando, tus propias etiquetas de artista y listas automáticas por etiqueta, país, idioma y BPM",
   "compare.genres.foobar2000": "Vistas de la biblioteca que creas a partir de tus etiquetas",
   "compare.genres.musicbee": "Categorías de géneros y etiquetas personalizadas",
   "compare.genres.mediamonkey": "Etiquetas personalizadas y varios géneros por canción",

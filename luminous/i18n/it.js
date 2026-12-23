@@ -129,7 +129,7 @@ export default {
   "compare.platforms.mediamonkey": "Windows, oltre a un'app Android",
   "compare.platforms.strawberry": "Linux, Mac e Windows",
   "compare.genres": "I tuoi generi e tag",
-  "compare.genres.luminous": "Sottogeneri da ordinare trascinandoli e i tuoi tag per gli artisti",
+  "compare.genres.luminous": "Sottogeneri da raggruppare trascinandoli, i tuoi tag per gli artisti e playlist automatiche per tag, paese, lingua e BPM",
   "compare.genres.foobar2000": "Viste della libreria che crei dai tuoi tag",
   "compare.genres.musicbee": "Categorie di generi e tag personalizzati",
   "compare.genres.mediamonkey": "Tag personalizzati e più generi per brano",

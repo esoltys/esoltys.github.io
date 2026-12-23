@@ -127,7 +127,7 @@ export default {
   "compare.platforms.mediamonkey": "Windows，另有 Android 应用",
   "compare.platforms.strawberry": "Linux、Mac 和 Windows",
   "compare.genres": "自定义流派和标签",
-  "compare.genres.luminous": "可拖动整理的子流派，以及你自己的艺术家标签",
+  "compare.genres.luminous": "可拖动分组的子流派、你自己的艺术家标签，以及按标签、国家、语言和 BPM 生成的自动播放列表",
   "compare.genres.foobar2000": "根据标签自行设置的音乐库视图",
   "compare.genres.musicbee": "流派类别和自定义标签",
   "compare.genres.mediamonkey": "自定义标签，每首歌曲可有多个流派",

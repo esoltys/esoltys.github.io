@@ -127,7 +127,7 @@ export default {
   "compare.platforms.mediamonkey": "Windows, साथ में एक Android ऐप",
   "compare.platforms.strawberry": "Linux, Mac और Windows",
   "compare.genres": "आपकी अपनी शैलियाँ और टैग",
-  "compare.genres.luminous": "खींचकर सजाई जाने वाली उप-शैलियाँ और कलाकारों के लिए आपके अपने टैग",
+  "compare.genres.luminous": "खींचकर समूहों में रखी जाने वाली उप-शैलियाँ, कलाकारों के लिए आपके अपने टैग, और टैग, देश, भाषा व BPM के हिसाब से अपने-आप बनने वाली प्लेलिस्ट",
   "compare.genres.foobar2000": "आपके टैग से बनाए गए लाइब्रेरी व्यू",
   "compare.genres.musicbee": "शैली श्रेणियाँ और कस्टम टैग",
   "compare.genres.mediamonkey": "कस्टम टैग, और एक गीत में कई शैलियाँ",
