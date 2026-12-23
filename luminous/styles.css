@@ -1362,6 +1362,25 @@ main {
 
 /* Responsive */
 
+/* The links to this page's sections, only where the header still fits on one row with them in every
+   language. The footer always has them. */
+@media (max-width: 1279px) {
+  .site-nav__section {
+    display: none;
+  }
+}
+
+/* Closer spacing where they show, so Russian, the longest, still fits. */
+@media (min-width: 1280px) {
+  .site-header__actions {
+    gap: 16px;
+  }
+
+  .site-nav {
+    gap: 12px;
+  }
+}
+
 /* Tighten the header before its links run out of room beside the name. */
 @media (max-width: 1023px) {
   .site-header__actions,
