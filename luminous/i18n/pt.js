@@ -223,7 +223,7 @@ export default {
   "download.privacy.link": "Política de privacidade",
   "download.firstrun.label": "Primeira abertura:",
   "download.firstrun.body": "Escolha suas pastas de música e o Luminous monta a biblioteca a partir delas. O ZIP portátil não é assinado, então o Windows pode pedir confirmação antes de executá-lo.",
-  "cta.support": "O Luminous é gratuito e de código aberto, e o player sempre será. Gorjetas nunca são esperadas, mas me ajudam a continuar melhorando. A versão do Luminous na Microsoft Store oferece complementos visuais, como temas e visualizadores adicionais.",
+  "cta.support": "O Luminous é gratuito e de código aberto, e o player sempre será. Antigamente isso se chamava shareware; hoje você paga quanto quiser com uma gorjeta para apoiar o desenvolvimento do Luminous. A versão do Luminous na Microsoft Store oferece complementos visuais, como temas e visualizadores adicionais.",
   "cta.support.button": "Apoie no Ko-fi",
   "cta.support.paypal": "Apoie pelo PayPal",
 

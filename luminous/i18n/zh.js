@@ -223,7 +223,7 @@ export default {
   "download.privacy.link": "隐私政策",
   "download.firstrun.label": "首次启动：",
   "download.firstrun.body": "选择你的音乐文件夹，Luminous 会据此建立媒体库。便携版 ZIP 未做代码签名，Windows 运行前可能会要求你确认。",
-  "cta.support": "Luminous 免费开源，播放器将永远如此。打赏完全自愿，但能帮助我继续改进它。Microsoft Store 版 Luminous 提供额外主题和可视化效果等外观附加内容。",
+  "cta.support": "Luminous 免费开源，播放器将永远如此。过去这叫共享软件（Shareware），如今你可以随意付费，用打赏支持 Luminous 的开发。Microsoft Store 版 Luminous 提供额外主题和可视化效果等外观附加内容。",
   "cta.support.button": "在 Ko-fi 上打赏",
   "cta.support.paypal": "在 PayPal 上打赏",
 
