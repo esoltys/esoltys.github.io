@@ -1124,6 +1124,7 @@ main {
 .support-callout__title {
   margin-bottom: 6px;
   font-size: 18px;
+  text-wrap: balance;
 }
 
 .support-callout__text {
