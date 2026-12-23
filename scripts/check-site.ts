@@ -12,10 +12,13 @@
 //   download release note and llms.txt.
 // - Each page's stylesheet link carries the current styles.css
 //   version, so a cached stylesheet is never paired with a newer page.
+// - Each screenshot's link carries the current version of its file (all
+//   languages of it, when localized), so a deploy isn't hidden by the cache.
 
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
+import { IMAGE_PAGES, versionImages } from "./image-versions";
 
 const root = join(import.meta.dir, "..");
 const luminous = join(root, "luminous");
@@ -65,7 +68,7 @@ const existsExactly = (path: string): boolean => {
 };
 
 for (const [tag] of page.matchAll(/<img\b[^>]*\bdata-localized-src\b[^>]*>/g)) {
-  const src = tag.match(/\ssrc="\.\/([^"]+)"/)?.[1];
+  const src = tag.match(/\ssrc="\.\/([^"?]+)/)?.[1];
   if (!src?.includes("-EN.")) {
     problems.push(`index.html: data-localized-src image has no "-EN." src: ${tag.slice(0, 80)}…`);
     continue;
@@ -155,6 +158,15 @@ for (const { path, html, up } of pages) {
   const stylesHref = `${up}styles.css?v=${stylesVersion}`;
   if (!html.includes(`<link rel="stylesheet" href="${stylesHref}">`)) {
     problems.push(`${path}: styles.css changed, set its link to href="${stylesHref}"`);
+  }
+}
+
+// --- Screenshot versions -------------------------------------------------------
+
+for (const path of IMAGE_PAGES) {
+  const html = read(path);
+  if (versionImages(root, path, html) !== html) {
+    problems.push(`${path}: screenshot versions are stale, run \`bun scripts/image-versions.ts\``);
   }
 }
 
