@@ -49,6 +49,7 @@ Checked on each player's own website and help pages in December 2026. All five p
 | --- | --- | --- | --- | --- | --- |
 | Price | Free and open source | Free | Free | Free, with a paid Gold version | Free and open source; Mac and Windows downloads are for paying sponsors |
 | Works on | Windows and Linux | Windows and Mac, plus Android and iOS | Windows | Windows, plus an Android app | Linux, Mac, and Windows |
+| Interface languages | 11 languages | English only | More than a dozen, from volunteers | Translations from volunteers | More than 20, from volunteers |
 | Your own genres and tags | Sub-genres you group by dragging, your own artist tags, and automatic playlists by tag, country, language, and BPM | Library views you set up from your tags | Genre categories and custom tags | Custom tags, and several genres per song | Genre and grouping tags |
 | Themes and visualizers | Themes, including ones dynamically coloured by the album art, and fullscreen visualizers | Layouts you build yourself, plus spectrum, scope, and meter displays | Skins and a spectrum visualizer | Skins and visualizations | A spectrum analyzer and a mood seek bar |
 | Output to your DAC | WASAPI exclusive and ASIO on Windows, direct ALSA on Linux | WASAPI exclusive; ASIO with an add-on | WASAPI and ASIO | WASAPI | WASAPI exclusive and ASIO on Windows, bit-perfect on Linux |
