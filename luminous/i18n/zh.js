@@ -225,6 +225,7 @@ export default {
   "download.firstrun.body": "选择你的音乐文件夹，Luminous 会据此建立媒体库。便携版 ZIP 未做代码签名，Windows 运行前可能会要求你确认。",
   "cta.support": "Luminous 免费开源，播放器将永远如此。打赏完全自愿，但能帮助我继续改进它。Microsoft Store 版 Luminous 提供额外主题和可视化效果等外观附加内容。",
   "cta.support.button": "在 Ko-fi 上打赏",
+  "cta.support.paypal": "在 PayPal 上打赏",
 
   "footer.license": "基于 MIT 许可证授权。",
   "footer.trademark": "Luminous Music Player™ 是 Eric James Soltys 的商标。",

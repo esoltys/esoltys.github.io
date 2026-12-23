@@ -225,6 +225,7 @@ export default {
   "download.firstrun.body": "اختر مجلدات الموسيقى وسيبني Luminous مكتبتك منها. ملف ZIP المحمول غير موقّع رقميًا، لذا قد يطلب منك Windows التأكيد قبل تشغيله.",
   "cta.support": "Luminous مجاني ومفتوح المصدر، وسيبقى المشغّل كذلك دائمًا. لا أنتظر أي إكرامية، لكنها تساعدني على مواصلة تحسينه. وتقدّم نسخة Microsoft Store من Luminous إضافات تجميلية مثل سمات ومؤثرات بصرية إضافية.",
   "cta.support.button": "ادعمني على Ko-fi",
+  "cta.support.paypal": "ادعمني على PayPal",
 
   "footer.license": "مرخّص بموجب رخصة MIT.",
   "footer.trademark": "Luminous Music Player™ علامة تجارية لإريك جيمس سولتيس (Eric James Soltys).",

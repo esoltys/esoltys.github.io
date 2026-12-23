@@ -225,6 +225,7 @@ export default {
   "download.firstrun.body": "अपने संगीत फ़ोल्डर चुनें और Luminous उनसे आपकी लाइब्रेरी बना देता है। पोर्टेबल ZIP पर कोड साइनिंग नहीं है, इसलिए चलाने से पहले Windows आपसे पुष्टि माँग सकता है।",
   "cta.support": "Luminous मुफ़्त और ओपन सोर्स है, और प्लेयर हमेशा ऐसा ही रहेगा। टिप की कोई अपेक्षा नहीं है, पर इससे मुझे इसे बेहतर बनाते रहने में मदद मिलती है। Luminous का Microsoft Store संस्करण अतिरिक्त थीम और विज़ुअलाइज़र जैसे सजावटी ऐड-ऑन देता है।",
   "cta.support.button": "Ko-fi पर टिप दें",
+  "cta.support.paypal": "PayPal पर टिप दें",
 
   "footer.license": "MIT लाइसेंस के अंतर्गत लाइसेंस प्राप्त।",
   "footer.trademark": "Luminous Music Player™ Eric James Soltys का ट्रेडमार्क है।",

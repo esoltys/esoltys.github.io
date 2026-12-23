@@ -227,6 +227,7 @@ export default {
   "download.firstrun.body": "Виберіть теки з музикою, і Luminous збудує з них вашу бібліотеку. Портативний ZIP не має цифрового підпису, тож Windows може попросити підтвердження перед запуском.",
   "cta.support": "Luminous безкоштовний і відкритий, і плеєр таким залишиться завжди. Чайові не обов’язкові, але вони допомагають мені й далі його покращувати. Версія Luminous з Microsoft Store пропонує косметичні доповнення, як-от додаткові теми та візуалізатори.",
   "cta.support.button": "Підтримати на Ko-fi",
+  "cta.support.paypal": "Підтримати через PayPal",
 
   "footer.license": "Поширюється за ліцензією MIT.",
   "footer.trademark": "Luminous Music Player™ — торговельна марка Eric James Soltys.",

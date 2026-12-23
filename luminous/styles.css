@@ -1111,6 +1111,12 @@ main {
   background: var(--surface);
 }
 
+.support-callout__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 .support-callout__text {
   flex: 1 1 280px;
   color: var(--text-muted);
