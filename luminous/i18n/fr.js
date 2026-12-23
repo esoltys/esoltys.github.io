@@ -224,7 +224,7 @@ export default {
   "download.privacy.link": "Politique de confidentialité",
   "download.firstrun.label": "Premier lancement :",
   "download.firstrun.body": "Choisissez vos dossiers de musique et Luminous construit votre bibliothèque à partir de ceux-ci. Le ZIP portable n’est pas signé, Windows peut donc demander une confirmation avant de le lancer.",
-  "cta.support.title": "Vous vous souvenez du « shareware » ?",
+  "cta.support.title": "Vous vous souvenez du « shareware » ou partagiciel ?",
   "cta.support": "Luminous est gratuit et open source, et le lecteur le restera toujours. Autrefois, on appelait ça un partagiciel ; aujourd’hui, vous payez ce que vous voulez avec un pourboire pour soutenir le développement de Luminous. La version Microsoft Store de Luminous propose aussi des modules esthétiques, comme des thèmes et des visualiseurs supplémentaires.",
   "cta.support.button": "Me soutenir sur Ko-fi",
   "cta.support.paypal": "Me soutenir via PayPal",
