@@ -48,7 +48,7 @@ export default {
   "why.curation.body": "Fasse Genres zu eigenen Subgenres zusammen und tagge Interpreten, wie du möchtest, zusätzlich zu den Tags in deinen Dateien.",
   "why.price.label": "Preis",
   "why.price.title": "Kostenlos und quelloffen",
-  "why.price.body": "Der Player ist kostenlos, und sein Code ist unter der MIT-Lizenz offen. Kosmetische Add-ons wie Designs und Visualizer gibt es im Microsoft Store.",
+  "why.price.body": "Der Player ist kostenlos, und sein Code ist unter der MIT-Lizenz offen. Die Microsoft-Store-Version von Luminous bietet kosmetische Add-ons wie zusätzliche Designs und Visualizer.",
   "why.link": "Zum Vergleich",
   "highlights.title": "Gemacht für deine Sammlung",
   "highlights.listening.title": "Deine Musik genießen",
@@ -220,7 +220,7 @@ export default {
 
   "cta.title": "Luminous holen",
   "cta.sub": "Lade Luminous herunter und mach aus deinem Ordner voller Dateien eine echte Musikbibliothek.",
-  "cta.support": "Luminous ist kostenlos und Open Source, und der Player bleibt das auch. Trinkgeld erwarte ich nie, aber es hilft mir, ihn weiter zu verbessern. Kosmetische Add-ons wie Designs und Visualizer gibt es im Microsoft Store.",
+  "cta.support": "Luminous ist kostenlos und Open Source, und der Player bleibt das auch. Trinkgeld erwarte ich nie, aber es hilft mir, ihn weiter zu verbessern. Die Microsoft-Store-Version von Luminous bietet kosmetische Add-ons wie zusätzliche Designs und Visualizer.",
   "cta.support.button": "Trinkgeld auf Ko-fi",
 
   "footer.license": "Lizenziert unter der MIT-Lizenz.",

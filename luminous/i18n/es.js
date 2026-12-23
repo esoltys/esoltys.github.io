@@ -48,7 +48,7 @@ export default {
   "why.curation.body": "Agrupa géneros en tus propios subgéneros y etiqueta artistas como quieras, además de las etiquetas que ya tienen tus archivos.",
   "why.price.label": "Precio",
   "why.price.title": "Gratis y de código abierto",
-  "why.price.body": "El reproductor es gratis y su código está abierto bajo la licencia MIT. En Microsoft Store se ofrecen complementos estéticos, como temas y visualizadores.",
+  "why.price.body": "El reproductor es gratis y su código está abierto bajo la licencia MIT. La versión de Luminous de Microsoft Store ofrece complementos estéticos, como temas y visualizadores adicionales.",
   "why.link": "Ver la comparación",
   "highlights.title": "Pensado para tu colección",
   "highlights.listening.title": "Disfrutar de tu música",
@@ -220,7 +220,7 @@ export default {
 
   "cta.title": "Consigue Luminous",
   "cta.sub": "Descarga Luminous y convierte tu carpeta de archivos en una verdadera biblioteca musical.",
-  "cta.support": "Luminous es gratuito y de código abierto, y el reproductor siempre lo será. Nunca se esperan propinas, pero me ayudan a seguir mejorándolo. En Microsoft Store se ofrecen complementos estéticos, como temas y visualizadores.",
+  "cta.support": "Luminous es gratuito y de código abierto, y el reproductor siempre lo será. Nunca se esperan propinas, pero me ayudan a seguir mejorándolo. La versión de Luminous de Microsoft Store ofrece complementos estéticos, como temas y visualizadores adicionales.",
   "cta.support.button": "Invítame en Ko-fi",
 
   "footer.license": "Con licencia MIT.",
