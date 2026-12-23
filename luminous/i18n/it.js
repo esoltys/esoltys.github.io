@@ -87,7 +87,7 @@ export default {
   "features.playlists.body": "Crea una playlist intelligente con le regole che scegli, oppure parti da quelle già pronte per decenni, generi e tempo. Restano aggiornate man mano che la collezione cresce.",
   "features.playlists.alt": "Playlist automatiche e intelligenti",
   "features.stats.title": "Curioso di sapere cosa ascolti?",
-  "features.stats.body": "Guarda la tua serie di ascolti, scopri in che momento della giornata cerchi la musica e riguarda gli artisti e gli album preferiti dell'ultima settimana, del mese o dell'anno.",
+  "features.stats.body": "Guarda la tua serie di ascolti, scopri in che momento della giornata cerchi la musica e riguarda gli artisti e gli album preferiti dell'ultima settimana, del mese o dell'anno. E condividi i tuoi preferiti della settimana, del mese o dell'anno.",
   "features.stats.alt": "Statistiche di ascolto",
   "features.eq.title": "Aiuta le tue cuffie a suonare al meglio.",
   "features.eq.body": "Trascina le bande direttamente sul grafico, digita valori esatti o carica un profilo AutoEq già pronto per le tue cuffie. Fino a 20 bande, se ti piace smanettare.",

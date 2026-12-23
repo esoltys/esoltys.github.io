@@ -85,7 +85,7 @@ export default {
   "features.playlists.body": "按你选择的规则创建智能播放列表，或从按年代、流派和速度生成的现成列表开始。随着收藏增长，它们会自动保持最新。",
   "features.playlists.alt": "自动播放列表和智能播放列表",
   "features.stats.title": "想知道自己都听了什么？",
-  "features.stats.body": "查看连续聆听天数，了解你在一天中的哪些时段会听音乐，并回顾本周、本月或本年最爱的艺术家和专辑。",
+  "features.stats.body": "查看连续聆听天数，了解你在一天中的哪些时段会听音乐，并回顾本周、本月或本年最爱的艺术家和专辑。还能分享你的本周、本月或本年最爱。",
   "features.stats.alt": "聆听统计",
   "features.eq.title": "让你的耳机发挥最佳音质。",
   "features.eq.body": "直接在图表上拖动频段、输入精确数值，或加载适合你耳机的现成 AutoEq 配置。喜欢精调的话，最多可用 20 个频段。",

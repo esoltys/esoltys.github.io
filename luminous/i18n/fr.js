@@ -86,7 +86,7 @@ export default {
   "features.playlists.body": "Créez une liste intelligente à partir de règles de votre choix, ou partez des listes prêtes à l'emploi par décennie, genre et tempo. Elles restent à jour à mesure que votre collection grandit.",
   "features.playlists.alt": "Listes de lecture automatiques et intelligentes",
   "features.stats.title": "Curieux de savoir ce que vous écoutez ?",
-  "features.stats.body": "Consultez votre série d'écoute, découvrez à quel moment de la journée vous vous tournez vers la musique, et revoyez vos artistes et albums préférés de la semaine, du mois ou de l'année.",
+  "features.stats.body": "Consultez votre série d'écoute, découvrez à quel moment de la journée vous vous tournez vers la musique, et revoyez vos artistes et albums préférés de la semaine, du mois ou de l'année. Et partagez vos favoris de la semaine, du mois ou de l'année.",
   "features.stats.alt": "Statistiques d'écoute",
   "features.eq.title": "Aidez votre casque à sonner au mieux.",
   "features.eq.body": "Faites glisser les bandes directement sur le graphique, saisissez des valeurs exactes ou chargez un profil AutoEq prêt à l'emploi pour votre casque. Jusqu'à 20 bandes si vous aimez peaufiner.",

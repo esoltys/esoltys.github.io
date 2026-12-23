@@ -87,7 +87,7 @@ export default {
   "features.playlists.body": "Crea una lista inteligente con las reglas que elijas, o empieza con las ya preparadas por décadas, géneros y tempo. Se mantienen al día a medida que crece tu colección.",
   "features.playlists.alt": "Listas automáticas e inteligentes",
   "features.stats.title": "¿Te pica la curiosidad por lo que escuchas?",
-  "features.stats.body": "Mira tu racha de escucha, descubre a qué hora del día recurres a la música y repasa tus artistas y álbumes favoritos de la última semana, el mes o el año.",
+  "features.stats.body": "Mira tu racha de escucha, descubre a qué hora del día recurres a la música y repasa tus artistas y álbumes favoritos de la última semana, el mes o el año. Y comparte tus favoritos de la semana, el mes o el año.",
   "features.stats.alt": "Estadísticas de escucha",
   "features.eq.title": "Ayuda a tus auriculares a sonar lo mejor posible.",
   "features.eq.body": "Arrastra las bandas directamente en el gráfico, escribe valores exactos o carga un perfil AutoEq ya preparado para tus auriculares. Hasta 20 bandas, si te gusta trastear.",

@@ -85,7 +85,7 @@ export default {
   "features.playlists.body": "Crie uma playlist inteligente com as regras que quiser, ou comece pelas prontas por década, gênero e andamento. Elas se mantêm atualizadas conforme a coleção cresce.",
   "features.playlists.alt": "Playlists automáticas e inteligentes",
   "features.stats.title": "Curioso para saber o que você ouve?",
-  "features.stats.body": "Veja sua sequência de audição, descubra em que momento do dia você recorre à música e reveja seus artistas e álbuns favoritos da semana, do mês ou do ano.",
+  "features.stats.body": "Veja sua sequência de audição, descubra em que momento do dia você recorre à música e reveja seus artistas e álbuns favoritos da semana, do mês ou do ano. E compartilhe seus favoritos da semana, do mês ou do ano.",
   "features.stats.alt": "Estatísticas de audição",
   "features.eq.title": "Ajude seus fones a soar no melhor nível.",
   "features.eq.body": "Arraste as bandas direto no gráfico, digite valores exatos ou carregue um perfil AutoEq pronto para o seu fone. São até 20 bandas para quem gosta de ajustar tudo.",
