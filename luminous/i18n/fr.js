@@ -47,7 +47,7 @@ export default {
   "why.curation.body": "Regroupez les genres en sous-genres à vous et étiquetez les artistes comme vous voulez, en plus des étiquettes déjà dans vos fichiers.",
   "why.price.label": "Prix",
   "why.price.title": "Gratuit et libre",
-  "why.price.body": "Le lecteur est gratuit et son code est ouvert sous licence MIT. La version Microsoft Store de Luminous propose des modules esthétiques, comme des thèmes et des visualiseurs supplémentaires.",
+  "why.price.body": "Le lecteur est gratuit et son code est ouvert sous licence MIT. La version Microsoft Store de Luminous propose aussi des modules esthétiques, comme des thèmes et des visualiseurs supplémentaires.",
   "why.link": "Voir la comparaison",
   "highlights.title": "Conçu pour votre collection",
   "highlights.listening.title": "Profiter de votre musique",
@@ -224,7 +224,7 @@ export default {
   "download.privacy.link": "Politique de confidentialité",
   "download.firstrun.label": "Premier lancement :",
   "download.firstrun.body": "Choisissez vos dossiers de musique et Luminous construit votre bibliothèque à partir de ceux-ci. Le ZIP portable n’est pas signé, Windows peut donc demander une confirmation avant de le lancer.",
-  "cta.support": "Luminous est gratuit et open source, et le lecteur le restera toujours. Autrefois, on appelait ça un shareware ; aujourd’hui, vous payez ce que vous voulez avec un pourboire pour soutenir le développement de Luminous. La version Microsoft Store de Luminous propose des modules esthétiques, comme des thèmes et des visualiseurs supplémentaires.",
+  "cta.support": "Luminous est gratuit et open source, et le lecteur le restera toujours. Autrefois, on appelait ça un shareware ; aujourd’hui, vous payez ce que vous voulez avec un pourboire pour soutenir le développement de Luminous. La version Microsoft Store de Luminous propose aussi des modules esthétiques, comme des thèmes et des visualiseurs supplémentaires.",
   "cta.support.button": "Me soutenir sur Ko-fi",
   "cta.support.paypal": "Me soutenir via PayPal",
 

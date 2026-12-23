@@ -46,7 +46,7 @@ export default {
   "why.curation.body": "Agrupe gêneros em seus próprios subgêneros e marque artistas como quiser, além das tags que já estão nos arquivos.",
   "why.price.label": "Preço",
   "why.price.title": "Gratuito e de código aberto",
-  "why.price.body": "O player é gratuito e o código é aberto sob a licença MIT. A versão do Luminous na Microsoft Store oferece complementos visuais, como temas e visualizadores adicionais.",
+  "why.price.body": "O player é gratuito e o código é aberto sob a licença MIT. A versão do Luminous na Microsoft Store também oferece complementos visuais, como temas e visualizadores adicionais.",
   "why.link": "Veja a comparação",
   "highlights.title": "Feito para a sua coleção",
   "highlights.listening.title": "Curtir a sua música",
@@ -223,7 +223,7 @@ export default {
   "download.privacy.link": "Política de privacidade",
   "download.firstrun.label": "Primeira abertura:",
   "download.firstrun.body": "Escolha suas pastas de música e o Luminous monta a biblioteca a partir delas. O ZIP portátil não é assinado, então o Windows pode pedir confirmação antes de executá-lo.",
-  "cta.support": "O Luminous é gratuito e de código aberto, e o player sempre será. Antigamente isso se chamava shareware; hoje você paga quanto quiser com uma gorjeta para apoiar o desenvolvimento do Luminous. A versão do Luminous na Microsoft Store oferece complementos visuais, como temas e visualizadores adicionais.",
+  "cta.support": "O Luminous é gratuito e de código aberto, e o player sempre será. Antigamente isso se chamava shareware; hoje você paga quanto quiser com uma gorjeta para apoiar o desenvolvimento do Luminous. A versão do Luminous na Microsoft Store também oferece complementos visuais, como temas e visualizadores adicionais.",
   "cta.support.button": "Apoie no Ko-fi",
   "cta.support.paypal": "Apoie pelo PayPal",
 
