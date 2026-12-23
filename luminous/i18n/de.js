@@ -111,6 +111,10 @@ export default {
   "switching.controls.title": "Das Wichtigste kennst du schon",
   "switching.controls.body": "Die Leertaste startet und pausiert, Strg+F öffnet die Suche, und die Medientasten deiner Tastatur funktionieren. Klick auf eine Spalte, um deine Songs zu sortieren, und wähl aus, welche Spalten du siehst.",
 
+  "compare.meta.title": "Luminous im Vergleich mit anderen Musikplayern",
+  "compare.meta.description": "Luminous neben foobar2000, MusicBee, MediaMonkey und Strawberry: Preis, Plattformen, Genres und Tags, Designs, Ausgabe an den DAC, Tag-Suche und CD-Kopien.",
+  "compare.teaser": "Sieh dir Luminous neben vier anderen Open-Source- oder Indie-Musikplayern für den Desktop an, von Preis und Plattformen bis zu Designs und Ausgabe an deinen DAC.",
+  "compare.teaser.link": "Player vergleichen",
   "compare.title": "Luminous im Vergleich",
   "compare.sub": "Alle fünf Player spielen Musik aus Ordnern, die du auswählst, und können sie auf neue Songs überwachen. Hier siehst du, worin sie sich unterscheiden und <a href=\"#compare-more\">welcher zu dir passen könnte</a>.",
   "compare.caption": "Luminous und vier andere Open-Source- oder Indie-Musikplayer für den Desktop",

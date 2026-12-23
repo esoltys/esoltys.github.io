@@ -41,6 +41,8 @@
 - Love and 1–5 star ratings with two-way ListenBrainz sync, Last.fm scrobbling, Discord Rich Presence, and Listening Stats with streaks, time-of-day patterns, and Share Cards
 
 ## How It Compares
+
+Full comparison page: https://esoltys.dev/luminous/compare/
 Checked on each player's own website and help pages in December 2026. All five play music from folders you choose and can watch them for new songs.
 
 | | Luminous | foobar2000 | MusicBee | MediaMonkey | Strawberry |

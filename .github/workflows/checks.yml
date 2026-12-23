@@ -20,7 +20,7 @@ jobs:
           bun-version: 1.3.14
 
       - name: Validate HTML
-        run: bunx html-validate@11.17.0 index.html luminous/index.html
+        run: bunx html-validate@11.17.0 index.html luminous/index.html luminous/compare/index.html
 
       - name: Translations, screenshots, and app metadata
         run: bun scripts/check-site.ts
@@ -29,5 +29,5 @@ jobs:
       - name: Local links and assets
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --offline --no-progress --root-dir ${{ github.workspace }} index.html luminous/index.html luminous/llms.txt
+          args: --offline --no-progress --root-dir ${{ github.workspace }} index.html luminous/index.html luminous/compare/index.html luminous/llms.txt
           fail: true

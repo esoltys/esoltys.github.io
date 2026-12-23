@@ -109,6 +109,10 @@ export default {
   "switching.controls.title": "O básico já é familiar",
   "switching.controls.body": "A barra de espaço toca e pausa, Ctrl+F abre a busca e as teclas de mídia do seu teclado funcionam. Clique em uma coluna para ordenar suas músicas e escolha quais colunas quer ver.",
 
+  "compare.meta.title": "Luminous comparado a outros players de música",
+  "compare.meta.description": "Luminous ao lado de foobar2000, MusicBee, MediaMonkey e Strawberry: preço, plataformas, gêneros e tags, temas, saída para o DAC, busca de tags e cópia de CDs.",
+  "compare.teaser": "Veja o Luminous ao lado de outros quatro players de música para computador, de código aberto ou independentes, do preço e das plataformas aos temas e à saída para o seu DAC.",
+  "compare.teaser.link": "Comparar os players",
   "compare.title": "Como ele se compara",
   "compare.sub": "Estes cinco players tocam músicas das pastas que você escolher e podem ficar de olho nelas para achar músicas novas. Veja no que eles são diferentes e <a href=\"#compare-more\">qual pode combinar com você</a>.",
   "compare.caption": "Luminous e outros quatro players de música para computador, de código aberto ou independentes",

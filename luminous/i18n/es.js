@@ -111,6 +111,10 @@ export default {
   "switching.controls.title": "Lo básico te resultará familiar",
   "switching.controls.body": "La barra espaciadora reproduce y pausa, Ctrl+F abre la búsqueda y las teclas multimedia de tu teclado funcionan. Haz clic en una columna para ordenar tus canciones y elige qué columnas ver.",
 
+  "compare.meta.title": "Luminous comparado con otros reproductores de música",
+  "compare.meta.description": "Luminous junto a foobar2000, MusicBee, MediaMonkey y Strawberry: precio, plataformas, géneros y etiquetas, temas, salida al DAC, búsqueda de etiquetas y copia de CD.",
+  "compare.teaser": "Mira Luminous junto a otros cuatro reproductores de música de escritorio, de código abierto o independientes: desde el precio y las plataformas hasta los temas y la salida a tu DAC.",
+  "compare.teaser.link": "Comparar reproductores",
   "compare.title": "Cómo se compara",
   "compare.sub": "Estos cinco reproductores tocan la música de las carpetas que elijas y pueden vigilarlas por si hay canciones nuevas. Aquí tienes en qué se diferencian y <a href=\"#compare-more\">cuál podría irte bien</a>.",
   "compare.caption": "Luminous y otros cuatro reproductores de música de escritorio, de código abierto o independientes",

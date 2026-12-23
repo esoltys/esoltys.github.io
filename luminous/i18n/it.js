@@ -111,6 +111,10 @@ export default {
   "switching.controls.title": "Le basi ti saranno familiari",
   "switching.controls.body": "La barra spaziatrice avvia e mette in pausa, Ctrl+F apre la ricerca e i tasti multimediali della tastiera funzionano. Fai clic su una colonna per ordinare i brani e scegli quali colonne vedere.",
 
+  "compare.meta.title": "Luminous a confronto con altri lettori musicali",
+  "compare.meta.description": "Luminous accanto a foobar2000, MusicBee, MediaMonkey e Strawberry: prezzo, piattaforme, generi e tag, temi, uscita verso il DAC, ricerca dei tag e copia dei CD.",
+  "compare.teaser": "Guarda Luminous accanto ad altri quattro lettori musicali per computer, open source o indipendenti, dal prezzo e dalle piattaforme ai temi e all’uscita verso il tuo DAC.",
+  "compare.teaser.link": "Confronta i lettori",
   "compare.title": "Luminous a confronto",
   "compare.sub": "Tutti e cinque questi lettori riproducono la musica dalle cartelle che scegli e possono controllarle per trovare brani nuovi. Ecco in cosa sono diversi e <a href=\"#compare-more\">quale potrebbe fare per te</a>.",
   "compare.caption": "Luminous e altri quattro lettori musicali per computer, open source o indipendenti",
