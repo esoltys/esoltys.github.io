@@ -1,0 +1,11 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{n as t,t as n}from"./runtime-DrI35A4S.js";import{E as r,Fn as i,Ht as a,Kt as o,On as s,T as c,Ut as l,Yt as u,jt as d,kn as f,kt as p,x as m}from"./chunk-VAS652SN-DdZvzr1T.js";import{t as h}from"./legacy-dlQcSQW7.js";import{i as g,n as _,r as v,t as y}from"./create-runtime-stories-DTen29TA.js";import{n as b,t as x}from"./Select-BRx-0upk.js";function S(e,t){f(t,!1),r();var n=O(),i=o(n);E(i,{name:`Default`,parameters:{__svelteCsf:{rawCode:`<Select {...args} class="w-56 rounded-lg border border-brand-border bg-brand-main py-2 ps-3 pe-8">
+  <option value="album">Album</option>
+  <option value="artist">Artist</option>
+  <option value="year">Year</option>
+  <option value="added">Date added</option>
+</Select>`}}});var a=u(i,2);E(a,{name:`Disabled`,args:{disabled:!0},parameters:{__svelteCsf:{rawCode:`<Select {...args} class="w-56 rounded-lg border border-brand-border bg-brand-main py-2 ps-3 pe-8">
+  <option value="album">Album</option>
+  <option value="artist">Artist</option>
+  <option value="year">Year</option>
+  <option value="added">Date added</option>
+</Select>`}}}),p(e,n),s()}var C,w,T,E,D,O,k,A,j,M;function N(){return(N=e((()=>{n(),l(),a(),h(),v(),b(),m(),_(),t(),{fn:C}=__STORYBOOK_MODULE_TEST__,w=(e,t=i)=>{x(e,c(t,{class:`w-56 rounded-lg border border-brand-border bg-brand-main py-2 ps-3 pe-8`,children:(e,t)=>{var n=D(),r=o(n);r.value=r.__value=`album`;var i=u(r,2);i.value=i.__value=`artist`;var a=u(i,2);a.value=a.__value=`year`;var s=u(a,2);s.value=s.__value=`added`,p(e,n)},$$slots:{default:!0}}))},T={title:`Primitives/Select`,component:x,render:w,args:{value:`album`,onchange:C(),ariaLabel:`Sort albums by`,disabled:!1}},{Story:E}=g(T),D=d(`<option>Album</option> <option>Artist</option> <option>Year</option> <option>Date added</option>`,1),O=d(`<!> <!>`,1),k=y(S,T),A=[`Default`,`Disabled`],j={name:`Default`,...k.Default,tags:[`svelte-csf-v5`]},M={name:`Disabled`,...k.Disabled,tags:[`svelte-csf-v5`]}})))()}N();export{j as Default,M as Disabled,A as __namedExportsOrder,T as default};

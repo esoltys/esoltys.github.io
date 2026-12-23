@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{l as t}from"./constants-DEsgad2n.js";import{Q as n,Z as r}from"./navigation.svelte-1BO80vaG.js";function i(){return window.innerHeight-n.dockClearancePx-10}function a(){return(a=e((()=>{r(),t()})))()}export{i as n,a as t};
