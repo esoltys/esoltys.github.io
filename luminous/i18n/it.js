@@ -18,7 +18,7 @@ export default {
 
 
   "download.release": "Ultima versione: 2026.12.3",
-  "download.store.desc": "Windows 10 e 11: si installa e si aggiorna da solo.",
+  "download.store.desc": "Windows 10 e 11: si installa e si aggiorna da solo. Chi vuole sostenere il progetto può acquistare componenti aggiuntivi facoltativi.",
   "download.portable.title": "ZIP portatile",
   "download.portable.desc": "Senza installazione: Luminous e i suoi dati restano insieme, anche su una chiavetta USB.",
   "download.flatpak.desc": "Linux: aggiungi una volta il repository esoltys.dev e gli aggiornamenti arriveranno da soli.",

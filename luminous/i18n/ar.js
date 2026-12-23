@@ -16,7 +16,7 @@ export default {
   "hero.imgAlt": "الشاشة الرئيسية في Luminous",
 
   "download.release": "أحدث إصدار: 2026.12.3",
-  "download.store.desc": "ويندوز 10 و11 — يُثبَّت ويُحدَّث تلقائيًا.",
+  "download.store.desc": "ويندوز 10 و11 — يُثبَّت ويُحدَّث تلقائيًا. يمكن للداعمين شراء إضافات اختيارية.",
   "download.portable.title": "ملف ZIP محمول",
   "download.portable.desc": "بلا برنامج تثبيت — أبقِ Luminous وبياناته معًا، حتى على وحدة USB.",
   "download.flatpak.desc": "لينكس — أضف مستودع esoltys.dev مرة واحدة، وستصلك التحديثات تلقائيًا.",

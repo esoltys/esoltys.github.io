@@ -16,7 +16,7 @@ export default {
   "hero.imgAlt": "Luminous की होम स्क्रीन",
 
   "download.release": "नवीनतम संस्करण: 2026.12.3",
-  "download.store.desc": "Windows 10 और 11 — अपने आप इंस्टॉल और अपडेट होता है।",
+  "download.store.desc": "Windows 10 और 11 — अपने आप इंस्टॉल और अपडेट होता है। सहयोग करना चाहने वाले वैकल्पिक ऐड-ऑन खरीद सकते हैं।",
   "download.portable.title": "पोर्टेबल ZIP",
   "download.portable.desc": "इंस्टॉलर नहीं — Luminous और उसका डेटा एक साथ रखें, यहाँ तक कि USB ड्राइव पर भी।",
   "download.flatpak.desc": "Linux — esoltys.dev रिपॉज़िटरी एक बार जोड़ें, फिर अपडेट अपने आप होते रहेंगे।",

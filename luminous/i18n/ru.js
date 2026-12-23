@@ -18,7 +18,7 @@ export default {
 
 
   "download.release": "Последний выпуск: 2026.12.3",
-  "download.store.desc": "Windows 10 и 11 — устанавливается и обновляется автоматически.",
+  "download.store.desc": "Windows 10 и 11 — устанавливается и обновляется автоматически. Желающие поддержать проект могут купить необязательные дополнения.",
   "download.portable.title": "Переносной ZIP",
   "download.portable.desc": "Без установки — Luminous и его данные всегда вместе, даже на USB-накопителе.",
   "download.flatpak.desc": "Linux — добавьте репозиторий esoltys.dev один раз, дальше обновления придут сами.",

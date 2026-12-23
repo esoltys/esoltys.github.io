@@ -16,7 +16,7 @@ export default {
   "hero.imgAlt": "Tela inicial do Luminous",
 
   "download.release": "Última versão: 2026.12.3",
-  "download.store.desc": "Windows 10 e 11 — instala e atualiza automaticamente.",
+  "download.store.desc": "Windows 10 e 11 — instala e atualiza automaticamente. Quem quiser apoiar pode comprar complementos opcionais.",
   "download.portable.title": "ZIP portátil",
   "download.portable.desc": "Sem instalador — mantenha o Luminous e seus dados juntos, até em um pen drive.",
   "download.flatpak.desc": "Linux — adicione o repositório esoltys.dev uma vez e as atualizações acontecem sozinhas.",
