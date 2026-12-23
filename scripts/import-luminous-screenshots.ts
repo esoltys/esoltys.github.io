@@ -9,6 +9,7 @@
 
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename, join, resolve } from "node:path";
+import { stampImagePages } from "./image-versions";
 
 // Language suffix on the site -> capture folder in the luminous repo.
 const LOCALES: Record<string, string> = {
@@ -67,7 +68,7 @@ const problems: string[] = [];
 
 const jobs: Job[] = [];
 for (const [tag] of page.matchAll(/<img\b[^>]*>/g)) {
-  const file = tag.match(/\ssrc="\.\/landing-assets\/([^"/]+)\.webp"/)?.[1];
+  const file = tag.match(/\ssrc="\.\/landing-assets\/([^"/?]+)\.webp(?:\?v=[^"]*)?"/)?.[1];
   if (!file) continue;
   const size = {
     width: Number(tag.match(/\swidth="(\d+)"/)?.[1]),
@@ -163,6 +164,9 @@ jobs.forEach(({ name, webp }, i) => {
   writeFileSync(webp, encoded[i]);
   changed.set(name, changed.get(name)! + 1);
 });
+
+// New bytes need a new URL, or visitors keep the cached image.
+stampImagePages(join(import.meta.dir, ".."));
 
 for (const [name, count] of changed) {
   const total = jobs.filter((job) => job.name === name).length;
