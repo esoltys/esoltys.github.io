@@ -1,6 +1,6 @@
 # Luminous
 
-> Luminous is a free, open-source, native desktop music player for the audio library you already own — local-first, no streaming services, no subscriptions, no cloud. Latest release: 2026.12.3, available in eleven languages, including Arabic with a right-to-left layout.
+> Luminous is a free, open-source, native desktop music player for the audio library you already own — local-first, with no account required, no streaming services, and no subscriptions. Latest release: 2026.12.3, available in eleven languages, including Arabic with a right-to-left layout.
 
 ## Sound & Playback
 - Gapless playback for MP3, FLAC, Opus, WAV, and other formats
@@ -40,6 +40,20 @@
 - Auto-organize files into folders from your own naming template, plus missing drive protection when an external drive is unplugged
 - Love and 1–5 star ratings with two-way ListenBrainz sync, Last.fm scrobbling, Discord Rich Presence, and Listening Stats with streaks, time-of-day patterns, and Share Cards
 
+## Why Luminous
+- Your music stays yours: Luminous plays the folders you already have. Nothing goes into a locked library, and files stay where they are unless you ask it to move them
+- No account, no tracking: there is nothing to sign up for, and I don't collect what you play. Scrobbling and music servers are there only if you connect them
+- Organized your way: group genres into your own sub-genres and tag artists however you like, on top of the tags already in your files
+- Free and open source: the player is free, and its code is open under the MIT License
+
+## Coming From Another Player?
+- Folders stay where they are: point Luminous at them and it plays your songs from there; new songs show up on their own
+- Playlists: export M3U, M3U8, PLS, or XSPF files from your old player and import them. If a song has moved, Luminous looks for it by title and artist
+- Tags: titles, artists, genres, and lyrics are read from your files, and fixes are saved back into them, so other players can read them
+- Artwork: album covers, artist photos, banners, and band logos in your folders (such as cover.jpg, artist.jpg, banner.jpg, and logo.png) show up, as do covers saved inside songs
+- Scrobbling: connect ListenBrainz or Last.fm to keep adding to your history and bring in loved songs. Last.fm needs your own API key, which takes a Last.fm Pro subscription
+- Familiar controls: Space plays and pauses, Ctrl+F searches, media keys work, and you choose and sort the columns
+
 ## How It Compares
 
 Full comparison page: https://esoltys.dev/luminous/compare/
@@ -63,6 +77,13 @@ Checked on each player's own website and help pages in December 2026. All five p
 | Copying music from CDs | No | Yes | Yes | Yes | No |
 
 For fixing the tags of a whole library, a dedicated tagger such as MusicBrainz Picard is the better tool, whichever player you use.
+
+## Privacy and First Launch
+- No account and no telemetry
+- Online features such as cover art, lyrics, artist info, scrobbling, and update checks can all be switched off in Settings › Integrations; your own music servers keep working
+- On first launch, choose your music folders and Luminous builds your library from them
+- The portable ZIP isn't code-signed, so Windows may ask you to confirm before it runs
+- Privacy policy: https://github.com/esoltys/luminous/blob/main/PRIVACY.md
 
 ## Price and Support
 

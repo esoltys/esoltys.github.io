@@ -91,6 +91,7 @@ When updating music releases, update all relevant places together:
 `https://esoltys.dev/luminous/` is a separate page for the Luminous Music Player with its own assets; it does not share `styles.css` or `script.js` with the home page.
 
 - `luminous/index.html` — complete English content as static semantic markup (the page must work with JavaScript disabled), plus its own metadata and `SoftwareApplication` JSON-LD.
+- The page runs: hero, "Why Luminous" (`#why`, four cards), "Built for your collection", reviews, "Features" (`#features`, the heading sits on the first feature block and takes its band class), the switching cards, the download section with its privacy and first-launch notes, and the free-and-tips block (Ko-fi and PayPal links, no third-party widget) above the footer. The header links to "Why Luminous" and "Features" only from 1280px, where they fit on one row in every language; the footer always has them.
 - `luminous/compare/index.html` — the "How it compares" table, linked from the "Why Luminous" section on the landing page. It shares `styles.css`, `main.js` and the dictionaries, and repeats the landing page's header and footer (with `../` paths), so change those on both. Each table cell was checked on that player's own site or docs; check again, and update `compare.checked`, before changing one.
 - `luminous/styles.css` — tokens in `:root` using `light-dark()`, following the system theme unless the header toggle sets `data-theme`. Russian and Ukrainian set headings in Inter, because Expose has no Cyrillic. Hindi, Chinese and Arabic use system font stacks, with no web font. Media feature rows alternate sides via `.feature-list .feature:nth-child(even)`, so add or reorder features without per-item flags.
 - `luminous/main.js` — ES module: the header language menu (EN, FR, DE, ES, IT, RU, UK, PT, HI, ZH, AR; Arabic sets `dir="rtl"`), the light/dark toggle, and the dynamic-theme slideshow. Because it is a module, preview over HTTP (`python3 -m http.server 8000` → `http://localhost:8000/luminous/`); opening the file directly won't run it.
@@ -105,7 +106,7 @@ When changing Luminous copy:
 - Localized screenshots take `data-localized-src`; the script swaps `-EN.` for `-<LANG>.` in `src`, so all eleven files must exist with matching names. Each screenshot is a `shot-dark` / `shot-light` pair; a missing light file falls back to its dark twin.
 - Keep `luminous/llms.txt` and the `SoftwareApplication` JSON-LD (in both `luminous/index.html` and the home page, which share `@id` `https://esoltys.dev/luminous/#app`) in step with release notes.
 - When adding a screenshot, add the `<img>` first, then run the import script; it imports whatever the page shows.
-- Run `bunx html-validate luminous/index.html` and `bun scripts/check-site.ts`.
+- Run `bunx html-validate index.html luminous/index.html luminous/compare/index.html` and `bun scripts/check-site.ts`.
 
 ## Luminous user guide (`luminous/guide/`)
 
