@@ -71,8 +71,8 @@ export default {
 
   "features.title": "功能",
   "features.artists.title": "深入了解你喜爱的艺术家。",
-  "features.artists.body": "打开一位艺术家，他的故事已经摆在眼前：简介、徽标和图片、即将举行的演出。Luminous 从 MusicBrainz 和 fanart.tv 汇集这一切，信息面板始终一键可达。",
-  "features.artists.alt": "带有徽标、简介和即将举行演出的艺术家页面",
+  "features.artists.body": "打开一位艺术家，他的故事已经摆在眼前：简介、徽标和图片、新发行作品、即将举行的演出。Luminous 从 MusicBrainz、ListenBrainz 和 fanart.tv 汇集这一切，信息面板始终一键可达。",
+  "features.artists.alt": "带有徽标、简介和一项新发行的艺术家页面",
   "features.lyrics.title": "一行一行，跟着唱。",
   "features.lyrics.body": "歌词随歌曲播放同步滚动。如果时间稍有偏差，就地调整即可。如果某首歌还没有歌词，可以添加并同步你自己的歌词。喜欢某句歌词？把它做成分享卡片，保存或发给朋友。",
   "features.lyrics.alt": "同步歌词界面",

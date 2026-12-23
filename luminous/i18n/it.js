@@ -73,8 +73,8 @@ export default {
 
   "features.title": "Funzionalità",
   "features.artists.title": "Conosci meglio gli artisti che ami.",
-  "features.artists.body": "Apri un artista e la sua storia è già lì: biografia, loghi e immagini, concerti in arrivo. Luminous raccoglie tutto da MusicBrainz e fanart.tv, e il pannello informazioni è sempre a un clic.",
-  "features.artists.alt": "Pagina artista con logo, biografia e concerti in arrivo",
+  "features.artists.body": "Apri un artista e la sua storia è già lì: biografia, loghi e immagini, nuove uscite, concerti in arrivo. Luminous raccoglie tutto da MusicBrainz, ListenBrainz e fanart.tv, e il pannello informazioni è sempre a un clic.",
+  "features.artists.alt": "Pagina artista con logo, biografia e una nuova uscita",
   "features.lyrics.title": "Canta, riga per riga.",
   "features.lyrics.body": "I testi seguono la canzone mentre suona. Se la sincronia è un po' fuori, correggila al volo. E se un brano non ha ancora il testo, puoi aggiungere e sincronizzare il tuo. C'è un verso che ami? Trasformalo in una scheda da salvare o inviare.",
   "features.lyrics.alt": "Vista dei testi sincronizzati",

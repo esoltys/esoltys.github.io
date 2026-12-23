@@ -73,8 +73,8 @@ export default {
 
   "features.title": "Funktionen",
   "features.artists.title": "Lern die Interpreten kennen, die du liebst.",
-  "features.artists.body": "Öffne einen Interpreten und seine Geschichte ist schon da: Biografie, Logos und Grafiken, kommende Konzerte. Luminous holt alles aus MusicBrainz und fanart.tv, und die Infoleiste ist immer nur einen Klick entfernt.",
-  "features.artists.alt": "Interpretenseite mit Logo, Biografie und kommenden Konzerten",
+  "features.artists.body": "Öffne einen Interpreten und seine Geschichte ist schon da: Biografie, Logos und Grafiken, neue Veröffentlichungen, kommende Konzerte. Luminous holt alles aus MusicBrainz, ListenBrainz und fanart.tv, und die Infoleiste ist immer nur einen Klick entfernt.",
+  "features.artists.alt": "Interpretenseite mit Logo, Biografie und einer Neuerscheinung",
   "features.lyrics.title": "Sing mit, Zeile für Zeile.",
   "features.lyrics.body": "Die Songtexte laufen beim Abspielen mit. Stimmt das Timing nicht ganz, korrigierst du es direkt dort. Und hat ein Song noch keinen Text, kannst du eigene hinzufügen und synchronisieren. Eine Zeile, die du liebst? Mach daraus eine Teilen-Karte zum Speichern oder Verschicken.",
   "features.lyrics.alt": "Ansicht mit synchronisierten Songtexten",
