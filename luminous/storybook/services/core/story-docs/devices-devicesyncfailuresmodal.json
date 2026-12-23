@@ -1,0 +1,29 @@
+{
+  "components": {
+    "devices-devicesyncfailuresmodal": {
+      "id": "devices-devicesyncfailuresmodal",
+      "name": "DeviceSyncFailuresModal",
+      "path": "./src/lib/components/devices/DeviceSyncFailuresModal.stories.svelte",
+      "stories": {
+        "devices-devicesyncfailuresmodal--failed-songs": {
+          "id": "devices-devicesyncfailuresmodal--failed-songs",
+          "name": "Failed songs",
+          "snippet": "<script>\n  import DeviceSyncFailuresModal from './DeviceSyncFailuresModal.svelte';\n</script>\n\n<DeviceSyncFailuresModal />",
+          "template": [
+            "<script>\n  import DeviceSyncFailuresModal from './DeviceSyncFailuresModal.svelte';\n</script>\n\n<DeviceSyncFailuresModal",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

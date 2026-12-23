@@ -677,6 +677,17 @@
         "$ref": "../services/core/story-docs/cards-settingsoverviewcard.json#/components/cards-settingsoverviewcard"
       }
     },
+    "devices-devicesyncfailuresmodal": {
+      "id": "devices-devicesyncfailuresmodal",
+      "name": "DeviceSyncFailuresModal",
+      "description": "Lists the files a device sync couldn't write or remove, each with why.\n  Open while `devicesStore.shownFailures` is set; \"Show failed songs\" on the\n  sync's notification sets it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/devices-devicesyncfailuresmodal.json#/components/devices-devicesyncfailuresmodal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/devices-devicesyncfailuresmodal.json#/components/devices-devicesyncfailuresmodal"
+      }
+    },
     "modals-onedrivesyncwalkthroughmodal": {
       "id": "modals-onedrivesyncwalkthroughmodal",
       "name": "OneDriveSyncWalkthroughModal",
