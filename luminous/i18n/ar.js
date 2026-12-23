@@ -218,8 +218,14 @@ export default {
 
   "cta.title": "احصل على Luminous",
   "cta.sub": "نزّل Luminous وحوّل مجلد ملفاتك إلى مكتبة موسيقى حقيقية.",
+  "download.privacy.label": "الخصوصية:",
+  "download.privacy.body": "لا حساب ولا بيانات قياس استخدام. يمكن إيقاف الميزات المتصلة بالإنترنت، مثل أغلفة الألبومات وكلمات الأغاني ومعلومات الفنانين وتسجيل الاستماع والتحقق من التحديثات، من الإعدادات › التكاملات. وتستمر خوادم الموسيقى الخاصة بك في العمل.",
+  "download.privacy.link": "سياسة الخصوصية",
+  "download.firstrun.label": "أول تشغيل:",
+  "download.firstrun.body": "اختر مجلدات الموسيقى وسيبني Luminous مكتبتك منها. ملف ZIP المحمول غير موقّع رقميًا، لذا قد يطلب منك Windows التأكيد قبل تشغيله.",
   "cta.support": "Luminous مجاني ومفتوح المصدر، وسيبقى المشغّل كذلك دائمًا. لا أنتظر أي إكرامية، لكنها تساعدني على مواصلة تحسينه. وتقدّم نسخة Microsoft Store من Luminous إضافات تجميلية مثل سمات ومؤثرات بصرية إضافية.",
   "cta.support.button": "ادعمني على Ko-fi",
+  "cta.support.paypal": "ادعمني على PayPal",
 
   "footer.license": "مرخّص بموجب رخصة MIT.",
   "footer.trademark": "Luminous Music Player™ علامة تجارية لإريك جيمس سولتيس (Eric James Soltys).",

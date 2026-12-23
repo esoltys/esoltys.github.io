@@ -1041,6 +1041,25 @@ main {
   text-wrap: pretty;
 }
 
+.download-notes {
+  display: grid;
+  gap: 10px;
+  max-width: 820px;
+  margin: 24px auto 0;
+  color: var(--text-muted);
+  font-size: 13.5px;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+.download-notes strong {
+  color: var(--text);
+}
+
+.download-notes a {
+  text-decoration: underline;
+}
+
 .button--primary {
   border-color: var(--brand);
   background: var(--brand);
@@ -1090,6 +1109,12 @@ main {
   border: 1px solid var(--border);
   border-radius: var(--radius-card);
   background: var(--surface);
+}
+
+.support-callout__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 .support-callout__text {

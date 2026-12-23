@@ -220,8 +220,14 @@ export default {
 
   "cta.title": "Luminous holen",
   "cta.sub": "Lade Luminous herunter und mach aus deinem Ordner voller Dateien eine echte Musikbibliothek.",
+  "download.privacy.label": "Datenschutz:",
+  "download.privacy.body": "Kein Konto und keine Telemetrie. Online-Funktionen wie Cover, Songtexte, Künstlerinfos, Scrobbling und Update-Prüfungen lassen sich unter Einstellungen › Integrationen abschalten. Deine eigenen Musikserver funktionieren weiter.",
+  "download.privacy.link": "Datenschutzerklärung",
+  "download.firstrun.label": "Erster Start:",
+  "download.firstrun.body": "Wähle deine Musikordner, und Luminous baut daraus deine Mediathek auf. Das portable ZIP ist nicht signiert, daher fragt Windows vor dem Start eventuell nach.",
   "cta.support": "Luminous ist kostenlos und Open Source, und der Player bleibt das auch. Trinkgeld erwarte ich nie, aber es hilft mir, ihn weiter zu verbessern. Die Microsoft-Store-Version von Luminous bietet kosmetische Add-ons wie zusätzliche Designs und Visualizer.",
   "cta.support.button": "Trinkgeld auf Ko-fi",
+  "cta.support.paypal": "Trinkgeld per PayPal",
 
   "footer.license": "Lizenziert unter der MIT-Lizenz.",
   "footer.trademark": "Luminous Music Player™ ist eine Marke von Eric James Soltys.",
