@@ -225,6 +225,7 @@ export default {
   "download.privacy.link": "Політика конфіденційності",
   "download.firstrun.label": "Перший запуск:",
   "download.firstrun.body": "Виберіть теки з музикою, і Luminous збудує з них вашу бібліотеку. Портативний ZIP не має цифрового підпису, тож Windows може попросити підтвердження перед запуском.",
+  "cta.support.title": "Пам’ятаєте «Shareware»?",
   "cta.support": "Luminous безкоштовний і відкритий, і плеєр таким залишиться завжди. Колись це називалося Shareware, а сьогодні Ви платите скільки хочете — чайовими, щоб підтримати розробку Luminous. Версія Luminous з Microsoft Store також пропонує косметичні доповнення, як-от додаткові теми та візуалізатори.",
   "cta.support.button": "Підтримати на Ko-fi",
   "cta.support.paypal": "Підтримати через PayPal",

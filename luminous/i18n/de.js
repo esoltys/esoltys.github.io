@@ -225,6 +225,7 @@ export default {
   "download.privacy.link": "Datenschutzerklärung",
   "download.firstrun.label": "Erster Start:",
   "download.firstrun.body": "Wähle deine Musikordner, und Luminous baut daraus deine Mediathek auf. Das portable ZIP ist nicht signiert, daher fragt Windows vor dem Start eventuell nach.",
+  "cta.support.title": "Erinnerst du dich an „Shareware“?",
   "cta.support": "Luminous ist kostenlos und Open Source, und der Player bleibt das auch. Früher nannte man das Shareware, heute zahlst du, was du möchtest, als Trinkgeld, um die Entwicklung von Luminous zu unterstützen. Die Microsoft-Store-Version von Luminous bietet außerdem kosmetische Add-ons wie zusätzliche Designs und Visualizer.",
   "cta.support.button": "Trinkgeld auf Ko-fi",
   "cta.support.paypal": "Trinkgeld per PayPal",
