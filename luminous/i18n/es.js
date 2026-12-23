@@ -127,8 +127,6 @@ export default {
 
   "compare.meta.title": "Luminous comparado con otros reproductores de música",
   "compare.meta.description": "Luminous junto a foobar2000, MusicBee, MediaMonkey y Strawberry: precio, sistemas, temas, salida de audio, letras, streaming, salud de la biblioteca y más.",
-  "compare.teaser": "Mira Luminous junto a otros cuatro reproductores de música de escritorio, de código abierto o independientes: desde el precio y las plataformas hasta los temas y la salida a tu DAC.",
-  "compare.teaser.link": "Comparar reproductores",
   "compare.title": "Cómo se compara",
   "compare.sub": "Estos cinco reproductores tocan la música de las carpetas que elijas y pueden vigilarlas por si hay canciones nuevas. Aquí tienes en qué se diferencian y <a href=\"#compare-more\">cuál podría irte bien</a>.",
   "compare.caption": "Luminous y otros cuatro reproductores de música de escritorio, de código abierto o independientes",

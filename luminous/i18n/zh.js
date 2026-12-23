@@ -125,8 +125,6 @@ export default {
 
   "compare.meta.title": "Luminous 与其他音乐播放器的对比",
   "compare.meta.description": "Luminous 与 foobar2000、MusicBee、MediaMonkey、Strawberry 对比：价格、平台、主题、音频输出、歌词、流媒体、媒体库健康等。",
-  "compare.teaser": "看看 Luminous 与另外四款开源或独立开发的桌面音乐播放器的对比，从价格、平台到主题和 DAC 输出。",
-  "compare.teaser.link": "对比播放器",
   "compare.title": "与其他播放器对比",
   "compare.sub": "这五款播放器都从你选择的文件夹播放音乐，也都能监视其中的新歌曲。下面是它们的不同之处，以及<a href=\"#compare-more\">哪一款可能适合你</a>。",
   "compare.caption": "Luminous 与另外四款开源或独立开发的桌面音乐播放器",
