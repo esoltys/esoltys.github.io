@@ -18,7 +18,11 @@ const LOCALES: Record<string, string> = {
 
 // Localized images whose capture has another name. `home` is not the guide's own Home shot:
 // landing-home has the info sidebar pinned open and a wider left navbar.
-const RENAMED: Record<string, string> = { home: "landing-home" };
+const RENAMED: Record<string, string> = {
+  home: "landing-home",
+  lyrics: "landing-lyrics",
+  "lyrics-share": "landing-share-card",
+};
 
 // Slideshows: frame 01 is the first capture listed. English only.
 const SLIDESHOWS: Record<string, { folder: string; captures: string[] }> = {
