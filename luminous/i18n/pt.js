@@ -144,7 +144,7 @@ export default {
   "compare.more.mediamonkey": "Uma boa escolha se você guarda vídeos, audiolivros e podcasts junto com suas músicas, ou quer sincronizar com um iPhone, iPad ou celular Android.",
   "compare.more.strawberry": "Uma boa escolha se você usa Linux e quer a busca de tags integrada. Como o Luminous, ele também toca músicas de um servidor Subsonic.",
   "compare.more.tagger": "Tem uma biblioteca inteira de tags para corrigir? Seja qual for o player, um editor de tags dedicado como o <a href=\"https://picard.musicbrainz.org/\">MusicBrainz Picard</a> é a melhor ferramenta para isso.",
-  "compare.checked": "Verificado no site e nas páginas de ajuda de cada player em dezembro de 2026. <a href=\"https://github.com/esoltys/luminous/issues\">Avise a gente</a> se algo mudou.",
+  "compare.checked": "Verificado no site e nas páginas de ajuda de cada player em dezembro de 2026. <a href=\"https://github.com/esoltys/luminous/issues\">Me avise</a> se algo mudou.",
 
   "cta.title": "Baixe o Luminous",
   "cta.sub": "Baixe o Luminous e transforme sua pasta de arquivos em uma biblioteca musical de verdade.",

@@ -146,7 +146,7 @@ export default {
   "compare.more.mediamonkey": "Eine gute Wahl, wenn du neben deiner Musik auch Videos, Hörbücher und Podcasts sammelst oder mit iPhone, iPad oder Android-Handy synchronisieren möchtest.",
   "compare.more.strawberry": "Eine gute Wahl, wenn du Linux nutzt und die Tag-Suche eingebaut haben möchtest. Wie Luminous kann er auch Musik von einem Subsonic-Server abspielen.",
   "compare.more.tagger": "Du willst die Tags einer ganzen Bibliothek in Ordnung bringen? Egal, welchen Player du wählst: Ein eigener Tagger wie <a href=\"https://picard.musicbrainz.org/\">MusicBrainz Picard</a> ist dafür das bessere Werkzeug.",
-  "compare.checked": "Geprüft auf der Website und den Hilfeseiten jedes Players im Dezember 2026. <a href=\"https://github.com/esoltys/luminous/issues\">Sag uns Bescheid</a>, wenn sich etwas geändert hat.",
+  "compare.checked": "Geprüft auf der Website und den Hilfeseiten jedes Players im Dezember 2026. <a href=\"https://github.com/esoltys/luminous/issues\">Sag mir Bescheid</a>, wenn sich etwas geändert hat.",
 
   "cta.title": "Luminous holen",
   "cta.sub": "Lade Luminous herunter und mach aus deinem Ordner voller Dateien eine echte Musikbibliothek.",

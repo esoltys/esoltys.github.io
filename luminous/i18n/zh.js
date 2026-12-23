@@ -144,7 +144,7 @@ export default {
   "compare.more.mediamonkey": "如果你除了音乐还收藏视频、有声书和播客，或想与 iPhone、iPad 或 Android 手机同步，它是不错的选择。",
   "compare.more.strawberry": "如果你使用 Linux，并希望内置标签查找，它是不错的选择。与 Luminous 一样，它也能播放 Subsonic 服务器上的音乐。",
   "compare.more.tagger": "要整理整个音乐库的标签？无论选择哪款播放器，像 <a href=\"https://picard.musicbrainz.org/\">MusicBrainz Picard</a> 这样的专用标签工具都更适合这项工作。",
-  "compare.checked": "已于 2026 年 12 月在各播放器的官方网站和帮助页面核对。如有变化，请<a href=\"https://github.com/esoltys/luminous/issues\">告诉我们</a>。",
+  "compare.checked": "已于 2026 年 12 月在各播放器的官方网站和帮助页面核对。如有变化，请<a href=\"https://github.com/esoltys/luminous/issues\">告诉我</a>。",
 
   "cta.title": "获取 Luminous",
   "cta.sub": "下载 Luminous，把你的文件夹变成真正的音乐库。",

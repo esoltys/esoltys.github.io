@@ -144,7 +144,7 @@ export default {
   "compare.more.mediamonkey": "خيار جيد إن كنت تحتفظ بالفيديو والكتب الصوتية والبودكاست إلى جانب موسيقاك، أو تريد المزامنة مع iPhone أو iPad أو هاتف Android.",
   "compare.more.strawberry": "خيار جيد إن كنت تستخدم Linux وتريد بحثًا مدمجًا عن الوسوم. ومثل Luminous، يمكنه أيضًا تشغيل الموسيقى من خادم Subsonic.",
   "compare.more.tagger": "لديك وسوم مكتبة كاملة تحتاج إلى إصلاح؟ أيًا كان المشغّل الذي تختاره، فأداة وسوم متخصّصة مثل <a href=\"https://picard.musicbrainz.org/\">MusicBrainz Picard</a> أنسب لهذه المهمة.",
-  "compare.checked": "جرى التحقق من موقع كل مشغّل وصفحات المساعدة الخاصة به في ديسمبر 2026. <a href=\"https://github.com/esoltys/luminous/issues\">أخبرنا</a> إن تغيّر شيء.",
+  "compare.checked": "جرى التحقق من موقع كل مشغّل وصفحات المساعدة الخاصة به في ديسمبر 2026. <a href=\"https://github.com/esoltys/luminous/issues\">أخبرني</a> إن تغيّر شيء.",
 
   "cta.title": "احصل على Luminous",
   "cta.sub": "نزّل Luminous وحوّل مجلد ملفاتك إلى مكتبة موسيقى حقيقية.",

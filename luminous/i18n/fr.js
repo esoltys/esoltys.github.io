@@ -145,7 +145,7 @@ export default {
   "compare.more.mediamonkey": "Un bon choix si vous gardez des vidéos, des livres audio et des balados à côté de votre musique, ou si vous voulez synchroniser un iPhone, un iPad ou un téléphone Android.",
   "compare.more.strawberry": "Un bon choix si vous utilisez Linux et voulez une recherche d'étiquettes intégrée. Comme Luminous, il peut aussi jouer la musique d'un serveur Subsonic.",
   "compare.more.tagger": "Toute une bibliothèque d'étiquettes à corriger ? Quel que soit votre lecteur, un outil spécialisé comme <a href=\"https://picard.musicbrainz.org/\">MusicBrainz Picard</a> convient mieux à ce travail.",
-  "compare.checked": "Vérifié sur le site et les pages d'aide de chaque lecteur en décembre 2026. <a href=\"https://github.com/esoltys/luminous/issues\">Dites-le-nous</a> si quelque chose a changé.",
+  "compare.checked": "Vérifié sur le site et les pages d'aide de chaque lecteur en décembre 2026. <a href=\"https://github.com/esoltys/luminous/issues\">Dites-le-moi</a> si quelque chose a changé.",
 
   "cta.title": "Obtenir Luminous",
   "cta.sub": "Téléchargez Luminous et transformez votre dossier de fichiers en une vraie bibliothèque musicale.",

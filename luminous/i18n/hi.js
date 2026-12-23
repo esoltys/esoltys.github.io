@@ -144,7 +144,7 @@ export default {
   "compare.more.mediamonkey": "अच्छा विकल्प, अगर आप संगीत के साथ वीडियो, ऑडियोबुक और पॉडकास्ट भी रखते हैं, या iPhone, iPad या Android फ़ोन से सिंक करना चाहते हैं।",
   "compare.more.strawberry": "अच्छा विकल्प, अगर आप Linux इस्तेमाल करते हैं और अंतर्निहित टैग खोज चाहते हैं। Luminous की तरह यह भी Subsonic सर्वर से संगीत चला सकता है।",
   "compare.more.tagger": "पूरी लाइब्रेरी के टैग ठीक करने हैं? प्लेयर कोई भी चुनें, इस काम के लिए <a href=\"https://picard.musicbrainz.org/\">MusicBrainz Picard</a> जैसा खास टैगिंग टूल बेहतर है।",
-  "compare.checked": "दिसंबर 2026 में हर प्लेयर की अपनी वेबसाइट और सहायता पेजों पर जाँचा गया। अगर कुछ बदल गया हो, तो <a href=\"https://github.com/esoltys/luminous/issues\">हमें बताएँ</a>।",
+  "compare.checked": "दिसंबर 2026 में हर प्लेयर की अपनी वेबसाइट और सहायता पेजों पर जाँचा गया। अगर कुछ बदल गया हो, तो <a href=\"https://github.com/esoltys/luminous/issues\">मुझे बताएँ</a>।",
 
   "cta.title": "Luminous पाएँ",
   "cta.sub": "Luminous डाउनलोड करें और अपनी फ़ाइलों के फ़ोल्डर को एक सच्ची म्यूज़िक लाइब्रेरी बनाएँ।",

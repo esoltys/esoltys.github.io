@@ -146,7 +146,7 @@ export default {
   "compare.more.mediamonkey": "Una buona scelta se tieni video, audiolibri e podcast accanto alla musica, o se vuoi sincronizzare un iPhone, un iPad o un telefono Android.",
   "compare.more.strawberry": "Una buona scelta se usi Linux e vuoi la ricerca dei tag integrata. Come Luminous, può anche riprodurre musica da un server Subsonic.",
   "compare.more.tagger": "Hai i tag di un'intera libreria da sistemare? Qualunque lettore tu scelga, un tagger dedicato come <a href=\"https://picard.musicbrainz.org/\">MusicBrainz Picard</a> è lo strumento migliore per farlo.",
-  "compare.checked": "Verificato sul sito e sulle pagine di aiuto di ogni lettore a dicembre 2026. <a href=\"https://github.com/esoltys/luminous/issues\">Faccelo sapere</a> se qualcosa è cambiato.",
+  "compare.checked": "Verificato sul sito e sulle pagine di aiuto di ogni lettore a dicembre 2026. <a href=\"https://github.com/esoltys/luminous/issues\">Fammelo sapere</a> se qualcosa è cambiato.",
 
   "cta.title": "Scarica Luminous",
   "cta.sub": "Scarica Luminous e trasforma la tua cartella di file in una vera libreria musicale.",

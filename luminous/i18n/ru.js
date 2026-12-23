@@ -146,7 +146,7 @@ export default {
   "compare.more.mediamonkey": "Хороший выбор, если рядом с музыкой вы храните видео, аудиокниги и подкасты или хотите синхронизировать iPhone, iPad или телефон на Android.",
   "compare.more.strawberry": "Хороший выбор, если вы пользуетесь Linux и вам нужен встроенный поиск тегов. Как и Luminous, он умеет играть музыку с сервера Subsonic.",
   "compare.more.tagger": "Нужно исправить теги во всей библиотеке? Какой бы плеер вы ни выбрали, для этого лучше подойдёт отдельный редактор тегов, например <a href=\"https://picard.musicbrainz.org/\">MusicBrainz Picard</a>.",
-  "compare.checked": "Проверено на сайте и страницах справки каждого плеера в декабре 2026 года. <a href=\"https://github.com/esoltys/luminous/issues\">Сообщите нам</a>, если что-то изменилось.",
+  "compare.checked": "Проверено на сайте и страницах справки каждого плеера в декабре 2026 года. <a href=\"https://github.com/esoltys/luminous/issues\">Сообщите мне</a>, если что-то изменилось.",
 
   "cta.title": "Скачать Luminous",
   "cta.sub": "Скачайте Luminous и превратите папку с файлами в настоящую музыкальную библиотеку.",
