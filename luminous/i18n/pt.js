@@ -46,7 +46,7 @@ export default {
   "why.curation.body": "Agrupe gêneros em seus próprios subgêneros e marque artistas como quiser, além das tags que já estão nos arquivos.",
   "why.price.label": "Preço",
   "why.price.title": "Gratuito e de código aberto",
-  "why.price.body": "O player é gratuito e o código é aberto sob a licença MIT. A versão da Microsoft Store também oferece temas adicionais pagos, opcionais.",
+  "why.price.body": "O player é gratuito e o código é aberto sob a licença MIT. Complementos visuais, como temas e visualizadores, são oferecidos na Microsoft Store.",
   "why.link": "Veja a comparação",
   "highlights.title": "Feito para a sua coleção",
   "highlights.listening.title": "Curtir a sua música",
@@ -218,7 +218,8 @@ export default {
 
   "cta.title": "Baixe o Luminous",
   "cta.sub": "Baixe o Luminous e transforme sua pasta de arquivos em uma biblioteca musical de verdade.",
-  "cta.support": "O Luminous é gratuito e de código aberto. Se ele já faz parte da sua audição diária, considere apoiar o desenvolvimento.",
+  "cta.support": "O Luminous é gratuito e de código aberto, e o player sempre será. Gorjetas nunca são esperadas, mas me ajudam a continuar melhorando. Complementos visuais, como temas e visualizadores, são oferecidos na Microsoft Store.",
+  "cta.support.button": "Apoie no Ko-fi",
 
   "footer.license": "Licenciado sob a Licença MIT.",
   "footer.trademark": "Luminous Music Player™ é uma marca registrada de Eric James Soltys.",

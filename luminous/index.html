@@ -44,7 +44,7 @@
     </script>
     <!-- Browsers keep styles.css for hours but this page for minutes. The version makes them fetch
          the matching one; scripts/check-site.ts says what to set it to. -->
-    <link rel="stylesheet" href="./styles.css?v=e785c135">
+    <link rel="stylesheet" href="./styles.css?v=87e02328">
     <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
     <script type="module" src="./main.js"></script>
 
@@ -208,7 +208,7 @@
           <li class="card">
             <p class="card__label" data-i18n="why.price.label">Price</p>
             <h3 class="card__title" data-i18n="why.price.title">Free and open source</h3>
-            <p class="card__body" data-i18n="why.price.body">The player is free, and its code is open under the MIT License. The Microsoft Store version also offers optional paid add-on themes.</p>
+            <p class="card__body" data-i18n="why.price.body">The player is free, and its code is open under the MIT License. Cosmetic add-ons like themes and visualizers are offered in the Microsoft Store.</p>
           </li>
         </ul>
         <p class="section__more"><a class="guide-more" href="./compare/" data-i18n="why.link">See how it compares</a></p>
@@ -618,20 +618,16 @@
             </ul>
           </div>
         </div>
-        <div class="support-callout">
-          <p class="support-callout__text" data-i18n="cta.support">Luminous is free and open source. If it's become part of your daily listening, consider supporting development.</p>
-          <div class="kofi-widget">
-            <script src="https://storage.ko-fi.com/cdn/widget/Widget_2.js"></script>
-            <script>
-              if (typeof kofiwidget2 !== "undefined") {
-                kofiwidget2.init("Support me on Ko-fi", "#4F5BD0", "K3K711LEE");
-                kofiwidget2.draw();
-              }
-            </script>
-          </div>
-        </div>
       </section>
 
+
+      <!-- Support: its own block, just above the footer. -->
+      <div class="container">
+        <div class="support-callout">
+          <p class="support-callout__text" data-i18n="cta.support">Luminous is free and open source, and the player always will be. Tips are never expected, but they help me keep improving it. Cosmetic add-ons like themes and visualizers are offered in the Microsoft Store.</p>
+          <a class="button button--primary" href="https://ko-fi.com/K3K711LEE" target="_blank" rel="noopener noreferrer" data-i18n="cta.support.button">Tip me on Ko-fi</a>
+        </div>
+      </div>
     </main>
 
     <!-- Footer -->

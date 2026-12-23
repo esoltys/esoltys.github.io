@@ -46,7 +46,7 @@ export default {
   "why.curation.body": "اجمع الأنواع الموسيقية في أنواع فرعية خاصة بك، وأضف وسومًا للفنانين كما تشاء، فوق الوسوم الموجودة في ملفاتك.",
   "why.price.label": "السعر",
   "why.price.title": "مجاني ومفتوح المصدر",
-  "why.price.body": "المشغّل مجاني، وشيفرته مفتوحة بموجب رخصة MIT. وتقدّم نسخة Microsoft Store أيضًا سمات إضافية اختيارية مدفوعة.",
+  "why.price.body": "المشغّل مجاني، وشيفرته مفتوحة بموجب رخصة MIT. وتتوفر في Microsoft Store إضافات تجميلية مثل السمات والمؤثرات البصرية.",
   "why.link": "اطّلع على المقارنة",
   "highlights.title": "مصمَّم لمجموعتك",
   "highlights.listening.title": "استمتع بموسيقاك",
@@ -218,7 +218,8 @@ export default {
 
   "cta.title": "احصل على Luminous",
   "cta.sub": "نزّل Luminous وحوّل مجلد ملفاتك إلى مكتبة موسيقى حقيقية.",
-  "cta.support": "Luminous مجاني ومفتوح المصدر. إن أصبح جزءًا من استماعك اليومي، ففكّر في دعم تطويره.",
+  "cta.support": "Luminous مجاني ومفتوح المصدر، وسيبقى المشغّل كذلك دائمًا. لا أنتظر أي إكرامية، لكنها تساعدني على مواصلة تحسينه. وتتوفر في Microsoft Store إضافات تجميلية مثل السمات والمؤثرات البصرية.",
+  "cta.support.button": "ادعمني على Ko-fi",
 
   "footer.license": "مرخّص بموجب رخصة MIT.",
   "footer.trademark": "Luminous Music Player™ علامة تجارية لإريك جيمس سولتيس (Eric James Soltys).",

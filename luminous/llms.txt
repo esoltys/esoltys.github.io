@@ -64,6 +64,10 @@ Checked on each player's own website and help pages in December 2026. All five p
 
 For fixing the tags of a whole library, a dedicated tagger such as MusicBrainz Picard is the better tool, whichever player you use.
 
+## Price and Support
+
+Luminous is free and open source, and the player always will be. Tips are never expected, but they help me keep improving it. Cosmetic add-ons like themes and visualizers are offered in the Microsoft Store. Tips go through Ko-fi: https://ko-fi.com/K3K711LEE
+
 ## Distribution & Languages
 - Windows: Microsoft Store (auto-updating) and standalone portable ZIP
 - Linux: self-hosted auto-updating Flatpak repository, `.deb`, `.rpm`, and AppImage
