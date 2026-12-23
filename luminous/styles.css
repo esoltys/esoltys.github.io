@@ -625,6 +625,7 @@ main {
 .section__sub {
   color: var(--text-muted);
   font-size: 16px;
+  text-wrap: balance;
 }
 
 /* A card's link to its part of the user guide. Cards in a row are equally tall, so the link
@@ -764,6 +765,7 @@ main {
   text-align: start;
   vertical-align: top;
   overflow-wrap: break-word;
+  text-wrap: pretty;
 }
 
 .compare-table th {
@@ -820,6 +822,7 @@ main {
   font-size: 14px;
   line-height: 1.6;
   text-align: center;
+  text-wrap: balance;
 }
 
 .compare-more__note + .compare-more__note {
