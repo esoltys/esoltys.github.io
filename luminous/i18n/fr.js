@@ -111,7 +111,7 @@ export default {
   "switching.controls.body": "Espace lance et met en pause, Ctrl+F ouvre la recherche, et les touches multimédias de votre clavier fonctionnent. Cliquez sur une colonne pour trier vos chansons, et choisissez les colonnes à afficher.",
 
   "compare.meta.title": "Luminous face aux autres lecteurs de musique",
-  "compare.meta.description": "Luminous à côté de foobar2000, MusicBee, MediaMonkey et Strawberry : prix, systèmes, genres et étiquettes, thèmes, sortie vers le DAC, recherche d'étiquettes et copie de CD.",
+  "compare.meta.description": "Luminous à côté de foobar2000, MusicBee, MediaMonkey et Strawberry : prix, systèmes, thèmes, sortie audio, paroles, diffusion, santé de la bibliothèque et plus.",
   "compare.teaser": "Voyez Luminous à côté de quatre autres lecteurs de musique pour ordinateur, libres ou indépendants, du prix et des systèmes aux thèmes et à la sortie vers votre DAC.",
   "compare.teaser.link": "Comparer les lecteurs",
   "compare.title": "Comment il se compare",

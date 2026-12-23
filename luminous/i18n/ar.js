@@ -110,7 +110,7 @@ export default {
   "switching.controls.body": "مفتاح المسافة للتشغيل والإيقاف المؤقت، وCtrl+F للبحث، ومفاتيح الوسائط في لوحة مفاتيحك تعمل أيضًا. انقر على عمود لترتيب أغانيك، واختر الأعمدة التي تريد رؤيتها.",
 
   "compare.meta.title": "كيف يقارن Luminous بمشغّلات الموسيقى الأخرى",
-  "compare.meta.description": "Luminous إلى جانب foobar2000 وMusicBee وMediaMonkey وStrawberry: السعر والأنظمة والأنواع والوسوم والسمات والإخراج إلى محوّل الصوت والبحث عن الوسوم ونسخ الأقراص.",
+  "compare.meta.description": "Luminous إلى جانب foobar2000 وMusicBee وMediaMonkey وStrawberry: السعر والأنظمة والسمات وإخراج الصوت وكلمات الأغاني والبث وسلامة المكتبة والمزيد.",
   "compare.teaser": "شاهد Luminous إلى جانب أربعة مشغّلات موسيقى أخرى للحاسوب، مفتوحة المصدر أو مستقلة، من السعر والأنظمة إلى السمات والإخراج إلى محوّل الصوت.",
   "compare.teaser.link": "قارن المشغّلات",
   "compare.title": "مقارنة مع مشغّلات أخرى",

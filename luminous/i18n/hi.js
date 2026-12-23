@@ -110,7 +110,7 @@ export default {
   "switching.controls.body": "Space से गीत चलता और रुकता है, Ctrl+F से खोज खुलती है, और कीबोर्ड की मीडिया कुंजियाँ काम करती हैं। गीतों को क्रम में लगाने के लिए किसी कॉलम पर क्लिक करें, और चुनें कि कौन-से कॉलम दिखें।",
 
   "compare.meta.title": "दूसरे म्यूज़िक प्लेयर के मुकाबले Luminous",
-  "compare.meta.description": "foobar2000, MusicBee, MediaMonkey और Strawberry के साथ Luminous: कीमत, प्लेटफ़ॉर्म, शैलियाँ और टैग, थीम, DAC आउटपुट, टैग खोज और CD कॉपी।",
+  "compare.meta.description": "foobar2000, MusicBee, MediaMonkey और Strawberry के साथ Luminous: कीमत, सिस्टम, थीम, ऑडियो आउटपुट, गीत के बोल, स्ट्रीमिंग, लाइब्रेरी की सेहत और बहुत कुछ।",
   "compare.teaser": "Luminous को कंप्यूटर के चार दूसरे ओपन सोर्स या इंडी म्यूज़िक प्लेयर के साथ देखें: कीमत और प्लेटफ़ॉर्म से लेकर थीम और आपके DAC तक आउटपुट तक।",
   "compare.teaser.link": "प्लेयर की तुलना करें",
   "compare.title": "दूसरे प्लेयर से तुलना",

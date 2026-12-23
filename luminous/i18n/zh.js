@@ -110,7 +110,7 @@ export default {
   "switching.controls.body": "空格键播放和暂停，Ctrl+F 打开搜索，键盘上的媒体键也能用。点击列标题即可排序歌曲，还可以选择显示哪些列。",
 
   "compare.meta.title": "Luminous 与其他音乐播放器的对比",
-  "compare.meta.description": "Luminous 与 foobar2000、MusicBee、MediaMonkey 和 Strawberry 的对比：价格、平台、流派和标签、主题、DAC 输出、标签查询和 CD 抓取。",
+  "compare.meta.description": "Luminous 与 foobar2000、MusicBee、MediaMonkey、Strawberry 对比：价格、平台、主题、音频输出、歌词、流媒体、媒体库健康等。",
   "compare.teaser": "看看 Luminous 与另外四款开源或独立开发的桌面音乐播放器的对比，从价格、平台到主题和 DAC 输出。",
   "compare.teaser.link": "对比播放器",
   "compare.title": "与其他播放器对比",

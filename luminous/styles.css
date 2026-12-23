@@ -125,7 +125,6 @@ body {
 h1,
 h2,
 h3,
-h4,
 p,
 ul {
   margin: 0;
@@ -734,9 +733,12 @@ main {
   }
 }
 
-/* How it compares: scrolls sideways when it doesn't fit, with the row names kept in view. */
+/* How it compares. The table scrolls in its own box, both ways, with the row and player names kept in
+   view: a box that scrolls sideways can't let its header stick to the page. */
 .compare-scroll {
-  overflow-x: auto;
+  max-height: calc(100vh - var(--header-height) - 16px);
+  max-height: calc(100dvh - var(--header-height) - 16px);
+  overflow: auto;
   border: 1px solid var(--border);
   border-radius: var(--radius-card);
   background: var(--surface);
@@ -817,8 +819,9 @@ main {
 
 /* Wide enough for the whole table: the page scrolls, and the names stop under the site header.
    The wrapper mustn't scroll then, or the names would stick to it instead of to the page. */
-@media (min-width: 1000px) {
+@media (min-width: 1040px) {
   .compare-scroll {
+    max-height: none;
     overflow: visible;
   }
 
@@ -832,15 +835,6 @@ main {
 
   .compare-table tbody tr:last-child > :first-child {
     border-end-start-radius: var(--radius-card);
-  }
-}
-
-/* Narrower: the table scrolls sideways, which only its own box can do, so it scrolls down there too. */
-@media (max-width: 999px) {
-  .compare-scroll {
-    max-height: calc(100vh - var(--header-height) - 16px);
-    max-height: calc(100dvh - var(--header-height) - 16px);
-    overflow: auto;
   }
 }
 
