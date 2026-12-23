@@ -1,0 +1,76 @@
+{
+  "components": {
+    "primitives-errorwithdetails": {
+      "id": "primitives-errorwithdetails",
+      "name": "ErrorWithDetails",
+      "path": "./src/lib/components/ErrorWithDetails.stories.svelte",
+      "stories": {
+        "primitives-errorwithdetails--with-details": {
+          "id": "primitives-errorwithdetails--with-details",
+          "name": "With details",
+          "snippet": "<script>\n  import ErrorWithDetails from './ErrorWithDetails.svelte';\n</script>\n\n<ErrorWithDetails\n  failed=\"Couldn't update the station directory. Check your connection, then retry.\"\n  error=\"error sending request: connection refused\"\n/>",
+          "template": [
+            "<script>\n  import ErrorWithDetails from './ErrorWithDetails.svelte';\n</script>\n\n<ErrorWithDetails",
+            {
+              "kind": "prop",
+              "arg": "failed",
+              "text": "\n  failed=\"Couldn't update the station directory. Check your connection, then retry.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "error",
+              "text": "\n  error=\"error sending request: connection refused\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "failed",
+                "error"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "primitives-errorwithdetails--expected-failure": {
+          "id": "primitives-errorwithdetails--expected-failure",
+          "name": "Expected failure",
+          "snippet": "<script>\n  import ErrorWithDetails from './ErrorWithDetails.svelte';\n</script>\n\n<ErrorWithDetails\n  failed=\"Couldn't update the station directory. Check your connection, then retry.\"\n  error={'{\"code\":\"offline\"}'}\n/>",
+          "template": [
+            "<script>\n  import ErrorWithDetails from './ErrorWithDetails.svelte';\n</script>\n\n<ErrorWithDetails",
+            {
+              "kind": "prop",
+              "arg": "failed",
+              "text": "\n  failed=\"Couldn't update the station directory. Check your connection, then retry.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "error",
+              "text": "\n  error={'{\"code\":\"offline\"}'}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "failed",
+                "error"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

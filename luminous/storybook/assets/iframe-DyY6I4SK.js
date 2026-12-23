@@ -1,1 +1,0 @@
-import{t as e}from"./iframe-wtkNPYr1.js";e();

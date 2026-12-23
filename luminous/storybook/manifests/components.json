@@ -204,6 +204,17 @@
         "$ref": "../services/core/story-docs/primitives-emptystate.json#/components/primitives-emptystate"
       }
     },
+    "primitives-errorwithdetails": {
+      "id": "primitives-errorwithdetails",
+      "name": "ErrorWithDetails",
+      "description": "An inline error message. An expected failure (a backend `UserError`) explains\n  itself; anything else reads as `failed`, with the raw text behind\n  \"Show details\". Draws no box or icon of its own, and inherits the text size.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-errorwithdetails.json#/components/primitives-errorwithdetails"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-errorwithdetails.json#/components/primitives-errorwithdetails"
+      }
+    },
     "primitives-formfield": {
       "id": "primitives-formfield",
       "name": "FormField",
