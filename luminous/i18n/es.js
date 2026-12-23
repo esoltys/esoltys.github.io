@@ -220,6 +220,11 @@ export default {
 
   "cta.title": "Consigue Luminous",
   "cta.sub": "Descarga Luminous y convierte tu carpeta de archivos en una verdadera biblioteca musical.",
+  "download.privacy.label": "Privacidad:",
+  "download.privacy.body": "Sin cuenta y sin telemetría. Las funciones en línea, como carátulas, letras, información de artistas, scrobbling y búsqueda de actualizaciones, se pueden desactivar en Configuración › Integraciones. Tus propios servidores de música siguen funcionando.",
+  "download.privacy.link": "Política de privacidad",
+  "download.firstrun.label": "Primer inicio:",
+  "download.firstrun.body": "Elige tus carpetas de música y Luminous creará tu biblioteca a partir de ellas. El ZIP portátil no está firmado, así que Windows puede pedirte confirmación antes de ejecutarlo.",
   "cta.support": "Luminous es gratuito y de código abierto, y el reproductor siempre lo será. Nunca se esperan propinas, pero me ayudan a seguir mejorándolo. La versión de Luminous de Microsoft Store ofrece complementos estéticos, como temas y visualizadores adicionales.",
   "cta.support.button": "Invítame en Ko-fi",
 
