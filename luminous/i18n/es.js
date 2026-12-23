@@ -113,7 +113,7 @@ export default {
 
   "compare.title": "Cómo se compara",
   "compare.sub": "Estos cinco reproductores tocan la música de las carpetas que elijas y pueden vigilarlas por si hay canciones nuevas. Aquí tienes en qué se diferencian y <a href=\"#compare-more\">cuál podría irte bien</a>.",
-  "compare.caption": "Luminous y otros cuatro reproductores de música de escritorio",
+  "compare.caption": "Luminous y otros cuatro reproductores de música de escritorio, de código abierto o independientes",
   "compare.feature": "Qué se compara",
   "compare.thisApp": "Esta aplicación",
   "compare.yes": "Sí",

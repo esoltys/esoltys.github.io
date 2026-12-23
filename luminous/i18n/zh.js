@@ -111,7 +111,7 @@ export default {
 
   "compare.title": "与其他播放器对比",
   "compare.sub": "这五款播放器都从你选择的文件夹播放音乐，也都能监视其中的新歌曲。下面是它们的不同之处，以及<a href=\"#compare-more\">哪一款可能适合你</a>。",
-  "compare.caption": "Luminous 与另外四款桌面音乐播放器",
+  "compare.caption": "Luminous 与另外四款开源或独立开发的桌面音乐播放器",
   "compare.feature": "对比项目",
   "compare.thisApp": "本应用",
   "compare.yes": "支持",

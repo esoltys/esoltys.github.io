@@ -112,7 +112,7 @@ export default {
 
   "compare.title": "Comment il se compare",
   "compare.sub": "Ces cinq lecteurs jouent la musique des dossiers que vous choisissez et peuvent y surveiller l'arrivée de nouvelles chansons. Voici ce qui les distingue, et <a href=\"#compare-more\">lequel pourrait vous convenir</a>.",
-  "compare.caption": "Luminous et quatre autres lecteurs de musique pour ordinateur",
+  "compare.caption": "Luminous et quatre autres lecteurs de musique pour ordinateur, libres ou indépendants",
   "compare.feature": "Points comparés",
   "compare.thisApp": "Cette application",
   "compare.yes": "Oui",

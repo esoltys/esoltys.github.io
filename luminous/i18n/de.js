@@ -113,7 +113,7 @@ export default {
 
   "compare.title": "Luminous im Vergleich",
   "compare.sub": "Alle fünf Player spielen Musik aus Ordnern, die du auswählst, und können sie auf neue Songs überwachen. Hier siehst du, worin sie sich unterscheiden und <a href=\"#compare-more\">welcher zu dir passen könnte</a>.",
-  "compare.caption": "Luminous und vier andere Musikplayer für den Desktop",
+  "compare.caption": "Luminous und vier andere Open-Source- oder Indie-Musikplayer für den Desktop",
   "compare.feature": "Was verglichen wird",
   "compare.thisApp": "Diese App",
   "compare.yes": "Ja",

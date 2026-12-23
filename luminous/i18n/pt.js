@@ -111,7 +111,7 @@ export default {
 
   "compare.title": "Como ele se compara",
   "compare.sub": "Estes cinco players tocam músicas das pastas que você escolher e podem ficar de olho nelas para achar músicas novas. Veja no que eles são diferentes e <a href=\"#compare-more\">qual pode combinar com você</a>.",
-  "compare.caption": "Luminous e outros quatro players de música para computador",
+  "compare.caption": "Luminous e outros quatro players de música para computador, de código aberto ou independentes",
   "compare.feature": "O que comparar",
   "compare.thisApp": "Este aplicativo",
   "compare.yes": "Sim",
