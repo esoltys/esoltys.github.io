@@ -688,15 +688,15 @@
         "$ref": "../services/core/story-docs/cards-settingsoverviewcard.json#/components/cards-settingsoverviewcard"
       }
     },
-    "devices-devicesyncfailuresmodal": {
-      "id": "devices-devicesyncfailuresmodal",
-      "name": "DeviceSyncFailuresModal",
-      "description": "Lists the files a device sync couldn't write or remove, each with why.\n  Open while `devicesStore.shownFailures` is set; \"Show failed songs\" on the\n  sync's notification sets it.",
+    "feedback-filefailuresmodal": {
+      "id": "feedback-filefailuresmodal",
+      "name": "FileFailuresModal",
+      "description": "Lists the files an operation couldn't handle, each with why. Open while\n  `failureListStore.shown` is set.",
       "docgen": {
-        "$ref": "../services/core/docgen/devices-devicesyncfailuresmodal.json#/components/devices-devicesyncfailuresmodal"
+        "$ref": "../services/core/docgen/feedback-filefailuresmodal.json#/components/feedback-filefailuresmodal"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/devices-devicesyncfailuresmodal.json#/components/devices-devicesyncfailuresmodal"
+        "$ref": "../services/core/story-docs/feedback-filefailuresmodal.json#/components/feedback-filefailuresmodal"
       }
     },
     "modals-onedrivesyncwalkthroughmodal": {
