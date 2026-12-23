@@ -1191,12 +1191,30 @@ main {
   padding-bottom: 0;
 }
 
+.features__head {
+  padding-top: 64px;
+}
+
+.features__head .section__title {
+  margin-bottom: 0;
+}
+
 .feature-list .feature__inner {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 56px;
   padding-block: 96px;
+}
+
+/* The first block continues from the heading above it. */
+.feature-list .feature:first-child {
+  margin-top: -1px;  /* covers the hairline seam that can show between the two at odd zoom levels */
+  border-top: 0;
+}
+
+.feature-list .feature:first-child .feature__inner {
+  padding-top: 48px;
 }
 
 /* Alternate the media side on wide screens. Text stays first in the DOM,

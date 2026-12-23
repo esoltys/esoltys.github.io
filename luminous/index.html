@@ -44,7 +44,7 @@
     </script>
     <!-- Browsers keep styles.css for hours but this page for minutes. The version makes them fetch
          the matching one; scripts/check-site.ts says what to set it to. -->
-    <link rel="stylesheet" href="./styles.css?v=e9e638af">
+    <link rel="stylesheet" href="./styles.css?v=e785c135">
     <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
     <script type="module" src="./main.js"></script>
 
@@ -309,7 +309,10 @@
 
       <!-- Features: media rows alternate sides automatically (see .feature-list in styles.css). -->
       <section id="features" class="features" aria-labelledby="features-title">
-        <h2 id="features-title" class="section__title" data-i18n="features.title">Features</h2>
+        <!-- The heading takes the first block's colours, so it reads as that block's top. -->
+        <div class="features__head band band--flip">
+          <h2 id="features-title" class="section__title" data-i18n="features.title">Features</h2>
+        </div>
 
         <div class="feature-list">
           <article class="feature band band--flip">
