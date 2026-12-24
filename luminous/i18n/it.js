@@ -11,7 +11,6 @@ export default {
   "nav.bug": "Segnala un problema",
   "nav.discussions": "Community su Reddit",
   "nav.donate": "Dona",
-  "nav.sponsor": "Sponsorizza su GitHub",
   "guide.more": "Scopri di più",
 
   "hero.title": "Tutta la musica che possiedi, finalmente in un unico posto.",
@@ -234,6 +233,7 @@ export default {
   "cta.support": "Luminous è gratuito e open source, e il player lo sarà sempre. Una volta si chiamava shareware; oggi paghi quanto vuoi con una mancia per sostenere lo sviluppo di Luminous. La versione Microsoft Store di Luminous offre anche componenti aggiuntivi estetici, come temi e visualizzatori extra.",
   "cta.support.button": "Lasciami una mancia su Ko-fi",
   "cta.support.paypal": "Lasciami una mancia su PayPal",
+  "cta.support.sponsor": "Sponsorizza su GitHub",
 
   "footer.license": "Distribuito con licenza MIT.",
   "footer.trademark": "Luminous Music Player™ è un marchio di Eric James Soltys.",

@@ -10,7 +10,6 @@ export default {
   "nav.bug": "समस्या की रिपोर्ट करें",
   "nav.discussions": "Reddit समुदाय",
   "nav.donate": "दान करें",
-  "nav.sponsor": "GitHub पर प्रायोजित करें",
   "guide.more": "और जानें",
 
   "hero.title": "आपके पास पहले से मौजूद संगीत का अपना घर।",
@@ -232,6 +231,7 @@ export default {
   "cta.support": "Luminous मुफ़्त और ओपन सोर्स है, और प्लेयर हमेशा ऐसा ही रहेगा। पुराने ज़माने में इसे शेयरवेयर कहते थे, पर आज आप Luminous के विकास में सहयोग के लिए टिप के रूप में जितना चाहें उतना दे सकते हैं। Luminous का Microsoft Store संस्करण अतिरिक्त थीम और विज़ुअलाइज़र जैसे सजावटी ऐड-ऑन भी देता है।",
   "cta.support.button": "Ko-fi पर टिप दें",
   "cta.support.paypal": "PayPal पर टिप दें",
+  "cta.support.sponsor": "GitHub पर प्रायोजित करें",
 
   "footer.license": "MIT लाइसेंस के अंतर्गत लाइसेंस प्राप्त।",
   "footer.trademark": "Luminous Music Player™ Eric James Soltys का ट्रेडमार्क है।",
