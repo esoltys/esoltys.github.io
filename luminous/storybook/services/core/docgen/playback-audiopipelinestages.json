@@ -1,0 +1,51 @@
+{
+  "components": {
+    "playback-audiopipelinestages": {
+      "id": "playback-audiopipelinestages",
+      "name": "AudioPipelineStages",
+      "path": "./src/lib/components/AudioPipelineStages.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "pipeline": {
+          "name": "pipeline",
+          "type": {
+            "name": "other",
+            "value": "AudioPipelineInfo",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "AudioPipelineInfo"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface AudioPipelineStagesProps {\n  pipeline: AudioPipelineInfo | null;\n  class?: string = \"\";\n}\n```"
+    }
+  }
+}

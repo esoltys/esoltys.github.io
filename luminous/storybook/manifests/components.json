@@ -710,6 +710,16 @@
         "$ref": "../services/core/story-docs/modals-onedrivesyncwalkthroughmodal.json#/components/modals-onedrivesyncwalkthroughmodal"
       }
     },
+    "playback-audiopipelinestages": {
+      "id": "playback-audiopipelinestages",
+      "name": "AudioPipelineStages",
+      "docgen": {
+        "$ref": "../services/core/docgen/playback-audiopipelinestages.json#/components/playback-audiopipelinestages"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/playback-audiopipelinestages.json#/components/playback-audiopipelinestages"
+      }
+    },
     "settings-settingstogglerow": {
       "id": "settings-settingstogglerow",
       "name": "SettingsToggleRow",
