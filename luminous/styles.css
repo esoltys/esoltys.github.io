@@ -1576,6 +1576,11 @@ main {
   .site-header--more .site-nav__more-item {
     display: none;
   }
+
+  /* The More menu frees the room the icons took, so the star count can stay. */
+  .site-header--more .site-nav__link--star .star-count:not([hidden]) {
+    display: inline;
+  }
 }
 
 /* The narrowest phones: close up so the icons still fit one row at 320px. */
