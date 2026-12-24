@@ -100,6 +100,38 @@
             },
             "\n/>"
           ]
+        },
+        "playback-audiopipelinestages--filter-fade-next": {
+          "id": "playback-audiopipelinestages--filter-fade-next",
+          "name": "Filter fade next",
+          "snippet": "<script>\n  import AudioPipelineStages from './AudioPipelineStages.svelte';\n</script>\n\n<AudioPipelineStages\n  pipeline={{\n  quality_tier: \"hq\",\n  input_source: \"collection\",\n  input_format: \"FLAC\",\n  input_codec: \"flac\",\n  input_sample_rate: 44_100,\n  input_bit_depth: 16,\n  input_channels: 2,\n  decoder_name: \"Symphonia FLAC decoder\",\n  headroom: \"32-bit float PCM\",\n  loudness_source: \"disabled\",\n  eq_enabled: false,\n  eq_active_bands_count: 0,\n  limiter: \"-1.0 dBTP True Peak limiter\",\n  output_sample_rate: 44_100,\n  output_channels: 2,\n  output_format: \"16-bit integer PCM\",\n  output_device_name: \"USB DAC\",\n  output_backend: \"WASAPI Exclusive\",\n  output_bypasses_mixer: true,\n  output_fell_back: false,\n  output_hardware_volume: true,\n  upcoming_transition: { style: \"filter_fade\" },\n}}\n  class=\"w-[320px]\"\n/>",
+          "template": [
+            "<script>\n  import AudioPipelineStages from './AudioPipelineStages.svelte';\n</script>\n\n<AudioPipelineStages",
+            {
+              "kind": "prop",
+              "arg": "pipeline",
+              "text": "\n  pipeline={{\n  quality_tier: \"hq\",\n  input_source: \"collection\",\n  input_format: \"FLAC\",\n  input_codec: \"flac\",\n  input_sample_rate: 44_100,\n  input_bit_depth: 16,\n  input_channels: 2,\n  decoder_name: \"Symphonia FLAC decoder\",\n  headroom: \"32-bit float PCM\",\n  loudness_source: \"disabled\",\n  eq_enabled: false,\n  eq_active_bands_count: 0,\n  limiter: \"-1.0 dBTP True Peak limiter\",\n  output_sample_rate: 44_100,\n  output_channels: 2,\n  output_format: \"16-bit integer PCM\",\n  output_device_name: \"USB DAC\",\n  output_backend: \"WASAPI Exclusive\",\n  output_bypasses_mixer: true,\n  output_fell_back: false,\n  output_hardware_volume: true,\n  upcoming_transition: { style: \"filter_fade\" },\n}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "class",
+              "text": "\n  class=\"w-[320px]\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "pipeline",
+                "class"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
         }
       }
     }

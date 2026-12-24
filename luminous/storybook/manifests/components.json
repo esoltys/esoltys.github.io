@@ -720,6 +720,16 @@
         "$ref": "../services/core/story-docs/playback-audiopipelinestages.json#/components/playback-audiopipelinestages"
       }
     },
+    "settings-equalizer": {
+      "id": "settings-equalizer",
+      "name": "Equalizer",
+      "docgen": {
+        "$ref": "../services/core/docgen/settings-equalizer.json#/components/settings-equalizer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/settings-equalizer.json#/components/settings-equalizer"
+      }
+    },
     "settings-settingstogglerow": {
       "id": "settings-settingstogglerow",
       "name": "SettingsToggleRow",

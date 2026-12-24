@@ -1,0 +1,80 @@
+{
+  "components": {
+    "settings-equalizer": {
+      "id": "settings-equalizer",
+      "name": "Equalizer",
+      "path": "./src/lib/components/Equalizer.stories.svelte",
+      "stories": {
+        "settings-equalizer--graphic": {
+          "id": "settings-equalizer--graphic",
+          "name": "Graphic",
+          "snippet": "<script>\n  import Equalizer from './Equalizer.svelte';\n</script>\n\n<Equalizer />",
+          "template": [
+            "<script>\n  import Equalizer from './Equalizer.svelte';\n</script>\n\n<Equalizer",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "settings-equalizer--parametric": {
+          "id": "settings-equalizer--parametric",
+          "name": "Parametric",
+          "snippet": "<script>\n  import Equalizer from './Equalizer.svelte';\n</script>\n\n<Equalizer />",
+          "template": [
+            "<script>\n  import Equalizer from './Equalizer.svelte';\n</script>\n\n<Equalizer",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "settings-equalizer--crossfade": {
+          "id": "settings-equalizer--crossfade",
+          "name": "Crossfade",
+          "snippet": "<script>\n  import Equalizer from './Equalizer.svelte';\n</script>\n\n<Equalizer />",
+          "template": [
+            "<script>\n  import Equalizer from './Equalizer.svelte';\n</script>\n\n<Equalizer",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "settings-equalizer--automix": {
+          "id": "settings-equalizer--automix",
+          "name": "Automix",
+          "snippet": "<script>\n  import Equalizer from './Equalizer.svelte';\n</script>\n\n<Equalizer />",
+          "template": [
+            "<script>\n  import Equalizer from './Equalizer.svelte';\n</script>\n\n<Equalizer",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

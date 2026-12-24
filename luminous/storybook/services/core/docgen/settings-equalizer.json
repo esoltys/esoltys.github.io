@@ -1,0 +1,12 @@
+{
+  "components": {
+    "settings-equalizer": {
+      "id": "settings-equalizer",
+      "name": "Equalizer",
+      "path": "./src/lib/components/Equalizer.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {}
+    }
+  }
+}
