@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">71 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">71/71 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">13/71 without API description</a><span class="filter-pill ok" aria-disabled="true">265 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">46/265 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">72 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">72/72 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">14/72 without API description</a><span class="filter-pill ok" aria-disabled="true">269 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">46/269 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -9505,6 +9505,136 @@ export interface SettingsOverviewCardProps {
   </div>
 </article>
 <article
+  id="settings-settingssupportcard"
+  class="card 
+  no-error
+  has-info
+  no-story-error
+  no-story-warning
+  missing-api
+  no-doc-error"
+  role="listitem"
+  aria-label="SettingsSupportCard">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> SettingsSupportCard</h2>
+      <div class="badges">
+        <span class="badge">no API description</span>
+        <label for="c-53-settings-settingssupportcard-info" class="badge info as-toggle">1 info</label>
+        <label for="c-53-settings-settingssupportcard-stories" class="badge ok as-toggle">4 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/lib/components/SettingsSupportCard.stories.svelte">settings-settingssupportcard · ./src/lib/components/SettingsSupportCard.stories.svelte</div>
+    
+    <div class="hint">The &quot;support development&quot; card on Settings → About: a heading, the pay-what-you-want pitch and
+  three tip links (Ko-fi, PayPal, GitHub Sponsors). Copy matches the landing page.
+
+  The sentence pointing at the Microsoft Store add-ons is shown in every build except the Store build
+  itself, which already has the add-ons in Settings and would be describing the version the reader
+  is running as another one. The card decides this itself from the detected install format, and
+  waits for the backend&#39;s answer rather than guess: &quot;unknown&quot; is also what macOS reports.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  <input id="c-53-settings-settingssupportcard-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-53-settings-settingssupportcard-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  
+
+  <div class="panels">
+    
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { SettingsSupportCard } from &#39;my-design-system&#39;;</div>
+    </div>
+        </div>
+    
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Default</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import SettingsSupportCard from &#39;./SettingsSupportCard.svelte&#39;;
+&lt;/script&gt;
+
+&lt;div class=&quot;w-full max-w-[44rem]&quot;&gt;
+  &lt;SettingsSupportCard /&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Store build</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import SettingsSupportCard from &#39;./SettingsSupportCard.svelte&#39;;
+&lt;/script&gt;
+
+&lt;div class=&quot;w-full max-w-[44rem]&quot;&gt;
+  &lt;SettingsSupportCard /&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">French (Canada)</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import SettingsSupportCard from &#39;./SettingsSupportCard.svelte&#39;;
+&lt;/script&gt;
+
+&lt;div class=&quot;w-full max-w-[44rem]&quot;&gt;
+  &lt;SettingsSupportCard /&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Narrow</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script&gt;
+  import SettingsSupportCard from &#39;./SettingsSupportCard.svelte&#39;;
+&lt;/script&gt;
+
+&lt;div class=&quot;w-[20rem]&quot;&gt;
+  &lt;SettingsSupportCard /&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
   id="settings-settingstogglerow"
   class="card 
   no-error
@@ -9519,9 +9649,9 @@ export interface SettingsOverviewCardProps {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> SettingsToggleRow</h2>
       <div class="badges">
-        <label for="c-53-settings-settingstogglerow-props" class="badge ok as-toggle">API description</label>
-        <label for="c-53-settings-settingstogglerow-info" class="badge info as-toggle">1 info</label>
-        <label for="c-53-settings-settingstogglerow-stories" class="badge ok as-toggle">2 stories · 2 incomplete</label>
+        <label for="c-54-settings-settingstogglerow-props" class="badge ok as-toggle">API description</label>
+        <label for="c-54-settings-settingstogglerow-info" class="badge info as-toggle">1 info</label>
+        <label for="c-54-settings-settingstogglerow-stories" class="badge ok as-toggle">2 stories · 2 incomplete</label>
         
         
       </div>
@@ -9534,11 +9664,11 @@ export interface SettingsOverviewCardProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-53-settings-settingstogglerow-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-53-settings-settingstogglerow-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-54-settings-settingstogglerow-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-54-settings-settingstogglerow-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-53-settings-settingstogglerow-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-54-settings-settingstogglerow-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -9655,9 +9785,9 @@ export interface SettingsToggleRowProps {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Sidebar</h2>
       <div class="badges">
-        <label for="c-54-navigation-sidebar-props" class="badge ok as-toggle">API description</label>
-        <label for="c-54-navigation-sidebar-info" class="badge info as-toggle">1 info</label>
-        <label for="c-54-navigation-sidebar-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-55-navigation-sidebar-props" class="badge ok as-toggle">API description</label>
+        <label for="c-55-navigation-sidebar-info" class="badge info as-toggle">1 info</label>
+        <label for="c-55-navigation-sidebar-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -9670,11 +9800,11 @@ export interface SettingsToggleRowProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-54-navigation-sidebar-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-54-navigation-sidebar-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-55-navigation-sidebar-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-55-navigation-sidebar-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-54-navigation-sidebar-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-55-navigation-sidebar-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -9764,9 +9894,9 @@ export interface SidebarProps {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> SongRating</h2>
       <div class="badges">
-        <label for="c-55-primitives-songrating-props" class="badge ok as-toggle">API description</label>
-        <label for="c-55-primitives-songrating-info" class="badge info as-toggle">1 info</label>
-        <label for="c-55-primitives-songrating-stories" class="badge ok as-toggle">7 stories · 7 incomplete</label>
+        <label for="c-56-primitives-songrating-props" class="badge ok as-toggle">API description</label>
+        <label for="c-56-primitives-songrating-info" class="badge info as-toggle">1 info</label>
+        <label for="c-56-primitives-songrating-stories" class="badge ok as-toggle">7 stories · 7 incomplete</label>
         
         
       </div>
@@ -9780,11 +9910,11 @@ export interface SidebarProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-55-primitives-songrating-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-55-primitives-songrating-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-56-primitives-songrating-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-56-primitives-songrating-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-55-primitives-songrating-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-56-primitives-songrating-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -10062,9 +10192,9 @@ export interface SongRatingProps {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> StarRating</h2>
       <div class="badges">
-        <label for="c-56-primitives-starrating-props" class="badge ok as-toggle">API description</label>
-        <label for="c-56-primitives-starrating-info" class="badge info as-toggle">1 info</label>
-        <label for="c-56-primitives-starrating-stories" class="badge ok as-toggle">4 stories · 3 incomplete</label>
+        <label for="c-57-primitives-starrating-props" class="badge ok as-toggle">API description</label>
+        <label for="c-57-primitives-starrating-info" class="badge info as-toggle">1 info</label>
+        <label for="c-57-primitives-starrating-stories" class="badge ok as-toggle">4 stories · 3 incomplete</label>
         
         
       </div>
@@ -10080,11 +10210,11 @@ export interface SongRatingProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-56-primitives-starrating-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-56-primitives-starrating-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-57-primitives-starrating-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-57-primitives-starrating-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-56-primitives-starrating-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-57-primitives-starrating-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -10240,9 +10370,9 @@ export interface StarRatingProps {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> StatusPill</h2>
       <div class="badges">
-        <label for="c-57-primitives-statuspill-props" class="badge ok as-toggle">API description</label>
-        <label for="c-57-primitives-statuspill-info" class="badge info as-toggle">1 info</label>
-        <label for="c-57-primitives-statuspill-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-58-primitives-statuspill-props" class="badge ok as-toggle">API description</label>
+        <label for="c-58-primitives-statuspill-info" class="badge info as-toggle">1 info</label>
+        <label for="c-58-primitives-statuspill-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -10256,11 +10386,11 @@ export interface StarRatingProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-57-primitives-statuspill-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-57-primitives-statuspill-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-58-primitives-statuspill-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-58-primitives-statuspill-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-57-primitives-statuspill-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-58-primitives-statuspill-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -10390,9 +10520,9 @@ export interface StatusPillProps {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Tabs</h2>
       <div class="badges">
-        <label for="c-58-primitives-tabs-props" class="badge ok as-toggle">API description</label>
-        <label for="c-58-primitives-tabs-info" class="badge info as-toggle">1 info</label>
-        <label for="c-58-primitives-tabs-stories" class="badge ok as-toggle">4 stories · 4 incomplete</label>
+        <label for="c-59-primitives-tabs-props" class="badge ok as-toggle">API description</label>
+        <label for="c-59-primitives-tabs-info" class="badge info as-toggle">1 info</label>
+        <label for="c-59-primitives-tabs-stories" class="badge ok as-toggle">4 stories · 4 incomplete</label>
         
         
       </div>
@@ -10405,11 +10535,11 @@ export interface StatusPillProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-58-primitives-tabs-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-58-primitives-tabs-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-59-primitives-tabs-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-59-primitives-tabs-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-58-primitives-tabs-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-59-primitives-tabs-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -10569,9 +10699,9 @@ export interface TabsProps&lt;T extends string&gt; {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Textarea</h2>
       <div class="badges">
-        <label for="c-59-primitives-textarea-props" class="badge ok as-toggle">API description</label>
-        <label for="c-59-primitives-textarea-info" class="badge info as-toggle">1 info</label>
-        <label for="c-59-primitives-textarea-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-60-primitives-textarea-props" class="badge ok as-toggle">API description</label>
+        <label for="c-60-primitives-textarea-info" class="badge info as-toggle">1 info</label>
+        <label for="c-60-primitives-textarea-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -10584,11 +10714,11 @@ export interface TabsProps&lt;T extends string&gt; {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-59-primitives-textarea-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-59-primitives-textarea-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-60-primitives-textarea-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-60-primitives-textarea-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-59-primitives-textarea-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-60-primitives-textarea-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -10770,8 +10900,8 @@ export interface TextareaProps extends
       <h2><span class="status-dot dot-ok"></span> ThemeContrastPanel</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-60-foundations-theme-info" class="badge info as-toggle">1 info</label>
-        <label for="c-60-foundations-theme-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-61-foundations-theme-info" class="badge info as-toggle">1 info</label>
+        <label for="c-61-foundations-theme-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -10786,8 +10916,8 @@ export interface TextareaProps extends
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-60-foundations-theme-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-60-foundations-theme-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-61-foundations-theme-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-61-foundations-theme-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -10845,9 +10975,9 @@ export interface TextareaProps extends
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TickedRangeSlider</h2>
       <div class="badges">
-        <label for="c-61-primitives-tickedrangeslider-props" class="badge ok as-toggle">API description</label>
-        <label for="c-61-primitives-tickedrangeslider-info" class="badge info as-toggle">1 info</label>
-        <label for="c-61-primitives-tickedrangeslider-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
+        <label for="c-62-primitives-tickedrangeslider-props" class="badge ok as-toggle">API description</label>
+        <label for="c-62-primitives-tickedrangeslider-info" class="badge info as-toggle">1 info</label>
+        <label for="c-62-primitives-tickedrangeslider-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
         
         
       </div>
@@ -10864,11 +10994,11 @@ export interface TextareaProps extends
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-61-primitives-tickedrangeslider-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-61-primitives-tickedrangeslider-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-62-primitives-tickedrangeslider-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-62-primitives-tickedrangeslider-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-61-primitives-tickedrangeslider-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-62-primitives-tickedrangeslider-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -11029,8 +11159,8 @@ export interface TickedRangeSliderProps {
       <h2><span class="status-dot dot-ok"></span> Toast</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-62-primitives-toast-info" class="badge info as-toggle">1 info</label>
-        <label for="c-62-primitives-toast-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-63-primitives-toast-info" class="badge info as-toggle">1 info</label>
+        <label for="c-63-primitives-toast-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -11043,8 +11173,8 @@ export interface TickedRangeSliderProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-62-primitives-toast-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-62-primitives-toast-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-63-primitives-toast-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-63-primitives-toast-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -11204,9 +11334,9 @@ export interface TickedRangeSliderProps {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Toggle</h2>
       <div class="badges">
-        <label for="c-63-primitives-toggle-props" class="badge ok as-toggle">API description</label>
-        <label for="c-63-primitives-toggle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-63-primitives-toggle-stories" class="badge ok as-toggle">5 stories · 5 incomplete</label>
+        <label for="c-64-primitives-toggle-props" class="badge ok as-toggle">API description</label>
+        <label for="c-64-primitives-toggle-info" class="badge info as-toggle">1 info</label>
+        <label for="c-64-primitives-toggle-stories" class="badge ok as-toggle">5 stories · 5 incomplete</label>
         
         
       </div>
@@ -11219,11 +11349,11 @@ export interface TickedRangeSliderProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-63-primitives-toggle-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-63-primitives-toggle-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-64-primitives-toggle-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-64-primitives-toggle-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-63-primitives-toggle-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-64-primitives-toggle-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -11412,9 +11542,9 @@ export interface ToggleProps {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ToggleChip</h2>
       <div class="badges">
-        <label for="c-64-primitives-togglechip-props" class="badge ok as-toggle">API description</label>
-        <label for="c-64-primitives-togglechip-info" class="badge info as-toggle">1 info</label>
-        <label for="c-64-primitives-togglechip-stories" class="badge ok as-toggle">6 stories · 5 incomplete</label>
+        <label for="c-65-primitives-togglechip-props" class="badge ok as-toggle">API description</label>
+        <label for="c-65-primitives-togglechip-info" class="badge info as-toggle">1 info</label>
+        <label for="c-65-primitives-togglechip-stories" class="badge ok as-toggle">6 stories · 5 incomplete</label>
         
         
       </div>
@@ -11428,11 +11558,11 @@ export interface ToggleProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-64-primitives-togglechip-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-64-primitives-togglechip-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-65-primitives-togglechip-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-65-primitives-togglechip-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-64-primitives-togglechip-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-65-primitives-togglechip-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -11671,8 +11801,8 @@ export interface ToggleChipProps {
       <h2><span class="status-dot dot-ok"></span> TokensPanel</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-65-foundations-tokens-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-65-foundations-tokens-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-66-foundations-tokens-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-66-foundations-tokens-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -11685,8 +11815,8 @@ export interface ToggleChipProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-65-foundations-tokens-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-65-foundations-tokens-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-66-foundations-tokens-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-66-foundations-tokens-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -11749,8 +11879,8 @@ export interface ToggleChipProps {
       <h2><span class="status-dot dot-ok"></span> TypographyPanel</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-66-foundations-typography-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-66-foundations-typography-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-67-foundations-typography-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-67-foundations-typography-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -11763,8 +11893,8 @@ export interface ToggleChipProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-66-foundations-typography-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-66-foundations-typography-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-67-foundations-typography-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-67-foundations-typography-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -11826,9 +11956,9 @@ export interface ToggleChipProps {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ViewModeToggle</h2>
       <div class="badges">
-        <label for="c-67-primitives-viewmodetoggle-props" class="badge ok as-toggle">API description</label>
-        <label for="c-67-primitives-viewmodetoggle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-67-primitives-viewmodetoggle-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
+        <label for="c-68-primitives-viewmodetoggle-props" class="badge ok as-toggle">API description</label>
+        <label for="c-68-primitives-viewmodetoggle-info" class="badge info as-toggle">1 info</label>
+        <label for="c-68-primitives-viewmodetoggle-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
         
         
       </div>
@@ -11843,11 +11973,11 @@ export interface ToggleChipProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-67-primitives-viewmodetoggle-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-67-primitives-viewmodetoggle-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-68-primitives-viewmodetoggle-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-68-primitives-viewmodetoggle-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-67-primitives-viewmodetoggle-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-68-primitives-viewmodetoggle-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -11981,9 +12111,9 @@ export interface ViewModeToggleProps {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> VisualizerCanvas</h2>
       <div class="badges">
-        <label for="c-68-visualizers-spectrogram-props" class="badge ok as-toggle">API description</label>
-        <label for="c-68-visualizers-spectrogram-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-68-visualizers-spectrogram-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-69-visualizers-spectrogram-props" class="badge ok as-toggle">API description</label>
+        <label for="c-69-visualizers-spectrogram-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-69-visualizers-spectrogram-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -11996,11 +12126,11 @@ export interface ViewModeToggleProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-68-visualizers-spectrogram-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-68-visualizers-spectrogram-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-69-visualizers-spectrogram-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-69-visualizers-spectrogram-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-68-visualizers-spectrogram-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-69-visualizers-spectrogram-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -12159,9 +12289,9 @@ export interface VisualizerCanvasProps {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> VisualizerVariantPicker</h2>
       <div class="badges">
-        <label for="c-69-visualizers-visualizervariantpicker-props" class="badge ok as-toggle">API description</label>
-        <label for="c-69-visualizers-visualizervariantpicker-info" class="badge info as-toggle">1 info</label>
-        <label for="c-69-visualizers-visualizervariantpicker-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-70-visualizers-visualizervariantpicker-props" class="badge ok as-toggle">API description</label>
+        <label for="c-70-visualizers-visualizervariantpicker-info" class="badge info as-toggle">1 info</label>
+        <label for="c-70-visualizers-visualizervariantpicker-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -12178,11 +12308,11 @@ export interface VisualizerCanvasProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-69-visualizers-visualizervariantpicker-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-69-visualizers-visualizervariantpicker-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-70-visualizers-visualizervariantpicker-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-70-visualizers-visualizervariantpicker-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-69-visualizers-visualizervariantpicker-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-70-visualizers-visualizervariantpicker-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -12299,8 +12429,8 @@ export interface VisualizerVariantPickerProps {
       <h2><span class="status-dot dot-ok"></span> WaveformSeekBar</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-70-navigation-waveformseekbar-info" class="badge info as-toggle">1 info</label>
-        <label for="c-70-navigation-waveformseekbar-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-71-navigation-waveformseekbar-info" class="badge info as-toggle">1 info</label>
+        <label for="c-71-navigation-waveformseekbar-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -12316,8 +12446,8 @@ export interface VisualizerVariantPickerProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-70-navigation-waveformseekbar-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-70-navigation-waveformseekbar-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-71-navigation-waveformseekbar-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-71-navigation-waveformseekbar-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   

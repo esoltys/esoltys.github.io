@@ -1,0 +1,44 @@
+{
+  "components": {
+    "settings-settingssupportcard": {
+      "id": "settings-settingssupportcard",
+      "name": "SettingsSupportCard",
+      "path": "./src/lib/components/SettingsSupportCard.stories.svelte",
+      "stories": {
+        "settings-settingssupportcard--default": {
+          "id": "settings-settingssupportcard--default",
+          "name": "Default",
+          "snippet": "<script>\n  import SettingsSupportCard from './SettingsSupportCard.svelte';\n</script>\n\n<div class=\"w-full max-w-[44rem]\">\n  <SettingsSupportCard />\n</div>",
+          "template": [
+            "<script>\n  import SettingsSupportCard from './SettingsSupportCard.svelte';\n</script>\n\n<div class=\"w-full max-w-[44rem]\">\n  <SettingsSupportCard />\n</div>"
+          ]
+        },
+        "settings-settingssupportcard--store-build": {
+          "id": "settings-settingssupportcard--store-build",
+          "name": "Store build",
+          "snippet": "<script>\n  import SettingsSupportCard from './SettingsSupportCard.svelte';\n</script>\n\n<div class=\"w-full max-w-[44rem]\">\n  <SettingsSupportCard />\n</div>",
+          "template": [
+            "<script>\n  import SettingsSupportCard from './SettingsSupportCard.svelte';\n</script>\n\n<div class=\"w-full max-w-[44rem]\">\n  <SettingsSupportCard />\n</div>"
+          ]
+        },
+        "settings-settingssupportcard--french-canada": {
+          "id": "settings-settingssupportcard--french-canada",
+          "name": "French (Canada)",
+          "snippet": "<script>\n  import SettingsSupportCard from './SettingsSupportCard.svelte';\n</script>\n\n<div class=\"w-full max-w-[44rem]\">\n  <SettingsSupportCard />\n</div>",
+          "template": [
+            "<script>\n  import SettingsSupportCard from './SettingsSupportCard.svelte';\n</script>\n\n<div class=\"w-full max-w-[44rem]\">\n  <SettingsSupportCard />\n</div>"
+          ]
+        },
+        "settings-settingssupportcard--narrow": {
+          "id": "settings-settingssupportcard--narrow",
+          "name": "Narrow",
+          "snippet": "<script>\n  import SettingsSupportCard from './SettingsSupportCard.svelte';\n</script>\n\n<div class=\"w-[20rem]\">\n  <SettingsSupportCard />\n</div>",
+          "template": [
+            "<script>\n  import SettingsSupportCard from './SettingsSupportCard.svelte';\n</script>\n\n<div class=\"w-[20rem]\">\n  <SettingsSupportCard />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
