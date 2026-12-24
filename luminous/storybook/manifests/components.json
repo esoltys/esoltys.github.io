@@ -226,6 +226,16 @@
         "$ref": "../services/core/story-docs/primitives-formfield.json#/components/primitives-formfield"
       }
     },
+    "primitives-generatedcover": {
+      "id": "primitives-generatedcover",
+      "name": "GeneratedCover",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-generatedcover.json#/components/primitives-generatedcover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-generatedcover.json#/components/primitives-generatedcover"
+      }
+    },
     "primitives-iconactionbutton": {
       "id": "primitives-iconactionbutton",
       "name": "IconActionButton",
