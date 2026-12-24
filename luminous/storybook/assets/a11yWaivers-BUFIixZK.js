@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";function t(n){return{a11y:{options:{rules:Object.fromEntries(Object.keys(n).map(n=>[n,{enabled:!1}]))}}}}function e(){return(e=n((()=>{})))()}export{e as n,t};

@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";function t(n,t){return Math.max(16,(n-r)/2)<t}var e,r,i,a,o,s,c,l;function u(){return(u=n((()=>{e=`data-context-menu-layer`,r=1200,i=1024,a=1100,o=.05,s=.07,c=.02,l=4e3})))()}export{o as a,t as c,s as i,u as l,i as n,c as o,e as r,l as s,a as t};

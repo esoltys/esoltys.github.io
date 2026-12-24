@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{a as t,i as n}from"./core-DTCe-n02.js";async function r(){await t(`plugin:process|restart`)}function i(){return(i=e((()=>{n()})))()}export{r as n,i as t};

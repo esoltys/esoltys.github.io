@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{n as t,r}from"./dist-js-IUG2hLeQ.js";async function e(n){try{await r(n)}catch{window.open(n,`_blank`)}}function i(){return(i=n((()=>{t()})))()}export{e as n,i as t};

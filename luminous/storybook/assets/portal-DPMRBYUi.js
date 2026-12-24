@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";var t;function e(){return(e=n((()=>{t=n=>(document.body.appendChild(n),()=>{n.parentNode?.removeChild(n)})})))()}export{t as n,e as t};

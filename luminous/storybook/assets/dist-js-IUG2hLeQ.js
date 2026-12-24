@@ -1,0 +1,1 @@
+import{n,r}from"./rolldown-runtime-Dxh6kD9_.js";import{a,i}from"./core-DTCe-n02.js";var t=r({openUrl:()=>e});async function e(n,r){await a(`plugin:opener|open_url`,{url:n,with:r})}async function o(n){return a(`plugin:opener|reveal_item_in_dir`,{paths:typeof n==`string`?[n]:n})}function s(){return(s=n((()=>{i()})))()}export{o as i,s as n,e as r,t};
