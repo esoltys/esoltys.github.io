@@ -139,6 +139,26 @@
             "category": "slots"
           }
         },
+        "hideYear": {
+          "name": "hideYear",
+          "description": "Leave the year off the title line and out of the accessible label, for lists whose right edge is busy with other controls (Organize).",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
         "progressPercent": {
           "name": "progressPercent",
           "description": "Proportional listening weight percentage [0, 100] for ranked charts (#1475).",
@@ -158,7 +178,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport interface AlbumRowCardProps {\n  album: AlbumItem;\n  onclick?: (e: MouseEvent) => void;\n  ondblclick?: (e: MouseEvent) => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n  onRate?: (rating: number) => void;\n  prefix?: Snippet<[]>;\n  suffix?: Snippet<[]>;\n  /** Shown on the title line right after the year, so it shares the year's baseline. */\n  yearNote?: Snippet<[]>;\n  /** Proportional listening weight percentage [0, 100] for ranked charts (#1475). */\n  progressPercent?: number;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface AlbumRowCardProps {\n  album: AlbumItem;\n  onclick?: (e: MouseEvent) => void;\n  ondblclick?: (e: MouseEvent) => void;\n  oncontextmenu?: (e: MouseEvent) => void;\n  onRate?: (rating: number) => void;\n  prefix?: Snippet<[]>;\n  suffix?: Snippet<[]>;\n  /** Shown on the title line right after the year, so it shares the year's baseline. */\n  yearNote?: Snippet<[]>;\n  /** Leave the year off the title line and out of the accessible label, for lists whose right edge is busy with other controls (Organize). */\n  hideYear?: boolean = false;\n  /** Proportional listening weight percentage [0, 100] for ranked charts (#1475). */\n  progressPercent?: number;\n}\n```"
     }
   }
 }

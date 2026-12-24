@@ -1300,6 +1300,8 @@ export interface AlbumRowCardProps {
   suffix?: Snippet&lt;[]&gt;;
   /** Shown on the title line right after the year, so it shares the year&#39;s baseline. */
   yearNote?: Snippet&lt;[]&gt;;
+  /** Leave the year off the title line and out of the accessible label, for lists whose right edge is busy with other controls (Organize). */
+  hideYear?: boolean = false;
   /** Proportional listening weight percentage [0, 100] for ranked charts (#1475). */
   progressPercent?: number;
 }
