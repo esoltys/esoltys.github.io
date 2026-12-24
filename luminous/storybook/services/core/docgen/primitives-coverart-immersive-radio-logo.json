@@ -1,0 +1,201 @@
+{
+  "components": {
+    "primitives-coverart-immersive-radio-logo": {
+      "id": "primitives-coverart-immersive-radio-logo",
+      "name": "CoverArt",
+      "path": "./src/lib/components/CoverArt.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "songId": {
+          "name": "songId",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "artEmbedded": {
+          "name": "artEmbedded",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "artAutomatic": {
+          "name": "artAutomatic",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "null"
+            },
+            "category": "properties"
+          }
+        },
+        "artManual": {
+          "name": "artManual",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "null"
+            },
+            "category": "properties"
+          }
+        },
+        "sizeClass": {
+          "name": "sizeClass",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"w-12 h-12\""
+            },
+            "category": "properties"
+          }
+        },
+        "animateSpin": {
+          "name": "animateSpin",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "fullResolution": {
+          "name": "fullResolution",
+          "description": "Show the original picture (embedded, folder or manual) rather than a downscaled copy\n(#1272). A source that only exists downscaled, such as a fetched cover, is shown as is.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "contain": {
+          "name": "contain",
+          "description": "Fit the image inside the frame without cropping (e.g. radio station logos).",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "seed": {
+          "name": "seed",
+          "description": "Identity of the item (album key, station id) that seeds the generated art shown when\nthere is no cover. Without one the song id is used (#3239).",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onError": {
+          "name": "onError",
+          "description": "Called if the resolved image fails to load.",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface CoverArtProps {\n  songId: number | undefined;\n  artEmbedded?: boolean = false;\n  artAutomatic?: string | null = null;\n  artManual?: string | null = null;\n  sizeClass?: string = \"w-12 h-12\";\n  animateSpin?: boolean = false;\n  /**\n   * Show the original picture (embedded, folder or manual) rather than a downscaled copy\n   * (#1272). A source that only exists downscaled, such as a fetched cover, is shown as is.\n   */\n  fullResolution?: boolean = false;\n  /** Fit the image inside the frame without cropping (e.g. radio station logos). */\n  contain?: boolean = false;\n  /**\n   * Identity of the item (album key, station id) that seeds the generated art shown when\n   * there is no cover. Without one the song id is used (#3239).\n   */\n  seed?: string;\n  /** Called if the resolved image fails to load. */\n  onError?: () => void;\n}\n```"
+    }
+  }
+}
