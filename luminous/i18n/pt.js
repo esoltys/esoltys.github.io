@@ -15,7 +15,7 @@ export default {
   "hero.title": "Seu lar para a música que você já tem.",
   "hero.sub": "Feito para quem quer a praticidade de um app de streaming moderno sem abrir mão de ter a própria música.",
   "hero.moreOptions": "Mais opções de download",
-  "hero.caption": "Gratuito e de código aberto. Feito no Canadá 🍁 Disponível em onze idiomas.",
+  "hero.caption": "Gratuito e de código aberto. Feito no Canadá 🍁 Disponível em onze idiomas.",
   "hero.usage": "O Luminous é usado por amantes de música em mais de 100 países.",
   "hero.imgAlt": "Tela inicial do Luminous",
 
