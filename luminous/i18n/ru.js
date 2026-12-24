@@ -8,6 +8,9 @@ export default {
   "langSwitch.label": "Язык",
   "nav.guide": "Руководство",
   "nav.more": "Ещё",
+  "nav.bug": "Сообщить о проблеме",
+  "nav.discussions": "Сообщество на Reddit",
+  "nav.donate": "Пожертвовать",
   "guide.more": "Подробнее",
 
   "hero.title": "Ваш личный дом для музыки, которая у вас уже есть.",
@@ -230,6 +233,7 @@ export default {
   "cta.support": "Luminous бесплатен и открыт, и плеер таким останется всегда. Раньше это называлось шароварными программами, а сегодня вы платите сколько хотите — чаевыми, чтобы поддержать разработку Luminous. Версия Luminous из Microsoft Store также предлагает косметические дополнения, например новые темы и визуализаторы.",
   "cta.support.button": "Поддержать на Ko-fi",
   "cta.support.paypal": "Поддержать через PayPal",
+  "cta.support.sponsor": "Спонсировать на GitHub",
 
   "footer.license": "Распространяется по лицензии MIT.",
   "footer.trademark": "Luminous Music Player™ — товарный знак Eric James Soltys.",

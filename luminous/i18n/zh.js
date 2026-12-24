@@ -7,6 +7,9 @@ export default {
   "langSwitch.label": "语言",
   "nav.guide": "指南",
   "nav.more": "更多",
+  "nav.bug": "报告问题",
+  "nav.discussions": "Reddit 社区",
+  "nav.donate": "捐赠",
   "guide.more": "了解更多",
 
   "hero.title": "属于你已拥有音乐的个人家园。",
@@ -228,6 +231,7 @@ export default {
   "cta.support": "Luminous 免费开源，播放器将永远如此。过去这叫共享软件（Shareware），如今你可以随意付费，用打赏支持 Luminous 的开发。Microsoft Store 版 Luminous 还提供额外主题和可视化效果等外观附加内容。",
   "cta.support.button": "在 Ko-fi 上打赏",
   "cta.support.paypal": "在 PayPal 上打赏",
+  "cta.support.sponsor": "在 GitHub 上赞助",
 
   "footer.license": "基于 MIT 许可证授权。",
   "footer.trademark": "Luminous Music Player™ 是 Eric James Soltys 的商标。",
