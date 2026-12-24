@@ -720,6 +720,16 @@
         "$ref": "../services/core/story-docs/playback-audiopipelinestages.json#/components/playback-audiopipelinestages"
       }
     },
+    "player-miniplayerprogress": {
+      "id": "player-miniplayerprogress",
+      "name": "MiniplayerProgress",
+      "docgen": {
+        "$ref": "../services/core/docgen/player-miniplayerprogress.json#/components/player-miniplayerprogress"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/player-miniplayerprogress.json#/components/player-miniplayerprogress"
+      }
+    },
     "settings-equalizer": {
       "id": "settings-equalizer",
       "name": "Equalizer",

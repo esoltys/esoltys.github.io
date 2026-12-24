@@ -1,0 +1,49 @@
+{
+  "components": {
+    "player-miniplayerprogress": {
+      "id": "player-miniplayerprogress",
+      "name": "MiniplayerProgress",
+      "path": "./src/lib/components/MiniplayerProgress.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "song": {
+          "name": "song",
+          "type": {
+            "name": "other",
+            "value": "Song",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "Song"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "positionNanosec": {
+          "name": "positionNanosec",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface MiniplayerProgressProps {\n  song: Song | null | undefined;\n  positionNanosec: number;\n}\n```"
+    }
+  }
+}
