@@ -32,7 +32,6 @@ export default {
   "download.appImage.desc": "Працює в більшості дистрибутивів — завантажте, зробіть виконуваним і слухайте.",
 
   "reviews.title": "Відгуки з Microsoft Store",
-  "reviews.subtitle": "Подобається меломанам у понад 100 країнах",
   "reviews.willians": "Willians, Чилі",
   "reviews.fury": "Fury, Гватемала",
   "reviews.lui": "Lui, Сальвадор",

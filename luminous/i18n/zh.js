@@ -30,7 +30,6 @@ export default {
   "download.appImage.desc": "适用于大多数发行版——下载后设为可执行，即可播放。",
 
   "reviews.title": "Microsoft Store 评价",
-  "reviews.subtitle": "深受 100 多个国家的音乐爱好者喜爱",
   "reviews.willians": "Willians，智利",
   "reviews.fury": "Fury，危地马拉",
   "reviews.lui": "Lui，萨尔瓦多",

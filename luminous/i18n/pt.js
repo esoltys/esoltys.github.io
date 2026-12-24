@@ -30,7 +30,6 @@ export default {
   "download.appImage.desc": "Funciona na maioria das distribuições — baixe, torne executável e ouça.",
 
   "reviews.title": "Avaliações da Microsoft Store",
-  "reviews.subtitle": "Aprovado por amantes da música em mais de 100 países",
   "reviews.willians": "Willians, Chile",
   "reviews.fury": "Fury, Guatemala",
   "reviews.lui": "Lui, El Salvador",

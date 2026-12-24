@@ -30,7 +30,6 @@ export default {
   "download.appImage.desc": "يعمل على معظم التوزيعات — نزّله واجعله قابلًا للتنفيذ ثم استمع.",
 
   "reviews.title": "تقييمات Microsoft Store",
-  "reviews.subtitle": "يحبه عشّاق الموسيقى في أكثر من 100 دولة",
   "reviews.willians": "ويليانز، تشيلي",
   "reviews.fury": "فيوري، غواتيمالا",
   "reviews.lui": "لوي، السلفادور",

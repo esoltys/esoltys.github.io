@@ -30,7 +30,6 @@ export default {
   "download.appImage.desc": "अधिकांश डिस्ट्रीब्यूशन पर चलता है — डाउनलोड करें, एक्ज़ीक्यूटेबल बनाएँ और सुनें।",
 
   "reviews.title": "Microsoft Store की समीक्षाएँ",
-  "reviews.subtitle": "100 से अधिक देशों के संगीत प्रेमियों की पसंद",
   "reviews.willians": "विलियंस, चिली",
   "reviews.fury": "फ्यूरी, ग्वाटेमाला",
   "reviews.lui": "लुई, अल सल्वाडोर",
