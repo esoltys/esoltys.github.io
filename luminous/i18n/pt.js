@@ -7,6 +7,9 @@ export default {
   "langSwitch.label": "Idioma",
   "nav.guide": "Guia",
   "nav.more": "Mais",
+  "nav.bug": "Relatar um problema",
+  "nav.discussions": "Comunidade no Reddit",
+  "nav.donate": "Doar",
   "guide.more": "Saiba mais",
 
   "hero.title": "Seu lar para a música que você já tem.",

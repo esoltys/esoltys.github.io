@@ -7,6 +7,9 @@ export default {
   "langSwitch.label": "语言",
   "nav.guide": "指南",
   "nav.more": "更多",
+  "nav.bug": "报告问题",
+  "nav.discussions": "Reddit 社区",
+  "nav.donate": "捐赠",
   "guide.more": "了解更多",
 
   "hero.title": "属于你已拥有音乐的个人家园。",

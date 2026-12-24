@@ -8,6 +8,9 @@ export default {
   "langSwitch.label": "Язык",
   "nav.guide": "Руководство",
   "nav.more": "Ещё",
+  "nav.bug": "Сообщить о проблеме",
+  "nav.discussions": "Сообщество на Reddit",
+  "nav.donate": "Пожертвовать",
   "guide.more": "Подробнее",
 
   "hero.title": "Ваш личный дом для музыки, которая у вас уже есть.",

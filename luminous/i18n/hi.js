@@ -7,6 +7,9 @@ export default {
   "langSwitch.label": "भाषा",
   "nav.guide": "मार्गदर्शिका",
   "nav.more": "और",
+  "nav.bug": "समस्या की रिपोर्ट करें",
+  "nav.discussions": "Reddit समुदाय",
+  "nav.donate": "दान करें",
   "guide.more": "और जानें",
 
   "hero.title": "आपके पास पहले से मौजूद संगीत का अपना घर।",
