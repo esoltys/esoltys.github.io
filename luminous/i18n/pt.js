@@ -6,6 +6,7 @@ export default {
   "meta.description": "Seu lar para a música que você já tem.",
   "langSwitch.label": "Idioma",
   "nav.guide": "Guia",
+  "nav.more": "Mais",
   "guide.more": "Saiba mais",
 
   "hero.title": "Seu lar para a música que você já tem.",
@@ -20,7 +21,7 @@ export default {
   "download.portable.title": "ZIP portátil",
   "download.portable.desc": "Sem instalador — mantenha o Luminous e seus dados juntos, até em um pen drive.",
   "download.flatpak.desc": "Linux — adicione o repositório esoltys.dev uma vez e as atualizações acontecem sozinhas.",
-  "download.flatpak.cta": "Adicionar repositório e instalar",
+  "download.flatpak.cta": "Adicionar repositório Flatpak",
   "download.deb.title": "Pacote .deb",
   "download.deb.desc": "Debian, Ubuntu e derivados. Atualizado pelo gerenciador de pacotes.",
   "download.rpm.title": "Pacote .rpm",
@@ -29,7 +30,6 @@ export default {
   "download.appImage.desc": "Funciona na maioria das distribuições — baixe, torne executável e ouça.",
 
   "reviews.title": "Avaliações da Microsoft Store",
-  "reviews.subtitle": "Aprovado por amantes da música em mais de 90 países",
   "reviews.willians": "Willians, Chile",
   "reviews.fury": "Fury, Guatemala",
   "reviews.lui": "Lui, El Salvador",

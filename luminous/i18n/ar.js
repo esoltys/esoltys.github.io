@@ -6,6 +6,7 @@ export default {
   "meta.description": "بيتك الخاص للموسيقى التي تملكها بالفعل.",
   "langSwitch.label": "اللغة",
   "nav.guide": "الدليل",
+  "nav.more": "المزيد",
   "guide.more": "معرفة المزيد",
 
   "hero.title": "بيتك الخاص للموسيقى التي تملكها بالفعل.",
@@ -20,7 +21,7 @@ export default {
   "download.portable.title": "ملف ZIP محمول",
   "download.portable.desc": "بلا برنامج تثبيت — أبقِ Luminous وبياناته معًا، حتى على وحدة USB.",
   "download.flatpak.desc": "لينكس — أضف مستودع esoltys.dev مرة واحدة، وستصلك التحديثات تلقائيًا.",
-  "download.flatpak.cta": "أضف المستودع وثبّت",
+  "download.flatpak.cta": "أضف مستودع Flatpak",
   "download.deb.title": "حزمة ‎.deb",
   "download.deb.desc": "Debian وUbuntu ومشتقاتهما. تُحدَّث عبر مدير الحزم لديك.",
   "download.rpm.title": "حزمة ‎.rpm",
@@ -29,7 +30,6 @@ export default {
   "download.appImage.desc": "يعمل على معظم التوزيعات — نزّله واجعله قابلًا للتنفيذ ثم استمع.",
 
   "reviews.title": "تقييمات Microsoft Store",
-  "reviews.subtitle": "يحبه عشّاق الموسيقى في أكثر من 90 دولة",
   "reviews.willians": "ويليانز، تشيلي",
   "reviews.fury": "فيوري، غواتيمالا",
   "reviews.lui": "لوي، السلفادور",

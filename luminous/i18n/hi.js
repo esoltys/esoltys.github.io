@@ -6,6 +6,7 @@ export default {
   "meta.description": "आपके पास पहले से मौजूद संगीत का अपना घर।",
   "langSwitch.label": "भाषा",
   "nav.guide": "मार्गदर्शिका",
+  "nav.more": "और",
   "guide.more": "और जानें",
 
   "hero.title": "आपके पास पहले से मौजूद संगीत का अपना घर।",
@@ -20,7 +21,7 @@ export default {
   "download.portable.title": "पोर्टेबल ZIP",
   "download.portable.desc": "इंस्टॉलर नहीं — Luminous और उसका डेटा एक साथ रखें, यहाँ तक कि USB ड्राइव पर भी।",
   "download.flatpak.desc": "Linux — esoltys.dev रिपॉज़िटरी एक बार जोड़ें, फिर अपडेट अपने आप होते रहेंगे।",
-  "download.flatpak.cta": "रिपॉज़िटरी जोड़ें और इंस्टॉल करें",
+  "download.flatpak.cta": "Flatpak रिपॉज़िटरी जोड़ें",
   "download.deb.title": ".deb पैकेज",
   "download.deb.desc": "Debian, Ubuntu और उनके डेरिवेटिव। आपके पैकेज मैनेजर से अपडेट होता है।",
   "download.rpm.title": ".rpm पैकेज",
@@ -29,7 +30,6 @@ export default {
   "download.appImage.desc": "अधिकांश डिस्ट्रीब्यूशन पर चलता है — डाउनलोड करें, एक्ज़ीक्यूटेबल बनाएँ और सुनें।",
 
   "reviews.title": "Microsoft Store की समीक्षाएँ",
-  "reviews.subtitle": "90 से अधिक देशों के संगीत प्रेमियों की पसंद",
   "reviews.willians": "विलियंस, चिली",
   "reviews.fury": "फ्यूरी, ग्वाटेमाला",
   "reviews.lui": "लुई, अल सल्वाडोर",

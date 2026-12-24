@@ -6,6 +6,7 @@ export default {
   "meta.description": "属于你已拥有音乐的个人家园。",
   "langSwitch.label": "语言",
   "nav.guide": "指南",
+  "nav.more": "更多",
   "guide.more": "了解更多",
 
   "hero.title": "属于你已拥有音乐的个人家园。",
@@ -20,7 +21,7 @@ export default {
   "download.portable.title": "便携版 ZIP",
   "download.portable.desc": "无需安装程序——让 Luminous 及其数据放在一起，放在 U 盘上也行。",
   "download.flatpak.desc": "Linux——只需添加一次 esoltys.dev 软件源，之后自动更新。",
-  "download.flatpak.cta": "添加软件源并安装",
+  "download.flatpak.cta": "添加 Flatpak 软件源",
   "download.deb.title": ".deb 软件包",
   "download.deb.desc": "Debian、Ubuntu 及其衍生版。通过包管理器更新。",
   "download.rpm.title": ".rpm 软件包",
@@ -29,7 +30,6 @@ export default {
   "download.appImage.desc": "适用于大多数发行版——下载后设为可执行，即可播放。",
 
   "reviews.title": "Microsoft Store 评价",
-  "reviews.subtitle": "深受 90 多个国家的音乐爱好者喜爱",
   "reviews.willians": "Willians，智利",
   "reviews.fury": "Fury，危地马拉",
   "reviews.lui": "Lui，萨尔瓦多",
