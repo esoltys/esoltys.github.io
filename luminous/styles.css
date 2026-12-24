@@ -1553,6 +1553,7 @@ main {
 .nav-more__item {
   display: flex;
   align-items: center;
+  gap: 12px;
   min-height: 44px;
   padding: 0 12px;
   border-radius: 8px;
@@ -1566,6 +1567,16 @@ main {
   outline: none;
   background: var(--surface-tint);
   color: var(--text);
+}
+
+.nav-more__icon {
+  flex: none;
+  color: var(--text-muted);
+}
+
+.nav-more__item:hover .nav-more__icon,
+.nav-more__item:focus-visible .nav-more__icon {
+  color: inherit;
 }
 
 @media (max-width: 600px) {
