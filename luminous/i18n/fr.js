@@ -10,6 +10,7 @@ export default {
   "nav.bug": "Signaler un problème",
   "nav.discussions": "Communauté Reddit",
   "nav.donate": "Faire un don",
+  "nav.sponsor": "Devenir sponsor sur GitHub",
   "guide.more": "En savoir plus",
 
   "hero.title": "Votre chez-vous pour la musique que vous possédez déjà.",

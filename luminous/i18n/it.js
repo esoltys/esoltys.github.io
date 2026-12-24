@@ -11,6 +11,7 @@ export default {
   "nav.bug": "Segnala un problema",
   "nav.discussions": "Community su Reddit",
   "nav.donate": "Dona",
+  "nav.sponsor": "Sponsorizza su GitHub",
   "guide.more": "Scopri di più",
 
   "hero.title": "Tutta la musica che possiedi, finalmente in un unico posto.",

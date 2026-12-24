@@ -10,6 +10,7 @@ export default {
   "nav.bug": "报告问题",
   "nav.discussions": "Reddit 社区",
   "nav.donate": "捐赠",
+  "nav.sponsor": "在 GitHub 上赞助",
   "guide.more": "了解更多",
 
   "hero.title": "属于你已拥有音乐的个人家园。",

@@ -11,6 +11,7 @@ export default {
   "nav.bug": "Повідомити про проблему",
   "nav.discussions": "Спільнота на Reddit",
   "nav.donate": "Пожертвувати",
+  "nav.sponsor": "Спонсорувати на GitHub",
   "guide.more": "Докладніше",
 
   "hero.title": "Ваш особистий дім для музики, яка у Вас уже є.",
