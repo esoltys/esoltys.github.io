@@ -87,7 +87,7 @@ export default {
   "features.playlists.body": "Erstelle eine intelligente Playlist nach deinen Regeln oder starte mit den fertigen für Jahrzehnte, Genres und Tempo. Sie bleiben aktuell, während deine Sammlung wächst.",
   "features.playlists.alt": "Automatische und intelligente Wiedergabelisten",
   "features.stats.title": "Neugierig, was du so hörst?",
-  "features.stats.body": "Sieh deine Hörserie, finde heraus, zu welcher Tageszeit du zur Musik greifst, und blick auf deine Lieblingsinterpreten und -alben der letzten Woche, des Monats oder des Jahres zurück. Und teile deine Favoriten der Woche, des Monats oder des Jahres.",
+  "features.stats.body": "Sieh deine Hörserie, finde heraus, zu welcher Tageszeit du zur Musik greifst, und blick auf deine Lieblingsinterpreten und -alben der letzten Woche, des Monats oder des Jahres zurück. Und dann zeig deinen Geschmack, heimliche Laster inklusive.",
   "features.stats.alt": "Hörstatistik",
   "features.eq.title": "Hilf deinen Kopfhörern, ihr Bestes zu geben.",
   "features.eq.body": "Zieh die Bänder direkt im Diagramm, tipp exakte Werte ein oder lade ein fertiges AutoEq-Profil für deine Kopfhörer. Bis zu 20 Bänder, wenn du gern tüftelst.",
