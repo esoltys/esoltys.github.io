@@ -1,0 +1,39 @@
+{
+  "components": {
+    "inputs-viewmodetoggle": {
+      "id": "inputs-viewmodetoggle",
+      "name": "ViewModeToggle",
+      "path": "./src/lib/components/ViewModeToggle.stories.svelte",
+      "stories": {
+        "inputs-viewmodetoggle--cards": {
+          "id": "inputs-viewmodetoggle--cards",
+          "name": "Cards",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ViewModeToggle from './ViewModeToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ViewModeToggle\n      {...props}\n      onchange={(mode) => {\n        set({ mode });\n        props.onchange(mode);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ViewModeToggle from './ViewModeToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ViewModeToggle\n      {...props}\n      onchange={(mode) => {\n        set({ mode });\n        props.onchange(mode);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-viewmodetoggle--compact": {
+          "id": "inputs-viewmodetoggle--compact",
+          "name": "Compact",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ViewModeToggle from './ViewModeToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ViewModeToggle\n      {...props}\n      onchange={(mode) => {\n        set({ mode });\n        props.onchange(mode);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ViewModeToggle from './ViewModeToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ViewModeToggle\n      {...props}\n      onchange={(mode) => {\n        set({ mode });\n        props.onchange(mode);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-viewmodetoggle--rows": {
+          "id": "inputs-viewmodetoggle--rows",
+          "name": "Rows",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ViewModeToggle from './ViewModeToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ViewModeToggle\n      {...props}\n      onchange={(mode) => {\n        set({ mode });\n        props.onchange(mode);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ViewModeToggle from './ViewModeToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ViewModeToggle\n      {...props}\n      onchange={(mode) => {\n        set({ mode });\n        props.onchange(mode);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

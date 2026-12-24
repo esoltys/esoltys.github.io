@@ -1,0 +1,96 @@
+{
+  "components": {
+    "labels-librarybadge": {
+      "id": "labels-librarybadge",
+      "name": "LibraryBadge",
+      "path": "./src/lib/components/LibraryBadge.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Music folder badge showing the directory's custom icon, colour, and nickname/path,\n  or a muted warning state when `directory.is_available` is `false`.",
+      "argTypes": {
+        "directory": {
+          "name": "directory",
+          "type": {
+            "name": "other",
+            "value": "BadgeSource",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "BadgeSource"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "size": {
+          "name": "size",
+          "type": {
+            "name": "enum",
+            "value": [
+              "sm",
+              "xs"
+            ],
+            "required": false
+          },
+          "options": [
+            "sm",
+            "xs"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"xs\""
+            },
+            "defaultValue": {
+              "summary": "\"sm\""
+            },
+            "category": "properties"
+          }
+        },
+        "showName": {
+          "name": "showName",
+          "description": "Renders icon-only when `false`.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            },
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface LibraryBadgeProps {\n  directory: BadgeSource;\n  size?: StatusPillSize = \"sm\";\n  /** Renders icon-only when `false`. */\n  showName?: boolean = true;\n  class?: string = \"\";\n}\n```"
+    }
+  }
+}

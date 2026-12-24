@@ -1,0 +1,57 @@
+{
+  "components": {
+    "inputs-toggle": {
+      "id": "inputs-toggle",
+      "name": "Toggle",
+      "path": "./src/lib/components/Toggle.stories.svelte",
+      "stories": {
+        "inputs-toggle--on": {
+          "id": "inputs-toggle--on",
+          "name": "On",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Toggle from './Toggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Toggle\n      {...props}\n      onchange={(checked) => {\n        set({ checked });\n        props.onchange(checked);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Toggle from './Toggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Toggle\n      {...props}\n      onchange={(checked) => {\n        set({ checked });\n        props.onchange(checked);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-toggle--off": {
+          "id": "inputs-toggle--off",
+          "name": "Off",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Toggle from './Toggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Toggle\n      {...props}\n      onchange={(checked) => {\n        set({ checked });\n        props.onchange(checked);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Toggle from './Toggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Toggle\n      {...props}\n      onchange={(checked) => {\n        set({ checked });\n        props.onchange(checked);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-toggle--custom-state-text": {
+          "id": "inputs-toggle--custom-state-text",
+          "name": "Custom state text",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Toggle from './Toggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Toggle\n      {...props}\n      onchange={(checked) => {\n        set({ checked });\n        props.onchange(checked);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Toggle from './Toggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Toggle\n      {...props}\n      onchange={(checked) => {\n        set({ checked });\n        props.onchange(checked);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-toggle--without-state-text": {
+          "id": "inputs-toggle--without-state-text",
+          "name": "Without state text",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Toggle from './Toggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Toggle\n      {...props}\n      onchange={(checked) => {\n        set({ checked });\n        props.onchange(checked);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Toggle from './Toggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Toggle\n      {...props}\n      onchange={(checked) => {\n        set({ checked });\n        props.onchange(checked);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-toggle--disabled": {
+          "id": "inputs-toggle--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Toggle from './Toggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Toggle\n      {...props}\n      onchange={(checked) => {\n        set({ checked });\n        props.onchange(checked);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Toggle from './Toggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Toggle\n      {...props}\n      onchange={(checked) => {\n        set({ checked });\n        props.onchange(checked);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

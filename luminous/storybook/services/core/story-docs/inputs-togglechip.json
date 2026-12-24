@@ -1,0 +1,65 @@
+{
+  "components": {
+    "inputs-togglechip": {
+      "id": "inputs-togglechip",
+      "name": "ToggleChip",
+      "path": "./src/lib/components/ToggleChip.stories.svelte",
+      "stories": {
+        "inputs-togglechip--unpressed": {
+          "id": "inputs-togglechip--unpressed",
+          "name": "Unpressed",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={props.pressed}\n      size={props.size}\n      disabled={props.disabled}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        props.onclick?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={props.pressed}\n      size={props.size}\n      disabled={props.disabled}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        props.onclick?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-togglechip--pressed": {
+          "id": "inputs-togglechip--pressed",
+          "name": "Pressed",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={props.pressed}\n      size={props.size}\n      disabled={props.disabled}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        props.onclick?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={props.pressed}\n      size={props.size}\n      disabled={props.disabled}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        props.onclick?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-togglechip--small": {
+          "id": "inputs-togglechip--small",
+          "name": "Small",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={props.pressed}\n      size={props.size}\n      disabled={props.disabled}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        props.onclick?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={props.pressed}\n      size={props.size}\n      disabled={props.disabled}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        props.onclick?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-togglechip--disabled": {
+          "id": "inputs-togglechip--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={props.pressed}\n      size={props.size}\n      disabled={props.disabled}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        props.onclick?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={props.pressed}\n      size={props.size}\n      disabled={props.disabled}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        props.onclick?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-togglechip--disabled-pressed": {
+          "id": "inputs-togglechip--disabled-pressed",
+          "name": "Disabled pressed",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={props.pressed}\n      size={props.size}\n      disabled={props.disabled}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        props.onclick?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ToggleChip from './ToggleChip.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ToggleChip\n      pressed={props.pressed}\n      size={props.size}\n      disabled={props.disabled}\n      onclick={(e) => {\n        set({ pressed: !props.pressed });\n        props.onclick?.(e);\n      }}\n    >\n      Ignored (4)\n    </ToggleChip>\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-togglechip--single-choice-group": {
+          "id": "inputs-togglechip--single-choice-group",
+          "name": "Single-choice group",
+          "snippet": "<script lang=\"ts\">\n  import ToggleChipGroup from './ToggleChipGroup.svelte';\n\n  const groupOptions = [\n    { value: \"all\", label: \"All (12)\" },\n    { value: \"high\", label: \"High (4)\" },\n    { value: \"medium\", label: \"Medium (5)\" },\n    { value: \"low\", label: \"Low (3)\" },\n  ] as const;\n  type Severity = (typeof groupOptions)[number][\"value\"];\n  let groupValue = $state<Severity>(\"all\");\n</script>\n\n<ToggleChipGroup\n  options={groupOptions}\n  value={groupValue}\n  onchange={(v) => (groupValue = v)}\n  ariaLabel=\"Filter by severity\"\n  size=\"sm\"\n/>",
+          "template": [
+            "<script lang=\"ts\">\n  import ToggleChipGroup from './ToggleChipGroup.svelte';\n\n  const groupOptions = [\n    { value: \"all\", label: \"All (12)\" },\n    { value: \"high\", label: \"High (4)\" },\n    { value: \"medium\", label: \"Medium (5)\" },\n    { value: \"low\", label: \"Low (3)\" },\n  ] as const;\n  type Severity = (typeof groupOptions)[number][\"value\"];\n  let groupValue = $state<Severity>(\"all\");\n</script>\n\n<ToggleChipGroup\n  options={groupOptions}\n  value={groupValue}\n  onchange={(v) => (groupValue = v)}\n  ariaLabel=\"Filter by severity\"\n  size=\"sm\"\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

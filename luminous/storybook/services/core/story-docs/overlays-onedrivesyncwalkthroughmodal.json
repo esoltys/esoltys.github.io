@@ -1,0 +1,129 @@
+{
+  "components": {
+    "overlays-onedrivesyncwalkthroughmodal": {
+      "id": "overlays-onedrivesyncwalkthroughmodal",
+      "name": "OneDriveSyncWalkthroughModal",
+      "path": "./src/lib/components/integrations/OneDriveSyncWalkthroughModal.stories.svelte",
+      "stories": {
+        "overlays-onedrivesyncwalkthroughmodal--step-1-found-on-one-drive": {
+          "id": "overlays-onedrivesyncwalkthroughmodal--step-1-found-on-one-drive",
+          "name": "Step 1 - Found on OneDrive",
+          "snippet": "<script>\n  import OneDriveSyncWalkthroughModal from './OneDriveSyncWalkthroughModal.svelte';\n</script>\n\n<OneDriveSyncWalkthroughModal\n  onClose={() => {}}\n  summaryOverride={{\n    hasOtherDeviceData: true,\n    playlistsCount: 14,\n    stationsCount: 6,\n    pinsCount: 4,\n    suggestedFolders: [\n      {\n        sourceKey: \"local:desktop-music\",\n        path: \"D:\\\\Music\",\n        originDeviceName: \"Desktop PC\",\n        nickname: \"Main Library\",\n        icon: null,\n        color: null,\n      },\n    ],\n    serversNeedingPassword: [\n      {\n        id: 1,\n        kind: \"subsonic\",\n        name: \"Home Navidrome\",\n        url: \"https://music.example.com\",\n        username: \"eric\",\n      },\n    ],\n    waitingSongsCount: 248,\n    walkthroughDismissed: false,\n  }}\n  initialStep={0}\n/>",
+          "template": [
+            "<script>\n  import OneDriveSyncWalkthroughModal from './OneDriveSyncWalkthroughModal.svelte';\n</script>\n\n<OneDriveSyncWalkthroughModal",
+            {
+              "kind": "prop",
+              "arg": "onClose",
+              "text": "\n  onClose={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "summaryOverride",
+              "text": "\n  summaryOverride={{\n    hasOtherDeviceData: true,\n    playlistsCount: 14,\n    stationsCount: 6,\n    pinsCount: 4,\n    suggestedFolders: [\n      {\n        sourceKey: \"local:desktop-music\",\n        path: \"D:\\\\Music\",\n        originDeviceName: \"Desktop PC\",\n        nickname: \"Main Library\",\n        icon: null,\n        color: null,\n      },\n    ],\n    serversNeedingPassword: [\n      {\n        id: 1,\n        kind: \"subsonic\",\n        name: \"Home Navidrome\",\n        url: \"https://music.example.com\",\n        username: \"eric\",\n      },\n    ],\n    waitingSongsCount: 248,\n    walkthroughDismissed: false,\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "initialStep",
+              "text": "\n  initialStep={0}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onClose",
+                "summaryOverride",
+                "initialStep"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "overlays-onedrivesyncwalkthroughmodal--step-2-match-folders-and-passwords": {
+          "id": "overlays-onedrivesyncwalkthroughmodal--step-2-match-folders-and-passwords",
+          "name": "Step 2 - Match folders and passwords",
+          "snippet": "<script>\n  import OneDriveSyncWalkthroughModal from './OneDriveSyncWalkthroughModal.svelte';\n</script>\n\n<OneDriveSyncWalkthroughModal\n  onClose={() => {}}\n  summaryOverride={{\n    hasOtherDeviceData: true,\n    playlistsCount: 14,\n    stationsCount: 6,\n    pinsCount: 4,\n    suggestedFolders: [\n      {\n        sourceKey: \"local:desktop-music\",\n        path: \"D:\\\\Music\",\n        originDeviceName: \"Desktop PC\",\n        nickname: \"Main Library\",\n        icon: null,\n        color: null,\n      },\n    ],\n    serversNeedingPassword: [\n      {\n        id: 1,\n        kind: \"subsonic\",\n        name: \"Home Navidrome\",\n        url: \"https://music.example.com\",\n        username: \"eric\",\n      },\n    ],\n    waitingSongsCount: 248,\n    walkthroughDismissed: false,\n  }}\n  initialStep={1}\n/>",
+          "template": [
+            "<script>\n  import OneDriveSyncWalkthroughModal from './OneDriveSyncWalkthroughModal.svelte';\n</script>\n\n<OneDriveSyncWalkthroughModal",
+            {
+              "kind": "prop",
+              "arg": "onClose",
+              "text": "\n  onClose={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "summaryOverride",
+              "text": "\n  summaryOverride={{\n    hasOtherDeviceData: true,\n    playlistsCount: 14,\n    stationsCount: 6,\n    pinsCount: 4,\n    suggestedFolders: [\n      {\n        sourceKey: \"local:desktop-music\",\n        path: \"D:\\\\Music\",\n        originDeviceName: \"Desktop PC\",\n        nickname: \"Main Library\",\n        icon: null,\n        color: null,\n      },\n    ],\n    serversNeedingPassword: [\n      {\n        id: 1,\n        kind: \"subsonic\",\n        name: \"Home Navidrome\",\n        url: \"https://music.example.com\",\n        username: \"eric\",\n      },\n    ],\n    waitingSongsCount: 248,\n    walkthroughDismissed: false,\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "initialStep",
+              "text": "\n  initialStep={1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onClose",
+                "summaryOverride",
+                "initialStep"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "overlays-onedrivesyncwalkthroughmodal--step-3-matching-progress": {
+          "id": "overlays-onedrivesyncwalkthroughmodal--step-3-matching-progress",
+          "name": "Step 3 - Matching progress",
+          "snippet": "<script>\n  import OneDriveSyncWalkthroughModal from './OneDriveSyncWalkthroughModal.svelte';\n</script>\n\n<OneDriveSyncWalkthroughModal\n  onClose={() => {}}\n  summaryOverride={{\n    hasOtherDeviceData: true,\n    playlistsCount: 14,\n    stationsCount: 6,\n    pinsCount: 4,\n    suggestedFolders: [\n      {\n        sourceKey: \"local:desktop-music\",\n        path: \"D:\\\\Music\",\n        originDeviceName: \"Desktop PC\",\n        nickname: \"Main Library\",\n        icon: null,\n        color: null,\n      },\n    ],\n    serversNeedingPassword: [\n      {\n        id: 1,\n        kind: \"subsonic\",\n        name: \"Home Navidrome\",\n        url: \"https://music.example.com\",\n        username: \"eric\",\n      },\n    ],\n    waitingSongsCount: 248,\n    walkthroughDismissed: false,\n  }}\n  initialStep={2}\n/>",
+          "template": [
+            "<script>\n  import OneDriveSyncWalkthroughModal from './OneDriveSyncWalkthroughModal.svelte';\n</script>\n\n<OneDriveSyncWalkthroughModal",
+            {
+              "kind": "prop",
+              "arg": "onClose",
+              "text": "\n  onClose={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "summaryOverride",
+              "text": "\n  summaryOverride={{\n    hasOtherDeviceData: true,\n    playlistsCount: 14,\n    stationsCount: 6,\n    pinsCount: 4,\n    suggestedFolders: [\n      {\n        sourceKey: \"local:desktop-music\",\n        path: \"D:\\\\Music\",\n        originDeviceName: \"Desktop PC\",\n        nickname: \"Main Library\",\n        icon: null,\n        color: null,\n      },\n    ],\n    serversNeedingPassword: [\n      {\n        id: 1,\n        kind: \"subsonic\",\n        name: \"Home Navidrome\",\n        url: \"https://music.example.com\",\n        username: \"eric\",\n      },\n    ],\n    waitingSongsCount: 248,\n    walkthroughDismissed: false,\n  }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "initialStep",
+              "text": "\n  initialStep={2}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onClose",
+                "summaryOverride",
+                "initialStep"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

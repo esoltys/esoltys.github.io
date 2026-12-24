@@ -62,463 +62,420 @@
         "$ref": "../services/core/story-docs/foundations-motion.json#/components/foundations-motion"
       }
     },
-    "navigation-appshell": {
-      "id": "navigation-appshell",
-      "name": "AppShell",
-      "description": "Top-level application shell framing the sidebar, top navigation, main route content,\n  collapsible right panel, bottom player dock (or miniplayer/immersive modes), and global\n  overlays (tag editor, welcome/walkthrough, update modal, keyboard shortcuts, and toasts).",
-      "docgen": {
-        "$ref": "../services/core/docgen/navigation-appshell.json#/components/navigation-appshell"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/navigation-appshell.json#/components/navigation-appshell"
-      }
-    },
-    "navigation-helpview": {
-      "id": "navigation-helpview",
-      "name": "HelpView",
-      "docgen": {
-        "$ref": "../services/core/docgen/navigation-helpview.json#/components/navigation-helpview"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/navigation-helpview.json#/components/navigation-helpview"
-      }
-    },
-    "navigation-playerbar": {
-      "id": "navigation-playerbar",
-      "name": "PlayerBar",
-      "description": "The playback bar docked at the bottom of the window: the current song, transport controls, the waveform seek bar, volume and the player menu. Its layout follows the window size, from a compact row in a narrow window to a full bar with the live spectrum in a wide one, and it fills the window edge to edge when the window is too short for anything else.",
-      "docgen": {
-        "$ref": "../services/core/docgen/navigation-playerbar.json#/components/navigation-playerbar"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/navigation-playerbar.json#/components/navigation-playerbar"
-      }
-    },
-    "navigation-sidebar": {
-      "id": "navigation-sidebar",
-      "name": "Sidebar",
-      "description": "The main navigation: the library views, playlists, radio, devices and pinned items. The parent sets its `width`; below the minimum width it collapses to an icon rail.",
-      "docgen": {
-        "$ref": "../services/core/docgen/navigation-sidebar.json#/components/navigation-sidebar"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/navigation-sidebar.json#/components/navigation-sidebar"
-      }
-    },
-    "navigation-waveformseekbar": {
-      "id": "navigation-waveformseekbar",
-      "name": "WaveformSeekBar",
-      "description": "Canvas-backed seek bar synced to `playerStore`, rendering either a classic amplitude waveform,\n  a three-band frequency waveform, or a flat progress bar (falling back to a narrow bar below\n  450px). Supports pointer scrubbing, keyboard seeking (Arrow keys = 5s, Page Up/Down = 10s),\n  and an animated live-stream indicator when playing radio. Takes no props.",
-      "docgen": {
-        "$ref": "../services/core/docgen/navigation-waveformseekbar.json#/components/navigation-waveformseekbar"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/navigation-waveformseekbar.json#/components/navigation-waveformseekbar"
-      }
-    },
-    "primitives-actionpill": {
-      "id": "primitives-actionpill",
-      "name": "ActionPill",
-      "description": "Compact accent pill for announcements or highlighted items, with an optional leading icon,\n  badge label, clickable primary label + metadata, external-link indicator, and dismiss button.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-actionpill.json#/components/primitives-actionpill"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-actionpill.json#/components/primitives-actionpill"
-      }
-    },
-    "primitives-button": {
-      "id": "primitives-button",
+    "actions-button": {
+      "id": "actions-button",
       "name": "Button",
       "description": "The app's standard text button. `variant` sets its role (primary, secondary, ghost, accent-soft) and `size` its scale (lg, md, sm). It owns the disabled look, so call sites only pick a variant.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-button.json#/components/primitives-button"
+        "$ref": "../services/core/docgen/actions-button.json#/components/actions-button"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-button.json#/components/primitives-button"
+        "$ref": "../services/core/story-docs/actions-button.json#/components/actions-button"
       }
     },
-    "primitives-checkbox": {
-      "id": "primitives-checkbox",
-      "name": "Checkbox",
-      "description": "A labelled native checkbox with consistent accent colour, focus ring, disabled styling, and optional indeterminate state.\n  Callers pass `label` (plus optional `description`) or custom `children` for rich row layouts.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-checkbox.json#/components/primitives-checkbox"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-checkbox.json#/components/primitives-checkbox"
-      }
-    },
-    "primitives-chipinput": {
-      "id": "primitives-chipinput",
-      "name": "ChipInput",
-      "description": "A text field for multi-value tags such as genres. Each value shows as a removable chip, and typing offers matching `suggestions` that aren't already chips. Reads and writes the values as one `;`-separated string, the way tags store them.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-chipinput.json#/components/primitives-chipinput"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-chipinput.json#/components/primitives-chipinput"
-      }
-    },
-    "primitives-confirmdialog": {
-      "id": "primitives-confirmdialog",
-      "name": "ConfirmDialog",
-      "description": "Confirmation modal built on `Modal` with cancel and confirm actions, Enter-to-confirm handling,\n  and an optional warning icon for destructive or risky choices (`danger`).",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-confirmdialog.json#/components/primitives-confirmdialog"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-confirmdialog.json#/components/primitives-confirmdialog"
-      }
-    },
-    "primitives-contextmenu": {
-      "id": "primitives-contextmenu",
-      "name": "ContextMenu",
-      "description": "The right-click menu every list, card and row builds on. It opens at `x`, `y`, stays inside the window (scrolling when taller than it), and calls `onClose` on Escape or a click outside. Fill it with ContextMenuItem, ContextMenuDivider and ContextMenuSubmenu rows.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-contextmenu.json#/components/primitives-contextmenu"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-contextmenu.json#/components/primitives-contextmenu"
-      }
-    },
-    "primitives-cornerflag": {
-      "id": "primitives-cornerflag",
-      "name": "CornerFlag",
-      "description": "Diagonal top-end corner flag overlay with an icon snippet.\n  Mirrors automatically in RTL layouts.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-cornerflag.json#/components/primitives-cornerflag"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-cornerflag.json#/components/primitives-cornerflag"
-      }
-    },
-    "primitives-coverart-immersive-radio-logo": {
-      "id": "primitives-coverart-immersive-radio-logo",
-      "name": "CoverArt",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-coverart-immersive-radio-logo.json#/components/primitives-coverart-immersive-radio-logo"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-coverart-immersive-radio-logo.json#/components/primitives-coverart-immersive-radio-logo"
-      }
-    },
-    "primitives-emptystate": {
-      "id": "primitives-emptystate",
-      "name": "EmptyState",
-      "description": "The placeholder for a view with nothing to show: an icon, a title, an optional subtitle, and\n  optional extra content (`children`). `card` puts it on a card surface, and `pulse` (on by\n  default) animates the icon.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-emptystate.json#/components/primitives-emptystate"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-emptystate.json#/components/primitives-emptystate"
-      }
-    },
-    "primitives-errorwithdetails": {
-      "id": "primitives-errorwithdetails",
-      "name": "ErrorWithDetails",
-      "description": "An inline error message. An expected failure (a backend `UserError`) explains\n  itself; anything else reads as `failed`, with the raw text behind\n  \"Show details\". Draws no box or icon of its own, and inherits the text size.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-errorwithdetails.json#/components/primitives-errorwithdetails"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-errorwithdetails.json#/components/primitives-errorwithdetails"
-      }
-    },
-    "primitives-formfield": {
-      "id": "primitives-formfield",
-      "name": "FormField",
-      "description": "Labeled form field wrapper with an optional `HelpTip` tooltip icon and `col-span-2` grid support.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-formfield.json#/components/primitives-formfield"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-formfield.json#/components/primitives-formfield"
-      }
-    },
-    "primitives-generatedcover": {
-      "id": "primitives-generatedcover",
-      "name": "GeneratedCover",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-generatedcover.json#/components/primitives-generatedcover"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-generatedcover.json#/components/primitives-generatedcover"
-      }
-    },
-    "primitives-iconactionbutton": {
-      "id": "primitives-iconactionbutton",
+    "actions-iconactionbutton": {
+      "id": "actions-iconactionbutton",
       "name": "IconActionButton",
       "description": "An icon-only button for toolbars and row actions. `title` is required: it is the button's accessible name and its tooltip, since there is no visible text.\n  `variant` picks a bordered circle (\"outlined\") or a borderless \"ghost\"; `size` is 24 / 32 / 40px. `pressed` makes it a toggle (`aria-pressed`), and `haspopup` / `expanded` mark menu triggers (`aria-haspopup` / `aria-expanded`).",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-iconactionbutton.json#/components/primitives-iconactionbutton"
+        "$ref": "../services/core/docgen/actions-iconactionbutton.json#/components/actions-iconactionbutton"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-iconactionbutton.json#/components/primitives-iconactionbutton"
+        "$ref": "../services/core/story-docs/actions-iconactionbutton.json#/components/actions-iconactionbutton"
       }
     },
-    "primitives-inlinemessage": {
-      "id": "primitives-inlinemessage",
-      "name": "InlineMessage",
-      "description": "An inline warning or error line: a warning icon plus the message in the theme's\n  primary text colour. The icon and wording carry the meaning, never a palette\n  colour (docs/UI_CONVENTIONS.md \"State is never colour-only\", #1878). The icon\n  is centred on the first line of text however large the text size is.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-inlinemessage.json#/components/primitives-inlinemessage"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-inlinemessage.json#/components/primitives-inlinemessage"
-      }
-    },
-    "primitives-input": {
-      "id": "primitives-input",
-      "name": "Input",
-      "description": "The app's standard text field. `size` sets its scale and `surface` matches the background it sits on (main view or sidebar). It owns the focus border, disabled look, and optional `leading`/`trailing` icon or action slots.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-input.json#/components/primitives-input"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-input.json#/components/primitives-input"
-      }
-    },
-    "primitives-knob": {
-      "id": "primitives-knob",
-      "name": "Knob",
-      "description": "A rotary dial for a value in a range, as used for the loudness settings. Drag around the dial to set it; `step` snaps the value, and `format` with `suffix` sets how it reads below the dial. The dial turns clockwise to raise the value in every locale, as a physical dial does; only its Left/Right keys follow the reading direction.\n\n  Keyboard, as on a native slider: Arrow Up raises and Arrow Down lowers by one `step`; Arrow Right and Left do the same by reading direction (reversed in right-to-left layouts); Page Up/Down move a tenth of the range, at least one step; Home and End jump to `min` and `max`. Each key press reports `oninput` and `onchange`, and a disabled dial leaves the tab order.\n\n  Name: the visible `label` names the dial when `showValue` is on; otherwise `label` becomes its `aria-label`. `aria-valuetext` reads the formatted value with `suffix`.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-knob.json#/components/primitives-knob"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-knob.json#/components/primitives-knob"
-      }
-    },
-    "primitives-librarybadge": {
-      "id": "primitives-librarybadge",
-      "name": "LibraryBadge",
-      "description": "Music folder badge showing the directory's custom icon, colour, and nickname/path,\n  or a muted warning state when `directory.is_available` is `false`.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-librarybadge.json#/components/primitives-librarybadge"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-librarybadge.json#/components/primitives-librarybadge"
-      }
-    },
-    "primitives-linkbutton": {
-      "id": "primitives-linkbutton",
+    "actions-linkbutton": {
+      "id": "actions-linkbutton",
       "name": "LinkButton",
       "description": "A button styled as an inline or standalone text link. `tone` selects its visual role:\n  `plain` (default, inherits text colour and turns accent on hover), `accent` (always accent-text),\n  or `muted` (secondary text, always underlined). Optional `icon` renders alongside the label.\n  `inline` drops the vertical padding for a link set inside running text, so it doesn't stretch its line.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-linkbutton.json#/components/primitives-linkbutton"
+        "$ref": "../services/core/docgen/actions-linkbutton.json#/components/actions-linkbutton"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-linkbutton.json#/components/primitives-linkbutton"
+        "$ref": "../services/core/story-docs/actions-linkbutton.json#/components/actions-linkbutton"
       }
     },
-    "primitives-loadingspinner": {
-      "id": "primitives-loadingspinner",
-      "name": "LoadingSpinner",
-      "description": "Inline spinning progress indicator paired with a muted status label.",
+    "inputs-checkbox": {
+      "id": "inputs-checkbox",
+      "name": "Checkbox",
+      "description": "A labelled native checkbox with consistent accent colour, focus ring, disabled styling, and optional indeterminate state.\n  Callers pass `label` (plus optional `description`) or custom `children` for rich row layouts.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-loadingspinner.json#/components/primitives-loadingspinner"
+        "$ref": "../services/core/docgen/inputs-checkbox.json#/components/inputs-checkbox"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-loadingspinner.json#/components/primitives-loadingspinner"
+        "$ref": "../services/core/story-docs/inputs-checkbox.json#/components/inputs-checkbox"
       }
     },
-    "primitives-modal": {
-      "id": "primitives-modal",
-      "name": "Modal",
-      "description": "A dialog over a dimmed backdrop, portaled to the end of the page. Pass `title` (with optional `subtitle`, `icon` and `headerActions`) for the standard header with its close button; without a title the modal is body-only and `ariaLabelledby` can point at your own heading.\n  Width defaults to `size=\"md\"` (`max-w-lg`; override via `size` or `maxWidth`), and height is automatically capped above the floating player dock so tall bodies (`flex-1 min-h-0 overflow-y-auto`) scroll internally.\n  Escape and every `onKeydown` go to the top-most open Modal only, so a ConfirmDialog over an editor closes alone. A backdrop click (when `closeOnBackdropClick`) calls `onClose` too. Focus moves into the dialog on open and returns to the opener on close.",
+    "inputs-chipinput": {
+      "id": "inputs-chipinput",
+      "name": "ChipInput",
+      "description": "A text field for multi-value tags such as genres. Each value shows as a removable chip, and typing offers matching `suggestions` that aren't already chips. Reads and writes the values as one `;`-separated string, the way tags store them.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-modal.json#/components/primitives-modal"
+        "$ref": "../services/core/docgen/inputs-chipinput.json#/components/inputs-chipinput"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-modal.json#/components/primitives-modal"
+        "$ref": "../services/core/story-docs/inputs-chipinput.json#/components/inputs-chipinput"
       }
     },
-    "primitives-popover": {
-      "id": "primitives-popover",
-      "name": "Popover",
-      "description": "A small non-modal panel anchored to the control that opened it: a settings drawer, a status detail, a quick form. It opens beside `anchor`, stays inside the window (flipping sides when the preferred one is too tight, and scrolling when taller than the room), and calls `onClose` on Escape or a mousedown outside it. The page stays usable behind it, so it is `role=\"dialog\"` without `aria-modal` and traps no focus. Focus moves into it on open and returns to the anchor on close. Mount it only while open (`{#if open}`). Use `Modal` for a centred, blocking dialog and `ContextMenu` for a menu.",
+    "inputs-formfield": {
+      "id": "inputs-formfield",
+      "name": "FormField",
+      "description": "Labeled form field wrapper with an optional `HelpTip` tooltip icon and `col-span-2` grid support.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-popover.json#/components/primitives-popover"
+        "$ref": "../services/core/docgen/inputs-formfield.json#/components/inputs-formfield"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-popover.json#/components/primitives-popover"
+        "$ref": "../services/core/story-docs/inputs-formfield.json#/components/inputs-formfield"
       }
     },
-    "primitives-progressring": {
-      "id": "primitives-progressring",
-      "name": "ProgressRing",
-      "description": "Circular determinate SVG progress ring filled to `fraction` (clamped to 0–1).\n  Set `backdropClass` when overlaying an icon so the ring masks what is behind it.",
+    "inputs-input": {
+      "id": "inputs-input",
+      "name": "Input",
+      "description": "The app's standard text field. `size` sets its scale and `surface` matches the background it sits on (main view or sidebar). It owns the focus border, disabled look, and optional `leading`/`trailing` icon or action slots.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-progressring.json#/components/primitives-progressring"
+        "$ref": "../services/core/docgen/inputs-input.json#/components/inputs-input"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-progressring.json#/components/primitives-progressring"
+        "$ref": "../services/core/story-docs/inputs-input.json#/components/inputs-input"
       }
     },
-    "primitives-qualitybadge": {
-      "id": "primitives-qualitybadge",
-      "name": "QualityBadge",
-      "description": "Audio quality tier badge for the currently playing track (`Hi-Res`, `HQ`, `SQ`, `LQ`).\n\n  Unlike a generic status pill/chip, it accepts no label or colour props and renders nothing\n  when no song is loaded. Instead, it reads `playerStore.audioPipeline?.quality_tier` (falling\n  back to `playerStore.currentSong`'s format, sample rate, bit depth, and bitrate):\n  - **Hi-Res**: lossless (`flac`, `alac`, `wav`, `wave`, `aiff`, `aif`, `dsf`, `dff`) above 48 kHz or 16-bit (solid accent fill)\n  - **HQ**: standard lossless (tinted accent)\n  - **SQ**: lossy at 256 kbps or higher (neutral chip, semibold)\n  - **LQ**: lossy below 256 kbps (neutral chip, medium)\n\n  When `interactive` is `true` (default), clicking the badge opens `AudioPipelinePopover`\n  anchored to it to inspect the live signal path. When `false`, it renders a static `<span>`\n  with the tier's description as a `title` tooltip.",
+    "inputs-knob": {
+      "id": "inputs-knob",
+      "name": "Knob",
+      "description": "A rotary dial for a value in a range, as used for the loudness settings. Drag around the dial to set it; `step` snaps the value, and `format` with `suffix` sets how it reads below the dial. The dial turns clockwise to raise the value in every locale, as a physical dial does; only its Left/Right keys follow the reading direction.\n\n  Keyboard, as on a native slider: Arrow Up raises and Arrow Down lowers by one `step`; Arrow Right and Left do the same by reading direction (reversed in right-to-left layouts); Page Up/Down move a tenth of the range, at least one step; Home and End jump to `min` and `max`. Each key press reports `oninput` and `onchange`, and a disabled dial leaves the tab order.\n\n  Name: the visible `label` names the dial when `showValue` is on; otherwise `label` becomes its `aria-label`. `aria-valuetext` reads the formatted value with `suffix`.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-qualitybadge.json#/components/primitives-qualitybadge"
+        "$ref": "../services/core/docgen/inputs-knob.json#/components/inputs-knob"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-qualitybadge.json#/components/primitives-qualitybadge"
+        "$ref": "../services/core/story-docs/inputs-knob.json#/components/inputs-knob"
       }
     },
-    "primitives-radiogroup": {
-      "id": "primitives-radiogroup",
+    "inputs-radiogroup": {
+      "id": "inputs-radiogroup",
       "name": "RadioGroup",
       "description": "Single-choice radio group supporting native radio lists (`variant=\"list\"`), segmented pill groups\n  (`variant=\"segmented\"`), and custom card options via the `option` snippet.\n  Owns `role=\"radiogroup\"`, unique `name` generation, `aria-checked`, disabled state, and\n  RTL-aware roving-focus arrow-key navigation. When `value` matches no option, all options render\n  unchecked and roving focus starts on the first enabled option.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-radiogroup.json#/components/primitives-radiogroup"
+        "$ref": "../services/core/docgen/inputs-radiogroup.json#/components/inputs-radiogroup"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-radiogroup.json#/components/primitives-radiogroup"
+        "$ref": "../services/core/story-docs/inputs-radiogroup.json#/components/inputs-radiogroup"
       }
     },
-    "primitives-segmentedtoggle": {
-      "id": "primitives-segmentedtoggle",
+    "inputs-segmentedtoggle": {
+      "id": "inputs-segmentedtoggle",
       "name": "SegmentedToggle",
       "description": "Single-choice segmented control with two or more options and a sliding pill indicator.\n  Equal grid columns ensure unequal label widths (across translations) never drift the pill.\n  Semantics: a `role=\"group\"` of `aria-pressed` buttons. A tab strip that switches panels is\n  `Tabs`, not this. Options may carry an icon and/or label; when every option omits `label`,\n  the control renders compact square icon-only segments (`ariaLabel` provides the accessible\n  name and default `title` tooltip). The pill hides when `value` matches no option.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-segmentedtoggle.json#/components/primitives-segmentedtoggle"
+        "$ref": "../services/core/docgen/inputs-segmentedtoggle.json#/components/inputs-segmentedtoggle"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-segmentedtoggle.json#/components/primitives-segmentedtoggle"
+        "$ref": "../services/core/story-docs/inputs-segmentedtoggle.json#/components/inputs-segmentedtoggle"
       }
     },
-    "primitives-select": {
-      "id": "primitives-select",
+    "inputs-select": {
+      "id": "inputs-select",
       "name": "Select",
       "description": "The app's dropdown, a themed native `<select>`. It always applies the appearance reset and draws its own chevron (flipped for right-to-left), so the browser's widget never paints over the theme. Pass the `<option>`s as children.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-select.json#/components/primitives-select"
+        "$ref": "../services/core/docgen/inputs-select.json#/components/inputs-select"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-select.json#/components/primitives-select"
+        "$ref": "../services/core/story-docs/inputs-select.json#/components/inputs-select"
       }
     },
-    "primitives-settingsdetailmodal": {
-      "id": "primitives-settingsdetailmodal",
-      "name": "SettingsDetailModal",
-      "description": "The detail dialog behind a `SettingsOverviewCard`: a `Modal` whose header shows the service's\n  logo tile (32px) and status text as the subtitle, so card and modal never drift apart. There is\n  no footer; settings apply at once, and the header close button or Escape is the only way out.\n  Group the body with `SettingsDetailSection`. Use `size=\"xl\"` for source lists.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-settingsdetailmodal.json#/components/primitives-settingsdetailmodal"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-settingsdetailmodal.json#/components/primitives-settingsdetailmodal"
-      }
-    },
-    "primitives-songrating": {
-      "id": "primitives-songrating",
+    "inputs-songrating": {
+      "id": "inputs-songrating",
       "name": "SongRating",
       "description": "Adaptive rating control that renders `StarRating`, `HeartToggle`, or both according to\n  `prefs.ratingStyle` (or always stars when `isAlbum` is `true`, since albums have no love flag).",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-songrating.json#/components/primitives-songrating"
+        "$ref": "../services/core/docgen/inputs-songrating.json#/components/inputs-songrating"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-songrating.json#/components/primitives-songrating"
+        "$ref": "../services/core/story-docs/inputs-songrating.json#/components/inputs-songrating"
       }
     },
-    "primitives-starrating": {
-      "id": "primitives-starrating",
+    "inputs-starrating": {
+      "id": "inputs-starrating",
       "name": "StarRating",
       "description": "Half-star rating control (`0.5`–`5.0` in `0.5` steps, or `-1` unrated) with RTL-aware\n  hit regions, optional read-only display when `onRate` is omitted, and hover/focus reveal.\n  The clear (\"none\") button stays in the DOM for accessibility but only appears on hover or\n  focus-within when a rating is set (`rating > 0`).",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-starrating.json#/components/primitives-starrating"
+        "$ref": "../services/core/docgen/inputs-starrating.json#/components/inputs-starrating"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-starrating.json#/components/primitives-starrating"
+        "$ref": "../services/core/story-docs/inputs-starrating.json#/components/inputs-starrating"
       }
     },
-    "primitives-statuspill": {
-      "id": "primitives-statuspill",
-      "name": "StatusPill",
-      "description": "Compact status pill with an optional leading icon, optional label, customisable\n  border colour, and muted/dashed disconnected styling.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-statuspill.json#/components/primitives-statuspill"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-statuspill.json#/components/primitives-statuspill"
-      }
-    },
-    "primitives-tabs": {
-      "id": "primitives-tabs",
-      "name": "Tabs",
-      "description": "A pill-shaped tab row with a sliding accent indicator. The parent owns the selected `value` and passes the already-translated `options`.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-tabs.json#/components/primitives-tabs"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-tabs.json#/components/primitives-tabs"
-      }
-    },
-    "primitives-textarea": {
-      "id": "primitives-textarea",
+    "inputs-textarea": {
+      "id": "inputs-textarea",
       "name": "Textarea",
       "description": "The app's standard multi-line text field. Mirrors `Input`'s `size` and `surface` props, with optional `mono` typography and `resize` control.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-textarea.json#/components/primitives-textarea"
+        "$ref": "../services/core/docgen/inputs-textarea.json#/components/inputs-textarea"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-textarea.json#/components/primitives-textarea"
+        "$ref": "../services/core/story-docs/inputs-textarea.json#/components/inputs-textarea"
       }
     },
-    "primitives-tickedrangeslider": {
-      "id": "primitives-tickedrangeslider",
+    "inputs-tickedrangeslider": {
+      "id": "inputs-tickedrangeslider",
       "name": "TickedRangeSlider",
       "description": "Horizontal range slider with accent active fill and aligned numeric ticks.\n  Uses one-way `value` so off-grid backend values (e.g. an imported -3.78 dB preamp) are not\n  snapped on mount by the browser's `step` attribute. It follows the page's direction like a\n  native slider: in a right-to-left locale the minimum is at the right, and the fill\n  (`range-fill`) and the ticks (placed from the inline start) mirror with the thumb.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-tickedrangeslider.json#/components/primitives-tickedrangeslider"
+        "$ref": "../services/core/docgen/inputs-tickedrangeslider.json#/components/inputs-tickedrangeslider"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-tickedrangeslider.json#/components/primitives-tickedrangeslider"
+        "$ref": "../services/core/story-docs/inputs-tickedrangeslider.json#/components/inputs-tickedrangeslider"
       }
     },
-    "primitives-toast": {
-      "id": "primitives-toast",
-      "name": "Toast",
-      "description": "The stack of notifications at the top of the window, driven by `toastStore`. Each toast can be dismissed, and its menu lets the user change how much that kind of notification interrupts them or turn it off.",
-      "docgen": {
-        "$ref": "../services/core/docgen/primitives-toast.json#/components/primitives-toast"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/primitives-toast.json#/components/primitives-toast"
-      }
-    },
-    "primitives-toggle": {
-      "id": "primitives-toggle",
+    "inputs-toggle": {
+      "id": "inputs-toggle",
       "name": "Toggle",
       "description": "An on/off switch for a setting. `label` names it for screen readers; the parent owns `checked` and updates it from `onchange`.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-toggle.json#/components/primitives-toggle"
+        "$ref": "../services/core/docgen/inputs-toggle.json#/components/inputs-toggle"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-toggle.json#/components/primitives-toggle"
+        "$ref": "../services/core/story-docs/inputs-toggle.json#/components/inputs-toggle"
       }
     },
-    "primitives-togglechip": {
-      "id": "primitives-togglechip",
+    "inputs-togglechip": {
+      "id": "inputs-togglechip",
       "name": "ToggleChip",
       "description": "Free-standing pill toggle chip with `aria-pressed`.\n  Exports `toggleChipClasses` so `ToggleChipGroup` (composed on `RadioGroup`) shares identical chip styling.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-togglechip.json#/components/primitives-togglechip"
+        "$ref": "../services/core/docgen/inputs-togglechip.json#/components/inputs-togglechip"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-togglechip.json#/components/primitives-togglechip"
+        "$ref": "../services/core/story-docs/inputs-togglechip.json#/components/inputs-togglechip"
       }
     },
-    "primitives-viewmodetoggle": {
-      "id": "primitives-viewmodetoggle",
+    "inputs-viewmodetoggle": {
+      "id": "inputs-viewmodetoggle",
       "name": "ViewModeToggle",
       "description": "Cards / compact cards / rows view-mode toggle shared by every collection view that offers all\n  three layouts. Thin domain wrapper around `SegmentedToggle` for `CollectionViewMode` and\n  localized labels.",
       "docgen": {
-        "$ref": "../services/core/docgen/primitives-viewmodetoggle.json#/components/primitives-viewmodetoggle"
+        "$ref": "../services/core/docgen/inputs-viewmodetoggle.json#/components/inputs-viewmodetoggle"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/primitives-viewmodetoggle.json#/components/primitives-viewmodetoggle"
+        "$ref": "../services/core/story-docs/inputs-viewmodetoggle.json#/components/inputs-viewmodetoggle"
+      }
+    },
+    "labels-actionpill": {
+      "id": "labels-actionpill",
+      "name": "ActionPill",
+      "description": "Compact accent pill for announcements or highlighted items, with an optional leading icon,\n  badge label, clickable primary label + metadata, external-link indicator, and dismiss button.",
+      "docgen": {
+        "$ref": "../services/core/docgen/labels-actionpill.json#/components/labels-actionpill"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/labels-actionpill.json#/components/labels-actionpill"
+      }
+    },
+    "labels-cornerflag": {
+      "id": "labels-cornerflag",
+      "name": "CornerFlag",
+      "description": "Diagonal top-end corner flag overlay with an icon snippet.\n  Mirrors automatically in RTL layouts.",
+      "docgen": {
+        "$ref": "../services/core/docgen/labels-cornerflag.json#/components/labels-cornerflag"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/labels-cornerflag.json#/components/labels-cornerflag"
+      }
+    },
+    "labels-librarybadge": {
+      "id": "labels-librarybadge",
+      "name": "LibraryBadge",
+      "description": "Music folder badge showing the directory's custom icon, colour, and nickname/path,\n  or a muted warning state when `directory.is_available` is `false`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/labels-librarybadge.json#/components/labels-librarybadge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/labels-librarybadge.json#/components/labels-librarybadge"
+      }
+    },
+    "labels-qualitybadge": {
+      "id": "labels-qualitybadge",
+      "name": "QualityBadge",
+      "description": "Audio quality tier badge for the currently playing track (`Hi-Res`, `HQ`, `SQ`, `LQ`).\n\n  Unlike a generic status pill/chip, it accepts no label or colour props and renders nothing\n  when no song is loaded. Instead, it reads `playerStore.audioPipeline?.quality_tier` (falling\n  back to `playerStore.currentSong`'s format, sample rate, bit depth, and bitrate):\n  - **Hi-Res**: lossless (`flac`, `alac`, `wav`, `wave`, `aiff`, `aif`, `dsf`, `dff`) above 48 kHz or 16-bit (solid accent fill)\n  - **HQ**: standard lossless (tinted accent)\n  - **SQ**: lossy at 256 kbps or higher (neutral chip, semibold)\n  - **LQ**: lossy below 256 kbps (neutral chip, medium)\n\n  When `interactive` is `true` (default), clicking the badge opens `AudioPipelinePopover`\n  anchored to it to inspect the live signal path. When `false`, it renders a static `<span>`\n  with the tier's description as a `title` tooltip.",
+      "docgen": {
+        "$ref": "../services/core/docgen/labels-qualitybadge.json#/components/labels-qualitybadge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/labels-qualitybadge.json#/components/labels-qualitybadge"
+      }
+    },
+    "labels-statuspill": {
+      "id": "labels-statuspill",
+      "name": "StatusPill",
+      "description": "Compact status pill with an optional leading icon, optional label, customisable\n  border colour, and muted/dashed disconnected styling.",
+      "docgen": {
+        "$ref": "../services/core/docgen/labels-statuspill.json#/components/labels-statuspill"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/labels-statuspill.json#/components/labels-statuspill"
+      }
+    },
+    "feedback-emptystate": {
+      "id": "feedback-emptystate",
+      "name": "EmptyState",
+      "description": "The placeholder for a view with nothing to show: an icon, a title, an optional subtitle, and\n  optional extra content (`children`). `card` puts it on a card surface, and `pulse` (on by\n  default) animates the icon.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-emptystate.json#/components/feedback-emptystate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-emptystate.json#/components/feedback-emptystate"
+      }
+    },
+    "feedback-errorwithdetails": {
+      "id": "feedback-errorwithdetails",
+      "name": "ErrorWithDetails",
+      "description": "An inline error message. An expected failure (a backend `UserError`) explains\n  itself; anything else reads as `failed`, with the raw text behind\n  \"Show details\". Draws no box or icon of its own, and inherits the text size.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-errorwithdetails.json#/components/feedback-errorwithdetails"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-errorwithdetails.json#/components/feedback-errorwithdetails"
+      }
+    },
+    "feedback-inlinemessage": {
+      "id": "feedback-inlinemessage",
+      "name": "InlineMessage",
+      "description": "An inline warning or error line: a warning icon plus the message in the theme's\n  primary text colour. The icon and wording carry the meaning, never a palette\n  colour (docs/UI_CONVENTIONS.md \"State is never colour-only\", #1878). The icon\n  is centred on the first line of text however large the text size is.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-inlinemessage.json#/components/feedback-inlinemessage"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-inlinemessage.json#/components/feedback-inlinemessage"
+      }
+    },
+    "feedback-loadingspinner": {
+      "id": "feedback-loadingspinner",
+      "name": "LoadingSpinner",
+      "description": "Inline spinning progress indicator paired with a muted status label.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-loadingspinner.json#/components/feedback-loadingspinner"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-loadingspinner.json#/components/feedback-loadingspinner"
+      }
+    },
+    "feedback-progressring": {
+      "id": "feedback-progressring",
+      "name": "ProgressRing",
+      "description": "Circular determinate SVG progress ring filled to `fraction` (clamped to 0–1).\n  Set `backdropClass` when overlaying an icon so the ring masks what is behind it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-progressring.json#/components/feedback-progressring"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-progressring.json#/components/feedback-progressring"
+      }
+    },
+    "feedback-toast": {
+      "id": "feedback-toast",
+      "name": "Toast",
+      "description": "The stack of notifications at the top of the window, driven by `toastStore`. Each toast can be dismissed, and its menu lets the user change how much that kind of notification interrupts them or turn it off.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-toast.json#/components/feedback-toast"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-toast.json#/components/feedback-toast"
+      }
+    },
+    "overlays-confirmdialog": {
+      "id": "overlays-confirmdialog",
+      "name": "ConfirmDialog",
+      "description": "Confirmation modal built on `Modal` with cancel and confirm actions, Enter-to-confirm handling,\n  and an optional warning icon for destructive or risky choices (`danger`).",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-confirmdialog.json#/components/overlays-confirmdialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-confirmdialog.json#/components/overlays-confirmdialog"
+      }
+    },
+    "overlays-contextmenu": {
+      "id": "overlays-contextmenu",
+      "name": "ContextMenu",
+      "description": "The right-click menu every list, card and row builds on. It opens at `x`, `y`, stays inside the window (scrolling when taller than it), and calls `onClose` on Escape or a click outside. Fill it with ContextMenuItem, ContextMenuDivider and ContextMenuSubmenu rows.",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-contextmenu.json#/components/overlays-contextmenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-contextmenu.json#/components/overlays-contextmenu"
+      }
+    },
+    "overlays-filefailuresmodal": {
+      "id": "overlays-filefailuresmodal",
+      "name": "FileFailuresModal",
+      "description": "Lists the files an operation couldn't handle, each with why. Open while\n  `failureListStore.shown` is set.",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-filefailuresmodal.json#/components/overlays-filefailuresmodal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-filefailuresmodal.json#/components/overlays-filefailuresmodal"
+      }
+    },
+    "overlays-modal": {
+      "id": "overlays-modal",
+      "name": "Modal",
+      "description": "A dialog over a dimmed backdrop, portaled to the end of the page. Pass `title` (with optional `subtitle`, `icon` and `headerActions`) for the standard header with its close button; without a title the modal is body-only and `ariaLabelledby` can point at your own heading.\n  Width defaults to `size=\"md\"` (`max-w-lg`; override via `size` or `maxWidth`), and height is automatically capped above the floating player dock so tall bodies (`flex-1 min-h-0 overflow-y-auto`) scroll internally.\n  Escape and every `onKeydown` go to the top-most open Modal only, so a ConfirmDialog over an editor closes alone. A backdrop click (when `closeOnBackdropClick`) calls `onClose` too. Focus moves into the dialog on open and returns to the opener on close.",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-modal.json#/components/overlays-modal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-modal.json#/components/overlays-modal"
+      }
+    },
+    "overlays-onedrivesyncwalkthroughmodal": {
+      "id": "overlays-onedrivesyncwalkthroughmodal",
+      "name": "OneDriveSyncWalkthroughModal",
+      "description": "Three-step setup walkthrough shown after enabling OneDrive library sync on a PC\n  when the app folder already holds another PC's data (#2971):\n  1. What was found and applied straight away (playlists, stations, pins, settings).\n  2. Local folder suggestions and remote servers needing passwords.\n  3. Explanation of background matching, live hashing progress, and waiting song count.",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-onedrivesyncwalkthroughmodal.json#/components/overlays-onedrivesyncwalkthroughmodal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-onedrivesyncwalkthroughmodal.json#/components/overlays-onedrivesyncwalkthroughmodal"
+      }
+    },
+    "overlays-popover": {
+      "id": "overlays-popover",
+      "name": "Popover",
+      "description": "A small non-modal panel anchored to the control that opened it: a settings drawer, a status detail, a quick form. It opens beside `anchor`, stays inside the window (flipping sides when the preferred one is too tight, and scrolling when taller than the room), and calls `onClose` on Escape or a mousedown outside it. The page stays usable behind it, so it is `role=\"dialog\"` without `aria-modal` and traps no focus. Focus moves into it on open and returns to the anchor on close. Mount it only while open (`{#if open}`). Use `Modal` for a centred, blocking dialog and `ContextMenu` for a menu.",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-popover.json#/components/overlays-popover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-popover.json#/components/overlays-popover"
+      }
+    },
+    "overlays-settingsdetailmodal": {
+      "id": "overlays-settingsdetailmodal",
+      "name": "SettingsDetailModal",
+      "description": "The detail dialog behind a `SettingsOverviewCard`: a `Modal` whose header shows the service's\n  logo tile (32px) and status text as the subtitle, so card and modal never drift apart. There is\n  no footer; settings apply at once, and the header close button or Escape is the only way out.\n  Group the body with `SettingsDetailSection`. Use `size=\"xl\"` for source lists.",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-settingsdetailmodal.json#/components/overlays-settingsdetailmodal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-settingsdetailmodal.json#/components/overlays-settingsdetailmodal"
+      }
+    },
+    "artwork-coverart": {
+      "id": "artwork-coverart",
+      "name": "CoverArt",
+      "docgen": {
+        "$ref": "../services/core/docgen/artwork-coverart.json#/components/artwork-coverart"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/artwork-coverart.json#/components/artwork-coverart"
+      }
+    },
+    "artwork-generatedcover": {
+      "id": "artwork-generatedcover",
+      "name": "GeneratedCover",
+      "docgen": {
+        "$ref": "../services/core/docgen/artwork-generatedcover.json#/components/artwork-generatedcover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/artwork-generatedcover.json#/components/artwork-generatedcover"
       }
     },
     "cards-addonthemecard": {
@@ -708,26 +665,37 @@
         "$ref": "../services/core/story-docs/cards-settingsoverviewcard.json#/components/cards-settingsoverviewcard"
       }
     },
-    "feedback-filefailuresmodal": {
-      "id": "feedback-filefailuresmodal",
-      "name": "FileFailuresModal",
-      "description": "Lists the files an operation couldn't handle, each with why. Open while\n  `failureListStore.shown` is set.",
+    "navigation-appshell": {
+      "id": "navigation-appshell",
+      "name": "AppShell",
+      "description": "Top-level application shell framing the sidebar, top navigation, main route content,\n  collapsible right panel, bottom player dock (or miniplayer/immersive modes), and global\n  overlays (tag editor, welcome/walkthrough, update modal, keyboard shortcuts, and toasts).",
       "docgen": {
-        "$ref": "../services/core/docgen/feedback-filefailuresmodal.json#/components/feedback-filefailuresmodal"
+        "$ref": "../services/core/docgen/navigation-appshell.json#/components/navigation-appshell"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/feedback-filefailuresmodal.json#/components/feedback-filefailuresmodal"
+        "$ref": "../services/core/story-docs/navigation-appshell.json#/components/navigation-appshell"
       }
     },
-    "modals-onedrivesyncwalkthroughmodal": {
-      "id": "modals-onedrivesyncwalkthroughmodal",
-      "name": "OneDriveSyncWalkthroughModal",
-      "description": "Three-step setup walkthrough shown after enabling OneDrive library sync on a PC\n  when the app folder already holds another PC's data (#2971):\n  1. What was found and applied straight away (playlists, stations, pins, settings).\n  2. Local folder suggestions and remote servers needing passwords.\n  3. Explanation of background matching, live hashing progress, and waiting song count.",
+    "navigation-sidebar": {
+      "id": "navigation-sidebar",
+      "name": "Sidebar",
+      "description": "The main navigation: the library views, playlists, radio, devices and pinned items. The parent sets its `width`; below the minimum width it collapses to an icon rail.",
       "docgen": {
-        "$ref": "../services/core/docgen/modals-onedrivesyncwalkthroughmodal.json#/components/modals-onedrivesyncwalkthroughmodal"
+        "$ref": "../services/core/docgen/navigation-sidebar.json#/components/navigation-sidebar"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/modals-onedrivesyncwalkthroughmodal.json#/components/modals-onedrivesyncwalkthroughmodal"
+        "$ref": "../services/core/story-docs/navigation-sidebar.json#/components/navigation-sidebar"
+      }
+    },
+    "navigation-tabs": {
+      "id": "navigation-tabs",
+      "name": "Tabs",
+      "description": "A pill-shaped tab row with a sliding accent indicator. The parent owns the selected `value` and passes the already-translated `options`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-tabs.json#/components/navigation-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-tabs.json#/components/navigation-tabs"
       }
     },
     "playback-audiopipelinestages": {
@@ -740,14 +708,36 @@
         "$ref": "../services/core/story-docs/playback-audiopipelinestages.json#/components/playback-audiopipelinestages"
       }
     },
-    "player-songprogressstrip": {
-      "id": "player-songprogressstrip",
-      "name": "SongProgressStrip",
+    "playback-playerbar": {
+      "id": "playback-playerbar",
+      "name": "PlayerBar",
+      "description": "The playback bar docked at the bottom of the window: the current song, transport controls, the waveform seek bar, volume and the player menu. Its layout follows the window size, from a compact row in a narrow window to a full bar with the live spectrum in a wide one, and it fills the window edge to edge when the window is too short for anything else.",
       "docgen": {
-        "$ref": "../services/core/docgen/player-songprogressstrip.json#/components/player-songprogressstrip"
+        "$ref": "../services/core/docgen/playback-playerbar.json#/components/playback-playerbar"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/player-songprogressstrip.json#/components/player-songprogressstrip"
+        "$ref": "../services/core/story-docs/playback-playerbar.json#/components/playback-playerbar"
+      }
+    },
+    "playback-songprogressstrip": {
+      "id": "playback-songprogressstrip",
+      "name": "SongProgressStrip",
+      "docgen": {
+        "$ref": "../services/core/docgen/playback-songprogressstrip.json#/components/playback-songprogressstrip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/playback-songprogressstrip.json#/components/playback-songprogressstrip"
+      }
+    },
+    "playback-waveformseekbar": {
+      "id": "playback-waveformseekbar",
+      "name": "WaveformSeekBar",
+      "description": "Canvas-backed seek bar synced to `playerStore`, rendering either a classic amplitude waveform,\n  a three-band frequency waveform, or a flat progress bar (falling back to a narrow bar below\n  450px). Supports pointer scrubbing, keyboard seeking (Arrow keys = 5s, Page Up/Down = 10s),\n  and an animated live-stream indicator when playing radio. Takes no props.",
+      "docgen": {
+        "$ref": "../services/core/docgen/playback-waveformseekbar.json#/components/playback-waveformseekbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/playback-waveformseekbar.json#/components/playback-waveformseekbar"
       }
     },
     "settings-equalizer": {
@@ -780,6 +770,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/settings-settingstogglerow.json#/components/settings-settingstogglerow"
+      }
+    },
+    "views-helpview": {
+      "id": "views-helpview",
+      "name": "HelpView",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-helpview.json#/components/views-helpview"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-helpview.json#/components/views-helpview"
       }
     },
     "views-homeview": {

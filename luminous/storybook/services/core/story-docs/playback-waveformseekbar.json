@@ -1,0 +1,29 @@
+{
+  "components": {
+    "playback-waveformseekbar": {
+      "id": "playback-waveformseekbar",
+      "name": "WaveformSeekBar",
+      "path": "./src/lib/components/WaveformSeekBar.stories.svelte",
+      "stories": {
+        "playback-waveformseekbar--seekable": {
+          "id": "playback-waveformseekbar--seekable",
+          "name": "Seekable",
+          "snippet": "<script>\n  import WaveformSeekBar from './WaveformSeekBar.svelte';\n</script>\n\n<div class=\"flex w-96\">\n  <WaveformSeekBar />\n</div>",
+          "template": [
+            "<script>\n  import WaveformSeekBar from './WaveformSeekBar.svelte';\n</script>\n\n<div class=\"flex w-96\">\n  <WaveformSeekBar />\n</div>"
+          ]
+        },
+        "playback-waveformseekbar--live-stream-not-seekable": {
+          "id": "playback-waveformseekbar--live-stream-not-seekable",
+          "name": "Live stream (not seekable)",
+          "description": "A live radio stream the backend can't seek: shows the live-stream bar,\n     announces \"Live, 0:58 elapsed\" with no total, and stays out of the tab order.",
+          "snippet": "<script>\n  import WaveformSeekBar from './WaveformSeekBar.svelte';\n</script>\n\n<div class=\"flex w-96\">\n  <WaveformSeekBar />\n</div>",
+          "template": [
+            "<script>\n  import WaveformSeekBar from './WaveformSeekBar.svelte';\n</script>\n\n<div class=\"flex w-96\">\n  <WaveformSeekBar />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

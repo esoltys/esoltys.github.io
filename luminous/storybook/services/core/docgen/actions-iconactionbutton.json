@@ -1,0 +1,254 @@
+{
+  "components": {
+    "actions-iconactionbutton": {
+      "id": "actions-iconactionbutton",
+      "name": "IconActionButton",
+      "path": "./src/lib/components/IconActionButton.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "An icon-only button for toolbars and row actions. `title` is required: it is the button's accessible name and its tooltip, since there is no visible text.\n  `variant` picks a bordered circle (\"outlined\") or a borderless \"ghost\"; `size` is 24 / 32 / 40px. `pressed` makes it a toggle (`aria-pressed`), and `haspopup` / `expanded` mark menu triggers (`aria-haspopup` / `aria-expanded`).",
+      "argTypes": {
+        "onclick": {
+          "name": "onclick",
+          "type": {
+            "name": "function",
+            "raw": "(e: MouseEvent) => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "type": {
+          "name": "type",
+          "type": {
+            "name": "enum",
+            "value": [
+              "button",
+              "submit"
+            ],
+            "required": false
+          },
+          "options": [
+            "button",
+            "submit"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"button\" | \"submit\""
+            },
+            "defaultValue": {
+              "summary": "\"button\""
+            },
+            "category": "properties"
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "title": {
+          "name": "title",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "type": {
+            "name": "enum",
+            "value": [
+              "ghost",
+              "outlined"
+            ],
+            "required": false
+          },
+          "options": [
+            "ghost",
+            "outlined"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"ghost\" | \"outlined\""
+            },
+            "defaultValue": {
+              "summary": "\"outlined\""
+            },
+            "category": "properties"
+          }
+        },
+        "size": {
+          "name": "size",
+          "type": {
+            "name": "enum",
+            "value": [
+              "lg",
+              "md",
+              "sm"
+            ],
+            "required": false
+          },
+          "options": [
+            "lg",
+            "md",
+            "sm"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"lg\" | \"md\" | \"sm\""
+            },
+            "defaultValue": {
+              "summary": "\"lg\""
+            },
+            "category": "properties"
+          }
+        },
+        "pressed": {
+          "name": "pressed",
+          "description": "Present for toggles: rendered as `aria-pressed`. Leave undefined for plain actions.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "haspopup": {
+          "name": "haspopup",
+          "description": "Present for menu/popup triggers: rendered as `aria-haspopup`.",
+          "type": {
+            "name": "other",
+            "value": "boolean | \"dialog\" | \"true\" | \"false\" | \"grid\" | \"listbox\" | \"menu\" | \"tree\"",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"dialog\" | \"true\" | \"false\" | \"grid\" | \"listbox\" | \"menu\" | \"tree\""
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "expanded": {
+          "name": "expanded",
+          "description": "Present for menu/popup triggers: rendered as `aria-expanded`.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "buttonEl": {
+          "name": "buttonEl",
+          "type": {
+            "name": "other",
+            "value": "HTMLButtonElement",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLButtonElement"
+            },
+            "defaultValue": {},
+            "category": "properties",
+            "jsDocTags": {
+              "bindable": [
+                ""
+              ]
+            }
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface IconActionButtonProps extends\n  DOMAttributes, HTMLAttributes, AriaAttributes, HTMLButtonAttributes // node_modules/svelte/elements.d.ts (436 props)\n{\n  onclick: (e: MouseEvent) => void;\n  type?: \"button\" | \"submit\" = \"button\";\n  disabled?: boolean = false;\n  title: string;\n  variant?: \"ghost\" | \"outlined\" = \"outlined\";\n  size?: \"lg\" | \"md\" | \"sm\" = \"lg\";\n  /** Present for toggles: rendered as `aria-pressed`. Leave undefined for plain actions. */\n  pressed?: boolean;\n  /** Present for menu/popup triggers: rendered as `aria-haspopup`. */\n  haspopup?: \"dialog\" | Booleanish | \"grid\" | \"listbox\" | \"menu\" | \"tree\" | null;\n  /** Present for menu/popup triggers: rendered as `aria-expanded`. */\n  expanded?: boolean;\n  icon: Snippet<[]>;\n  class?: string = \"\";\n  buttonEl?: HTMLButtonElement | null; // bind:buttonEl={...}\n}\n```"
+    }
+  }
+}

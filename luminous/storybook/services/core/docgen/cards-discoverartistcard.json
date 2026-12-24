@@ -32,20 +32,20 @@
           "type": {
             "name": "enum",
             "value": [
-              "compact",
               "rows",
-              "cards"
+              "cards",
+              "compact"
             ],
             "required": false
           },
           "options": [
-            "compact",
             "rows",
-            "cards"
+            "cards",
+            "compact"
           ],
           "table": {
             "type": {
-              "summary": "\"compact\" | \"rows\" | \"cards\""
+              "summary": "\"rows\" | \"cards\" | \"compact\""
             },
             "defaultValue": {
               "summary": "\"cards\""

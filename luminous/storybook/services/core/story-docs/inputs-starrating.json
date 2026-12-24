@@ -1,0 +1,79 @@
+{
+  "components": {
+    "inputs-starrating": {
+      "id": "inputs-starrating",
+      "name": "StarRating",
+      "path": "./src/lib/components/StarRating.stories.svelte",
+      "stories": {
+        "inputs-starrating--rated": {
+          "id": "inputs-starrating--rated",
+          "name": "Rated",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import StarRating from './StarRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <StarRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import StarRating from './StarRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <StarRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-starrating--unrated": {
+          "id": "inputs-starrating--unrated",
+          "name": "Unrated",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import StarRating from './StarRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <StarRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import StarRating from './StarRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <StarRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-starrating--medium": {
+          "id": "inputs-starrating--medium",
+          "name": "Medium",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import StarRating from './StarRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <StarRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import StarRating from './StarRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <StarRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-starrating--read-only": {
+          "id": "inputs-starrating--read-only",
+          "name": "Read-only",
+          "description": "Without onRate the stars only display the rating.",
+          "snippet": "<script>\n  import StarRating from './StarRating.svelte';\n</script>\n\n<StarRating rating={4} size=\"sm\" revealOnInteract={false} />",
+          "template": [
+            "<script>\n  import StarRating from './StarRating.svelte';\n</script>\n\n<StarRating",
+            {
+              "kind": "prop",
+              "arg": "rating",
+              "text": " rating={4}",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "revealOnInteract",
+              "text": " revealOnInteract={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "rating",
+                "size",
+                "revealOnInteract"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

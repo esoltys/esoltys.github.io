@@ -1,0 +1,232 @@
+{
+  "components": {
+    "inputs-input": {
+      "id": "inputs-input",
+      "name": "Input",
+      "path": "./src/lib/components/Input.stories.svelte",
+      "stories": {
+        "inputs-input--empty": {
+          "id": "inputs-input--empty",
+          "name": "Empty",
+          "snippet": "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input placeholder=\"Album title\" value=\"\" size=\"md\" disabled={false} />",
+          "template": [
+            "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input",
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": " placeholder=\"Album title\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": " value=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "placeholder",
+                "value",
+                "size",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "inputs-input--with-value": {
+          "id": "inputs-input--with-value",
+          "name": "With value",
+          "snippet": "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input\n  placeholder=\"Album title\"\n  value=\"In Rainbows\"\n  size=\"md\"\n  disabled={false}\n/>",
+          "template": [
+            "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input",
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"Album title\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "\n  value=\"In Rainbows\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "placeholder",
+                "value",
+                "size",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "inputs-input--small": {
+          "id": "inputs-input--small",
+          "name": "Small",
+          "snippet": "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input placeholder=\"Album title\" value=\"2007\" size=\"sm\" disabled={false} />",
+          "template": [
+            "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input",
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": " placeholder=\"Album title\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": " value=\"2007\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "placeholder",
+                "value",
+                "size",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "inputs-input--with-icons": {
+          "id": "inputs-input--with-icons",
+          "name": "With icons",
+          "snippet": "<script>\n  import Input from './Input.svelte';\n  import { MagnifyingGlassIcon as Search } from 'phosphor-svelte';\n  import X from './XIcon.svelte';\n</script>\n\n<Input\n  size=\"md\"\n  disabled={false}\n  value=\"Radio Paradise\"\n  placeholder=\"Search stations\"\n>\n  {#snippet leading()}\n    <Search class=\"w-4 h-4\" />\n  {/snippet}\n  {#snippet trailing()}\n    <button\n      type=\"button\"\n      aria-label=\"Clear search\"\n      class=\"w-6 h-6 inline-flex items-center justify-center rounded-full text-brand-text-secondary hover:text-brand-text-primary transition-colors\"\n    >\n      <X class=\"w-3.5 h-3.5\" />\n    </button>\n  {/snippet}\n</Input>",
+          "template": [
+            "<script>\n  import Input from './Input.svelte';\n  import { MagnifyingGlassIcon as Search } from 'phosphor-svelte';\n  import X from './XIcon.svelte';\n</script>\n\n<Input",
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "size",
+                "disabled",
+                "value",
+                "placeholder",
+                "leading",
+                "trailing"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  value=\"Radio Paradise\"\n  placeholder=\"Search stations\"\n>\n  {#snippet leading()}\n    <Search class=\"w-4 h-4\" />\n  {/snippet}\n  {#snippet trailing()}\n    <button\n      type=\"button\"\n      aria-label=\"Clear search\"\n      class=\"w-6 h-6 inline-flex items-center justify-center rounded-full text-brand-text-secondary hover:text-brand-text-primary transition-colors\"\n    >\n      <X class=\"w-3.5 h-3.5\" />\n    </button>\n  {/snippet}\n</Input>"
+          ]
+        },
+        "inputs-input--disabled": {
+          "id": "inputs-input--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input placeholder=\"Album title\" value=\"Read-only\" size=\"md\" disabled />",
+          "template": [
+            "<script>\n  import Input from './Input.svelte';\n</script>\n\n<Input",
+            {
+              "kind": "prop",
+              "arg": "placeholder",
+              "text": " placeholder=\"Album title\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": " value=\"Read-only\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "placeholder",
+                "value",
+                "size",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

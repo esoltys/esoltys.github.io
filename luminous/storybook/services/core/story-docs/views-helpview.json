@@ -1,0 +1,46 @@
+{
+  "components": {
+    "views-helpview": {
+      "id": "views-helpview",
+      "name": "HelpView",
+      "path": "./src/lib/components/HelpView.stories.svelte",
+      "stories": {
+        "views-helpview--default": {
+          "id": "views-helpview--default",
+          "name": "Default",
+          "snippet": "<script>\n  import HelpView from './HelpView.svelte';\n</script>\n\n<HelpView />",
+          "template": [
+            "<script>\n  import HelpView from './HelpView.svelte';\n</script>\n\n<HelpView",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "views-helpview--offline": {
+          "id": "views-helpview--offline",
+          "name": "Offline",
+          "snippet": "<script>\n  import HelpView from './HelpView.svelte';\n</script>\n\n<HelpView />",
+          "template": [
+            "<script>\n  import HelpView from './HelpView.svelte';\n</script>\n\n<HelpView",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

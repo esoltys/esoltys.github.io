@@ -1,0 +1,48 @@
+{
+  "components": {
+    "navigation-tabs": {
+      "id": "navigation-tabs",
+      "name": "Tabs",
+      "path": "./src/lib/components/Tabs.stories.svelte",
+      "stories": {
+        "navigation-tabs--first-selected": {
+          "id": "navigation-tabs--first-selected",
+          "name": "First selected",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "navigation-tabs--middle-selected": {
+          "id": "navigation-tabs--middle-selected",
+          "name": "Middle selected",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "navigation-tabs--two-tabs": {
+          "id": "navigation-tabs--two-tabs",
+          "name": "Two tabs",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`. Incomplete snippet: `options` could not be resolved statically.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "navigation-tabs--disabled": {
+          "id": "navigation-tabs--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import Tabs from './Tabs.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <Tabs\n      {...props}\n      onchange={(value) => {\n        set({ value });\n        props.onchange(value);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

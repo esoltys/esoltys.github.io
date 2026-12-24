@@ -1,0 +1,76 @@
+{
+  "components": {
+    "inputs-songrating": {
+      "id": "inputs-songrating",
+      "name": "SongRating",
+      "path": "./src/lib/components/SongRating.stories.svelte",
+      "stories": {
+        "inputs-songrating--heart-style": {
+          "id": "inputs-songrating--heart-style",
+          "name": "Heart style",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SongRating from './SongRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SongRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n      onSetLoved={(loved) => {\n        set({ loved });\n        props.onSetLoved?.(loved);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SongRating from './SongRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SongRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n      onSetLoved={(loved) => {\n        set({ loved });\n        props.onSetLoved?.(loved);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-songrating--heart-neutral": {
+          "id": "inputs-songrating--heart-neutral",
+          "name": "Heart neutral",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SongRating from './SongRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SongRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n      onSetLoved={(loved) => {\n        set({ loved });\n        props.onSetLoved?.(loved);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SongRating from './SongRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SongRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n      onSetLoved={(loved) => {\n        set({ loved });\n        props.onSetLoved?.(loved);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-songrating--heart-hated": {
+          "id": "inputs-songrating--heart-hated",
+          "name": "Heart hated",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SongRating from './SongRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SongRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n      onSetLoved={(loved) => {\n        set({ loved });\n        props.onSetLoved?.(loved);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SongRating from './SongRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SongRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n      onSetLoved={(loved) => {\n        set({ loved });\n        props.onSetLoved?.(loved);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-songrating--reduced-motion": {
+          "id": "inputs-songrating--reduced-motion",
+          "name": "Reduced motion",
+          "description": "With reduced motion, loving a song still answers the click, but gently:\n     the heart fades up over 150ms instead of pulsing, and the burst ring is\n     left out. Fewer and gentler, never zero (docs/UI_CONVENTIONS.md).",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SongRating from './SongRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SongRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n      onSetLoved={(loved) => {\n        set({ loved });\n        props.onSetLoved?.(loved);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SongRating from './SongRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SongRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n      onSetLoved={(loved) => {\n        set({ loved });\n        props.onSetLoved?.(loved);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-songrating--stars-style": {
+          "id": "inputs-songrating--stars-style",
+          "name": "Stars style",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SongRating from './SongRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SongRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n      onSetLoved={(loved) => {\n        set({ loved });\n        props.onSetLoved?.(loved);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SongRating from './SongRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SongRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n      onSetLoved={(loved) => {\n        set({ loved });\n        props.onSetLoved?.(loved);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-songrating--both-styles": {
+          "id": "inputs-songrating--both-styles",
+          "name": "Both styles",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SongRating from './SongRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SongRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n      onSetLoved={(loved) => {\n        set({ loved });\n        props.onSetLoved?.(loved);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SongRating from './SongRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SongRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n      onSetLoved={(loved) => {\n        set({ loved });\n        props.onSetLoved?.(loved);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-songrating--album": {
+          "id": "inputs-songrating--album",
+          "name": "Album",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SongRating from './SongRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SongRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n      onSetLoved={(loved) => {\n        set({ loved });\n        props.onSetLoved?.(loved);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SongRating from './SongRating.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SongRating\n      {...props}\n      onRate={(rating) => {\n        set({ rating });\n        props.onRate?.(rating);\n      }}\n      onSetLoved={(loved) => {\n        set({ loved });\n        props.onSetLoved?.(loved);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

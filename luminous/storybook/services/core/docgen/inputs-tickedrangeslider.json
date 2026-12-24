@@ -1,0 +1,264 @@
+{
+  "components": {
+    "inputs-tickedrangeslider": {
+      "id": "inputs-tickedrangeslider",
+      "name": "TickedRangeSlider",
+      "path": "./src/lib/components/TickedRangeSlider.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Horizontal range slider with accent active fill and aligned numeric ticks.\n  Uses one-way `value` so off-grid backend values (e.g. an imported -3.78 dB preamp) are not\n  snapped on mount by the browser's `step` attribute. It follows the page's direction like a\n  native slider: in a right-to-left locale the minimum is at the right, and the fill\n  (`range-fill`) and the ticks (placed from the inline start) mirror with the thumb.",
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "description": "Accessible name for the slider, for callers without a `<label for>` pointing at `id`.",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "min": {
+          "name": "min",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "max": {
+          "name": "max",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "step": {
+          "name": "step",
+          "type": {
+            "name": "other",
+            "value": "number | \"any\"",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "number | \"any\""
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "value": {
+          "name": "value",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "tickCount": {
+          "name": "tickCount",
+          "description": "Number of intervals between `min` and `max` (renders `tickCount + 1` tick marks).",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "oninput": {
+          "name": "oninput",
+          "type": {
+            "name": "function",
+            "raw": "(value: number) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(value: number) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "onchange": {
+          "name": "onchange",
+          "type": {
+            "name": "function",
+            "raw": "(value: number) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(value: number) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "formatTick": {
+          "name": "formatTick",
+          "description": "Formats each tick value into a display label. Defaults to `String(val)`.",
+          "type": {
+            "name": "function",
+            "raw": "(val: number) => string",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(val: number) => string"
+            },
+            "defaultValue": {
+              "summary": "function"
+            },
+            "category": "properties"
+          }
+        },
+        "tickRowClass": {
+          "name": "tickRowClass",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"h-4\""
+            },
+            "category": "properties"
+          }
+        },
+        "tickBarClass": {
+          "name": "tickBarClass",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"mb-0.5\""
+            },
+            "category": "properties"
+          }
+        },
+        "tickLabelClass": {
+          "name": "tickLabelClass",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        },
+        "class": {
+          "name": "class",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface TickedRangeSliderProps {\n  id?: string;\n  /** Accessible name for the slider, for callers without a `<label for>` pointing at `id`. */\n  ariaLabel?: string;\n  min: number;\n  max: number;\n  step: number | \"any\";\n  value: number;\n  /** Number of intervals between `min` and `max` (renders `tickCount + 1` tick marks). */\n  tickCount: number;\n  oninput?: (value: number) => void;\n  onchange?: (value: number) => void;\n  /** Formats each tick value into a display label. Defaults to `String(val)`. */\n  formatTick?: (val: number) => string = function;\n  tickRowClass?: string = \"h-4\";\n  tickBarClass?: string = \"mb-0.5\";\n  tickLabelClass?: string = \"\";\n  class?: string = \"\";\n}\n```"
+    }
+  }
+}

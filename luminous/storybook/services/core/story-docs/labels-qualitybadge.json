@@ -1,0 +1,137 @@
+{
+  "components": {
+    "labels-qualitybadge": {
+      "id": "labels-qualitybadge",
+      "name": "QualityBadge",
+      "path": "./src/lib/components/QualityBadge.stories.svelte",
+      "stories": {
+        "labels-qualitybadge--hi-res": {
+          "id": "labels-qualitybadge--hi-res",
+          "name": "Hi-Res",
+          "snippet": "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge interactive />",
+          "template": [
+            "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge",
+            {
+              "kind": "prop",
+              "arg": "interactive",
+              "text": " interactive",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "interactive"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "labels-qualitybadge--hq": {
+          "id": "labels-qualitybadge--hq",
+          "name": "HQ",
+          "snippet": "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge interactive />",
+          "template": [
+            "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge",
+            {
+              "kind": "prop",
+              "arg": "interactive",
+              "text": " interactive",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "interactive"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "labels-qualitybadge--sq": {
+          "id": "labels-qualitybadge--sq",
+          "name": "SQ",
+          "snippet": "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge interactive />",
+          "template": [
+            "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge",
+            {
+              "kind": "prop",
+              "arg": "interactive",
+              "text": " interactive",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "interactive"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "labels-qualitybadge--lq": {
+          "id": "labels-qualitybadge--lq",
+          "name": "LQ",
+          "snippet": "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge interactive />",
+          "template": [
+            "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge",
+            {
+              "kind": "prop",
+              "arg": "interactive",
+              "text": " interactive",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "interactive"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "labels-qualitybadge--static-non-interactive": {
+          "id": "labels-qualitybadge--static-non-interactive",
+          "name": "Static (non-interactive)",
+          "snippet": "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge interactive={false} />",
+          "template": [
+            "<script>\n  import QualityBadge from './QualityBadge.svelte';\n</script>\n\n<QualityBadge",
+            {
+              "kind": "prop",
+              "arg": "interactive",
+              "text": " interactive={false}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "interactive"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

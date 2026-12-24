@@ -1,0 +1,66 @@
+{
+  "components": {
+    "inputs-segmentedtoggle": {
+      "id": "inputs-segmentedtoggle",
+      "name": "SegmentedToggle",
+      "path": "./src/lib/components/SegmentedToggle.stories.svelte",
+      "stories": {
+        "inputs-segmentedtoggle--first-option": {
+          "id": "inputs-segmentedtoggle--first-option",
+          "name": "First option",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SegmentedToggle from './SegmentedToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SegmentedToggle\n      {...props}\n      onchange={(v) => {\n        set({ value: v });\n        props.onchange(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SegmentedToggle from './SegmentedToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SegmentedToggle\n      {...props}\n      onchange={(v) => {\n        set({ value: v });\n        props.onchange(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-segmentedtoggle--second-option": {
+          "id": "inputs-segmentedtoggle--second-option",
+          "name": "Second option",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SegmentedToggle from './SegmentedToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SegmentedToggle\n      {...props}\n      onchange={(v) => {\n        set({ value: v });\n        props.onchange(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SegmentedToggle from './SegmentedToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SegmentedToggle\n      {...props}\n      onchange={(v) => {\n        set({ value: v });\n        props.onchange(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-segmentedtoggle--three-options": {
+          "id": "inputs-segmentedtoggle--three-options",
+          "name": "Three options",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SegmentedToggle from './SegmentedToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SegmentedToggle\n      {...props}\n      onchange={(v) => {\n        set({ value: v });\n        props.onchange(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SegmentedToggle from './SegmentedToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SegmentedToggle\n      {...props}\n      onchange={(v) => {\n        set({ value: v });\n        props.onchange(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-segmentedtoggle--small": {
+          "id": "inputs-segmentedtoggle--small",
+          "name": "Small",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SegmentedToggle from './SegmentedToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SegmentedToggle\n      {...props}\n      onchange={(v) => {\n        set({ value: v });\n        props.onchange(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SegmentedToggle from './SegmentedToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SegmentedToggle\n      {...props}\n      onchange={(v) => {\n        set({ value: v });\n        props.onchange(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-segmentedtoggle--disabled": {
+          "id": "inputs-segmentedtoggle--disabled",
+          "name": "Disabled",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SegmentedToggle from './SegmentedToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SegmentedToggle\n      {...props}\n      onchange={(v) => {\n        set({ value: v });\n        props.onchange(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SegmentedToggle from './SegmentedToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SegmentedToggle\n      {...props}\n      onchange={(v) => {\n        set({ value: v });\n        props.onchange(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-segmentedtoggle--icon-only": {
+          "id": "inputs-segmentedtoggle--icon-only",
+          "name": "Icon only",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SegmentedToggle from './SegmentedToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SegmentedToggle\n      {...props}\n      onchange={(v) => {\n        set({ value: v });\n        props.onchange(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import SegmentedToggle from './SegmentedToggle.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <SegmentedToggle\n      {...props}\n      onchange={(v) => {\n        set({ value: v });\n        props.onchange(v);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

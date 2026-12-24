@@ -1,0 +1,13 @@
+{
+  "components": {
+    "overlays-filefailuresmodal": {
+      "id": "overlays-filefailuresmodal",
+      "name": "FileFailuresModal",
+      "path": "./src/lib/components/FileFailuresModal.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Lists the files an operation couldn't handle, each with why. Open while\n  `failureListStore.shown` is set.",
+      "argTypes": {}
+    }
+  }
+}

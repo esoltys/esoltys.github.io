@@ -1,0 +1,29 @@
+{
+  "components": {
+    "overlays-filefailuresmodal": {
+      "id": "overlays-filefailuresmodal",
+      "name": "FileFailuresModal",
+      "path": "./src/lib/components/FileFailuresModal.stories.svelte",
+      "stories": {
+        "overlays-filefailuresmodal--failed-files": {
+          "id": "overlays-filefailuresmodal--failed-files",
+          "name": "Failed files",
+          "snippet": "<script>\n  import FileFailuresModal from './FileFailuresModal.svelte';\n</script>\n\n<FileFailuresModal />",
+          "template": [
+            "<script>\n  import FileFailuresModal from './FileFailuresModal.svelte';\n</script>\n\n<FileFailuresModal",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

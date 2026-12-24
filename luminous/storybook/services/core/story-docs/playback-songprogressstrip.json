@@ -1,0 +1,87 @@
+{
+  "components": {
+    "playback-songprogressstrip": {
+      "id": "playback-songprogressstrip",
+      "name": "SongProgressStrip",
+      "path": "./src/lib/components/SongProgressStrip.stories.svelte",
+      "stories": {
+        "playback-songprogressstrip--dark-artwork": {
+          "id": "playback-songprogressstrip--dark-artwork",
+          "name": "Dark artwork",
+          "snippet": "<script lang=\"ts\">\n  import SongProgressStrip from './SongProgressStrip.svelte';\n</script>\n\n{@render frame(args, \"#111\")}\n\n{#snippet frame(args: ComponentProps<typeof SongProgressStrip>, art: string, dir: \"ltr\" | \"rtl\" = \"ltr\")}<div\n    {dir}\n    class=\"@container relative h-[358px] w-[358px] overflow-hidden border border-brand-border/30\"\n    style=\"background: {art}\"\n  >\n    <SongProgressStrip {...args} />\n  </div>{/snippet}",
+          "warning": "Identifier not resolved: `args`. Incomplete snippet: `MINUTE` could not be resolved statically.",
+          "template": [
+            "<script lang=\"ts\">\n  import SongProgressStrip from './SongProgressStrip.svelte';\n</script>\n\n{@render frame(args, \"#111\")}",
+            "\n\n{#snippet frame(args: ComponentProps<typeof SongProgressStrip>, art: string, dir: \"ltr\" | \"rtl\" = \"ltr\")}<div\n    {dir}\n    class=\"@container relative h-[358px] w-[358px] overflow-hidden border border-brand-border/30\"\n    style=\"background: {art}\"\n  >\n    <SongProgressStrip {...args} />\n  </div>{/snippet}"
+          ]
+        },
+        "playback-songprogressstrip--light-artwork": {
+          "id": "playback-songprogressstrip--light-artwork",
+          "name": "Light artwork",
+          "snippet": "<script lang=\"ts\">\n  import SongProgressStrip from './SongProgressStrip.svelte';\n</script>\n\n{@render frame(args, \"#f4f1e8\")}\n\n{#snippet frame(args: ComponentProps<typeof SongProgressStrip>, art: string, dir: \"ltr\" | \"rtl\" = \"ltr\")}<div\n    {dir}\n    class=\"@container relative h-[358px] w-[358px] overflow-hidden border border-brand-border/30\"\n    style=\"background: {art}\"\n  >\n    <SongProgressStrip {...args} />\n  </div>{/snippet}",
+          "warning": "Identifier not resolved: `args`. Incomplete snippet: `MINUTE` could not be resolved statically.",
+          "template": [
+            "<script lang=\"ts\">\n  import SongProgressStrip from './SongProgressStrip.svelte';\n</script>\n\n{@render frame(args, \"#f4f1e8\")}",
+            "\n\n{#snippet frame(args: ComponentProps<typeof SongProgressStrip>, art: string, dir: \"ltr\" | \"rtl\" = \"ltr\")}<div\n    {dir}\n    class=\"@container relative h-[358px] w-[358px] overflow-hidden border border-brand-border/30\"\n    style=\"background: {art}\"\n  >\n    <SongProgressStrip {...args} />\n  </div>{/snippet}"
+          ]
+        },
+        "playback-songprogressstrip--right-to-left": {
+          "id": "playback-songprogressstrip--right-to-left",
+          "name": "Right to left",
+          "snippet": "<script lang=\"ts\">\n  import SongProgressStrip from './SongProgressStrip.svelte';\n</script>\n\n{@render frame(args, \"#556\", \"rtl\")}\n\n{#snippet frame(args: ComponentProps<typeof SongProgressStrip>, art: string, dir: \"ltr\" | \"rtl\" = \"ltr\")}<div\n    {dir}\n    class=\"@container relative h-[358px] w-[358px] overflow-hidden border border-brand-border/30\"\n    style=\"background: {art}\"\n  >\n    <SongProgressStrip {...args} />\n  </div>{/snippet}",
+          "warning": "Identifier not resolved: `args`. Incomplete snippet: `MINUTE` could not be resolved statically.",
+          "template": [
+            "<script lang=\"ts\">\n  import SongProgressStrip from './SongProgressStrip.svelte';\n</script>\n\n{@render frame(args, \"#556\", \"rtl\")}",
+            "\n\n{#snippet frame(args: ComponentProps<typeof SongProgressStrip>, art: string, dir: \"ltr\" | \"rtl\" = \"ltr\")}<div\n    {dir}\n    class=\"@container relative h-[358px] w-[358px] overflow-hidden border border-brand-border/30\"\n    style=\"background: {art}\"\n  >\n    <SongProgressStrip {...args} />\n  </div>{/snippet}"
+          ]
+        },
+        "playback-songprogressstrip--live-hidden": {
+          "id": "playback-songprogressstrip--live-hidden",
+          "name": "Live (hidden)",
+          "description": "Live radio and streams have no honest fraction: nothing is drawn.",
+          "snippet": "<script lang=\"ts\">\n  import SongProgressStrip from './SongProgressStrip.svelte';\n</script>\n\n{@render frame(args, \"#556\")}\n\n{#snippet frame(args: ComponentProps<typeof SongProgressStrip>, art: string, dir: \"ltr\" | \"rtl\" = \"ltr\")}<div\n    {dir}\n    class=\"@container relative h-[358px] w-[358px] overflow-hidden border border-brand-border/30\"\n    style=\"background: {art}\"\n  >\n    <SongProgressStrip {...args} />\n  </div>{/snippet}",
+          "warning": "Identifier not resolved: `args`. Incomplete snippet: `MINUTE` could not be resolved statically.",
+          "template": [
+            "<script lang=\"ts\">\n  import SongProgressStrip from './SongProgressStrip.svelte';\n</script>\n\n{@render frame(args, \"#556\")}",
+            "\n\n{#snippet frame(args: ComponentProps<typeof SongProgressStrip>, art: string, dir: \"ltr\" | \"rtl\" = \"ltr\")}<div\n    {dir}\n    class=\"@container relative h-[358px] w-[358px] overflow-hidden border border-brand-border/30\"\n    style=\"background: {art}\"\n  >\n    <SongProgressStrip {...args} />\n  </div>{/snippet}"
+          ]
+        },
+        "playback-songprogressstrip--stage-immersive": {
+          "id": "playback-songprogressstrip--stage-immersive",
+          "name": "Stage (immersive)",
+          "description": "The immersive views' version: the full window width, thinner relative to it.",
+          "snippet": "<script lang=\"ts\">\n  import SongProgressStrip from './SongProgressStrip.svelte';\n\n  const MINUTE = 60_000_000_000;\n</script>\n\n<div class=\"@container relative h-60 w-[960px] max-w-full overflow-hidden bg-brand-main\">\n  <SongProgressStrip\n    song={{\n  id: 42,\n  source: \"local_file\",\n  filetype: \"FLAC\",\n  path: \"/music/boards-of-canada/roygbiv.flac\",\n  title: \"Roygbiv\",\n  artist: \"Boards of Canada\",\n  album: \"Music Has the Right to Children\",\n  album_artist: \"Boards of Canada\",\n  composer: \"\",\n  genre: \"Electronic\",\n  track: 9,\n  disc: 1,\n  year: 1998,\n  compilation: false,\n  length_nanosec: 4 * MINUTE,\n  beginning_nanosec: 0,\n  end_nanosec: 151_000_000_000,\n  rating: 4,\n  playcount: 12,\n  skipcount: 0,\n  art_embedded: false,\n  art_unset: false,\n  unavailable: false,\n  loved: 0,\n  is_instrumental: true,\n  not_included: false,\n  isLive: false,\n  bpm_detected: false,\n  key_detected: false,\n}}\n    positionNanosec={1.5 * MINUTE}\n    variant=\"stage\"\n  />\n</div>",
+          "template": [
+            "<script lang=\"ts\">\n  import SongProgressStrip from './SongProgressStrip.svelte';\n\n  const MINUTE = 60_000_000_000;\n</script>\n\n<div class=\"@container relative h-60 w-[960px] max-w-full overflow-hidden bg-brand-main\">\n  <SongProgressStrip",
+            {
+              "kind": "prop",
+              "arg": "song",
+              "text": "\n    song={{\n  id: 42,\n  source: \"local_file\",\n  filetype: \"FLAC\",\n  path: \"/music/boards-of-canada/roygbiv.flac\",\n  title: \"Roygbiv\",\n  artist: \"Boards of Canada\",\n  album: \"Music Has the Right to Children\",\n  album_artist: \"Boards of Canada\",\n  composer: \"\",\n  genre: \"Electronic\",\n  track: 9,\n  disc: 1,\n  year: 1998,\n  compilation: false,\n  length_nanosec: 4 * MINUTE,\n  beginning_nanosec: 0,\n  end_nanosec: 151_000_000_000,\n  rating: 4,\n  playcount: 12,\n  skipcount: 0,\n  art_embedded: false,\n  art_unset: false,\n  unavailable: false,\n  loved: 0,\n  is_instrumental: true,\n  not_included: false,\n  isLive: false,\n  bpm_detected: false,\n  key_detected: false,\n}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "positionNanosec",
+              "text": "\n    positionNanosec={1.5 * MINUTE}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "song",
+                "positionNanosec",
+                "variant"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    variant=\"stage\"\n  />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
