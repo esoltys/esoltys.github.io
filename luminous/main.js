@@ -176,6 +176,59 @@ function initLanguageSwitch() {
   menu.hidden = false;
 }
 
+// Phones: the header's icon links collapse into a labelled "More" menu. Wired up
+// here because it needs JavaScript; without it the icon row stays as it was.
+function initNavMore() {
+  const menu = document.querySelector(".nav-more");
+  if (!menu) return;
+  const trigger = menu.querySelector(".nav-more__button");
+  const list = menu.querySelector(".nav-more__list");
+  const items = [...list.querySelectorAll("a")];
+
+  const isOpen = () => !list.hidden;
+  const open = (focusIndex = 0) => {
+    list.hidden = false;
+    trigger.setAttribute("aria-expanded", "true");
+    items[focusIndex].focus();
+  };
+  const close = ({ restoreFocus = false } = {}) => {
+    if (!isOpen()) return;
+    list.hidden = true;
+    trigger.setAttribute("aria-expanded", "false");
+    if (restoreFocus) trigger.focus();
+  };
+
+  trigger.addEventListener("click", () => (isOpen() ? close() : open()));
+  trigger.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+      event.preventDefault();
+      open(event.key === "ArrowUp" ? items.length - 1 : 0);
+    }
+  });
+
+  list.addEventListener("keydown", (event) => {
+    const index = items.indexOf(document.activeElement);
+    const focusAt = (i) => items[(i + items.length) % items.length].focus();
+    switch (event.key) {
+      case "ArrowDown": focusAt(index + 1); break;
+      case "ArrowUp": focusAt(index - 1); break;
+      case "Home": focusAt(0); break;
+      case "End": focusAt(items.length - 1); break;
+      case "Escape": close({ restoreFocus: true }); break;
+      case "Tab": close(); return;
+      default: return;
+    }
+    event.preventDefault();
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!menu.contains(event.target)) close();
+  });
+
+  menu.hidden = false;
+  menu.closest(".site-header").classList.add("site-header--more");
+}
+
 // Cross-fades the stacked frames. Skipped for reduced-motion users, and paused
 // while the slideshow is off screen or the tab is hidden.
 function initThemeCycle(container) {
@@ -325,6 +378,7 @@ function initCampaignId() {
 
 initCampaignId();
 initLanguageSwitch();
+initNavMore();
 initThemeToggle();
 initGitHubStars();
 document.querySelectorAll("[data-theme-cycle]").forEach(initThemeCycle);

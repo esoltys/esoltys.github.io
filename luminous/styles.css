@@ -1496,6 +1496,88 @@ main {
   }
 }
 
+/* Phone "More" menu: shown only at phone width, once main.js has revealed it. It stands in for
+   the four icon links, which stay for visitors without JavaScript. */
+.nav-more {
+  display: none;
+  position: relative;
+}
+
+.nav-more__button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 10px 0 11px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text-muted);
+  font: 700 12.5px var(--font-body);
+  cursor: pointer;
+}
+
+.nav-more__button:hover,
+.nav-more__button[aria-expanded="true"] {
+  color: var(--text);
+}
+
+.nav-more__chevron {
+  transition: transform 0.15s;
+}
+
+.nav-more__button[aria-expanded="true"] .nav-more__chevron {
+  transform: rotate(180deg);
+}
+
+.nav-more__list {
+  position: absolute;
+  top: calc(100% + 8px);
+  inset-inline-start: 0;
+  z-index: 20;
+  display: grid;
+  min-width: 190px;
+  padding: 6px;
+  margin: 0;
+  list-style: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  box-shadow: 0 16px 40px -16px var(--shadow-color);
+}
+
+.nav-more__list[hidden] {
+  display: none;
+}
+
+.nav-more__item {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 8px;
+  color: var(--text-nav);
+  font: 500 14px var(--font-body);
+  text-decoration: none;
+}
+
+.nav-more__item:hover,
+.nav-more__item:focus-visible {
+  outline: none;
+  background: var(--surface-tint);
+  color: var(--text);
+}
+
+@media (max-width: 600px) {
+  .nav-more:not([hidden]) {
+    display: block;
+  }
+
+  .site-header--more .site-nav__more-item {
+    display: none;
+  }
+}
+
 /* The narrowest phones: close up so the icons still fit one row at 320px. */
 @media (max-width: 359px) {
   .site-header__actions {
