@@ -8,9 +8,9 @@
         "primitives-coverart-immersive-radio-logo--large-logo-fills-the-frame": {
           "id": "primitives-coverart-immersive-radio-logo--large-logo-fills-the-frame",
           "name": "Large logo fills the frame",
-          "snippet": "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => `${window.location.origin}/brand/station-logo-${name}.svg`;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: {380}px; height: {380}px;\"\n>\n  <CoverArt\n    songId={undefined}\n    artManual={logo(\"large\")}\n    seed=\"uuid-station-1\"\n    sizeClass=\"w-full h-full\"\n    fullResolution\n    contain\n  />\n</div>",
+          "snippet": "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => new URL(`brand/station-logo-${name}.svg`, document.baseURI).href;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: {380}px; height: {380}px;\"\n>\n  <CoverArt\n    songId={undefined}\n    artManual={logo(\"large\")}\n    seed=\"uuid-station-1\"\n    sizeClass=\"w-full h-full\"\n    fullResolution\n    contain\n  />\n</div>",
           "template": [
-            "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => `${window.location.origin}/brand/station-logo-${name}.svg`;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: ",
+            "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => new URL(`brand/station-logo-${name}.svg`, document.baseURI).href;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: ",
             {
               "kind": "quoted",
               "before": "{",
@@ -38,9 +38,9 @@
         "primitives-coverart-immersive-radio-logo--small-logo-in-the-corner": {
           "id": "primitives-coverart-immersive-radio-logo--small-logo-in-the-corner",
           "name": "Small logo in the corner",
-          "snippet": "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => `${window.location.origin}/brand/station-logo-${name}.svg`;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: {380}px; height: {380}px;\"\n>\n  <CoverArt\n    songId={undefined}\n    artManual={logo(\"small\")}\n    seed=\"uuid-station-1\"\n    sizeClass=\"w-full h-full\"\n    fullResolution\n    contain\n  />\n</div>",
+          "snippet": "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => new URL(`brand/station-logo-${name}.svg`, document.baseURI).href;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: {380}px; height: {380}px;\"\n>\n  <CoverArt\n    songId={undefined}\n    artManual={logo(\"small\")}\n    seed=\"uuid-station-1\"\n    sizeClass=\"w-full h-full\"\n    fullResolution\n    contain\n  />\n</div>",
           "template": [
-            "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => `${window.location.origin}/brand/station-logo-${name}.svg`;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: ",
+            "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => new URL(`brand/station-logo-${name}.svg`, document.baseURI).href;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: ",
             {
               "kind": "quoted",
               "before": "{",
@@ -68,9 +68,9 @@
         "primitives-coverart-immersive-radio-logo--transparent-logo-in-the-corner": {
           "id": "primitives-coverart-immersive-radio-logo--transparent-logo-in-the-corner",
           "name": "Transparent logo in the corner",
-          "snippet": "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => `${window.location.origin}/brand/station-logo-${name}.svg`;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: {380}px; height: {380}px;\"\n>\n  <CoverArt\n    songId={undefined}\n    artManual={logo(\"transparent\")}\n    seed=\"uuid-station-1\"\n    sizeClass=\"w-full h-full\"\n    fullResolution\n    contain\n  />\n</div>",
+          "snippet": "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => new URL(`brand/station-logo-${name}.svg`, document.baseURI).href;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: {380}px; height: {380}px;\"\n>\n  <CoverArt\n    songId={undefined}\n    artManual={logo(\"transparent\")}\n    seed=\"uuid-station-1\"\n    sizeClass=\"w-full h-full\"\n    fullResolution\n    contain\n  />\n</div>",
           "template": [
-            "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => `${window.location.origin}/brand/station-logo-${name}.svg`;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: ",
+            "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => new URL(`brand/station-logo-${name}.svg`, document.baseURI).href;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: ",
             {
               "kind": "quoted",
               "before": "{",
@@ -98,9 +98,9 @@
         "primitives-coverart-immersive-radio-logo--too-small-bokeh-alone": {
           "id": "primitives-coverart-immersive-radio-logo--too-small-bokeh-alone",
           "name": "Too small, bokeh alone",
-          "snippet": "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => `${window.location.origin}/brand/station-logo-${name}.svg`;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: {380}px; height: {380}px;\"\n>\n  <CoverArt\n    songId={undefined}\n    artManual={logo(\"tiny\")}\n    seed=\"uuid-station-1\"\n    sizeClass=\"w-full h-full\"\n    fullResolution\n    contain\n  />\n</div>",
+          "snippet": "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => new URL(`brand/station-logo-${name}.svg`, document.baseURI).href;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: {380}px; height: {380}px;\"\n>\n  <CoverArt\n    songId={undefined}\n    artManual={logo(\"tiny\")}\n    seed=\"uuid-station-1\"\n    sizeClass=\"w-full h-full\"\n    fullResolution\n    contain\n  />\n</div>",
           "template": [
-            "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => `${window.location.origin}/brand/station-logo-${name}.svg`;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: ",
+            "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => new URL(`brand/station-logo-${name}.svg`, document.baseURI).href;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: ",
             {
               "kind": "quoted",
               "before": "{",
@@ -128,9 +128,9 @@
         "primitives-coverart-immersive-radio-logo--fullscreen-smallest-logo-still-shown": {
           "id": "primitives-coverart-immersive-radio-logo--fullscreen-smallest-logo-still-shown",
           "name": "Fullscreen: smallest logo still shown",
-          "snippet": "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => `${window.location.origin}/brand/station-logo-${name}.svg`;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: {700}px; height: {700}px;\"\n>\n  <CoverArt\n    songId={undefined}\n    artManual={logo(\"min\")}\n    seed=\"uuid-station-1\"\n    sizeClass=\"w-full h-full\"\n    fullResolution\n    contain\n  />\n</div>",
+          "snippet": "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => new URL(`brand/station-logo-${name}.svg`, document.baseURI).href;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: {700}px; height: {700}px;\"\n>\n  <CoverArt\n    songId={undefined}\n    artManual={logo(\"min\")}\n    seed=\"uuid-station-1\"\n    sizeClass=\"w-full h-full\"\n    fullResolution\n    contain\n  />\n</div>",
           "template": [
-            "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => `${window.location.origin}/brand/station-logo-${name}.svg`;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: ",
+            "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => new URL(`brand/station-logo-${name}.svg`, document.baseURI).href;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: ",
             {
               "kind": "quoted",
               "before": "{",
@@ -158,9 +158,9 @@
         "primitives-coverart-immersive-radio-logo--fullscreen-just-below-the-minimum": {
           "id": "primitives-coverart-immersive-radio-logo--fullscreen-just-below-the-minimum",
           "name": "Fullscreen: just below the minimum",
-          "snippet": "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => `${window.location.origin}/brand/station-logo-${name}.svg`;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: {700}px; height: {700}px;\"\n>\n  <CoverArt\n    songId={undefined}\n    artManual={logo(\"below\")}\n    seed=\"uuid-station-1\"\n    sizeClass=\"w-full h-full\"\n    fullResolution\n    contain\n  />\n</div>",
+          "snippet": "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => new URL(`brand/station-logo-${name}.svg`, document.baseURI).href;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: {700}px; height: {700}px;\"\n>\n  <CoverArt\n    songId={undefined}\n    artManual={logo(\"below\")}\n    seed=\"uuid-station-1\"\n    sizeClass=\"w-full h-full\"\n    fullResolution\n    contain\n  />\n</div>",
           "template": [
-            "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => `${window.location.origin}/brand/station-logo-${name}.svg`;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: ",
+            "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => new URL(`brand/station-logo-${name}.svg`, document.baseURI).href;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: ",
             {
               "kind": "quoted",
               "before": "{",
@@ -188,9 +188,9 @@
         "primitives-coverart-immersive-radio-logo--fullscreen-small-logo-is-dropped": {
           "id": "primitives-coverart-immersive-radio-logo--fullscreen-small-logo-is-dropped",
           "name": "Fullscreen: small logo is dropped",
-          "snippet": "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => `${window.location.origin}/brand/station-logo-${name}.svg`;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: {700}px; height: {700}px;\"\n>\n  <CoverArt\n    songId={undefined}\n    artManual={logo(\"small\")}\n    seed=\"uuid-station-1\"\n    sizeClass=\"w-full h-full\"\n    fullResolution\n    contain\n  />\n</div>",
+          "snippet": "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => new URL(`brand/station-logo-${name}.svg`, document.baseURI).href;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: {700}px; height: {700}px;\"\n>\n  <CoverArt\n    songId={undefined}\n    artManual={logo(\"small\")}\n    seed=\"uuid-station-1\"\n    sizeClass=\"w-full h-full\"\n    fullResolution\n    contain\n  />\n</div>",
           "template": [
-            "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => `${window.location.origin}/brand/station-logo-${name}.svg`;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: ",
+            "<script lang=\"ts\">\n  import CoverArt from './CoverArt.svelte';\n\n  const logo = (name: string) => new URL(`brand/station-logo-${name}.svg`, document.baseURI).href;\n</script>\n\n<div\n  class=\"relative overflow-hidden border border-brand-border/40\"\n  style=\"width: ",
             {
               "kind": "quoted",
               "before": "{",
