@@ -1,0 +1,73 @@
+{
+  "components": {
+    "player-songprogressstrip": {
+      "id": "player-songprogressstrip",
+      "name": "SongProgressStrip",
+      "path": "./src/lib/components/SongProgressStrip.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "song": {
+          "name": "song",
+          "type": {
+            "name": "other",
+            "value": "Song",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "Song"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "positionNanosec": {
+          "name": "positionNanosec",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "control": {
+            "type": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "type": {
+            "name": "enum",
+            "value": [
+              "cover",
+              "stage"
+            ],
+            "required": false
+          },
+          "options": [
+            "cover",
+            "stage"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"cover\" | \"stage\""
+            },
+            "defaultValue": {
+              "summary": "\"cover\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface SongProgressStripProps {\n  song: Song | null | undefined;\n  positionNanosec: number;\n  variant?: \"cover\" | \"stage\" = \"cover\";\n}\n```"
+    }
+  }
+}

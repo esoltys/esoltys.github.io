@@ -720,14 +720,14 @@
         "$ref": "../services/core/story-docs/playback-audiopipelinestages.json#/components/playback-audiopipelinestages"
       }
     },
-    "player-miniplayerprogress": {
-      "id": "player-miniplayerprogress",
-      "name": "MiniplayerProgress",
+    "player-songprogressstrip": {
+      "id": "player-songprogressstrip",
+      "name": "SongProgressStrip",
       "docgen": {
-        "$ref": "../services/core/docgen/player-miniplayerprogress.json#/components/player-miniplayerprogress"
+        "$ref": "../services/core/docgen/player-songprogressstrip.json#/components/player-songprogressstrip"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/player-miniplayerprogress.json#/components/player-miniplayerprogress"
+        "$ref": "../services/core/story-docs/player-songprogressstrip.json#/components/player-songprogressstrip"
       }
     },
     "settings-equalizer": {
