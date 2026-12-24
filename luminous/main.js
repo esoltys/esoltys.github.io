@@ -225,6 +225,11 @@ function initNavMore() {
     if (!menu.contains(event.target)) close();
   });
 
+  // Donate jumps within the page, so the menu has to close itself.
+  list.addEventListener("click", (event) => {
+    if (event.target.closest("a")) close();
+  });
+
   menu.hidden = false;
   menu.closest(".site-header").classList.add("site-header--more");
 }
