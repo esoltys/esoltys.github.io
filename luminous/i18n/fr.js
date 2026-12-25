@@ -7,7 +7,7 @@ export default {
   "langSwitch.label": "Langue",
   "nav.guide": "Guide",
   "nav.more": "Plus",
-  "nav.bug": "Signaler un problème",
+  "nav.feedback": "Commentaires",
   "nav.discussions": "Communauté Reddit",
   "nav.donate": "Faire un don",
   "guide.more": "En savoir plus",
@@ -234,6 +234,7 @@ export default {
   "cta.support.paypal": "Me soutenir via PayPal",
   "cta.support.sponsor": "Devenir sponsor sur GitHub",
 
+  "footer.contact": "Nous joindre",
   "footer.license": "Sous licence MIT.",
   "footer.trademark": "Luminous Music Player™ est une marque de commerce d'Eric James Soltys.",
 

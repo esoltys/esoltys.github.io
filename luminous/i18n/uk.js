@@ -8,7 +8,7 @@ export default {
   "langSwitch.label": "Мова",
   "nav.guide": "Посібник",
   "nav.more": "Ще",
-  "nav.bug": "Повідомити про проблему",
+  "nav.feedback": "Відгук",
   "nav.discussions": "Спільнота на Reddit",
   "nav.donate": "Пожертвувати",
   "guide.more": "Докладніше",
@@ -235,6 +235,7 @@ export default {
   "cta.support.paypal": "Підтримати через PayPal",
   "cta.support.sponsor": "Спонсорувати на GitHub",
 
+  "footer.contact": "Зв'язатися",
   "footer.license": "Поширюється за ліцензією MIT.",
   "footer.trademark": "Luminous Music Player™ — торговельна марка Eric James Soltys.",
 
