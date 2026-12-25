@@ -36,20 +36,20 @@
           "type": {
             "name": "enum",
             "value": [
+              "both",
               "heart",
-              "stars",
-              "both"
+              "stars"
             ],
             "required": false
           },
           "options": [
+            "both",
             "heart",
-            "stars",
-            "both"
+            "stars"
           ],
           "table": {
             "type": {
-              "summary": "\"heart\" | \"stars\" | \"both\""
+              "summary": "\"both\" | \"heart\" | \"stars\""
             },
             "defaultValue": {
               "summary": "\"heart\""
