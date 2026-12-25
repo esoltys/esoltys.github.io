@@ -127,4 +127,5 @@ Luminous is free and open source, and the player always will be. In the old days
 - Flatpak repo (Linux, auto-updating): https://esoltys.dev/flatpak/esoltys.flatpakrepo
 - Releases (Windows portable ZIP, Linux .deb / .rpm / AppImage, and more): https://github.com/esoltys/luminous/releases/latest
 - Issues: https://github.com/esoltys/luminous/issues
+- Feedback and contact (no account needed): https://docs.google.com/forms/d/e/1FAIpQLSfIfcHbyptNi7pZo71_O-gMH9v3RPDjHJO9s9y976Rk-6hhog/viewform
 - Discussions: https://www.reddit.com/r/LuminousMusicPlayer/
