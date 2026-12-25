@@ -1,0 +1,11 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{n as e,t}from"./runtime-qj21A76v.js";import{E,Fn as g,Ht as a,Kt as o,On as s,T,Ut as l,Yt as u,jt as d,kn as f,kt as p,x}from"./chunk-VAS652SN-U4Ajizl6.js";import{t as h}from"./legacy-CnYzTdq3.js";import{i,n as _,r,t as y}from"./create-runtime-stories-BfdWdcGU.js";import{n as b,t as m}from"./Select-F4QKTM7g.js";function S(n,e){f(e,!1),E();var t=O(),g=o(t);v(g,{name:`Default`,parameters:{__svelteCsf:{rawCode:`<Select {...args} class="w-56 rounded-lg border border-brand-border bg-brand-main py-2 ps-3 pe-8">
+  <option value="album">Album</option>
+  <option value="artist">Artist</option>
+  <option value="year">Year</option>
+  <option value="added">Date added</option>
+</Select>`}}});var a=u(g,2);v(a,{name:`Disabled`,args:{disabled:!0},parameters:{__svelteCsf:{rawCode:`<Select {...args} class="w-56 rounded-lg border border-brand-border bg-brand-main py-2 ps-3 pe-8">
+  <option value="album">Album</option>
+  <option value="artist">Artist</option>
+  <option value="year">Year</option>
+  <option value="added">Date added</option>
+</Select>`}}}),p(n,t),s()}var C,w,c,v,D,O,k,A,j,M;function N(){return(N=n((()=>{t(),l(),a(),h(),r(),b(),x(),_(),e(),{fn:C}=__STORYBOOK_MODULE_TEST__,w=(n,e=g)=>{m(n,T(e,{class:`w-56 rounded-lg border border-brand-border bg-brand-main py-2 ps-3 pe-8`,children:(n,e)=>{var t=D(),E=o(t);E.value=E.__value=`album`;var g=u(E,2);g.value=g.__value=`artist`;var a=u(g,2);a.value=a.__value=`year`;var s=u(a,2);s.value=s.__value=`added`,p(n,t)},$$slots:{default:!0}}))},c={title:`Inputs/Select`,component:m,render:w,args:{value:`album`,onchange:C(),ariaLabel:`Sort albums by`,disabled:!1}},{Story:v}=i(c),D=d(`<option>Album</option> <option>Artist</option> <option>Year</option> <option>Date added</option>`,1),O=d(`<!> <!>`,1),k=y(S,c),A=[`Default`,`Disabled`],j={name:`Default`,...k.Default,tags:[`svelte-csf-v5`]},M={name:`Disabled`,...k.Disabled,tags:[`svelte-csf-v5`]}})))()}N();export{j as Default,M as Disabled,A as __namedExportsOrder,c as default};
