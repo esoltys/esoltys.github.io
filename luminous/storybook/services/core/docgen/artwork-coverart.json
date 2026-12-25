@@ -177,6 +177,80 @@
             "category": "properties"
           }
         },
+        "format": {
+          "name": "format",
+          "description": "The song's file format, named on the generated art when there is no cover (#3298). Pass\nit only where the cover stands for one song, not an album, artist or playlist.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "UNKNOWN",
+              "MP3",
+              "FLAC",
+              "OGG_FLAC",
+              "OGG_VORBIS",
+              "OGG_OPUS",
+              "OGG_SPEEX",
+              "AAC",
+              "ALAC",
+              "AIFF",
+              "WAV",
+              "WAV_PACK",
+              "MPC",
+              "TRUE_AUDIO",
+              "APE",
+              "DSF",
+              "DSDIFF",
+              "ASF",
+              "STREAM"
+            ],
+            "required": false
+          },
+          "options": [
+            "UNKNOWN",
+            "MP3",
+            "FLAC",
+            "OGG_FLAC",
+            "OGG_VORBIS",
+            "OGG_OPUS",
+            "OGG_SPEEX",
+            "AAC",
+            "ALAC",
+            "AIFF",
+            "WAV",
+            "WAV_PACK",
+            "MPC",
+            "TRUE_AUDIO",
+            "APE",
+            "DSF",
+            "DSDIFF",
+            "ASF",
+            "STREAM"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"UNKNOWN\" | \"MP3\" | \"FLAC\" | \"OGG_FLAC\" | \"OGG_VORBIS\" | \"OGG_OPUS\" | \"OGG_SPEEX\" | \"AAC\" | \"ALAC\" | \"AIFF\" | \"WAV\" | \"WAV_PACK\" | \"MPC\" | \"TRUE_AUDIO\" | \"APE\" | \"DSF\" | \"DSDIFF\" | \"ASF\" | \"STREAM\""
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onFormatShown": {
+          "name": "onFormatShown",
+          "description": "Told the chip's text while it is on screen, else `null`. A button wrapping the cover has\nto put it in its accessible name (axe label-content-name-mismatch).",
+          "type": {
+            "name": "function",
+            "raw": "(label: string | null) => void",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(label: string | null) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
         "onError": {
           "name": "onError",
           "description": "Called if the resolved image fails to load.",
@@ -195,7 +269,7 @@
           }
         }
       },
-      "apiDescription": "## Props\n\n```\nexport interface CoverArtProps {\n  songId: number | undefined;\n  artEmbedded?: boolean = false;\n  artAutomatic?: string | null = null;\n  artManual?: string | null = null;\n  sizeClass?: string = \"w-12 h-12\";\n  animateSpin?: boolean = false;\n  /**\n   * Show the original picture (embedded, folder or manual) rather than a downscaled copy\n   * (#1272). A source that only exists downscaled, such as a fetched cover, is shown as is.\n   */\n  fullResolution?: boolean = false;\n  /** Fit the image inside the frame without cropping (e.g. radio station logos). */\n  contain?: boolean = false;\n  /**\n   * Identity of the item (album key, station id) that seeds the generated art shown when\n   * there is no cover. Without one the song id is used (#3239).\n   */\n  seed?: string;\n  /** Called if the resolved image fails to load. */\n  onError?: () => void;\n}\n```"
+      "apiDescription": "## Props\n\n```\nexport interface CoverArtProps {\n  songId: number | undefined;\n  artEmbedded?: boolean = false;\n  artAutomatic?: string | null = null;\n  artManual?: string | null = null;\n  sizeClass?: string = \"w-12 h-12\";\n  animateSpin?: boolean = false;\n  /**\n   * Show the original picture (embedded, folder or manual) rather than a downscaled copy\n   * (#1272). A source that only exists downscaled, such as a fetched cover, is shown as is.\n   */\n  fullResolution?: boolean = false;\n  /** Fit the image inside the frame without cropping (e.g. radio station logos). */\n  contain?: boolean = false;\n  /**\n   * Identity of the item (album key, station id) that seeds the generated art shown when\n   * there is no cover. Without one the song id is used (#3239).\n   */\n  seed?: string;\n  /**\n   * The song's file format, named on the generated art when there is no cover (#3298). Pass\n   * it only where the cover stands for one song, not an album, artist or playlist.\n   */\n  format?: FileType;\n  /**\n   * Told the chip's text while it is on screen, else `null`. A button wrapping the cover has\n   * to put it in its accessible name (axe label-content-name-mismatch).\n   */\n  onFormatShown?: (label: string | null) => void;\n  /** Called if the resolved image fails to load. */\n  onError?: () => void;\n}\n```"
     }
   }
 }

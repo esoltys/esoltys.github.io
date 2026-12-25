@@ -1,0 +1,71 @@
+{
+  "components": {
+    "labels-coverformatchip": {
+      "id": "labels-coverformatchip",
+      "name": "CoverFormatChip",
+      "path": "./src/lib/components/CoverFormatChip.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "The file format of a song with no cover art, shown over its generated cover (#3298). Fills the\n  nearest positioned parent, and hides itself on a cover too narrow to read it on.",
+      "argTypes": {
+        "format": {
+          "name": "format",
+          "type": {
+            "name": "enum",
+            "value": [
+              "UNKNOWN",
+              "MP3",
+              "FLAC",
+              "OGG_FLAC",
+              "OGG_VORBIS",
+              "OGG_OPUS",
+              "OGG_SPEEX",
+              "AAC",
+              "ALAC",
+              "AIFF",
+              "WAV",
+              "WAV_PACK",
+              "MPC",
+              "TRUE_AUDIO",
+              "APE",
+              "DSF",
+              "DSDIFF",
+              "ASF",
+              "STREAM"
+            ],
+            "required": true
+          },
+          "options": [
+            "UNKNOWN",
+            "MP3",
+            "FLAC",
+            "OGG_FLAC",
+            "OGG_VORBIS",
+            "OGG_OPUS",
+            "OGG_SPEEX",
+            "AAC",
+            "ALAC",
+            "AIFF",
+            "WAV",
+            "WAV_PACK",
+            "MPC",
+            "TRUE_AUDIO",
+            "APE",
+            "DSF",
+            "DSDIFF",
+            "ASF",
+            "STREAM"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"UNKNOWN\" | \"MP3\" | \"FLAC\" | \"OGG_FLAC\" | \"OGG_VORBIS\" | \"OGG_OPUS\" | \"OGG_SPEEX\" | \"AAC\" | \"ALAC\" | \"AIFF\" | \"WAV\" | \"WAV_PACK\" | \"MPC\" | \"TRUE_AUDIO\" | \"APE\" | \"DSF\" | \"DSDIFF\" | \"ASF\" | \"STREAM\""
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface CoverFormatChipProps {\n  format: FileType;\n}\n```"
+    }
+  }
+}

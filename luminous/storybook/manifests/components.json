@@ -282,6 +282,17 @@
         "$ref": "../services/core/story-docs/labels-cornerflag.json#/components/labels-cornerflag"
       }
     },
+    "labels-coverformatchip": {
+      "id": "labels-coverformatchip",
+      "name": "CoverFormatChip",
+      "description": "The file format of a song with no cover art, shown over its generated cover (#3298). Fills the\n  nearest positioned parent, and hides itself on a cover too narrow to read it on.",
+      "docgen": {
+        "$ref": "../services/core/docgen/labels-coverformatchip.json#/components/labels-coverformatchip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/labels-coverformatchip.json#/components/labels-coverformatchip"
+      }
+    },
     "labels-librarybadge": {
       "id": "labels-librarybadge",
       "name": "LibraryBadge",

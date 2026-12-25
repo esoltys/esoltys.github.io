@@ -1,0 +1,62 @@
+{
+  "components": {
+    "labels-coverformatchip": {
+      "id": "labels-coverformatchip",
+      "name": "CoverFormatChip",
+      "path": "./src/lib/components/CoverFormatChip.stories.svelte",
+      "stories": {
+        "labels-coverformatchip--wav": {
+          "id": "labels-coverformatchip--wav",
+          "name": "WAV",
+          "snippet": "<script lang=\"ts\">\n  import GeneratedCover from './GeneratedCover.svelte';\n  import CoverFormatChip from './CoverFormatChip.svelte';\n\n  const SIZES = [44, 64, 160, 380];\n  const SEEDS = [\"original-sin\", \"mirror-of-truth\", \"guardians-of-light\"];\n</script>\n\n<div class=\"flex flex-col gap-4\">\n  {#each SIZES as size (size)}\n    <div class=\"flex gap-4\">\n      {#each SEEDS as seed (seed)}\n        <div class=\"relative overflow-hidden\" style=\"width: {size}px; height: {size}px;\">\n          <GeneratedCover {seed} />\n          <CoverFormatChip format=\"WAV\" />\n        </div>\n      {/each}\n    </div>\n  {/each}\n</div>",
+          "template": [
+            "<script lang=\"ts\">\n  import GeneratedCover from './GeneratedCover.svelte';\n  import CoverFormatChip from './CoverFormatChip.svelte';\n\n  const SIZES = [44, 64, 160, 380];\n  const SEEDS = [\"original-sin\", \"mirror-of-truth\", \"guardians-of-light\"];\n</script>\n\n<div class=\"flex flex-col gap-4\">\n  {#each SIZES as size (size)}\n    <div class=\"flex gap-4\">\n      {#each SEEDS as seed (seed)}\n        <div class=\"relative overflow-hidden\" style=\"width: {size}px; height: {size}px;\">\n          <GeneratedCover {seed} />\n          <CoverFormatChip",
+            {
+              "kind": "prop",
+              "arg": "format",
+              "text": " format=\"WAV\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "format"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n        </div>\n      {/each}\n    </div>\n  {/each}\n</div>"
+          ]
+        },
+        "labels-coverformatchip--longest-label": {
+          "id": "labels-coverformatchip--longest-label",
+          "name": "Longest label",
+          "snippet": "<script lang=\"ts\">\n  import GeneratedCover from './GeneratedCover.svelte';\n  import CoverFormatChip from './CoverFormatChip.svelte';\n\n  const SIZES = [44, 64, 160, 380];\n  const SEEDS = [\"original-sin\", \"mirror-of-truth\", \"guardians-of-light\"];\n</script>\n\n<div class=\"flex flex-col gap-4\">\n  {#each SIZES as size (size)}\n    <div class=\"flex gap-4\">\n      {#each SEEDS as seed (seed)}\n        <div class=\"relative overflow-hidden\" style=\"width: {size}px; height: {size}px;\">\n          <GeneratedCover {seed} />\n          <CoverFormatChip format=\"OGG_OPUS\" />\n        </div>\n      {/each}\n    </div>\n  {/each}\n</div>",
+          "template": [
+            "<script lang=\"ts\">\n  import GeneratedCover from './GeneratedCover.svelte';\n  import CoverFormatChip from './CoverFormatChip.svelte';\n\n  const SIZES = [44, 64, 160, 380];\n  const SEEDS = [\"original-sin\", \"mirror-of-truth\", \"guardians-of-light\"];\n</script>\n\n<div class=\"flex flex-col gap-4\">\n  {#each SIZES as size (size)}\n    <div class=\"flex gap-4\">\n      {#each SEEDS as seed (seed)}\n        <div class=\"relative overflow-hidden\" style=\"width: {size}px; height: {size}px;\">\n          <GeneratedCover {seed} />\n          <CoverFormatChip",
+            {
+              "kind": "prop",
+              "arg": "format",
+              "text": " format=\"OGG_OPUS\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "format"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n        </div>\n      {/each}\n    </div>\n  {/each}\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
