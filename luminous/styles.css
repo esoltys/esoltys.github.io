@@ -1392,6 +1392,11 @@ main {
   color: var(--text-nav);
 }
 
+.site-footer__links {
+  display: block;
+  margin-top: 6px;
+}
+
 .social-links {
   display: flex;
   flex-wrap: wrap;
