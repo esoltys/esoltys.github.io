@@ -89,22 +89,22 @@
           "type": {
             "name": "enum",
             "value": [
-              "ghost",
               "primary",
               "secondary",
+              "ghost",
               "accent-soft"
             ],
             "required": false
           },
           "options": [
-            "ghost",
             "primary",
             "secondary",
+            "ghost",
             "accent-soft"
           ],
           "table": {
             "type": {
-              "summary": "\"ghost\" | \"primary\" | \"secondary\" | \"accent-soft\""
+              "summary": "\"primary\" | \"secondary\" | \"ghost\" | \"accent-soft\""
             },
             "defaultValue": {
               "summary": "\"secondary\""
@@ -117,20 +117,20 @@
           "type": {
             "name": "enum",
             "value": [
-              "sm",
+              "lg",
               "md",
-              "lg"
+              "sm"
             ],
             "required": false
           },
           "options": [
-            "sm",
+            "lg",
             "md",
-            "lg"
+            "sm"
           ],
           "table": {
             "type": {
-              "summary": "\"sm\" | \"md\" | \"lg\""
+              "summary": "\"lg\" | \"md\" | \"sm\""
             },
             "defaultValue": {
               "summary": "\"md\""
