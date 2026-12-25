@@ -30,22 +30,22 @@
           "type": {
             "name": "enum",
             "value": [
-              "lg",
-              "md",
               "sm",
+              "md",
+              "lg",
               "xs"
             ],
             "required": false
           },
           "options": [
-            "lg",
-            "md",
             "sm",
+            "md",
+            "lg",
             "xs"
           ],
           "table": {
             "type": {
-              "summary": "\"lg\" | \"md\" | \"sm\" | \"xs\""
+              "summary": "\"sm\" | \"md\" | \"lg\" | \"xs\""
             },
             "defaultValue": {
               "summary": "\"md\""
