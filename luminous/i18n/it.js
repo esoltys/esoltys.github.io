@@ -9,6 +9,7 @@ export default {
   "nav.guide": "Guida",
   "nav.more": "Altro",
   "nav.bug": "Segnala un problema",
+  "nav.feedback": "Invia un feedback",
   "nav.discussions": "Community su Reddit",
   "nav.donate": "Dona",
   "guide.more": "Scopri di più",

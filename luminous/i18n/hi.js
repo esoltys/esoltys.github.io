@@ -8,6 +8,7 @@ export default {
   "nav.guide": "मार्गदर्शिका",
   "nav.more": "और",
   "nav.bug": "समस्या की रिपोर्ट करें",
+  "nav.feedback": "फ़ीडबैक भेजें",
   "nav.discussions": "Reddit समुदाय",
   "nav.donate": "दान करें",
   "guide.more": "और जानें",

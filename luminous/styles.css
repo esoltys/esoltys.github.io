@@ -1451,9 +1451,9 @@ main {
   }
 }
 
-/* Phones: the links' words don't fit beside the language menu and theme toggle, so show their
+/* Phones and small tablets: the links' words don't fit beside the language menu and theme toggle, so show their
    icons instead. */
-@media (max-width: 600px) {
+@media (max-width: 820px) {
   .site-header__actions {
     width: 100%;
     gap: 8px;
@@ -1579,7 +1579,7 @@ main {
   color: inherit;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 820px) {
   .nav-more:not([hidden]) {
     display: block;
   }

@@ -9,6 +9,7 @@ export default {
   "nav.guide": "Руководство",
   "nav.more": "Ещё",
   "nav.bug": "Сообщить о проблеме",
+  "nav.feedback": "Отправить отзыв",
   "nav.discussions": "Сообщество на Reddit",
   "nav.donate": "Пожертвовать",
   "guide.more": "Подробнее",

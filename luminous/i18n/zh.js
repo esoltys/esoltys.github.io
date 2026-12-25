@@ -8,6 +8,7 @@ export default {
   "nav.guide": "指南",
   "nav.more": "更多",
   "nav.bug": "报告问题",
+  "nav.feedback": "发送反馈",
   "nav.discussions": "Reddit 社区",
   "nav.donate": "捐赠",
   "guide.more": "了解更多",
