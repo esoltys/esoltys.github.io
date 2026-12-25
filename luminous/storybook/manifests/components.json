@@ -62,6 +62,17 @@
         "$ref": "../services/core/story-docs/foundations-motion.json#/components/foundations-motion"
       }
     },
+    "foundations-list-rows": {
+      "id": "foundations-list-rows",
+      "name": "RowHeightsPanel",
+      "description": "Every kind of compact list row side by side, so a layout check can compare their heights (#3309).\n  `ListRows.stories.svelte` renders it and measures the rows.",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-list-rows.json#/components/foundations-list-rows"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-list-rows.json#/components/foundations-list-rows"
+      }
+    },
     "actions-button": {
       "id": "actions-button",
       "name": "Button",

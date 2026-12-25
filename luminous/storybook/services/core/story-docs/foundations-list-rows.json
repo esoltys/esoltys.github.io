@@ -1,0 +1,94 @@
+{
+  "components": {
+    "foundations-list-rows": {
+      "id": "foundations-list-rows",
+      "name": "RowHeightsPanel",
+      "path": "./src/lib/testing/ListRows.stories.svelte",
+      "stories": {
+        "foundations-list-rows--plain": {
+          "id": "foundations-list-rows--plain",
+          "name": "Plain",
+          "snippet": "<script>\n  import RowHeightsPanel from './RowHeightsPanel.svelte';\n</script>\n\n<RowHeightsPanel appearance=\"plain\" />",
+          "template": [
+            "<script>\n  import RowHeightsPanel from './RowHeightsPanel.svelte';\n</script>\n\n<RowHeightsPanel",
+            {
+              "kind": "prop",
+              "arg": "appearance",
+              "text": " appearance=\"plain\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "appearance"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "foundations-list-rows--boxed": {
+          "id": "foundations-list-rows--boxed",
+          "name": "Boxed",
+          "snippet": "<script>\n  import RowHeightsPanel from './RowHeightsPanel.svelte';\n</script>\n\n<RowHeightsPanel appearance=\"boxed\" />",
+          "template": [
+            "<script>\n  import RowHeightsPanel from './RowHeightsPanel.svelte';\n</script>\n\n<RowHeightsPanel",
+            {
+              "kind": "prop",
+              "arg": "appearance",
+              "text": " appearance=\"boxed\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "appearance"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "foundations-list-rows--hearts-and-stars": {
+          "id": "foundations-list-rows--hearts-and-stars",
+          "name": "Hearts and stars",
+          "snippet": "<script>\n  import RowHeightsPanel from './RowHeightsPanel.svelte';\n</script>\n\n<RowHeightsPanel appearance=\"plain\" ratingStyle=\"both\" />",
+          "template": [
+            "<script>\n  import RowHeightsPanel from './RowHeightsPanel.svelte';\n</script>\n\n<RowHeightsPanel",
+            {
+              "kind": "prop",
+              "arg": "appearance",
+              "text": " appearance=\"plain\"",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "ratingStyle",
+              "text": " ratingStyle=\"both\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "appearance",
+                "ratingStyle"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

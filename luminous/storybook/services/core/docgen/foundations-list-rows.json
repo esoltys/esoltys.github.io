@@ -1,0 +1,64 @@
+{
+  "components": {
+    "foundations-list-rows": {
+      "id": "foundations-list-rows",
+      "name": "RowHeightsPanel",
+      "path": "./src/lib/testing/ListRows.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Every kind of compact list row side by side, so a layout check can compare their heights (#3309).\n  `ListRows.stories.svelte` renders it and measures the rows.",
+      "argTypes": {
+        "appearance": {
+          "name": "appearance",
+          "type": {
+            "name": "enum",
+            "value": [
+              "boxed",
+              "plain"
+            ],
+            "required": true
+          },
+          "options": [
+            "boxed",
+            "plain"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"boxed\" | \"plain\""
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "ratingStyle": {
+          "name": "ratingStyle",
+          "description": "Which control a song row draws: each has its own height.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "heart",
+              "stars",
+              "both"
+            ],
+            "required": false
+          },
+          "options": [
+            "heart",
+            "stars",
+            "both"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"heart\" | \"stars\" | \"both\""
+            },
+            "defaultValue": {
+              "summary": "\"heart\""
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface RowHeightsPanelProps {\n  appearance: CardAppearance;\n  /** Which control a song row draws: each has its own height. */\n  ratingStyle?: RatingStyle = \"heart\";\n}\n```"
+    }
+  }
+}
