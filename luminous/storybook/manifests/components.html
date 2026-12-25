@@ -13009,6 +13009,7 @@ export interface VisualizerVariantPickerProps {
   import VisualizerVariantPicker from &#39;./VisualizerVariantPicker.svelte&#39;;
 
   const FILES = [
+    &quot;builtin:orbital-crescent&quot;,
     &quot;Luminous - Lantern.milk&quot;,
     &quot;pack/Drawing/Explosions Mirror/A preset with a name long enough to need a second line in the list.milk&quot;,
     &quot;pack/Waveform/Wire Tangle/One that could not be played.milk&quot;,
@@ -13020,10 +13021,14 @@ export interface VisualizerVariantPickerProps {
     list: async () =&gt; FILES,
     selected: () =&gt; FILES[0],
     select: () =&gt; {},
-    pinned: () =&gt; new Set([FILES[1]]),
+    pinned: () =&gt; new Set([FILES[2]]),
     setPinned: () =&gt; {},
-    label: (name) =&gt; name.replace(/\.milk$/, &quot;&quot;),
-    failed: (name) =&gt; name === FILES[2],
+    label: (name) =&gt;
+      name === &quot;builtin:orbital-crescent&quot;
+        ? &quot;Luminous/Orbital Crescent&quot;
+        : name.replace(/\.milk$/, &quot;&quot;),
+    failed: (name) =&gt; name === FILES[3],
+    themed: (name) =&gt; name.startsWith(&quot;builtin:&quot;),
   }}
 /&gt;</code></pre>
               
@@ -13039,6 +13044,7 @@ export interface VisualizerVariantPickerProps {
   import VisualizerVariantPicker from &#39;./VisualizerVariantPicker.svelte&#39;;
 
   const FILES = [
+    &quot;builtin:orbital-crescent&quot;,
     &quot;Luminous - Lantern.milk&quot;,
     &quot;pack/Drawing/Explosions Mirror/A preset with a name long enough to need a second line in the list.milk&quot;,
     &quot;pack/Waveform/Wire Tangle/One that could not be played.milk&quot;,
@@ -13050,10 +13056,14 @@ export interface VisualizerVariantPickerProps {
     list: async () =&gt; FILES,
     selected: () =&gt; FILES[0],
     select: () =&gt; {},
-    pinned: () =&gt; new Set([FILES[1]]),
+    pinned: () =&gt; new Set([FILES[2]]),
     setPinned: () =&gt; {},
-    label: (name) =&gt; name.replace(/\.milk$/, &quot;&quot;),
-    failed: (name) =&gt; name === FILES[2],
+    label: (name) =&gt;
+      name === &quot;builtin:orbital-crescent&quot;
+        ? &quot;Luminous/Orbital Crescent&quot;
+        : name.replace(/\.milk$/, &quot;&quot;),
+    failed: (name) =&gt; name === FILES[3],
+    themed: (name) =&gt; name.startsWith(&quot;builtin:&quot;),
   }}
 /&gt;</code></pre>
               
