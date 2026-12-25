@@ -1,0 +1,160 @@
+{
+  "components": {
+    "views-playlistheader": {
+      "id": "views-playlistheader",
+      "name": "PlaylistHeader",
+      "path": "./src/lib/components/PlaylistHeader.stories.svelte",
+      "stories": {
+        "views-playlistheader--custom-playlist": {
+          "id": "views-playlistheader--custom-playlist",
+          "name": "Custom playlist",
+          "snippet": "<script>\n  import PlaylistHeader from './PlaylistHeader.svelte';\n  import { getPlaylistCapabilities } from '../utils/playlist';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistHeader\n  playlist={{ id: 1, name: \"Late night drives\", kind: \"custom\" }}\n  capabilities={getPlaylistCapabilities(\"custom\")}\n  displayTitle=\"Late night drives\"\n  sizeStatus={null}\n  onPlayAll={fn()}\n  onSaveQueue={fn()}\n  onShare={fn()}\n  onToggleOverflow={fn()}\n/>",
+          "template": [
+            "<script>\n  import PlaylistHeader from './PlaylistHeader.svelte';\n  import { getPlaylistCapabilities } from '../utils/playlist';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistHeader",
+            {
+              "kind": "prop",
+              "arg": "playlist",
+              "text": "\n  playlist={{ id: 1, name: \"Late night drives\", kind: \"custom\" }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "capabilities",
+              "text": "\n  capabilities={getPlaylistCapabilities(\"custom\")}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayTitle",
+              "text": "\n  displayTitle=\"Late night drives\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "sizeStatus",
+              "text": "\n  sizeStatus={null}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onPlayAll",
+              "text": "\n  onPlayAll={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onSaveQueue",
+              "text": "\n  onSaveQueue={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onShare",
+              "text": "\n  onShare={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onToggleOverflow",
+              "text": "\n  onToggleOverflow={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "playlist",
+                "capabilities",
+                "displayTitle",
+                "sizeStatus",
+                "onPlayAll",
+                "onSaveQueue",
+                "onShare",
+                "onToggleOverflow"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "views-playlistheader--queue": {
+          "id": "views-playlistheader--queue",
+          "name": "Queue",
+          "snippet": "<script>\n  import PlaylistHeader from './PlaylistHeader.svelte';\n  import { getPlaylistCapabilities } from '../utils/playlist';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistHeader\n  playlist={{ id: 2, name: \"Queue\", kind: \"queue\", is_queue: true }}\n  capabilities={getPlaylistCapabilities(\"queue\")}\n  displayTitle=\"Queue\"\n  sizeStatus={null}\n  onPlayAll={fn()}\n  onSaveQueue={fn()}\n  onShare={fn()}\n  onToggleOverflow={fn()}\n/>",
+          "template": [
+            "<script>\n  import PlaylistHeader from './PlaylistHeader.svelte';\n  import { getPlaylistCapabilities } from '../utils/playlist';\n  import { fn } from 'storybook/test';\n</script>\n\n<PlaylistHeader",
+            {
+              "kind": "prop",
+              "arg": "playlist",
+              "text": "\n  playlist={{ id: 2, name: \"Queue\", kind: \"queue\", is_queue: true }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "capabilities",
+              "text": "\n  capabilities={getPlaylistCapabilities(\"queue\")}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayTitle",
+              "text": "\n  displayTitle=\"Queue\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "sizeStatus",
+              "text": "\n  sizeStatus={null}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onPlayAll",
+              "text": "\n  onPlayAll={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onSaveQueue",
+              "text": "\n  onSaveQueue={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onShare",
+              "text": "\n  onShare={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onToggleOverflow",
+              "text": "\n  onToggleOverflow={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "playlist",
+                "capabilities",
+                "displayTitle",
+                "sizeStatus",
+                "onPlayAll",
+                "onSaveQueue",
+                "onShare",
+                "onToggleOverflow"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

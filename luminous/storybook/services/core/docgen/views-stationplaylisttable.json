@@ -1,0 +1,157 @@
+{
+  "components": {
+    "views-stationplaylisttable": {
+      "id": "views-stationplaylisttable",
+      "name": "StationPlaylistTable",
+      "path": "./src/lib/components/StationPlaylistTable.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "playlist": {
+          "name": "playlist",
+          "type": {
+            "name": "other",
+            "value": "Playlist",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "Playlist"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "The playlist's items after search, in playlist order.",
+          "type": {
+            "name": "other",
+            "value": "PlaylistItem[]",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "PlaylistItem[]"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "reorderable": {
+          "name": "reorderable",
+          "type": {
+            "name": "boolean",
+            "required": true
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "selectedKeys": {
+          "name": "selectedKeys",
+          "type": {
+            "name": "other",
+            "value": "Set<string>",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "Set<string>"
+            },
+            "defaultValue": {
+              "summary": "new Set()"
+            },
+            "category": "properties",
+            "jsDocTags": {
+              "bindable": [
+                ""
+              ]
+            }
+          }
+        },
+        "emptyState": {
+          "name": "emptyState",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "onPlayRow": {
+          "name": "onPlayRow",
+          "type": {
+            "name": "function",
+            "raw": "(uuid: string) => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(uuid: string) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "onRemove": {
+          "name": "onRemove",
+          "type": {
+            "name": "function",
+            "raw": "(uuid: string) => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(uuid: string) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "onReorder": {
+          "name": "onReorder",
+          "type": {
+            "name": "function",
+            "raw": "(fromIndex: number, toIndex: number, selectedKeys: string[]) => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "(fromIndex: number, toIndex: number, selectedKeys: string[]) => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface StationPlaylistTableProps {\n  playlist: Playlist;\n  /** The playlist's items after search, in playlist order. */\n  items: PlaylistItem[];\n  reorderable: boolean;\n  selectedKeys?: Set<string> = new Set(); // bind:selectedKeys={...}\n  emptyState: Snippet<[]>;\n  onPlayRow: (uuid: string) => void;\n  onRemove: (uuid: string) => void;\n  onReorder: (fromIndex: number, toIndex: number, selectedKeys: string[]) => void;\n}\n```"
+    }
+  }
+}

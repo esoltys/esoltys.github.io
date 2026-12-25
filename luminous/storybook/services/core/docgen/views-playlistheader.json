@@ -1,0 +1,173 @@
+{
+  "components": {
+    "views-playlistheader": {
+      "id": "views-playlistheader",
+      "name": "PlaylistHeader",
+      "path": "./src/lib/components/PlaylistHeader.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "playlist": {
+          "name": "playlist",
+          "type": {
+            "name": "other",
+            "value": "Playlist",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "Playlist"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "capabilities": {
+          "name": "capabilities",
+          "type": {
+            "name": "other",
+            "value": "PlaylistCapabilities",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "PlaylistCapabilities"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "displayTitle": {
+          "name": "displayTitle",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "sizeStatus": {
+          "name": "sizeStatus",
+          "description": "How the playlist fits its size limit, when it has one.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "overflowButtonEl": {
+          "name": "overflowButtonEl",
+          "description": "The \"more actions\" button, which the overflow menu and size popover hang from.",
+          "type": {
+            "name": "other",
+            "value": "HTMLButtonElement",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLButtonElement"
+            },
+            "defaultValue": {},
+            "category": "properties",
+            "jsDocTags": {
+              "bindable": [
+                ""
+              ]
+            }
+          }
+        },
+        "onPlayAll": {
+          "name": "onPlayAll",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "onSaveQueue": {
+          "name": "onSaveQueue",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "onShare": {
+          "name": "onShare",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "onToggleOverflow": {
+          "name": "onToggleOverflow",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface PlaylistHeaderProps {\n  playlist: Playlist;\n  capabilities: PlaylistCapabilities;\n  displayTitle: string;\n  /** How the playlist fits its size limit, when it has one. */\n  sizeStatus: string | null | undefined;\n  /** The \"more actions\" button, which the overflow menu and size popover hang from. */\n  overflowButtonEl?: HTMLButtonElement; // bind:overflowButtonEl={...}\n  onPlayAll: () => void;\n  onSaveQueue: () => void;\n  onShare: () => void;\n  onToggleOverflow: () => void;\n}\n```"
+    }
+  }
+}

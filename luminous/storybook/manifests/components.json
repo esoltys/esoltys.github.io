@@ -403,6 +403,16 @@
         "$ref": "../services/core/story-docs/overlays-contextmenu.json#/components/overlays-contextmenu"
       }
     },
+    "overlays-deleteplaylistdialog": {
+      "id": "overlays-deleteplaylistdialog",
+      "name": "DeletePlaylistDialog",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-deleteplaylistdialog.json#/components/overlays-deleteplaylistdialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-deleteplaylistdialog.json#/components/overlays-deleteplaylistdialog"
+      }
+    },
     "overlays-filefailuresmodal": {
       "id": "overlays-filefailuresmodal",
       "name": "FileFailuresModal",
@@ -790,6 +800,26 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/views-homeview.json#/components/views-homeview"
+      }
+    },
+    "views-playlistheader": {
+      "id": "views-playlistheader",
+      "name": "PlaylistHeader",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-playlistheader.json#/components/views-playlistheader"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-playlistheader.json#/components/views-playlistheader"
+      }
+    },
+    "views-stationplaylisttable": {
+      "id": "views-stationplaylisttable",
+      "name": "StationPlaylistTable",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-stationplaylisttable.json#/components/views-stationplaylisttable"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-stationplaylisttable.json#/components/views-stationplaylisttable"
       }
     },
     "visualizers-spectrogram": {

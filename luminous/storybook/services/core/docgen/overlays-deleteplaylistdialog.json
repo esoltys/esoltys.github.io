@@ -1,0 +1,64 @@
+{
+  "components": {
+    "overlays-deleteplaylistdialog": {
+      "id": "overlays-deleteplaylistdialog",
+      "name": "DeletePlaylistDialog",
+      "path": "./src/lib/components/DeletePlaylistDialog.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "playlist": {
+          "name": "playlist",
+          "type": {
+            "name": "other",
+            "value": "Playlist",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "Playlist"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onConfirm": {
+          "name": "onConfirm",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        },
+        "onCancel": {
+          "name": "onCancel",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface DeletePlaylistDialogProps {\n  playlist: Playlist;\n  onConfirm: () => void;\n  onCancel: () => void;\n}\n```"
+    }
+  }
+}

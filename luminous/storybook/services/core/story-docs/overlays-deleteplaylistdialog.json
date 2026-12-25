@@ -1,0 +1,90 @@
+{
+  "components": {
+    "overlays-deleteplaylistdialog": {
+      "id": "overlays-deleteplaylistdialog",
+      "name": "DeletePlaylistDialog",
+      "path": "./src/lib/components/DeletePlaylistDialog.stories.svelte",
+      "stories": {
+        "overlays-deleteplaylistdialog--in-the-library": {
+          "id": "overlays-deleteplaylistdialog--in-the-library",
+          "name": "In the library",
+          "snippet": "<script>\n  import DeletePlaylistDialog from './DeletePlaylistDialog.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<DeletePlaylistDialog\n  playlist={{ id: 1, name: \"Late night drives\", kind: \"custom\" }}\n  onConfirm={fn()}\n  onCancel={fn()}\n/>",
+          "template": [
+            "<script>\n  import DeletePlaylistDialog from './DeletePlaylistDialog.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<DeletePlaylistDialog",
+            {
+              "kind": "prop",
+              "arg": "playlist",
+              "text": "\n  playlist={{ id: 1, name: \"Late night drives\", kind: \"custom\" }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onConfirm",
+              "text": "\n  onConfirm={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onCancel",
+              "text": "\n  onCancel={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "playlist",
+                "onConfirm",
+                "onCancel"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        },
+        "overlays-deleteplaylistdialog--backed-by-a-file": {
+          "id": "overlays-deleteplaylistdialog--backed-by-a-file",
+          "name": "Backed by a file",
+          "snippet": "<script>\n  import DeletePlaylistDialog from './DeletePlaylistDialog.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<DeletePlaylistDialog\n  playlist={{\n      id: 2,\n      name: \"Road trip\",\n      kind: \"custom\",\n      source_path: \"D:/Music/road-trip.m3u8\",\n    }}\n  onConfirm={fn()}\n  onCancel={fn()}\n/>",
+          "template": [
+            "<script>\n  import DeletePlaylistDialog from './DeletePlaylistDialog.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<DeletePlaylistDialog",
+            {
+              "kind": "prop",
+              "arg": "playlist",
+              "text": "\n  playlist={{\n      id: 2,\n      name: \"Road trip\",\n      kind: \"custom\",\n      source_path: \"D:/Music/road-trip.m3u8\",\n    }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onConfirm",
+              "text": "\n  onConfirm={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onCancel",
+              "text": "\n  onCancel={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "playlist",
+                "onConfirm",
+                "onCancel"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

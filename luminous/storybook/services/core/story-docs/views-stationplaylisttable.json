@@ -1,0 +1,73 @@
+{
+  "components": {
+    "views-stationplaylisttable": {
+      "id": "views-stationplaylisttable",
+      "name": "StationPlaylistTable",
+      "path": "./src/lib/components/StationPlaylistTable.stories.svelte",
+      "stories": {
+        "views-stationplaylisttable--empty": {
+          "id": "views-stationplaylisttable--empty",
+          "name": "Empty",
+          "snippet": "<script>\n  import StationPlaylistTable from './StationPlaylistTable.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<StationPlaylistTable\n  playlist={{ id: 1, name: \"Jazz stations\", kind: \"station_list\" }}\n  items={[]}\n  reorderable\n  onPlayRow={fn()}\n  onRemove={fn()}\n  onReorder={fn()}\n>\n{#snippet emptyState()}<p class=\"py-12 text-center text-brand-text-secondary\">No stations yet.</p>{/snippet}\n</StationPlaylistTable>",
+          "template": [
+            "<script>\n  import StationPlaylistTable from './StationPlaylistTable.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<StationPlaylistTable",
+            {
+              "kind": "prop",
+              "arg": "playlist",
+              "text": "\n  playlist={{ id: 1, name: \"Jazz stations\", kind: \"station_list\" }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "items",
+              "text": "\n  items={[]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "reorderable",
+              "text": "\n  reorderable",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onPlayRow",
+              "text": "\n  onPlayRow={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onRemove",
+              "text": "\n  onRemove={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "onReorder",
+              "text": "\n  onReorder={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "playlist",
+                "items",
+                "reorderable",
+                "onPlayRow",
+                "onRemove",
+                "onReorder",
+                "emptyState"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n{#snippet emptyState()}<p class=\"py-12 text-center text-brand-text-secondary\">No stations yet.</p>{/snippet}\n</StationPlaylistTable>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
