@@ -236,6 +236,7 @@ export default {
   "cta.support.paypal": "Поддержать через PayPal",
   "cta.support.sponsor": "Спонсировать на GitHub",
 
+  "footer.contact": "Связаться",
   "footer.license": "Распространяется по лицензии MIT.",
   "footer.trademark": "Luminous Music Player™ — товарный знак Eric James Soltys.",
 

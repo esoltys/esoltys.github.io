@@ -1392,6 +1392,16 @@ main {
   color: var(--text-nav);
 }
 
+.site-footer__contact {
+  color: var(--text-dim);
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+.site-footer__contact:hover {
+  color: var(--text-nav);
+}
+
 .social-links {
   display: flex;
   flex-wrap: wrap;
