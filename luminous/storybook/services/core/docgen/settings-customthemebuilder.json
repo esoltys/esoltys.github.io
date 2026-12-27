@@ -1,0 +1,49 @@
+{
+  "components": {
+    "settings-customthemebuilder": {
+      "id": "settings-customthemebuilder",
+      "name": "CustomThemeBuilder",
+      "path": "./src/lib/components/CustomThemeBuilder.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Makes a new custom theme, or edits `theme`. The colours preview on the whole app as they change,\n  and the active theme comes back when the builder closes. `onclose` follows Save and Cancel.",
+      "argTypes": {
+        "theme": {
+          "name": "theme",
+          "type": {
+            "name": "other",
+            "value": "Theme",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "Theme"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "onclose": {
+          "name": "onclose",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface CustomThemeBuilderProps {\n  theme?: Theme;\n  onclose: () => void;\n}\n```"
+    }
+  }
+}

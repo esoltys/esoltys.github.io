@@ -772,6 +772,17 @@
         "$ref": "../services/core/story-docs/playback-waveformseekbar.json#/components/playback-waveformseekbar"
       }
     },
+    "settings-customthemebuilder": {
+      "id": "settings-customthemebuilder",
+      "name": "CustomThemeBuilder",
+      "description": "Makes a new custom theme, or edits `theme`. The colours preview on the whole app as they change,\n  and the active theme comes back when the builder closes. `onclose` follows Save and Cancel.",
+      "docgen": {
+        "$ref": "../services/core/docgen/settings-customthemebuilder.json#/components/settings-customthemebuilder"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/settings-customthemebuilder.json#/components/settings-customthemebuilder"
+      }
+    },
     "settings-equalizer": {
       "id": "settings-equalizer",
       "name": "Equalizer",

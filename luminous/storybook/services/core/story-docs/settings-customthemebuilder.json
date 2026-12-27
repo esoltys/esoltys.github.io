@@ -1,0 +1,69 @@
+{
+  "components": {
+    "settings-customthemebuilder": {
+      "id": "settings-customthemebuilder",
+      "name": "CustomThemeBuilder",
+      "path": "./src/lib/components/CustomThemeBuilder.stories.svelte",
+      "stories": {
+        "settings-customthemebuilder--new-theme": {
+          "id": "settings-customthemebuilder--new-theme",
+          "name": "New theme",
+          "snippet": "<script>\n  import CustomThemeBuilder from './CustomThemeBuilder.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<CustomThemeBuilder onclose={fn()} />",
+          "template": [
+            "<script>\n  import CustomThemeBuilder from './CustomThemeBuilder.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<CustomThemeBuilder",
+            {
+              "kind": "prop",
+              "arg": "onclose",
+              "text": " onclose={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclose"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "settings-customthemebuilder--editing": {
+          "id": "settings-customthemebuilder--editing",
+          "name": "Editing",
+          "snippet": "<script>\n  import CustomThemeBuilder from './CustomThemeBuilder.svelte';\n  import { fn } from 'storybook/test';\n  import { LUMINOUS_DARK_COLORS } from '../stores/theme.svelte';\n</script>\n\n<CustomThemeBuilder\n  onclose={fn()}\n  theme={{\n      id: \"custom-emerald\",\n      name: \"Emerald Coast\",\n      colors: LUMINOUS_DARK_COLORS,\n      isCustom: true,\n    }}\n/>",
+          "template": [
+            "<script>\n  import CustomThemeBuilder from './CustomThemeBuilder.svelte';\n  import { fn } from 'storybook/test';\n  import { LUMINOUS_DARK_COLORS } from '../stores/theme.svelte';\n</script>\n\n<CustomThemeBuilder",
+            {
+              "kind": "prop",
+              "arg": "onclose",
+              "text": "\n  onclose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "prop",
+              "arg": "theme",
+              "text": "\n  theme={{\n      id: \"custom-emerald\",\n      name: \"Emerald Coast\",\n      colors: LUMINOUS_DARK_COLORS,\n      isCustom: true,\n    }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onclose",
+                "theme"
+              ],
+              "separator": "\n  ",
+              "spread": true,
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

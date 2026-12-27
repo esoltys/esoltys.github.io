@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{i as t}from"./core-DTCe-n02.js";function e(n,t){return typeof n==`string`?n.trim()?n:t??n:n instanceof Error?n.message?n.message:t??``:t??String(n)}function r(){return(r=n((()=>{t()})))()}export{r as n,e as t};
