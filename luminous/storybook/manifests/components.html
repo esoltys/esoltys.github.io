@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">81 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">81/81 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">14/81 without API description</a><span class="filter-pill ok" aria-disabled="true">296 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">50/296 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">81 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">81/81 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">14/81 without API description</a><span class="filter-pill ok" aria-disabled="true">297 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">50/297 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -12745,14 +12745,15 @@ export interface TickedRangeSliderProps {
       <div class="badges">
         <label for="c-73-inputs-toggle-props" class="badge ok as-toggle">API description</label>
         <label for="c-73-inputs-toggle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-73-inputs-toggle-stories" class="badge ok as-toggle">5 stories · 5 incomplete</label>
+        <label for="c-73-inputs-toggle-stories" class="badge ok as-toggle">6 stories · 5 incomplete</label>
         
         
       </div>
     </div>
     <div class="meta" title="./src/lib/components/Toggle.stories.svelte">inputs-toggle · ./src/lib/components/Toggle.stories.svelte</div>
     
-    <div class="hint">An on/off switch for a setting. `label` names it for screen readers; the parent owns `checked` and updates it from `onchange`.</div>
+    <div class="hint">An on/off switch for a setting. `label` names it for screen readers; the parent owns `checked` and updates it from `onchange`.
+  Without `onchange` it only shows the state, for use inside a control that is itself the switch (a card with `aria-pressed`).</div>
     
   </div>
 
@@ -12786,8 +12787,8 @@ export interface TickedRangeSliderProps {
 ```
 export interface ToggleProps {
   checked: boolean;
-  onchange: (checked: boolean) =&gt; void;
-  label: string;
+  onchange?: (checked: boolean) =&gt; void;
+  label?: string;
   id?: string;
   disabled?: boolean = false;
   showOnOffLabel?: boolean = true;
@@ -12824,7 +12825,7 @@ export interface ToggleProps {
       {...props}
       onchange={(checked) =&gt; {
         set({ checked });
-        props.onchange(checked);
+        props.onchange?.(checked);
       }}
     /&gt;
   {/snippet}
@@ -12849,7 +12850,7 @@ export interface ToggleProps {
       {...props}
       onchange={(checked) =&gt; {
         set({ checked });
-        props.onchange(checked);
+        props.onchange?.(checked);
       }}
     /&gt;
   {/snippet}
@@ -12874,7 +12875,7 @@ export interface ToggleProps {
       {...props}
       onchange={(checked) =&gt; {
         set({ checked });
-        props.onchange(checked);
+        props.onchange?.(checked);
       }}
     /&gt;
   {/snippet}
@@ -12899,7 +12900,7 @@ export interface ToggleProps {
       {...props}
       onchange={(checked) =&gt; {
         set({ checked });
-        props.onchange(checked);
+        props.onchange?.(checked);
       }}
     /&gt;
   {/snippet}
@@ -12924,12 +12925,26 @@ export interface ToggleProps {
       {...props}
       onchange={(checked) =&gt; {
         set({ checked });
-        props.onchange(checked);
+        props.onchange?.(checked);
       }}
     /&gt;
   {/snippet}
 &lt;/ControlledStory&gt;</code></pre>
               <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State only</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              <div class="hint">Shows the state inside a control that is itself the switch.</div>
+              <pre><code>&lt;script&gt;
+  import Toggle from &#39;./Toggle.svelte&#39;;
+&lt;/script&gt;
+
+&lt;Toggle checked /&gt;</code></pre>
+              
             </div>
         </div>
     

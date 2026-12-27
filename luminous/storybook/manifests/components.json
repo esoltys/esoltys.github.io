@@ -241,7 +241,7 @@
     "inputs-toggle": {
       "id": "inputs-toggle",
       "name": "Toggle",
-      "description": "An on/off switch for a setting. `label` names it for screen readers; the parent owns `checked` and updates it from `onchange`.",
+      "description": "An on/off switch for a setting. `label` names it for screen readers; the parent owns `checked` and updates it from `onchange`.\n  Without `onchange` it only shows the state, for use inside a control that is itself the switch (a card with `aria-pressed`).",
       "docgen": {
         "$ref": "../services/core/docgen/inputs-toggle.json#/components/inputs-toggle"
       },
