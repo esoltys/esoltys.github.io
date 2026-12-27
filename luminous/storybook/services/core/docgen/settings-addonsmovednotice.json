@@ -1,0 +1,13 @@
+{
+  "components": {
+    "settings-addonsmovednotice": {
+      "id": "settings-addonsmovednotice",
+      "name": "AddonsMovedNotice",
+      "path": "./src/lib/components/AddonsMovedNotice.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Tells Microsoft Store users on Settings → UI themes that the add-ons now live on Supporting\n  Luminous. Only the Store build ever sold them, so no other build shows it. Temporary (#3389).",
+      "argTypes": {}
+    }
+  }
+}

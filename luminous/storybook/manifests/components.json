@@ -697,6 +697,17 @@
         "$ref": "../services/core/story-docs/cards-settingsoverviewcard.json#/components/cards-settingsoverviewcard"
       }
     },
+    "cards-supportcard": {
+      "id": "cards-supportcard",
+      "name": "SupportCard",
+      "description": "The \"support development\" card at the top of Supporting Luminous: a heading, the pay-what-you-want pitch and\n  three tip links (Ko-fi, PayPal, GitHub Sponsors). Copy matches the landing page.\n\n  The sentence pointing at the Microsoft Store add-ons is shown in every build except the Store build\n  itself, which lists the add-ons below this card and would be describing the version the reader\n  is running as another one. The card decides this itself from the detected install format, and\n  waits for the backend's answer rather than guess: \"unknown\" is also what macOS reports.",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-supportcard.json#/components/cards-supportcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-supportcard.json#/components/cards-supportcard"
+      }
+    },
     "navigation-appshell": {
       "id": "navigation-appshell",
       "name": "AppShell",
@@ -772,6 +783,17 @@
         "$ref": "../services/core/story-docs/playback-waveformseekbar.json#/components/playback-waveformseekbar"
       }
     },
+    "settings-addonsmovednotice": {
+      "id": "settings-addonsmovednotice",
+      "name": "AddonsMovedNotice",
+      "description": "Tells Microsoft Store users on Settings → UI themes that the add-ons now live on Supporting\n  Luminous. Only the Store build ever sold them, so no other build shows it. Temporary (#3389).",
+      "docgen": {
+        "$ref": "../services/core/docgen/settings-addonsmovednotice.json#/components/settings-addonsmovednotice"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/settings-addonsmovednotice.json#/components/settings-addonsmovednotice"
+      }
+    },
     "settings-customthemebuilder": {
       "id": "settings-customthemebuilder",
       "name": "CustomThemeBuilder",
@@ -791,17 +813,6 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/settings-equalizer.json#/components/settings-equalizer"
-      }
-    },
-    "settings-settingssupportcard": {
-      "id": "settings-settingssupportcard",
-      "name": "SettingsSupportCard",
-      "description": "The \"support development\" card on Settings → About: a heading, the pay-what-you-want pitch and\n  three tip links (Ko-fi, PayPal, GitHub Sponsors). Copy matches the landing page.\n\n  The sentence pointing at the Microsoft Store add-ons is shown in every build except the Store build\n  itself, which already has the add-ons in Settings and would be describing the version the reader\n  is running as another one. The card decides this itself from the detected install format, and\n  waits for the backend's answer rather than guess: \"unknown\" is also what macOS reports.",
-      "docgen": {
-        "$ref": "../services/core/docgen/settings-settingssupportcard.json#/components/settings-settingssupportcard"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/settings-settingssupportcard.json#/components/settings-settingssupportcard"
       }
     },
     "settings-settingstogglerow": {
@@ -863,6 +874,17 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/views-stationplaylisttable.json#/components/views-stationplaylisttable"
+      }
+    },
+    "views-supportview": {
+      "id": "views-supportview",
+      "name": "SupportView",
+      "description": "Supporting Luminous, opened from the app icon: the pay-what-you-want card, then the Microsoft\n  Store add-ons, which show nothing in builds that can't sell them.",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-supportview.json#/components/views-supportview"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-supportview.json#/components/views-supportview"
       }
     },
     "visualizers-spectrogram": {

@@ -1,0 +1,13 @@
+{
+  "components": {
+    "views-supportview": {
+      "id": "views-supportview",
+      "name": "SupportView",
+      "path": "./src/lib/components/SupportView.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Supporting Luminous, opened from the app icon: the pay-what-you-want card, then the Microsoft\n  Store add-ons, which show nothing in builds that can't sell them.",
+      "argTypes": {}
+    }
+  }
+}
