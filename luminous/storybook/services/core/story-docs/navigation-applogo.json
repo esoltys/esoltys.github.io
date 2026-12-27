@@ -1,0 +1,54 @@
+{
+  "components": {
+    "navigation-applogo": {
+      "id": "navigation-applogo",
+      "name": "AppLogo",
+      "path": "./src/lib/components/AppLogo.stories.svelte",
+      "stories": {
+        "navigation-applogo--default": {
+          "id": "navigation-applogo--default",
+          "name": "Default",
+          "snippet": "<script>\n  import AppLogo from './AppLogo.svelte';\n</script>\n\n<AppLogo />",
+          "template": [
+            "<script>\n  import AppLogo from './AppLogo.svelte';\n</script>\n\n<AppLogo",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "navigation-applogo--with-marker": {
+          "id": "navigation-applogo--with-marker",
+          "name": "With marker",
+          "snippet": "<script>\n  import AppLogo from './AppLogo.svelte';\n</script>\n\n<AppLogo marker />",
+          "template": [
+            "<script>\n  import AppLogo from './AppLogo.svelte';\n</script>\n\n<AppLogo",
+            {
+              "kind": "prop",
+              "arg": "marker",
+              "text": " marker",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "marker"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

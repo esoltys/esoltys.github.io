@@ -1,0 +1,58 @@
+{
+  "components": {
+    "navigation-applogo": {
+      "id": "navigation-applogo",
+      "name": "AppLogo",
+      "path": "./src/lib/components/AppLogo.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "type": {
+            "name": "enum",
+            "value": [
+              "lg",
+              "2xl"
+            ],
+            "required": false
+          },
+          "options": [
+            "lg",
+            "2xl"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"lg\" | \"2xl\""
+            },
+            "defaultValue": {
+              "summary": "\"lg\""
+            },
+            "category": "properties"
+          }
+        },
+        "marker": {
+          "name": "marker",
+          "description": "Shows a gift box for unseen supporter content. Only the top bar's icon carries it.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface AppLogoProps {\n  size?: \"lg\" | \"2xl\" = \"lg\";\n  /** Shows a gift box for unseen supporter content. Only the top bar's icon carries it. */\n  marker?: boolean = false;\n}\n```"
+    }
+  }
+}
