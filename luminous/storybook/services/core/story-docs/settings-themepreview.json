@@ -8,7 +8,7 @@
         "settings-themepreview--swatches": {
           "id": "settings-themepreview--swatches",
           "name": "Swatches",
-          "snippet": "<script>\n  import ThemePreview from './ThemePreview.svelte';\n  import { LUMINOUS_DARK_COLORS } from '../stores/theme.svelte';\n</script>\n\n<ThemePreview\n  colors={LUMINOUS_DARK_COLORS}\n  caption=\"Colors shift to match whatever album art is playing now\"\n/>",
+          "snippet": "<script>\n  import ThemePreview from './ThemePreview.svelte';\n  import { LUMINOUS_DARK_COLORS } from '../stores/theme.svelte';\n</script>\n\n<ThemePreview\n  colors={LUMINOUS_DARK_COLORS}\n  caption=\"Colours shift to match whatever album art is playing now\"\n/>",
           "template": [
             "<script>\n  import ThemePreview from './ThemePreview.svelte';\n  import { LUMINOUS_DARK_COLORS } from '../stores/theme.svelte';\n</script>\n\n<ThemePreview",
             {
@@ -20,7 +20,7 @@
             {
               "kind": "prop",
               "arg": "caption",
-              "text": "\n  caption=\"Colors shift to match whatever album art is playing now\"",
+              "text": "\n  caption=\"Colours shift to match whatever album art is playing now\"",
               "space": "\n  "
             },
             {
@@ -40,7 +40,7 @@
         "settings-themepreview--with-cover": {
           "id": "settings-themepreview--with-cover",
           "name": "With cover",
-          "snippet": "<script>\n  import ThemePreview from './ThemePreview.svelte';\n  import { LUMINOUS_DARK_COLORS } from '../stores/theme.svelte';\n  import { sampleSong } from '../testing/storyData';\n</script>\n\n<ThemePreview\n  colors={LUMINOUS_DARK_COLORS}\n  caption=\"Colors shift to match whatever album art is playing now\"\n  song={sampleSong}\n/>",
+          "snippet": "<script>\n  import ThemePreview from './ThemePreview.svelte';\n  import { LUMINOUS_DARK_COLORS } from '../stores/theme.svelte';\n  import { sampleSong } from '../testing/storyData';\n</script>\n\n<ThemePreview\n  colors={LUMINOUS_DARK_COLORS}\n  caption=\"Colours shift to match whatever album art is playing now\"\n  song={sampleSong}\n/>",
           "template": [
             "<script>\n  import ThemePreview from './ThemePreview.svelte';\n  import { LUMINOUS_DARK_COLORS } from '../stores/theme.svelte';\n  import { sampleSong } from '../testing/storyData';\n</script>\n\n<ThemePreview",
             {
@@ -52,7 +52,7 @@
             {
               "kind": "prop",
               "arg": "caption",
-              "text": "\n  caption=\"Colors shift to match whatever album art is playing now\"",
+              "text": "\n  caption=\"Colours shift to match whatever album art is playing now\"",
               "space": "\n  "
             },
             {
