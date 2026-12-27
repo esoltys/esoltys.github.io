@@ -1,0 +1,14 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{E,Fn as e,Gt as v,Ht as g,Kt as a,On as o,T,Ut as c,Yt as l,jt as u,kn as d,kt as f,x,zn as m}from"./chunk-VAS652SN-DI-QKEZF.js";import{t}from"./legacy-BrGc_m2k.js";import{i,n as _,r,t as y}from"./create-runtime-stories-Cnw4v0S0.js";import{n as b,t as p}from"./XIcon-CRGemYLR.js";import{n as S,t as C}from"./MagnifyingGlassIcon-eD4jUXLQ.js";import{n as w,t as s}from"./Input-CKTRxg0A.js";function h(n,g){d(g,!1),E();var c=A(),u=a(c);O(u,{name:`Empty`,parameters:{__svelteCsf:{rawCode:`<Input {...args} />`}}});var x=l(u,2);O(x,{name:`With value`,args:{value:`In Rainbows`},parameters:{__svelteCsf:{rawCode:`<Input {...args} />`}}});var t=l(x,2);O(t,{name:`Small`,args:{size:`sm`,value:`2007`},parameters:{__svelteCsf:{rawCode:`<Input {...args} />`}}});var i=l(t,2);O(i,{name:`With icons`,template:(n,E=e)=>{s(n,T(E,{value:`Radio Paradise`,placeholder:`Search stations`,leading:n=>{C(n,{class:`w-4 h-4`})},trailing:n=>{var E=k(),e=v(E);p(e,{class:`w-3.5 h-3.5`}),m(E),f(n,E)},$$slots:{leading:!0,trailing:!0}}))},$$slots:{template:!0},parameters:{__svelteCsf:{rawCode:`<Input {...args} value="Radio Paradise" placeholder="Search stations">
+  {#snippet leading()}
+    <Search class="w-4 h-4" />
+  {/snippet}
+  {#snippet trailing()}
+    <button
+      type="button"
+      aria-label="Clear search"
+      class="w-6 h-6 inline-flex items-center justify-center rounded-full text-brand-text-secondary hover:text-brand-text-primary transition-colors"
+    >
+      <X class="w-3.5 h-3.5" />
+    </button>
+  {/snippet}
+</Input>`}}});var _=l(i,2);O(_,{name:`Disabled`,args:{value:`Read-only`,disabled:!0},parameters:{__svelteCsf:{rawCode:`<Input {...args} />`}}}),f(n,c),o()}var D,O,k,A,j,M,N,P,F,I,L;function R(){return(R=n((()=>{c(),g(),t(),r(),w(),S(),b(),x(),_(),D={title:`Inputs/Input`,component:s,args:{placeholder:`Album title`,value:``,size:`md`,disabled:!1},argTypes:{size:{control:`inline-radio`,options:[`md`,`sm`]},surface:{control:`inline-radio`,options:[`main`,`sidebar`]}}},{Story:O}=i(D),k=u(`<button type="button" aria-label="Clear search" class="w-6 h-6 inline-flex items-center justify-center rounded-full text-brand-text-secondary hover:text-brand-text-primary transition-colors"><!></button>`),A=u(`<!> <!> <!> <!> <!>`,1),j=y(h,D),M=[`Empty`,`WithValue`,`Small`,`WithIcons`,`Disabled`],N={name:`Empty`,...j.Empty,tags:[`svelte-csf-v5`]},P={name:`With value`,...j.WithValue,tags:[`svelte-csf-v5`]},F={name:`Small`,...j.Small,tags:[`svelte-csf-v5`]},I={name:`With icons`,...j.WithIcons,tags:[`svelte-csf-v5`]},L={name:`Disabled`,...j.Disabled,tags:[`svelte-csf-v5`]}})))()}R();export{L as Disabled,N as Empty,F as Small,I as WithIcons,P as WithValue,M as __namedExportsOrder,D as default};

@@ -1,0 +1,68 @@
+{
+  "components": {
+    "settings-themepreview": {
+      "id": "settings-themepreview",
+      "name": "ThemePreview",
+      "path": "./src/lib/components/ThemePreview.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "colors": {
+          "name": "colors",
+          "type": {
+            "name": "other",
+            "value": "ThemeColors",
+            "required": true
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "ThemeColors"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "song": {
+          "name": "song",
+          "description": "The song whose cover the colors came from, shown beside them.",
+          "type": {
+            "name": "other",
+            "value": "Song",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "Song"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "caption": {
+          "name": "caption",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface ThemePreviewProps {\n  colors: ThemeColors;\n  /** The song whose cover the colors came from, shown beside them. */\n  song?: Song | null;\n  caption?: string;\n}\n```"
+    }
+  }
+}
