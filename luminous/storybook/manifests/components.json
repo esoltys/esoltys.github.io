@@ -260,6 +260,17 @@
         "$ref": "../services/core/story-docs/inputs-togglechip.json#/components/inputs-togglechip"
       }
     },
+    "inputs-viewmodemenu": {
+      "id": "inputs-viewmodemenu",
+      "name": "ViewModeMenu",
+      "description": "The view switch as one button: it shows the current layout's icon and opens a menu that names the\n  three. Used where several sections each keep their own layout, so the page isn't a column of\n  unlabelled toggles; a single collection view uses `ViewModeToggle`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/inputs-viewmodemenu.json#/components/inputs-viewmodemenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/inputs-viewmodemenu.json#/components/inputs-viewmodemenu"
+      }
+    },
     "inputs-viewmodetoggle": {
       "id": "inputs-viewmodetoggle",
       "name": "ViewModeToggle",

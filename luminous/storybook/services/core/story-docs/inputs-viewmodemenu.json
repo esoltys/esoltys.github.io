@@ -1,0 +1,30 @@
+{
+  "components": {
+    "inputs-viewmodemenu": {
+      "id": "inputs-viewmodemenu",
+      "name": "ViewModeMenu",
+      "path": "./src/lib/components/ViewModeMenu.stories.svelte",
+      "stories": {
+        "inputs-viewmodemenu--cards": {
+          "id": "inputs-viewmodemenu--cards",
+          "name": "Cards",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ViewModeMenu from './ViewModeMenu.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ViewModeMenu\n      {...props}\n      onchange={(mode) => {\n        set({ mode });\n        props.onchange(mode);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ViewModeMenu from './ViewModeMenu.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ViewModeMenu\n      {...props}\n      onchange={(mode) => {\n        set({ mode });\n        props.onchange(mode);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        },
+        "inputs-viewmodemenu--rows": {
+          "id": "inputs-viewmodemenu--rows",
+          "name": "Rows",
+          "snippet": "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ViewModeMenu from './ViewModeMenu.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ViewModeMenu\n      {...props}\n      onchange={(mode) => {\n        set({ mode });\n        props.onchange(mode);\n      }}\n    />\n  {/snippet}\n</ControlledStory>",
+          "warning": "Identifier not resolved: `args`. Identifier not resolved: `context`.",
+          "template": [
+            "<script>\n  import ControlledStory from '../testing/ControlledStory.svelte';\n  import ViewModeMenu from './ViewModeMenu.svelte';\n</script>\n\n<ControlledStory {args} {context}>\n  {#snippet children(props, set)}\n    <ViewModeMenu\n      {...props}\n      onchange={(mode) => {\n        set({ mode });\n        props.onchange(mode);\n      }}\n    />\n  {/snippet}\n</ControlledStory>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
