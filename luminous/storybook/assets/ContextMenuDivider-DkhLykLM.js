@@ -1,1 +1,0 @@
-import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{Ht as o,Ut as e,jt as r,kt as i,x as a}from"./chunk-VAS652SN-DI-QKEZF.js";import{t}from"./legacy-BrGc_m2k.js";function s(n){var o=c();i(n,o)}var c;function l(){return(l=n((()=>{e(),o(),t(),a(),c=r(`<div class="my-1 border-t border-brand-border/40"></div>`)})))()}export{l as n,s as t};

@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">83 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">83/83 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">14/83 without API description</a><span class="filter-pill ok" aria-disabled="true">301 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">52/301 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">82 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">82/82 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">14/82 without API description</a><span class="filter-pill ok" aria-disabled="true">299 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">50/299 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">1 doc ok</a></div>
   </div>
 </header>
 <main>
@@ -5696,12 +5696,12 @@ export interface IconActionButtonProps extends
   type?: &quot;button&quot; | &quot;submit&quot; = &quot;button&quot;;
   disabled?: boolean = false;
   title: string;
-  variant?: &quot;ghost&quot; | &quot;outlined&quot; = &quot;outlined&quot;;
-  size?: &quot;lg&quot; | &quot;md&quot; | &quot;sm&quot; = &quot;lg&quot;;
+  variant?: &quot;outlined&quot; | &quot;ghost&quot; = &quot;outlined&quot;;
+  size?: &quot;sm&quot; | &quot;md&quot; | &quot;lg&quot; = &quot;lg&quot;;
   /** Present for toggles: rendered as `aria-pressed`. Leave undefined for plain actions. */
   pressed?: boolean;
   /** Present for menu/popup triggers: rendered as `aria-haspopup`. */
-  haspopup?: &quot;dialog&quot; | Booleanish | &quot;grid&quot; | &quot;listbox&quot; | &quot;menu&quot; | &quot;tree&quot; | null;
+  haspopup?: Booleanish | &quot;menu&quot; | &quot;listbox&quot; | &quot;tree&quot; | &quot;grid&quot; | &quot;dialog&quot; | null;
   /** Present for menu/popup triggers: rendered as `aria-expanded`. */
   expanded?: boolean;
   icon: Snippet&lt;[]&gt;;
@@ -7012,7 +7012,7 @@ export interface LinkButtonProps extends
 ```
 export interface LoadingSpinnerProps {
   label: string;
-  size?: &quot;md&quot; | &quot;sm&quot; = &quot;md&quot;;
+  size?: &quot;sm&quot; | &quot;md&quot; = &quot;md&quot;;
 }
 ```</code></pre>
           </div>
@@ -9850,7 +9850,7 @@ export interface SegmentedToggleProps&lt;T extends string&gt; {
   ariaLabel: string;
   disabled?: boolean = false;
   /** `md` is the default; `sm` is for dense rows. */
-  size?: &quot;md&quot; | &quot;sm&quot; = &quot;md&quot;;
+  size?: &quot;sm&quot; | &quot;md&quot; = &quot;md&quot;;
   /** Background surface token; `&quot;sidebar&quot;` gives subtle contrast on `bg-brand-main` headers. */
   surface?: &quot;main&quot; | &quot;sidebar&quot; = &quot;main&quot;;
   /** Marks the control as a guided-tour anchor (`data-walkthrough-target`). */
@@ -11237,7 +11237,7 @@ export interface SongRatingProps {
   /** Current loved state for tracks: 1 (loved), 0 (neutral), -1 (hated). */
   loved?: number;
   onSetLoved?: (loved: number) =&gt; void;
-  size?: &quot;md&quot; | &quot;sm&quot; = &quot;sm&quot;;
+  size?: &quot;sm&quot; | &quot;md&quot; = &quot;sm&quot;;
   /** If true, strictly render stars (albums don&#39;t have a love flag). */
   isAlbum?: boolean = false;
   /** Hide the stars while unrated until the surrounding `group` is hovered or focused (see StarRating). */
@@ -11535,7 +11535,7 @@ export interface StarRatingProps {
   rating: number;
   /** When provided, the stars are interactive; omitted = read-only display. */
   onRate?: (rating: number) =&gt; void;
-  size?: &quot;md&quot; | &quot;sm&quot; = &quot;sm&quot;;
+  size?: &quot;sm&quot; | &quot;md&quot; = &quot;sm&quot;;
   /**
    * While unrated, keep the control&#39;s space but hide it until an ancestor with the Tailwind
    * `group` class is hovered or has focus within, or the control itself has focus. Hidden stars
@@ -13482,134 +13482,6 @@ export interface ToggleChipProps {
   </div>
 </article>
 <article
-  id="inputs-viewmodemenu"
-  class="card 
-  no-error
-  has-info
-  no-story-error
-  has-story-warning
-  
-  no-doc-error"
-  role="listitem"
-  aria-label="ViewModeMenu">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-ok"></span> ViewModeMenu</h2>
-      <div class="badges">
-        <label for="c-78-inputs-viewmodemenu-props" class="badge ok as-toggle">API description</label>
-        <label for="c-78-inputs-viewmodemenu-info" class="badge info as-toggle">1 info</label>
-        <label for="c-78-inputs-viewmodemenu-stories" class="badge ok as-toggle">2 stories · 2 incomplete</label>
-        
-        
-      </div>
-    </div>
-    <div class="meta" title="./src/lib/components/ViewModeMenu.stories.svelte">inputs-viewmodemenu · ./src/lib/components/ViewModeMenu.stories.svelte</div>
-    
-    <div class="hint">The view switch as one button: it shows the current layout&#39;s icon and opens a menu that names the
-  three. Used where several sections each keep their own layout, so the page isn&#39;t a column of
-  unlabelled toggles; a single collection view uses `ViewModeToggle`.</div>
-    
-  </div>
-
-  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  
-  <input id="c-78-inputs-viewmodemenu-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-78-inputs-viewmodemenu-stories" class="tg tg-stories" type="checkbox" hidden />
-  
-  
-  <input id="c-78-inputs-viewmodemenu-props" class="tg tg-props" type="checkbox" hidden />
-
-  <div class="panels">
-    
-    
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { ViewModeMenu } from &#39;my-design-system&#39;;</div>
-    </div>
-        </div>
-    
-        <div class="panel panel-props">
-          <div class="note ok">
-            <div class="row">
-              <span class="ex-name">API description</span>
-              <span class="badge ok">svelte</span>
-            </div>
-            <pre><code>## Props
-
-```
-export interface ViewModeMenuProps {
-  mode: CollectionViewMode;
-  onchange: (mode: CollectionViewMode) =&gt; void;
-}
-```</code></pre>
-          </div>
-        </div>
-    
-        <div class="panel panel-stories">
-          
-          
-          
-          
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Cards</span>
-                <span class="badge info">incomplete example</span>
-              </div>
-              
-              
-              <pre><code>&lt;script&gt;
-  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
-  import ViewModeMenu from &#39;./ViewModeMenu.svelte&#39;;
-&lt;/script&gt;
-
-&lt;ControlledStory {args} {context}&gt;
-  {#snippet children(props, set)}
-    &lt;ViewModeMenu
-      {...props}
-      onchange={(mode) =&gt; {
-        set({ mode });
-        props.onchange(mode);
-      }}
-    /&gt;
-  {/snippet}
-&lt;/ControlledStory&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Rows</span>
-                <span class="badge info">incomplete example</span>
-              </div>
-              
-              
-              <pre><code>&lt;script&gt;
-  import ControlledStory from &#39;../testing/ControlledStory.svelte&#39;;
-  import ViewModeMenu from &#39;./ViewModeMenu.svelte&#39;;
-&lt;/script&gt;
-
-&lt;ControlledStory {args} {context}&gt;
-  {#snippet children(props, set)}
-    &lt;ViewModeMenu
-      {...props}
-      onchange={(mode) =&gt; {
-        set({ mode });
-        props.onchange(mode);
-      }}
-    /&gt;
-  {/snippet}
-&lt;/ControlledStory&gt;</code></pre>
-              <div class="snippet-warning">Identifier not resolved: `args`. Identifier not resolved: `context`.</div>
-            </div>
-        </div>
-    
-    
-  </div>
-</article>
-<article
   id="inputs-viewmodetoggle"
   class="card 
   no-error
@@ -13624,9 +13496,9 @@ export interface ViewModeMenuProps {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ViewModeToggle</h2>
       <div class="badges">
-        <label for="c-79-inputs-viewmodetoggle-props" class="badge ok as-toggle">API description</label>
-        <label for="c-79-inputs-viewmodetoggle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-79-inputs-viewmodetoggle-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
+        <label for="c-78-inputs-viewmodetoggle-props" class="badge ok as-toggle">API description</label>
+        <label for="c-78-inputs-viewmodetoggle-info" class="badge info as-toggle">1 info</label>
+        <label for="c-78-inputs-viewmodetoggle-stories" class="badge ok as-toggle">3 stories · 3 incomplete</label>
         
         
       </div>
@@ -13641,11 +13513,11 @@ export interface ViewModeMenuProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-79-inputs-viewmodetoggle-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-79-inputs-viewmodetoggle-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-78-inputs-viewmodetoggle-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-78-inputs-viewmodetoggle-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-79-inputs-viewmodetoggle-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-78-inputs-viewmodetoggle-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -13779,9 +13651,9 @@ export interface ViewModeToggleProps {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> VisualizerCanvas</h2>
       <div class="badges">
-        <label for="c-80-visualizers-spectrogram-props" class="badge ok as-toggle">API description</label>
-        <label for="c-80-visualizers-spectrogram-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-80-visualizers-spectrogram-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-79-visualizers-spectrogram-props" class="badge ok as-toggle">API description</label>
+        <label for="c-79-visualizers-spectrogram-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-79-visualizers-spectrogram-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -13794,11 +13666,11 @@ export interface ViewModeToggleProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-80-visualizers-spectrogram-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-80-visualizers-spectrogram-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-79-visualizers-spectrogram-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-79-visualizers-spectrogram-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-80-visualizers-spectrogram-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-79-visualizers-spectrogram-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -13957,9 +13829,9 @@ export interface VisualizerCanvasProps {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> VisualizerVariantPicker</h2>
       <div class="badges">
-        <label for="c-81-visualizers-visualizervariantpicker-props" class="badge ok as-toggle">API description</label>
-        <label for="c-81-visualizers-visualizervariantpicker-info" class="badge info as-toggle">1 info</label>
-        <label for="c-81-visualizers-visualizervariantpicker-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-80-visualizers-visualizervariantpicker-props" class="badge ok as-toggle">API description</label>
+        <label for="c-80-visualizers-visualizervariantpicker-info" class="badge info as-toggle">1 info</label>
+        <label for="c-80-visualizers-visualizervariantpicker-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -13976,11 +13848,11 @@ export interface VisualizerCanvasProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-81-visualizers-visualizervariantpicker-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-81-visualizers-visualizervariantpicker-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-80-visualizers-visualizervariantpicker-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-80-visualizers-visualizervariantpicker-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-81-visualizers-visualizervariantpicker-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-80-visualizers-visualizervariantpicker-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -14107,8 +13979,8 @@ export interface VisualizerVariantPickerProps {
       <h2><span class="status-dot dot-ok"></span> WaveformSeekBar</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-82-playback-waveformseekbar-info" class="badge info as-toggle">1 info</label>
-        <label for="c-82-playback-waveformseekbar-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-81-playback-waveformseekbar-info" class="badge info as-toggle">1 info</label>
+        <label for="c-81-playback-waveformseekbar-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -14124,8 +13996,8 @@ export interface VisualizerVariantPickerProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-82-playback-waveformseekbar-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-82-playback-waveformseekbar-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-81-playback-waveformseekbar-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-81-playback-waveformseekbar-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   

@@ -46,22 +46,22 @@
           "type": {
             "name": "enum",
             "value": [
-              "lg",
-              "md",
               "sm",
+              "md",
+              "lg",
               "xl"
             ],
             "required": false
           },
           "options": [
-            "lg",
-            "md",
             "sm",
+            "md",
+            "lg",
             "xl"
           ],
           "table": {
             "type": {
-              "summary": "\"lg\" | \"md\" | \"sm\" | \"xl\""
+              "summary": "\"sm\" | \"md\" | \"lg\" | \"xl\""
             },
             "defaultValue": {
               "summary": "\"md\""
