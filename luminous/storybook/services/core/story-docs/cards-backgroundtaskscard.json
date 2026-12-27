@@ -8,13 +8,13 @@
         "cards-backgroundtaskscard--all-three-active": {
           "id": "cards-backgroundtaskscard--all-three-active",
           "name": "All three active",
-          "snippet": "<script lang=\"ts\">\n  import BackgroundTasksCard from './BackgroundTasksCard.svelte';\n\n  const noop = () => {};\n</script>\n\n<div class=\"max-w-3xl\">\n  <BackgroundTasksCard\n    tasks={[\n        {\n          id: \"loudness\",\n          label: \"Loudness normalization\",\n          remaining: 1240,\n          total: 4330,\n          linkLabel: \"Equalizer settings\",\n          onNavigate: noop,\n        },\n        {\n          id: \"tempo-key\",\n          label: \"Detect tempo and key\",\n          detail: \"Fills in empty BPM and key tags\",\n          remaining: 2814,\n          total: 4234,\n          linkLabel: \"General settings\",\n          onNavigate: noop,\n        },\n        {\n          id: \"sync-key\",\n          label: \"Background sync key hashing\",\n          remaining: 3870,\n          total: 4382,\n          linkLabel: \"Scanning settings\",\n          onNavigate: noop,\n        },\n      ]}\n  />\n</div>",
+          "snippet": "<script lang=\"ts\">\n  import BackgroundTasksCard from './BackgroundTasksCard.svelte';\n\n  const noop = () => {};\n</script>\n\n<div class=\"max-w-3xl\">\n  <BackgroundTasksCard\n    tasks={[\n        {\n          id: \"loudness\",\n          label: \"Loudness normalization\",\n          remaining: 1240,\n          total: 4330,\n          linkLabel: \"Equalizer settings\",\n          onNavigate: noop,\n        },\n        {\n          id: \"tempo-key\",\n          label: \"Detect tempo and key\",\n          detail: \"Fills in empty BPM and key tags\",\n          remaining: 2814,\n          total: 4234,\n          linkLabel: \"General settings\",\n          onNavigate: noop,\n        },\n        {\n          id: \"sync-key\",\n          label: \"Preparing songs for syncing\",\n          remaining: 3870,\n          total: 4382,\n          linkLabel: \"Scanning settings\",\n          onNavigate: noop,\n        },\n      ]}\n  />\n</div>",
           "template": [
             "<script lang=\"ts\">\n  import BackgroundTasksCard from './BackgroundTasksCard.svelte';\n\n  const noop = () => {};\n</script>\n\n<div class=\"max-w-3xl\">\n  <BackgroundTasksCard",
             {
               "kind": "prop",
               "arg": "tasks",
-              "text": "\n    tasks={[\n        {\n          id: \"loudness\",\n          label: \"Loudness normalization\",\n          remaining: 1240,\n          total: 4330,\n          linkLabel: \"Equalizer settings\",\n          onNavigate: noop,\n        },\n        {\n          id: \"tempo-key\",\n          label: \"Detect tempo and key\",\n          detail: \"Fills in empty BPM and key tags\",\n          remaining: 2814,\n          total: 4234,\n          linkLabel: \"General settings\",\n          onNavigate: noop,\n        },\n        {\n          id: \"sync-key\",\n          label: \"Background sync key hashing\",\n          remaining: 3870,\n          total: 4382,\n          linkLabel: \"Scanning settings\",\n          onNavigate: noop,\n        },\n      ]}",
+              "text": "\n    tasks={[\n        {\n          id: \"loudness\",\n          label: \"Loudness normalization\",\n          remaining: 1240,\n          total: 4330,\n          linkLabel: \"Equalizer settings\",\n          onNavigate: noop,\n        },\n        {\n          id: \"tempo-key\",\n          label: \"Detect tempo and key\",\n          detail: \"Fills in empty BPM and key tags\",\n          remaining: 2814,\n          total: 4234,\n          linkLabel: \"General settings\",\n          onNavigate: noop,\n        },\n        {\n          id: \"sync-key\",\n          label: \"Preparing songs for syncing\",\n          remaining: 3870,\n          total: 4382,\n          linkLabel: \"Scanning settings\",\n          onNavigate: noop,\n        },\n      ]}",
               "space": "\n    "
             },
             {
@@ -58,13 +58,13 @@
         "cards-backgroundtaskscard--one-song-remaining": {
           "id": "cards-backgroundtaskscard--one-song-remaining",
           "name": "One song remaining",
-          "snippet": "<script lang=\"ts\">\n  import BackgroundTasksCard from './BackgroundTasksCard.svelte';\n\n  const noop = () => {};\n</script>\n\n<div class=\"max-w-3xl\">\n  <BackgroundTasksCard\n    tasks={[\n      {\n        id: \"sync-key\",\n        label: \"Background sync key hashing\",\n        remaining: 1,\n        total: 4382,\n        linkLabel: \"Scanning settings\",\n        onNavigate: noop,\n      },\n    ]}\n  />\n</div>",
+          "snippet": "<script lang=\"ts\">\n  import BackgroundTasksCard from './BackgroundTasksCard.svelte';\n\n  const noop = () => {};\n</script>\n\n<div class=\"max-w-3xl\">\n  <BackgroundTasksCard\n    tasks={[\n      {\n        id: \"sync-key\",\n        label: \"Preparing songs for syncing\",\n        remaining: 1,\n        total: 4382,\n        linkLabel: \"Scanning settings\",\n        onNavigate: noop,\n      },\n    ]}\n  />\n</div>",
           "template": [
             "<script lang=\"ts\">\n  import BackgroundTasksCard from './BackgroundTasksCard.svelte';\n\n  const noop = () => {};\n</script>\n\n<div class=\"max-w-3xl\">\n  <BackgroundTasksCard",
             {
               "kind": "prop",
               "arg": "tasks",
-              "text": "\n    tasks={[\n      {\n        id: \"sync-key\",\n        label: \"Background sync key hashing\",\n        remaining: 1,\n        total: 4382,\n        linkLabel: \"Scanning settings\",\n        onNavigate: noop,\n      },\n    ]}",
+              "text": "\n    tasks={[\n      {\n        id: \"sync-key\",\n        label: \"Preparing songs for syncing\",\n        remaining: 1,\n        total: 4382,\n        linkLabel: \"Scanning settings\",\n        onNavigate: noop,\n      },\n    ]}",
               "space": "\n    "
             },
             {
@@ -83,13 +83,13 @@
         "cards-backgroundtaskscard--songs-could-not-be-read": {
           "id": "cards-backgroundtaskscard--songs-could-not-be-read",
           "name": "Songs could not be read",
-          "snippet": "<script lang=\"ts\">\n  import BackgroundTasksCard from './BackgroundTasksCard.svelte';\n\n  const noop = () => {};\n</script>\n\n<div class=\"max-w-3xl\">\n  <BackgroundTasksCard\n    tasks={[\n      {\n        id: \"sync-key\",\n        label: \"Background sync key hashing\",\n        remaining: 0,\n        total: 4156,\n        unreadable: 11,\n        linkLabel: \"Scanning settings\",\n        onNavigate: noop,\n      },\n    ]}\n  />\n</div>",
+          "snippet": "<script lang=\"ts\">\n  import BackgroundTasksCard from './BackgroundTasksCard.svelte';\n\n  const noop = () => {};\n</script>\n\n<div class=\"max-w-3xl\">\n  <BackgroundTasksCard\n    tasks={[\n      {\n        id: \"sync-key\",\n        label: \"Preparing songs for syncing\",\n        remaining: 0,\n        total: 4156,\n        unreadable: 11,\n        linkLabel: \"Scanning settings\",\n        onNavigate: noop,\n      },\n    ]}\n  />\n</div>",
           "template": [
             "<script lang=\"ts\">\n  import BackgroundTasksCard from './BackgroundTasksCard.svelte';\n\n  const noop = () => {};\n</script>\n\n<div class=\"max-w-3xl\">\n  <BackgroundTasksCard",
             {
               "kind": "prop",
               "arg": "tasks",
-              "text": "\n    tasks={[\n      {\n        id: \"sync-key\",\n        label: \"Background sync key hashing\",\n        remaining: 0,\n        total: 4156,\n        unreadable: 11,\n        linkLabel: \"Scanning settings\",\n        onNavigate: noop,\n      },\n    ]}",
+              "text": "\n    tasks={[\n      {\n        id: \"sync-key\",\n        label: \"Preparing songs for syncing\",\n        remaining: 0,\n        total: 4156,\n        unreadable: 11,\n        linkLabel: \"Scanning settings\",\n        onNavigate: noop,\n      },\n    ]}",
               "space": "\n    "
             },
             {
