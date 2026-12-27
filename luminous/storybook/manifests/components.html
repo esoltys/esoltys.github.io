@@ -9728,7 +9728,8 @@ export interface RowHeightsPanelProps {
 ```
 export interface SegmentedToggleProps&lt;T extends string&gt; {
   options: readonly Option&lt;T&gt;[];
-  value: T;
+  /** Leave undefined to select none. */
+  value: T | undefined;
   onchange: (value: T) =&gt; void;
   ariaLabel: string;
   disabled?: boolean = false;
