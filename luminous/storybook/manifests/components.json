@@ -897,6 +897,16 @@
         "$ref": "../services/core/story-docs/views-supportview.json#/components/views-supportview"
       }
     },
+    "views-welcomescreen": {
+      "id": "views-welcomescreen",
+      "name": "WelcomeScreen",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-welcomescreen.json#/components/views-welcomescreen"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-welcomescreen.json#/components/views-welcomescreen"
+      }
+    },
     "visualizers-spectrogram": {
       "id": "visualizers-spectrogram",
       "name": "VisualizerCanvas",

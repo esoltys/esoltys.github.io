@@ -1,0 +1,30 @@
+{
+  "components": {
+    "views-welcomescreen": {
+      "id": "views-welcomescreen",
+      "name": "WelcomeScreen",
+      "path": "./src/lib/components/WelcomeScreen.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "argTypes": {
+        "onDone": {
+          "name": "onDone",
+          "type": {
+            "name": "function",
+            "raw": "() => void",
+            "required": true
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {},
+            "category": "events"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface WelcomeScreenProps {\n  onDone: () => void;\n}\n```"
+    }
+  }
+}

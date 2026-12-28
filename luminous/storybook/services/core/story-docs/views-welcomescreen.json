@@ -1,0 +1,62 @@
+{
+  "components": {
+    "views-welcomescreen": {
+      "id": "views-welcomescreen",
+      "name": "WelcomeScreen",
+      "path": "./src/lib/components/WelcomeScreen.stories.svelte",
+      "stories": {
+        "views-welcomescreen--quick-start": {
+          "id": "views-welcomescreen--quick-start",
+          "name": "Quick start",
+          "snippet": "<script>\n  import WelcomeScreen from './WelcomeScreen.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<WelcomeScreen onDone={fn()} />",
+          "template": [
+            "<script>\n  import WelcomeScreen from './WelcomeScreen.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<WelcomeScreen",
+            {
+              "kind": "prop",
+              "arg": "onDone",
+              "text": " onDone={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onDone"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        },
+        "views-welcomescreen--no-music-folder": {
+          "id": "views-welcomescreen--no-music-folder",
+          "name": "No music folder",
+          "snippet": "<script>\n  import WelcomeScreen from './WelcomeScreen.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<WelcomeScreen onDone={fn()} />",
+          "template": [
+            "<script>\n  import WelcomeScreen from './WelcomeScreen.svelte';\n  import { fn } from 'storybook/test';\n</script>\n\n<WelcomeScreen",
+            {
+              "kind": "prop",
+              "arg": "onDone",
+              "text": " onDone={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "onDone"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
