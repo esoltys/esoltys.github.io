@@ -1,0 +1,13 @@
+{
+  "components": {
+    "cards-supportextrassection": {
+      "id": "cards-supportextrassection",
+      "name": "SupportExtrasSection",
+      "path": "./src/lib/components/SupportExtrasSection.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Cross-platform creator music and merch cards shown in Supporting Luminous on both\n  Windows and Linux: static bundled artwork with external links (no iframes or\n  unsolicited network requests).",
+      "argTypes": {}
+    }
+  }
+}
