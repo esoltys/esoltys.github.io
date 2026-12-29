@@ -13,20 +13,20 @@
           "type": {
             "name": "enum",
             "value": [
-              "rows",
               "cards",
-              "compact"
+              "compact",
+              "rows"
             ],
             "required": true
           },
           "options": [
-            "rows",
             "cards",
-            "compact"
+            "compact",
+            "rows"
           ],
           "table": {
             "type": {
-              "summary": "\"rows\" | \"cards\" | \"compact\""
+              "summary": "\"cards\" | \"compact\" | \"rows\""
             },
             "defaultValue": {},
             "category": "properties"
