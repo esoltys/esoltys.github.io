@@ -889,7 +889,7 @@
     "views-supportview": {
       "id": "views-supportview",
       "name": "SupportView",
-      "description": "Supporting Luminous, opened from the app icon: the pay-what-you-want card, then the Microsoft\n  Store add-ons, which show nothing in builds that can't sell them.",
+      "description": "Supporting Luminous, opened from the app icon: the About header card (logo, tagline, creator,\n  and dedication), the pay-what-you-want card, then the Microsoft Store add-ons, which show\n  nothing in builds that can't sell them.",
       "docgen": {
         "$ref": "../services/core/docgen/views-supportview.json#/components/views-supportview"
       },
