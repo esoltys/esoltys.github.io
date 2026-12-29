@@ -13,8 +13,18 @@
   <url><loc>https://esoltys.dev/luminous/guide/en/stats/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/en/share/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/en/lyrics/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/en/audio-pipeline/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/en/loudness/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/en/analysis/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/en/dynamic-playlists/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/en/your-library-and-your-files/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/en/a-little-history/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/en/advanced-search/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/en/advanced-organize/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/en/formats/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/en/player-controls/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/en/shortcuts/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/en/add-ons/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/en/general/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/en/system/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/en/sources/</loc></url>
@@ -22,7 +32,6 @@
   <url><loc>https://esoltys.dev/luminous/guide/en/ui-themes/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/en/equalizer/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/en/about/</loc></url>
-  <url><loc>https://esoltys.dev/luminous/guide/en/shortcuts/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/en/tips/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/en/reporting-a-problem/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/en/</loc></url>
@@ -38,8 +47,18 @@
   <url><loc>https://esoltys.dev/luminous/guide/es/stats/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/es/share/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/es/lyrics/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/es/audio-pipeline/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/es/loudness/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/es/analysis/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/es/dynamic-playlists/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/es/your-library-and-your-files/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/es/a-little-history/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/es/advanced-search/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/es/advanced-organize/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/es/formats/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/es/player-controls/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/es/shortcuts/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/es/add-ons/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/es/general/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/es/system/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/es/sources/</loc></url>
@@ -47,7 +66,6 @@
   <url><loc>https://esoltys.dev/luminous/guide/es/ui-themes/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/es/equalizer/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/es/about/</loc></url>
-  <url><loc>https://esoltys.dev/luminous/guide/es/shortcuts/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/es/tips/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/es/reporting-a-problem/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/es/</loc></url>
@@ -63,8 +81,18 @@
   <url><loc>https://esoltys.dev/luminous/guide/pt/stats/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/pt/share/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/pt/lyrics/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/pt/audio-pipeline/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/pt/loudness/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/pt/analysis/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/pt/dynamic-playlists/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/pt/your-library-and-your-files/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/pt/a-little-history/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/pt/advanced-search/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/pt/advanced-organize/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/pt/formats/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/pt/player-controls/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/pt/shortcuts/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/pt/add-ons/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/pt/general/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/pt/system/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/pt/sources/</loc></url>
@@ -72,7 +100,6 @@
   <url><loc>https://esoltys.dev/luminous/guide/pt/ui-themes/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/pt/equalizer/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/pt/about/</loc></url>
-  <url><loc>https://esoltys.dev/luminous/guide/pt/shortcuts/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/pt/tips/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/pt/reporting-a-problem/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/pt/</loc></url>
@@ -88,8 +115,18 @@
   <url><loc>https://esoltys.dev/luminous/guide/hi/stats/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/hi/share/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/hi/lyrics/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/hi/audio-pipeline/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/hi/loudness/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/hi/analysis/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/hi/dynamic-playlists/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/hi/your-library-and-your-files/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/hi/a-little-history/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/hi/advanced-search/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/hi/advanced-organize/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/hi/formats/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/hi/player-controls/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/hi/shortcuts/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/hi/add-ons/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/hi/general/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/hi/system/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/hi/sources/</loc></url>
@@ -97,7 +134,6 @@
   <url><loc>https://esoltys.dev/luminous/guide/hi/ui-themes/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/hi/equalizer/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/hi/about/</loc></url>
-  <url><loc>https://esoltys.dev/luminous/guide/hi/shortcuts/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/hi/tips/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/hi/reporting-a-problem/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/hi/</loc></url>
@@ -113,8 +149,18 @@
   <url><loc>https://esoltys.dev/luminous/guide/de/stats/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/de/share/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/de/lyrics/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/de/audio-pipeline/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/de/loudness/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/de/analysis/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/de/dynamic-playlists/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/de/your-library-and-your-files/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/de/a-little-history/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/de/advanced-search/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/de/advanced-organize/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/de/formats/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/de/player-controls/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/de/shortcuts/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/de/add-ons/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/de/general/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/de/system/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/de/sources/</loc></url>
@@ -122,7 +168,6 @@
   <url><loc>https://esoltys.dev/luminous/guide/de/ui-themes/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/de/equalizer/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/de/about/</loc></url>
-  <url><loc>https://esoltys.dev/luminous/guide/de/shortcuts/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/de/tips/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/de/reporting-a-problem/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/de/</loc></url>
@@ -138,8 +183,18 @@
   <url><loc>https://esoltys.dev/luminous/guide/fr/stats/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/fr/share/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/fr/lyrics/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/fr/audio-pipeline/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/fr/loudness/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/fr/analysis/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/fr/dynamic-playlists/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/fr/your-library-and-your-files/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/fr/a-little-history/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/fr/advanced-search/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/fr/advanced-organize/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/fr/formats/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/fr/player-controls/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/fr/shortcuts/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/fr/add-ons/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/fr/general/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/fr/system/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/fr/sources/</loc></url>
@@ -147,7 +202,6 @@
   <url><loc>https://esoltys.dev/luminous/guide/fr/ui-themes/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/fr/equalizer/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/fr/about/</loc></url>
-  <url><loc>https://esoltys.dev/luminous/guide/fr/shortcuts/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/fr/tips/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/fr/reporting-a-problem/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/fr/</loc></url>
@@ -163,8 +217,18 @@
   <url><loc>https://esoltys.dev/luminous/guide/it/stats/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/it/share/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/it/lyrics/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/it/audio-pipeline/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/it/loudness/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/it/analysis/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/it/dynamic-playlists/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/it/your-library-and-your-files/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/it/a-little-history/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/it/advanced-search/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/it/advanced-organize/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/it/formats/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/it/player-controls/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/it/shortcuts/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/it/add-ons/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/it/general/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/it/system/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/it/sources/</loc></url>
@@ -172,7 +236,6 @@
   <url><loc>https://esoltys.dev/luminous/guide/it/ui-themes/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/it/equalizer/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/it/about/</loc></url>
-  <url><loc>https://esoltys.dev/luminous/guide/it/shortcuts/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/it/tips/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/it/reporting-a-problem/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/it/</loc></url>
@@ -188,8 +251,18 @@
   <url><loc>https://esoltys.dev/luminous/guide/zh/stats/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/zh/share/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/zh/lyrics/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/zh/audio-pipeline/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/zh/loudness/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/zh/analysis/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/zh/dynamic-playlists/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/zh/your-library-and-your-files/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/zh/a-little-history/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/zh/advanced-search/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/zh/advanced-organize/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/zh/formats/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/zh/player-controls/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/zh/shortcuts/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/zh/add-ons/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/zh/general/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/zh/system/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/zh/sources/</loc></url>
@@ -197,7 +270,6 @@
   <url><loc>https://esoltys.dev/luminous/guide/zh/ui-themes/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/zh/equalizer/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/zh/about/</loc></url>
-  <url><loc>https://esoltys.dev/luminous/guide/zh/shortcuts/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/zh/tips/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/zh/reporting-a-problem/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/zh/</loc></url>
@@ -213,8 +285,18 @@
   <url><loc>https://esoltys.dev/luminous/guide/ar/stats/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ar/share/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ar/lyrics/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ar/audio-pipeline/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ar/loudness/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ar/analysis/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ar/dynamic-playlists/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ar/your-library-and-your-files/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ar/a-little-history/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ar/advanced-search/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ar/advanced-organize/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ar/formats/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ar/player-controls/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ar/shortcuts/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ar/add-ons/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ar/general/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ar/system/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ar/sources/</loc></url>
@@ -222,7 +304,6 @@
   <url><loc>https://esoltys.dev/luminous/guide/ar/ui-themes/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ar/equalizer/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ar/about/</loc></url>
-  <url><loc>https://esoltys.dev/luminous/guide/ar/shortcuts/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ar/tips/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ar/reporting-a-problem/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ar/</loc></url>
@@ -238,8 +319,18 @@
   <url><loc>https://esoltys.dev/luminous/guide/ru/stats/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ru/share/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ru/lyrics/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ru/audio-pipeline/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ru/loudness/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ru/analysis/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ru/dynamic-playlists/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ru/your-library-and-your-files/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ru/a-little-history/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ru/advanced-search/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ru/advanced-organize/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ru/formats/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ru/player-controls/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ru/shortcuts/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/ru/add-ons/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ru/general/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ru/system/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ru/sources/</loc></url>
@@ -247,7 +338,6 @@
   <url><loc>https://esoltys.dev/luminous/guide/ru/ui-themes/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ru/equalizer/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ru/about/</loc></url>
-  <url><loc>https://esoltys.dev/luminous/guide/ru/shortcuts/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ru/tips/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ru/reporting-a-problem/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/ru/</loc></url>
@@ -263,8 +353,18 @@
   <url><loc>https://esoltys.dev/luminous/guide/uk/stats/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/uk/share/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/uk/lyrics/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/uk/audio-pipeline/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/uk/loudness/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/uk/analysis/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/uk/dynamic-playlists/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/uk/your-library-and-your-files/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/uk/a-little-history/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/uk/advanced-search/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/uk/advanced-organize/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/uk/formats/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/uk/player-controls/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/uk/shortcuts/</loc></url>
+  <url><loc>https://esoltys.dev/luminous/guide/uk/add-ons/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/uk/general/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/uk/system/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/uk/sources/</loc></url>
@@ -272,7 +372,6 @@
   <url><loc>https://esoltys.dev/luminous/guide/uk/ui-themes/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/uk/equalizer/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/uk/about/</loc></url>
-  <url><loc>https://esoltys.dev/luminous/guide/uk/shortcuts/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/uk/tips/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/uk/reporting-a-problem/</loc></url>
   <url><loc>https://esoltys.dev/luminous/guide/uk/</loc></url>
