@@ -767,6 +767,388 @@ export interface ActionPillProps {
   </div>
 </article>
 <article
+  id="cards-addongroup"
+  class="card 
+  no-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="AddonGroup">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> AddonGroup</h2>
+      <div class="badges">
+        <label for="c-1-cards-addongroup-props" class="badge ok as-toggle">API description</label>
+        <label for="c-1-cards-addongroup-info" class="badge info as-toggle">1 info</label>
+        <label for="c-1-cards-addongroup-stories" class="badge ok as-toggle">3 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/lib/components/AddonGroup.stories.svelte">cards-addongroup · ./src/lib/components/AddonGroup.stories.svelte</div>
+    
+    <div class="hint">Full-width container card for an add-on group or media showcase. Keeps the header
+  layout consistent: title and Add-on badge on the left, Owned on the top-right.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  <input id="c-1-cards-addongroup-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-1-cards-addongroup-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-1-cards-addongroup-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { AddonGroup } from &#39;my-design-system&#39;;</div>
+    </div>
+        </div>
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">API description</span>
+              <span class="badge ok">svelte</span>
+            </div>
+            <pre><code>## Props
+
+```
+export interface AddonGroupProps {
+  id?: string;
+  title: string;
+  description: string;
+  state: AddonState;
+  errorCode?: string;
+  children?: Snippet&lt;[]&gt;;
+  footer?: Snippet&lt;[]&gt;;
+}
+```</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Not owned</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import AddonGroup from &#39;./AddonGroup.svelte&#39;;
+  import AddonRowCard from &#39;./AddonRowCard.svelte&#39;;
+  import AddonActionButton from &#39;./AddonActionButton.svelte&#39;;
+  import { ADDON_BUNDLES } from &#39;../addons/catalog&#39;;
+  import { i18n } from &#39;../stores/i18n.svelte&#39;;
+
+  const bundle = ADDON_BUNDLES[0];
+&lt;/script&gt;
+
+&lt;div class=&quot;w-[42rem] max-w-full&quot;&gt;
+  &lt;AddonGroup
+    id={bundle.id}
+    title={i18n.t(bundle.nameKey)}
+    description={i18n.t(bundle.descriptionKey)}
+    state=&quot;unowned&quot;
+  &gt;
+    &lt;div class=&quot;grid grid-cols-1 sm:grid-cols-2 gap-2.5&quot;&gt;
+      {#each bundle.items as item (item.id)}
+        &lt;AddonRowCard
+          id={item.id}
+          name={item.name}
+          description={i18n.t(item.descriptionKey)}
+          art={item.art}
+        /&gt;
+      {/each}
+    &lt;/div&gt;
+
+    {#snippet footer()}
+      &lt;AddonActionButton addonId={bundle.items[0]?.id ?? &quot;&quot;} state=&quot;unowned&quot; /&gt;
+    {/snippet}
+  &lt;/AddonGroup&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Downloading</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import AddonGroup from &#39;./AddonGroup.svelte&#39;;
+  import AddonRowCard from &#39;./AddonRowCard.svelte&#39;;
+  import AddonActionButton from &#39;./AddonActionButton.svelte&#39;;
+  import { ADDON_BUNDLES } from &#39;../addons/catalog&#39;;
+  import { i18n } from &#39;../stores/i18n.svelte&#39;;
+
+  const bundle = ADDON_BUNDLES[0];
+&lt;/script&gt;
+
+&lt;div class=&quot;w-[42rem] max-w-full&quot;&gt;
+  &lt;AddonGroup
+    id={bundle.id}
+    title={i18n.t(bundle.nameKey)}
+    description={i18n.t(bundle.descriptionKey)}
+    state=&quot;downloading&quot;
+  &gt;
+    &lt;div class=&quot;grid grid-cols-1 sm:grid-cols-2 gap-2.5&quot;&gt;
+      {#each bundle.items as item (item.id)}
+        &lt;AddonRowCard
+          id={item.id}
+          name={item.name}
+          description={i18n.t(item.descriptionKey)}
+          art={item.art}
+        /&gt;
+      {/each}
+    &lt;/div&gt;
+
+    {#snippet footer()}
+      &lt;AddonActionButton addonId={bundle.items[0]?.id ?? &quot;&quot;} state=&quot;downloading&quot; /&gt;
+    {/snippet}
+  &lt;/AddonGroup&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Owned</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import AddonGroup from &#39;./AddonGroup.svelte&#39;;
+  import AddonRowCard from &#39;./AddonRowCard.svelte&#39;;
+  import AddonActionButton from &#39;./AddonActionButton.svelte&#39;;
+  import { ADDON_BUNDLES } from &#39;../addons/catalog&#39;;
+  import { i18n } from &#39;../stores/i18n.svelte&#39;;
+
+  const bundle = ADDON_BUNDLES[0];
+&lt;/script&gt;
+
+&lt;div class=&quot;w-[42rem] max-w-full&quot;&gt;
+  &lt;AddonGroup
+    id={bundle.id}
+    title={i18n.t(bundle.nameKey)}
+    description={i18n.t(bundle.descriptionKey)}
+    state=&quot;owned&quot;
+  &gt;
+    &lt;div class=&quot;grid grid-cols-1 sm:grid-cols-2 gap-2.5&quot;&gt;
+      {#each bundle.items as item (item.id)}
+        &lt;AddonRowCard
+          id={item.id}
+          name={item.name}
+          description={i18n.t(item.descriptionKey)}
+          art={item.art}
+        /&gt;
+      {/each}
+    &lt;/div&gt;
+
+    {#snippet footer()}
+      &lt;AddonActionButton addonId={bundle.items[0]?.id ?? &quot;&quot;} state=&quot;owned&quot; /&gt;
+    {/snippet}
+  &lt;/AddonGroup&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="cards-addonrowcard"
+  class="card 
+  no-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="AddonRowCard">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> AddonRowCard</h2>
+      <div class="badges">
+        <label for="c-2-cards-addonrowcard-props" class="badge ok as-toggle">API description</label>
+        <label for="c-2-cards-addonrowcard-info" class="badge info as-toggle">1 info</label>
+        <label for="c-2-cards-addonrowcard-stories" class="badge ok as-toggle">3 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/lib/components/AddonRowCard.stories.svelte">cards-addonrowcard · ./src/lib/components/AddonRowCard.stories.svelte</div>
+    
+    <div class="hint">Compact row card for an add-on item: icon on the left, title/version and description
+  beside it, and a bottom-right toggle once owned. Used standalone (with badge, top-right
+  Owned label, and purchase button) and inside AddonGroup for multi-item packs.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  <input id="c-2-cards-addonrowcard-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-2-cards-addonrowcard-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-2-cards-addonrowcard-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { AddonRowCard } from &#39;my-design-system&#39;;</div>
+    </div>
+        </div>
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">API description</span>
+              <span class="badge ok">svelte</span>
+            </div>
+            <pre><code>## Props
+
+```
+export interface AddonRowCardProps {
+  id: string;
+  name: string;
+  description: string;
+  art: string;
+  /** Keep pixel-art sprites crisp when scaled. */
+  pixelated?: boolean = false;
+  /** True when rendered outside an AddonGroup; owns badge, Owned label, and action button. */
+  standalone?: boolean = false;
+  /** Catalog palette used only by fixed-palette (non-adaptive) theme add-ons. */
+  colors?: ThemeColors;
+  adaptToTheme?: boolean = true;
+}
+```</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Not owned</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import AddonRowCard from &#39;./AddonRowCard.svelte&#39;;
+  import { ADDON_CATALOG } from &#39;../addons/catalog&#39;;
+  import { i18n } from &#39;../stores/i18n.svelte&#39;;
+
+  const entry = ADDON_CATALOG[0];
+&lt;/script&gt;
+
+&lt;div class=&quot;w-80&quot;&gt;
+  &lt;AddonRowCard
+    id={entry.id}
+    name={entry.name}
+    description={i18n.t(entry.descriptionKey)}
+    art={entry.art}
+    pixelated
+    standalone
+    colors={entry.colors}
+    adaptToTheme={entry.adaptToTheme ?? false}
+  /&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Downloading</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import AddonRowCard from &#39;./AddonRowCard.svelte&#39;;
+  import { ADDON_CATALOG } from &#39;../addons/catalog&#39;;
+  import { i18n } from &#39;../stores/i18n.svelte&#39;;
+
+  const entry = ADDON_CATALOG[0];
+&lt;/script&gt;
+
+&lt;div class=&quot;w-80&quot;&gt;
+  &lt;AddonRowCard
+    id={entry.id}
+    name={entry.name}
+    description={i18n.t(entry.descriptionKey)}
+    art={entry.art}
+    pixelated
+    standalone
+    colors={entry.colors}
+    adaptToTheme={entry.adaptToTheme ?? false}
+  /&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Owned</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>&lt;script lang=&quot;ts&quot;&gt;
+  import AddonRowCard from &#39;./AddonRowCard.svelte&#39;;
+  import { ADDON_CATALOG } from &#39;../addons/catalog&#39;;
+  import { i18n } from &#39;../stores/i18n.svelte&#39;;
+
+  const entry = ADDON_CATALOG[0];
+&lt;/script&gt;
+
+&lt;div class=&quot;w-80&quot;&gt;
+  &lt;AddonRowCard
+    id={entry.id}
+    name={entry.name}
+    description={i18n.t(entry.descriptionKey)}
+    art={entry.art}
+    pixelated
+    standalone
+    colors={entry.colors}
+    adaptToTheme={entry.adaptToTheme ?? false}
+  /&gt;
+&lt;/div&gt;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
   id="settings-addonsmovednotice"
   class="card 
   no-error
@@ -782,8 +1164,8 @@ export interface ActionPillProps {
       <h2><span class="status-dot dot-ok"></span> AddonsMovedNotice</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-1-settings-addonsmovednotice-info" class="badge info as-toggle">1 info</label>
-        <label for="c-1-settings-addonsmovednotice-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-3-settings-addonsmovednotice-info" class="badge info as-toggle">1 info</label>
+        <label for="c-3-settings-addonsmovednotice-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -797,8 +1179,8 @@ export interface ActionPillProps {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-1-settings-addonsmovednotice-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-1-settings-addonsmovednotice-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-3-settings-addonsmovednotice-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-3-settings-addonsmovednotice-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -835,261 +1217,6 @@ export interface ActionPillProps {
 
 &lt;div class=&quot;w-full max-w-[44rem]&quot;&gt;
   &lt;AddonsMovedNotice /&gt;
-&lt;/div&gt;</code></pre>
-              
-            </div>
-        </div>
-    
-    
-  </div>
-</article>
-<article
-  id="cards-addonthemecard"
-  class="card 
-  no-error
-  has-info
-  no-story-error
-  no-story-warning
-  
-  no-doc-error"
-  role="listitem"
-  aria-label="AddonThemeCard">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-ok"></span> AddonThemeCard</h2>
-      <div class="badges">
-        <label for="c-2-cards-addonthemecard-props" class="badge ok as-toggle">API description</label>
-        <label for="c-2-cards-addonthemecard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-2-cards-addonthemecard-stories" class="badge ok as-toggle">3 stories</label>
-        
-        
-      </div>
-    </div>
-    <div class="meta" title="./src/lib/components/AddonThemeCard.stories.svelte">cards-addonthemecard · ./src/lib/components/AddonThemeCard.stories.svelte</div>
-    
-    <div class="hint">Storefront and selector card for a downloadable add-on theme. Adaptive overlays preview the
-  user&#39;s active theme palette; fixed themes preview their own palette. Once owned, clicking
-  anywhere on the card selects or toggles the theme.</div>
-    
-  </div>
-
-  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  
-  <input id="c-2-cards-addonthemecard-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-2-cards-addonthemecard-stories" class="tg tg-stories" type="checkbox" hidden />
-  
-  
-  <input id="c-2-cards-addonthemecard-props" class="tg tg-props" type="checkbox" hidden />
-
-  <div class="panels">
-    
-    
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { AddonThemeCard } from &#39;my-design-system&#39;;</div>
-    </div>
-        </div>
-    
-        <div class="panel panel-props">
-          <div class="note ok">
-            <div class="row">
-              <span class="ex-name">API description</span>
-              <span class="badge ok">svelte</span>
-            </div>
-            <pre><code>## Props
-
-```
-export interface AddonThemeCardProps {
-  entry: AddonCatalogEntry;
-}
-```</code></pre>
-          </div>
-        </div>
-    
-        <div class="panel panel-stories">
-          
-          
-          
-          
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Not owned</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>&lt;script&gt;
-  import AddonThemeCard from &#39;./AddonThemeCard.svelte&#39;;
-  import { ADDON_CATALOG } from &#39;../addons/catalog&#39;;
-&lt;/script&gt;
-
-&lt;div class=&quot;w-80&quot;&gt;
-  &lt;AddonThemeCard entry={ADDON_CATALOG[0]} /&gt;
-&lt;/div&gt;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Downloading</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>&lt;script&gt;
-  import AddonThemeCard from &#39;./AddonThemeCard.svelte&#39;;
-  import { ADDON_CATALOG } from &#39;../addons/catalog&#39;;
-&lt;/script&gt;
-
-&lt;div class=&quot;w-80&quot;&gt;
-  &lt;AddonThemeCard entry={ADDON_CATALOG[0]} /&gt;
-&lt;/div&gt;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Owned</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>&lt;script&gt;
-  import AddonThemeCard from &#39;./AddonThemeCard.svelte&#39;;
-  import { ADDON_CATALOG } from &#39;../addons/catalog&#39;;
-&lt;/script&gt;
-
-&lt;div class=&quot;w-80&quot;&gt;
-  &lt;AddonThemeCard entry={ADDON_CATALOG[0]} /&gt;
-&lt;/div&gt;</code></pre>
-              
-            </div>
-        </div>
-    
-    
-  </div>
-</article>
-<article
-  id="cards-addonvisualizercard"
-  class="card 
-  no-error
-  has-info
-  no-story-error
-  no-story-warning
-  
-  no-doc-error"
-  role="listitem"
-  aria-label="AddonVisualizerCard">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-ok"></span> AddonVisualizerCard</h2>
-      <div class="badges">
-        <label for="c-3-cards-addonvisualizercard-props" class="badge ok as-toggle">API description</label>
-        <label for="c-3-cards-addonvisualizercard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-3-cards-addonvisualizercard-stories" class="badge ok as-toggle">3 stories</label>
-        
-        
-      </div>
-    </div>
-    <div class="meta" title="./src/lib/components/AddonVisualizerCard.stories.svelte">cards-addonvisualizercard · ./src/lib/components/AddonVisualizerCard.stories.svelte</div>
-    
-    <div class="hint">Storefront card for a downloadable visualizer pack. Once owned it opens the preset
-  folder; the visualizer itself is picked from the visualizer menu.</div>
-    
-  </div>
-
-  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  
-  <input id="c-3-cards-addonvisualizercard-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-3-cards-addonvisualizercard-stories" class="tg tg-stories" type="checkbox" hidden />
-  
-  
-  <input id="c-3-cards-addonvisualizercard-props" class="tg tg-props" type="checkbox" hidden />
-
-  <div class="panels">
-    
-    
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { AddonVisualizerCard } from &#39;my-design-system&#39;;</div>
-    </div>
-        </div>
-    
-        <div class="panel panel-props">
-          <div class="note ok">
-            <div class="row">
-              <span class="ex-name">API description</span>
-              <span class="badge ok">svelte</span>
-            </div>
-            <pre><code>## Props
-
-```
-export interface AddonVisualizerCardProps {
-  entry: AddonVisualizerEntry;
-}
-```</code></pre>
-          </div>
-        </div>
-    
-        <div class="panel panel-stories">
-          
-          
-          
-          
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Not owned</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>&lt;script&gt;
-  import AddonVisualizerCard from &#39;./AddonVisualizerCard.svelte&#39;;
-  import { ADDON_VISUALIZERS } from &#39;../addons/catalog&#39;;
-&lt;/script&gt;
-
-&lt;div class=&quot;w-80&quot;&gt;
-  &lt;AddonVisualizerCard entry={ADDON_VISUALIZERS[0]} /&gt;
-&lt;/div&gt;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Downloading</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>&lt;script&gt;
-  import AddonVisualizerCard from &#39;./AddonVisualizerCard.svelte&#39;;
-  import { ADDON_VISUALIZERS } from &#39;../addons/catalog&#39;;
-&lt;/script&gt;
-
-&lt;div class=&quot;w-80&quot;&gt;
-  &lt;AddonVisualizerCard entry={ADDON_VISUALIZERS[0]} /&gt;
-&lt;/div&gt;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Owned</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>&lt;script&gt;
-  import AddonVisualizerCard from &#39;./AddonVisualizerCard.svelte&#39;;
-  import { ADDON_VISUALIZERS } from &#39;../addons/catalog&#39;;
-&lt;/script&gt;
-
-&lt;div class=&quot;w-80&quot;&gt;
-  &lt;AddonVisualizerCard entry={ADDON_VISUALIZERS[0]} /&gt;
 &lt;/div&gt;</code></pre>
               
             </div>

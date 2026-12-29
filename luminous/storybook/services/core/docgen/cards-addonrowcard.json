@@ -1,0 +1,161 @@
+{
+  "components": {
+    "cards-addonrowcard": {
+      "id": "cards-addonrowcard",
+      "name": "AddonRowCard",
+      "path": "./src/lib/components/AddonRowCard.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Compact row card for an add-on item: icon on the left, title/version and description\n  beside it, and a bottom-right toggle once owned. Used standalone (with badge, top-right\n  Owned label, and purchase button) and inside AddonGroup for multi-item packs.",
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "name": {
+          "name": "name",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "description": {
+          "name": "description",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "art": {
+          "name": "art",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "pixelated": {
+          "name": "pixelated",
+          "description": "Keep pixel-art sprites crisp when scaled.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "standalone": {
+          "name": "standalone",
+          "description": "True when rendered outside an AddonGroup; owns badge, Owned label, and action button.",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            },
+            "category": "properties"
+          }
+        },
+        "colors": {
+          "name": "colors",
+          "description": "Catalog palette used only by fixed-palette (non-adaptive) theme add-ons.",
+          "type": {
+            "name": "other",
+            "value": "ThemeColors",
+            "required": false
+          },
+          "control": {
+            "type": "object"
+          },
+          "table": {
+            "type": {
+              "summary": "ThemeColors"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "adaptToTheme": {
+          "name": "adaptToTheme",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "control": {
+            "type": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            },
+            "category": "properties"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface AddonRowCardProps {\n  id: string;\n  name: string;\n  description: string;\n  art: string;\n  /** Keep pixel-art sprites crisp when scaled. */\n  pixelated?: boolean = false;\n  /** True when rendered outside an AddonGroup; owns badge, Owned label, and action button. */\n  standalone?: boolean = false;\n  /** Catalog palette used only by fixed-palette (non-adaptive) theme add-ons. */\n  colors?: ThemeColors;\n  adaptToTheme?: boolean = true;\n}\n```"
+    }
+  }
+}

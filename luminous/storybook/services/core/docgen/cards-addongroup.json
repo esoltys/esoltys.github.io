@@ -1,0 +1,145 @@
+{
+  "components": {
+    "cards-addongroup": {
+      "id": "cards-addongroup",
+      "name": "AddonGroup",
+      "path": "./src/lib/components/AddonGroup.stories.svelte",
+      "jsDocTags": {},
+      "renderer": "svelte",
+      "description": "Full-width container card for an add-on group or media showcase. Keeps the header\n  layout consistent: title and Add-on badge on the left, Owned on the top-right.",
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "title": {
+          "name": "title",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "description": {
+          "name": "description",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "state": {
+          "name": "state",
+          "type": {
+            "name": "enum",
+            "value": [
+              "unavailable",
+              "unowned",
+              "purchasing",
+              "downloading",
+              "owned",
+              "error"
+            ],
+            "required": true
+          },
+          "options": [
+            "unavailable",
+            "unowned",
+            "purchasing",
+            "downloading",
+            "owned",
+            "error"
+          ],
+          "table": {
+            "type": {
+              "summary": "\"unavailable\" | \"unowned\" | \"purchasing\" | \"downloading\" | \"owned\" | \"error\""
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "errorCode": {
+          "name": "errorCode",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "control": {
+            "type": "text"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {},
+            "category": "properties"
+          }
+        },
+        "children": {
+          "name": "children",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        },
+        "footer": {
+          "name": "footer",
+          "type": {
+            "name": "other",
+            "value": "Snippet<[]>",
+            "required": false
+          },
+          "control": false,
+          "table": {
+            "type": {
+              "summary": "Snippet<[]>"
+            },
+            "defaultValue": {},
+            "category": "slots"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport interface AddonGroupProps {\n  id?: string;\n  title: string;\n  description: string;\n  state: AddonState;\n  errorCode?: string;\n  children?: Snippet<[]>;\n  footer?: Snippet<[]>;\n}\n```"
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "components": {
+    "cards-addonrowcard": {
+      "id": "cards-addonrowcard",
+      "name": "AddonRowCard",
+      "path": "./src/lib/components/AddonRowCard.stories.svelte",
+      "stories": {
+        "cards-addonrowcard--not-owned": {
+          "id": "cards-addonrowcard--not-owned",
+          "name": "Not owned",
+          "snippet": "<script lang=\"ts\">\n  import AddonRowCard from './AddonRowCard.svelte';\n  import { ADDON_CATALOG } from '../addons/catalog';\n  import { i18n } from '../stores/i18n.svelte';\n\n  const entry = ADDON_CATALOG[0];\n</script>\n\n<div class=\"w-80\">\n  <AddonRowCard\n    id={entry.id}\n    name={entry.name}\n    description={i18n.t(entry.descriptionKey)}\n    art={entry.art}\n    pixelated\n    standalone\n    colors={entry.colors}\n    adaptToTheme={entry.adaptToTheme ?? false}\n  />\n</div>",
+          "template": [
+            "<script lang=\"ts\">\n  import AddonRowCard from './AddonRowCard.svelte';\n  import { ADDON_CATALOG } from '../addons/catalog';\n  import { i18n } from '../stores/i18n.svelte';\n\n  const entry = ADDON_CATALOG[0];\n</script>\n\n<div class=\"w-80\">\n  <AddonRowCard",
+            {
+              "kind": "prop",
+              "arg": "id",
+              "text": "\n    id={entry.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "name",
+              "text": "\n    name={entry.name}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "description",
+              "text": "\n    description={i18n.t(entry.descriptionKey)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "art",
+              "text": "\n    art={entry.art}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "pixelated",
+              "text": "\n    pixelated",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "standalone",
+              "text": "\n    standalone",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "colors",
+              "text": "\n    colors={entry.colors}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "adaptToTheme",
+              "text": "\n    adaptToTheme={entry.adaptToTheme ?? false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "id",
+                "name",
+                "description",
+                "art",
+                "pixelated",
+                "standalone",
+                "colors",
+                "adaptToTheme"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        },
+        "cards-addonrowcard--downloading": {
+          "id": "cards-addonrowcard--downloading",
+          "name": "Downloading",
+          "snippet": "<script lang=\"ts\">\n  import AddonRowCard from './AddonRowCard.svelte';\n  import { ADDON_CATALOG } from '../addons/catalog';\n  import { i18n } from '../stores/i18n.svelte';\n\n  const entry = ADDON_CATALOG[0];\n</script>\n\n<div class=\"w-80\">\n  <AddonRowCard\n    id={entry.id}\n    name={entry.name}\n    description={i18n.t(entry.descriptionKey)}\n    art={entry.art}\n    pixelated\n    standalone\n    colors={entry.colors}\n    adaptToTheme={entry.adaptToTheme ?? false}\n  />\n</div>",
+          "template": [
+            "<script lang=\"ts\">\n  import AddonRowCard from './AddonRowCard.svelte';\n  import { ADDON_CATALOG } from '../addons/catalog';\n  import { i18n } from '../stores/i18n.svelte';\n\n  const entry = ADDON_CATALOG[0];\n</script>\n\n<div class=\"w-80\">\n  <AddonRowCard",
+            {
+              "kind": "prop",
+              "arg": "id",
+              "text": "\n    id={entry.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "name",
+              "text": "\n    name={entry.name}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "description",
+              "text": "\n    description={i18n.t(entry.descriptionKey)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "art",
+              "text": "\n    art={entry.art}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "pixelated",
+              "text": "\n    pixelated",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "standalone",
+              "text": "\n    standalone",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "colors",
+              "text": "\n    colors={entry.colors}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "adaptToTheme",
+              "text": "\n    adaptToTheme={entry.adaptToTheme ?? false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "id",
+                "name",
+                "description",
+                "art",
+                "pixelated",
+                "standalone",
+                "colors",
+                "adaptToTheme"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        },
+        "cards-addonrowcard--owned": {
+          "id": "cards-addonrowcard--owned",
+          "name": "Owned",
+          "snippet": "<script lang=\"ts\">\n  import AddonRowCard from './AddonRowCard.svelte';\n  import { ADDON_CATALOG } from '../addons/catalog';\n  import { i18n } from '../stores/i18n.svelte';\n\n  const entry = ADDON_CATALOG[0];\n</script>\n\n<div class=\"w-80\">\n  <AddonRowCard\n    id={entry.id}\n    name={entry.name}\n    description={i18n.t(entry.descriptionKey)}\n    art={entry.art}\n    pixelated\n    standalone\n    colors={entry.colors}\n    adaptToTheme={entry.adaptToTheme ?? false}\n  />\n</div>",
+          "template": [
+            "<script lang=\"ts\">\n  import AddonRowCard from './AddonRowCard.svelte';\n  import { ADDON_CATALOG } from '../addons/catalog';\n  import { i18n } from '../stores/i18n.svelte';\n\n  const entry = ADDON_CATALOG[0];\n</script>\n\n<div class=\"w-80\">\n  <AddonRowCard",
+            {
+              "kind": "prop",
+              "arg": "id",
+              "text": "\n    id={entry.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "name",
+              "text": "\n    name={entry.name}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "description",
+              "text": "\n    description={i18n.t(entry.descriptionKey)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "art",
+              "text": "\n    art={entry.art}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "pixelated",
+              "text": "\n    pixelated",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "standalone",
+              "text": "\n    standalone",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "colors",
+              "text": "\n    colors={entry.colors}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "adaptToTheme",
+              "text": "\n    adaptToTheme={entry.adaptToTheme ?? false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "id",
+                "name",
+                "description",
+                "art",
+                "pixelated",
+                "standalone",
+                "colors",
+                "adaptToTheme"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

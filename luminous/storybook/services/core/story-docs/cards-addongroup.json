@@ -1,0 +1,180 @@
+{
+  "components": {
+    "cards-addongroup": {
+      "id": "cards-addongroup",
+      "name": "AddonGroup",
+      "path": "./src/lib/components/AddonGroup.stories.svelte",
+      "stories": {
+        "cards-addongroup--not-owned": {
+          "id": "cards-addongroup--not-owned",
+          "name": "Not owned",
+          "snippet": "<script lang=\"ts\">\n  import AddonGroup from './AddonGroup.svelte';\n  import AddonRowCard from './AddonRowCard.svelte';\n  import AddonActionButton from './AddonActionButton.svelte';\n  import { ADDON_BUNDLES } from '../addons/catalog';\n  import { i18n } from '../stores/i18n.svelte';\n\n  const bundle = ADDON_BUNDLES[0];\n</script>\n\n<div class=\"w-[42rem] max-w-full\">\n  <AddonGroup\n    id={bundle.id}\n    title={i18n.t(bundle.nameKey)}\n    description={i18n.t(bundle.descriptionKey)}\n    state=\"unowned\"\n  >\n    <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-2.5\">\n      {#each bundle.items as item (item.id)}\n        <AddonRowCard\n          id={item.id}\n          name={item.name}\n          description={i18n.t(item.descriptionKey)}\n          art={item.art}\n        />\n      {/each}\n    </div>\n\n    {#snippet footer()}\n      <AddonActionButton addonId={bundle.items[0]?.id ?? \"\"} state=\"unowned\" />\n    {/snippet}\n  </AddonGroup>\n</div>",
+          "template": [
+            "<script lang=\"ts\">\n  import AddonGroup from './AddonGroup.svelte';\n  import AddonRowCard from './AddonRowCard.svelte';\n  import AddonActionButton from './AddonActionButton.svelte';\n  import { ADDON_BUNDLES } from '../addons/catalog';\n  import { i18n } from '../stores/i18n.svelte';\n\n  const bundle = ADDON_BUNDLES[0];\n</script>\n\n<div class=\"w-[42rem] max-w-full\">\n  <AddonGroup",
+            {
+              "kind": "prop",
+              "arg": "id",
+              "text": "\n    id={bundle.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n    title={i18n.t(bundle.nameKey)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "description",
+              "text": "\n    description={i18n.t(bundle.descriptionKey)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "state",
+              "text": "\n    state=\"unowned\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "id",
+                "title",
+                "description",
+                "state",
+                "children",
+                "footer"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-2.5\">\n      {#each bundle.items as item (item.id)}\n        <AddonRowCard\n          id={item.id}\n          name={item.name}\n          description={i18n.t(item.descriptionKey)}\n          art={item.art}\n        />\n      {/each}\n    </div>\n\n    {#snippet footer()}\n      <AddonActionButton addonId={bundle.items[0]?.id ?? \"\"} ",
+            {
+              "kind": "attrvalue",
+              "before": "state={",
+              "after": "}",
+              "arg": "state",
+              "text": "state=\"unowned\""
+            },
+            " />\n    {/snippet}\n  </AddonGroup>\n</div>"
+          ]
+        },
+        "cards-addongroup--downloading": {
+          "id": "cards-addongroup--downloading",
+          "name": "Downloading",
+          "snippet": "<script lang=\"ts\">\n  import AddonGroup from './AddonGroup.svelte';\n  import AddonRowCard from './AddonRowCard.svelte';\n  import AddonActionButton from './AddonActionButton.svelte';\n  import { ADDON_BUNDLES } from '../addons/catalog';\n  import { i18n } from '../stores/i18n.svelte';\n\n  const bundle = ADDON_BUNDLES[0];\n</script>\n\n<div class=\"w-[42rem] max-w-full\">\n  <AddonGroup\n    id={bundle.id}\n    title={i18n.t(bundle.nameKey)}\n    description={i18n.t(bundle.descriptionKey)}\n    state=\"downloading\"\n  >\n    <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-2.5\">\n      {#each bundle.items as item (item.id)}\n        <AddonRowCard\n          id={item.id}\n          name={item.name}\n          description={i18n.t(item.descriptionKey)}\n          art={item.art}\n        />\n      {/each}\n    </div>\n\n    {#snippet footer()}\n      <AddonActionButton addonId={bundle.items[0]?.id ?? \"\"} state=\"downloading\" />\n    {/snippet}\n  </AddonGroup>\n</div>",
+          "template": [
+            "<script lang=\"ts\">\n  import AddonGroup from './AddonGroup.svelte';\n  import AddonRowCard from './AddonRowCard.svelte';\n  import AddonActionButton from './AddonActionButton.svelte';\n  import { ADDON_BUNDLES } from '../addons/catalog';\n  import { i18n } from '../stores/i18n.svelte';\n\n  const bundle = ADDON_BUNDLES[0];\n</script>\n\n<div class=\"w-[42rem] max-w-full\">\n  <AddonGroup",
+            {
+              "kind": "prop",
+              "arg": "id",
+              "text": "\n    id={bundle.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n    title={i18n.t(bundle.nameKey)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "description",
+              "text": "\n    description={i18n.t(bundle.descriptionKey)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "state",
+              "text": "\n    state=\"downloading\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "id",
+                "title",
+                "description",
+                "state",
+                "children",
+                "footer"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-2.5\">\n      {#each bundle.items as item (item.id)}\n        <AddonRowCard\n          id={item.id}\n          name={item.name}\n          description={i18n.t(item.descriptionKey)}\n          art={item.art}\n        />\n      {/each}\n    </div>\n\n    {#snippet footer()}\n      <AddonActionButton addonId={bundle.items[0]?.id ?? \"\"} ",
+            {
+              "kind": "attrvalue",
+              "before": "state={",
+              "after": "}",
+              "arg": "state",
+              "text": "state=\"downloading\""
+            },
+            " />\n    {/snippet}\n  </AddonGroup>\n</div>"
+          ]
+        },
+        "cards-addongroup--owned": {
+          "id": "cards-addongroup--owned",
+          "name": "Owned",
+          "snippet": "<script lang=\"ts\">\n  import AddonGroup from './AddonGroup.svelte';\n  import AddonRowCard from './AddonRowCard.svelte';\n  import AddonActionButton from './AddonActionButton.svelte';\n  import { ADDON_BUNDLES } from '../addons/catalog';\n  import { i18n } from '../stores/i18n.svelte';\n\n  const bundle = ADDON_BUNDLES[0];\n</script>\n\n<div class=\"w-[42rem] max-w-full\">\n  <AddonGroup\n    id={bundle.id}\n    title={i18n.t(bundle.nameKey)}\n    description={i18n.t(bundle.descriptionKey)}\n    state=\"owned\"\n  >\n    <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-2.5\">\n      {#each bundle.items as item (item.id)}\n        <AddonRowCard\n          id={item.id}\n          name={item.name}\n          description={i18n.t(item.descriptionKey)}\n          art={item.art}\n        />\n      {/each}\n    </div>\n\n    {#snippet footer()}\n      <AddonActionButton addonId={bundle.items[0]?.id ?? \"\"} state=\"owned\" />\n    {/snippet}\n  </AddonGroup>\n</div>",
+          "template": [
+            "<script lang=\"ts\">\n  import AddonGroup from './AddonGroup.svelte';\n  import AddonRowCard from './AddonRowCard.svelte';\n  import AddonActionButton from './AddonActionButton.svelte';\n  import { ADDON_BUNDLES } from '../addons/catalog';\n  import { i18n } from '../stores/i18n.svelte';\n\n  const bundle = ADDON_BUNDLES[0];\n</script>\n\n<div class=\"w-[42rem] max-w-full\">\n  <AddonGroup",
+            {
+              "kind": "prop",
+              "arg": "id",
+              "text": "\n    id={bundle.id}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "title",
+              "text": "\n    title={i18n.t(bundle.nameKey)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "description",
+              "text": "\n    description={i18n.t(bundle.descriptionKey)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "prop",
+              "arg": "state",
+              "text": "\n    state=\"owned\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "id",
+                "title",
+                "description",
+                "state",
+                "children",
+                "footer"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-2.5\">\n      {#each bundle.items as item (item.id)}\n        <AddonRowCard\n          id={item.id}\n          name={item.name}\n          description={i18n.t(item.descriptionKey)}\n          art={item.art}\n        />\n      {/each}\n    </div>\n\n    {#snippet footer()}\n      <AddonActionButton addonId={bundle.items[0]?.id ?? \"\"} ",
+            {
+              "kind": "attrvalue",
+              "before": "state={",
+              "after": "}",
+              "arg": "state",
+              "text": "state=\"owned\""
+            },
+            " />\n    {/snippet}\n  </AddonGroup>\n</div>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

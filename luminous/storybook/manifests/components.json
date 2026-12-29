@@ -510,26 +510,26 @@
         "$ref": "../services/core/story-docs/artwork-generatedcover.json#/components/artwork-generatedcover"
       }
     },
-    "cards-addonthemecard": {
-      "id": "cards-addonthemecard",
-      "name": "AddonThemeCard",
-      "description": "Storefront and selector card for a downloadable add-on theme. Adaptive overlays preview the\n  user's active theme palette; fixed themes preview their own palette. Once owned, clicking\n  anywhere on the card selects or toggles the theme.",
+    "cards-addongroup": {
+      "id": "cards-addongroup",
+      "name": "AddonGroup",
+      "description": "Full-width container card for an add-on group or media showcase. Keeps the header\n  layout consistent: title and Add-on badge on the left, Owned on the top-right.",
       "docgen": {
-        "$ref": "../services/core/docgen/cards-addonthemecard.json#/components/cards-addonthemecard"
+        "$ref": "../services/core/docgen/cards-addongroup.json#/components/cards-addongroup"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/cards-addonthemecard.json#/components/cards-addonthemecard"
+        "$ref": "../services/core/story-docs/cards-addongroup.json#/components/cards-addongroup"
       }
     },
-    "cards-addonvisualizercard": {
-      "id": "cards-addonvisualizercard",
-      "name": "AddonVisualizerCard",
-      "description": "Storefront card for a downloadable visualizer pack. Once owned it opens the preset\n  folder; the visualizer itself is picked from the visualizer menu.",
+    "cards-addonrowcard": {
+      "id": "cards-addonrowcard",
+      "name": "AddonRowCard",
+      "description": "Compact row card for an add-on item: icon on the left, title/version and description\n  beside it, and a bottom-right toggle once owned. Used standalone (with badge, top-right\n  Owned label, and purchase button) and inside AddonGroup for multi-item packs.",
       "docgen": {
-        "$ref": "../services/core/docgen/cards-addonvisualizercard.json#/components/cards-addonvisualizercard"
+        "$ref": "../services/core/docgen/cards-addonrowcard.json#/components/cards-addonrowcard"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/cards-addonvisualizercard.json#/components/cards-addonvisualizercard"
+        "$ref": "../services/core/story-docs/cards-addonrowcard.json#/components/cards-addonrowcard"
       }
     },
     "cards-albumcard": {
