@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{n as e,t}from"./appSettings.svelte-CqdlR7lv.js";async function r(){return await t.init(),!t.loaded||t.getBoolean(a,!1)}function i(){t.set(a,`true`)}var a;function o(){return(o=n((()=>{e(),a=`addons_moved_notice_done`})))()}export{o as n,i as r,r as t};
