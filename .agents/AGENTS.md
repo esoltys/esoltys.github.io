@@ -8,7 +8,6 @@ Primary files:
 
 - `index.html` — complete page markup, metadata, Open Graph tags, Schema.org JSON-LD, content sections, and external asset links.
 - `styles.css` — all visual styling, responsive layout, color tokens, animation keyframes, light/dark theme handling, and component classes.
-- `script.js` — small progressive-enhancement layer for reveal animations, desktop parallax, album-art hover motion, smooth anchor scrolling, and console branding.
 - `images/` — committed production images referenced by `index.html`.
 - `favicon.ico` — site favicon.
 - `tmp/` — local scratch/source assets; ignored locally and not part of the production site.
@@ -25,7 +24,7 @@ Useful local commands:
 - Check repository state before and after edits:
   - `git status --short`
 - Find project references quickly:
-  - `rg "search text" index.html styles.css script.js`
+  - `rg "search text" index.html styles.css`
 - HTML validation:
   - `bunx html-validate index.html luminous/index.html luminous/compare/index.html`
 - Luminous consistency checks (translation keys in every language, exact-case localized screenshots and user guide links, shared `SoftwareApplication` JSON-LD and release version):
@@ -63,10 +62,7 @@ This is the `esoltys.github.io` repository on the `main` branch. GitHub Pages se
 
 ### JavaScript
 
-- Use plain browser JavaScript only; do not introduce dependencies for simple interactions.
-- Keep JS progressive: the page should remain usable if `script.js` fails or is blocked.
-- Guard desktop-only effects with media queries as currently done (`min-width: 769px`).
-- Use `requestAnimationFrame` for scroll-driven visual updates.
+- The home page has no script; prefer HTML and CSS there.
 - Avoid storing user data or adding client-side tracking unless explicitly requested.
 
 ## Content model
@@ -88,7 +84,7 @@ When updating music releases, update all relevant places together:
 
 ## Luminous landing page (`luminous/`)
 
-`https://esoltys.dev/luminous/` is a separate page for the Luminous Music Player with its own assets; it does not share `styles.css` or `script.js` with the home page.
+`https://esoltys.dev/luminous/` is a separate page for the Luminous Music Player with its own assets; it does not share `styles.css` with the home page.
 
 - `luminous/index.html` — complete English content as static semantic markup (the page must work with JavaScript disabled), plus its own metadata and `SoftwareApplication` JSON-LD.
 - The page runs: hero, "Why Luminous" (`#why`, four cards), "Built for your collection", reviews, "Features" (`#features`, the heading sits on the first feature block and takes its band class), the switching cards, the download section with its privacy and first-launch notes, and the free-and-tips block (Ko-fi and PayPal links, no third-party widget) above the footer. The header links to "Why Luminous" and "Features" only from 1280px, where they fit on one row in every language; the footer always has them.
@@ -96,7 +92,7 @@ When updating music releases, update all relevant places together:
 - `luminous/styles.css` — tokens in `:root` using `light-dark()`, following the system theme unless the header toggle sets `data-theme`. Russian and Ukrainian set headings in Inter, because Expose has no Cyrillic. Hindi, Chinese and Arabic use system font stacks, with no web font. Media feature rows alternate sides via `.feature-list .feature:nth-child(even)`, so add or reorder features without per-item flags.
 - `luminous/main.js` — ES module: the header language menu (EN, FR, DE, ES, IT, RU, UK, PT, HI, ZH, AR; Arabic sets `dir="rtl"`), the light/dark toggle, and the dynamic-theme slideshow. Because it is a module, preview over HTTP (`python3 -m http.server 8000` → `http://localhost:8000/luminous/`); opening the file directly won't run it.
 - `luminous/i18n/<lang>.js` — one dictionary per language (`fr`, `de`, `es`, `it`, `ru`, `uk`, `pt`, `hi`, `zh`, `ar`; `pt` is Brazilian Portuguese and `zh` Simplified Chinese, set as `pt-BR` / `zh-Hans` on `<html lang>`), keyed by the markup's `data-i18n` / `data-i18n-html` attributes and imported into `TRANSLATIONS` in `main.js`. English is read from the DOM, so there is no English dictionary. Feature copy follows the Microsoft Store listing translations (`luminous-store/listing.csv`); keep each file's register (DE/ES/IT informal, RU formal, UK formal capitalized "Ви").
-- `luminous/landing-assets/` — WebP screenshots named `<name>-<LANG>.webp` (dark) and `<name>-light-<LANG>.webp` for each of EN, FR, DE, ES, IT, RU, UK (`UK` is Ukrainian, not the United Kingdom), PT, HI, ZH, AR (guide folders `pt-BR`, `hi`, `zh-Hans`, `ar`), the dynamic-theme frames `theme-dynamic-01..07.webp` (also used by the home page), brand SVGs, and icons in `icons/` (colour baked into each file). Screenshots come from the luminous repo's `docs/user-guide/assets/<locale>/screenshots/{dark,light,dynamic}`, with EN from `en-CA` and FR from `fr-CA`; import them with `bun scripts/import-luminous-screenshots.ts <luminous checkout>` rather than by hand, since some have another name there (`home` is the `landing-home` capture, and the slideshow frames are numbered). The script's tables are the one place that mapping is kept.
+- `luminous/landing-assets/` — WebP screenshots named `<name>-<LANG>.webp` (dark) and `<name>-light-<LANG>.webp` for each of EN, FR, DE, ES, IT, RU, UK (`UK` is Ukrainian, not the United Kingdom), PT, HI, ZH, AR (guide folders `pt-BR`, `hi`, `zh-Hans`, `ar`), the dynamic-theme frames `theme-dynamic-01..07.webp`, brand SVGs, and icons in `icons/` (colour baked into each file). The home page also shows `home-EN.webp` and `home-light-EN.webp`. Screenshots come from the luminous repo's `docs/user-guide/assets/<locale>/screenshots/{dark,light,dynamic}`, with EN from `en-CA` and FR from `fr-CA`; import them with `bun scripts/import-luminous-screenshots.ts <luminous checkout>` rather than by hand, since some have another name there (`home` is the `landing-home` capture, and the slideshow frames are numbered). The script's tables are the one place that mapping is kept.
 - Every screenshot `<img>` carries `?v=<hash>` so Cloudflare's cache can't show an old image after a deploy. The import script stamps it; after changing an image by hand, run `bun scripts/image-versions.ts`. `check-site.ts` fails when one is stale.
 - Links into the user guide are written as `./guide/en/<section>/`, optionally with `#anchor`, and take `data-localized-href`; the script swaps `/en/` for the chosen language. A card's link reads "Learn more" and is named for screen readers by `aria-labelledby` (itself, then the card's heading). `scripts/check-site.ts` checks each page and anchor in every language.
 - `luminous/llms.txt` — Markdown summary of the page, linked as `rel="alternate"` from both pages.
@@ -136,7 +132,7 @@ Be careful when editing external URLs: preserve exact playlist/profile IDs and u
 
 ## Suggested change workflow for agents
 
-1. Read `index.html`, `styles.css`, and `script.js` before broad changes.
+1. Read `index.html` and `styles.css` before broad changes.
 2. Make the smallest coherent edit.
 3. Run `git status --short`.
 4. Preview locally with `python3 -m http.server 8000` for layout/content changes.
